@@ -11,7 +11,7 @@ window.SITE = {
 
   /* `copy` makes the row a copy button, `href` a link. Order matters. */
   notes: [
-    { label: "discord", value: "@servfur", href: "https://discord.com/users/744890716878012508" },
+    { label: "discord", value: "@servfur", href: "https://discord.gg/JZVQbpxSga" },
     { label: "github", value: "@heliynn", href: "https://github.com/heliynn" },
     { label: "dumps", value: "every page", href: "dumps.html" },
     { label: "offsets", value: "dashboard", href: "offsets.html" }
