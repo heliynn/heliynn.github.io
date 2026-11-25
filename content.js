@@ -29,7 +29,7 @@ window.SITE = {
   servers: [
     {
       name: "servyy's archive",
-      invite: "zJGbBw3yep",
+      invite: "JZVQbpxSga",
       role: "Owner",
       image: "assets/server-archive.png?v=15"
     },
