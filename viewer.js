@@ -18,6 +18,15 @@
 
   const state = { categories: [], forms: [], total: 0, text: [], lines: [] };
 
+  /* A compact dump has no *Rva rows at all; a full one carries them, and this
+     switch decides whether they are part of the page. */
+  const isOffsets = label === 'offsets' && kind === 'json';
+  const rvaName = /Rva/;
+  let showRvas = !isOffsets;
+  let loadedData = null;
+  let loadedFrom = '';
+  let rvaToggle = null;
+
   const el = (tag, cls, text) => {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -38,10 +47,19 @@
     const parts = [];
     const version = data['Roblox Version'] || data.version || data.Version;
     if (version) parts.push(version);
-    if (data['Total Offsets']) parts.push(data['Total Offsets'] + ' offsets');
-    else if (entries) parts.push(entries.toLocaleString() + ' entries');
+    if (entries) parts.push(entries.toLocaleString() + (data['Total Offsets'] ? ' offsets' : ' entries'));
+    else if (data['Total Offsets']) parts.push(data['Total Offsets'] + ' offsets');
     if (data['Dumped At']) parts.push('dumped ' + data['Dumped At']);
     return { version, parts };
+  };
+
+  /* The top counter is part of the page, not part of the file: it has to follow
+     the rows that are actually visible when the RVA switch changes. */
+  const updateCounter = (data, entries) => {
+    if (!meta) return;
+    const info = describe(data, entries);
+    meta.textContent = info.parts.join(' · ') || loadedFrom || label;
+    meta.title = meta.textContent;
   };
 
   /* text dumps carry no header, so the stamp comes from the build manifest */
@@ -69,17 +87,28 @@
     const raw = pick(data);
     const categories = [];
     const flat = [];
+    let rvas = 0;
+
+    /* Count every *Rva row whether it is shown or not, so the page knows a
+       toggle is worth having. */
+    const visible = (name) => {
+      if (!rvaName.test(name)) return true;
+      rvas++;
+      return showRvas;
+    };
 
     for (const [name, value] of Object.entries(raw)) {
       if (value && typeof value === 'object' && !Array.isArray(value)) {
-        const entries = Object.entries(value).map(([field, v]) => ({
-          name: field,
-          value: format(v)
-        }));
+        const entries = Object.entries(value)
+          .filter(([field]) => visible(field))
+          .map(([field, v]) => ({
+            name: field,
+            value: format(v)
+          }));
         if (entries.length) categories.push({ name, entries });
       } else if (Array.isArray(value)) {
         categories.push({ name, entries: value.map((v, i) => ({ name: String(i), value: format(v) })) });
-      } else {
+      } else if (visible(name)) {
         flat.push({ name, value: format(value) });
       }
     }
@@ -87,7 +116,8 @@
 
     return {
       categories,
-      total: categories.reduce((n, category) => n + category.entries.length, 0)
+      total: categories.reduce((n, category) => n + category.entries.length, 0),
+      rvas
     };
   };
 
@@ -311,6 +341,66 @@
     }
   };
 
+  const addRvaToggle = () => {
+    if (rvaToggle) return;
+    const toolbar = document.querySelector('.toolbar');
+    if (!toolbar) return;
+    const wrap = el('span', 'toolbar__toggle');
+    wrap.tabIndex = 0;
+    wrap.setAttribute('role', 'switch');
+    wrap.setAttribute('aria-checked', String(showRvas));
+    wrap.setAttribute('aria-label', 'Show RVA metadata rows');
+    const box = document.createElement('input');
+    box.type = 'checkbox';
+    box.checked = showRvas;
+    box.addEventListener('change', () => {
+      showRvas = box.checked;
+      wrap.setAttribute('aria-checked', String(showRvas));
+      if (loadedData) {
+        applyData(loadedData);
+        updateCounter(loadedData, state.total);
+      }
+    });
+    /* the wrapper is a span rather than a label: a label's native activation
+       can toggle the box a second time when the click lands on the input */
+    wrap.addEventListener('click', (event) => {
+      if (event.target === box) return;
+      box.checked = !box.checked;
+      box.dispatchEvent(new Event('change'));
+    });
+    wrap.addEventListener('keydown', (event) => {
+      if (event.target === box) return;
+      if (event.key !== ' ' && event.key !== 'Enter') return;
+      event.preventDefault();
+      box.checked = !box.checked;
+      box.dispatchEvent(new Event('change'));
+    });
+    wrap.title = 'Show the *Rva metadata rows (vtable, descriptor and getter addresses)';
+    wrap.append(box, document.createTextNode('show rva rows'));
+    toolbar.append(wrap);
+    rvaToggle = wrap;
+  };
+
+  const applyData = (data) => {
+    const parsed = normalize(data);
+    const info = describe(data, parsed.total);
+
+    state.categories = parsed.categories;
+    state.total = parsed.total;
+
+    if (parsed.rvas && isOffsets) addRvaToggle();
+
+    if (info.version) {
+      document.title = label + ' · ' + info.version;
+      if (lede) lede.textContent = 'Live values from ' + info.version + ', by heliynn <3';
+    }
+
+    updateCounter(data, parsed.total);
+
+    if (!state.categories.length) status.textContent = loadedFrom + ' is present but has no entries yet.';
+    render();
+  };
+
   const load = async () => {
     let response = null;
     let used = '';
@@ -352,24 +442,9 @@
     }
 
     const data = await response.json();
-    const parsed = normalize(data);
-    const info = describe(data, parsed.total);
-
-    state.categories = parsed.categories;
-    state.total = parsed.total;
-
-    if (info.version) {
-      document.title = label + ' · ' + info.version;
-      if (lede) lede.textContent = 'Live values from ' + info.version + ', by heliynn <3';
-    }
-
-    if (meta) {
-      meta.textContent = info.parts.join(' · ') || used;
-      meta.title = meta.textContent;
-    }
-
-    if (!state.categories.length) status.textContent = used + ' is present but has no entries yet.';
-    render();
+    loadedData = data;
+    loadedFrom = used;
+    applyData(data);
   };
 
   let typing = 0;

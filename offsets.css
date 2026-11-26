@@ -140,6 +140,31 @@ body {
   border-top: 1px solid var(--line);
 }
 
+/* a full dump carries *Rva metadata; it stays out of the way until asked for */
+.toolbar__toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 11px 0 11px 18px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toolbar__toggle input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--red-soft);
+  cursor: pointer;
+}
+
+.toolbar__toggle:hover { color: var(--ink); }
+
 a { color: inherit; }
 
 ::selection { background: rgba(255, 255, 255, .18); color: #fff; }
