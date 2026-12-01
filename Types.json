@@ -1,7 +1,6 @@
 {
-    "Roblox Version": "version-2c6fd5e09aaf4cfa",
+    "Roblox Version": "version-a6be0dc9d0dd480e",
     "Dumper Version": "2.2.6",
-    "Dumped At": "21:26 17/11/2026",
     "Types": {
         "TaskScheduler": {
             "Pointer": "unsigned __int64",
@@ -19,7 +18,6 @@
             "ShaderManager": "unsigned __int64",
             "ShaderList": "unsigned __int64",
             "SceneUpdater": "unsigned __int64",
-            "TechniqueVec": "unsigned __int64",
             "ShaderProgram": "unsigned __int64",
             "EntityManager": "unsigned __int64"
         },
@@ -30,20 +28,30 @@
         "ModuleScript": {
             "IsCoreScript": "bool",
             "GUID": "string",
-            "ByteCode": "unsigned __int64"
+            "ByteCode": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Instance": {
             "This": "unsigned __int64",
             "NameContainer": "unsigned __int64",
-            "Name": "unsigned __int64",
             "ChildrenStart": "unsigned __int64",
             "ChildrenEnd": "unsigned __int64",
             "Parent": "unsigned __int64",
             "ClassDescriptor": "unsigned __int64",
             "ClassName": "string",
             "ClassBase": "unsigned __int64",
+            "New": "unsigned __int64",
+            "FromExisting": "unsigned __int64",
+            "ClassByName": "unsigned __int64",
+            "CreatorFromClass": "unsigned __int64",
+            "Creator_create": "unsigned __int64",
             "GetAttribute": "unsigned __int64",
-            "SetParent": "unsigned __int64"
+            "SetParent": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Misc": {
             "StringLength": "int",
@@ -52,13 +60,20 @@
             "AnimationId": "string"
         },
         "HandleAdornment": {
-            "CFrame": "CFrame"
+            "CFrame": "CFrame",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Alloc": {
+            "Malloc": "unsigned __int64",
+            "Free": "unsigned __int64"
         },
         "DataModel": {
             "PlaceId": "unsigned __int64",
             "GameId": "unsigned __int64",
             "CreatorId": "unsigned __int64",
-            "GameLoaded": "unsigned __int64",
+            "GameLoaded": "bool",
             "JobId": "string",
             "Workspace": "unsigned __int64",
             "ScriptContext": "unsigned __int64",
@@ -67,7 +82,9 @@
             "ToRenderView1": "unsigned __int64",
             "ToRenderView2": "unsigned __int64",
             "ToRenderView3": "unsigned __int64",
-            "PrimitiveCount": "int"
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "RenderJob": {
             "RenderView": "unsigned __int64",
@@ -78,7 +95,10 @@
             "World": "unsigned __int64",
             "ReadOnlyGravity": "float",
             "DistributedGameTime": "double",
-            "CurrentCamera": "unsigned __int64"
+            "CurrentCamera": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "World": {
             "Gravity": "float",
@@ -98,7 +118,10 @@
             "WaterWaveSize": "float",
             "WaterWaveSpeed": "float",
             "WaterColor": "Color3",
-            "MaterialColors": "unsigned __int64"
+            "MaterialColors": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "MaterialColors": {
             "Asphalt": "ColorUint_8",
@@ -131,14 +154,20 @@
             "Volume": "float",
             "SoundGroup": "unsigned __int64",
             "IsPlaying": "bool",
-            "Looped": "bool"
+            "Looped": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "SpawnLocation": {
             "Enabled": "bool",
             "AllowTeamChangeOnTouch": "bool",
             "Neutral": "bool",
             "ForcefieldDuration": "int",
-            "TeamColor": "int"
+            "TeamColor": "int",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "SurfaceAppearance": {
             "AlphaMode": "int",
@@ -149,7 +178,10 @@
             "EmissiveTint": "Color3",
             "MetalnessMap": "string",
             "NormalMap": "string",
-            "RoughnessMap": "string"
+            "RoughnessMap": "string",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ParticleEmitter": {
             "Brightness": "float",
@@ -166,7 +198,10 @@
             "Acceleration": "Vector3",
             "Drag": "float",
             "TimeScale": "float",
-            "VelocityInheritance": "float"
+            "VelocityInheritance": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Beam": {
             "Brightness": "float",
@@ -181,7 +216,10 @@
             "CurveSize0": "float",
             "CurveSize1": "float",
             "Width0": "float",
-            "Width1": "float"
+            "Width1": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Player": {
             "LocalPlayer": "unsigned __int64",
@@ -197,10 +235,16 @@
             "MinZoomDistance": "float",
             "MaxZoomDistance": "float",
             "CameraMode": "int",
-            "Mouse": "unsigned __int64"
+            "Mouse": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Team": {
-            "BrickColor": "int"
+            "BrickColor": "int",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Humanoid": {
             "Health": "float",
@@ -224,7 +268,6 @@
             "Sit": "bool",
             "PlatformStand": "bool",
             "UseJumpPower": "bool",
-            "AutomaticScalingEnabled": "bool",
             "BreakJointsOnDeath": "bool",
             "EvaluateStateMachine": "bool",
             "RequiresNeck": "bool",
@@ -233,24 +276,35 @@
             "IsWalking": "bool",
             "MoveToPoint": "Vector3",
             "MoveToPart": "unsigned __int64",
+            "WalkTimer": "double",
             "HumanoidState": "unsigned __int64",
             "HumanoidStateID": "int",
             "FloorMaterial": "int",
-            "TargetPoint": "Vector3",
+            "AutomaticScalingEnabled": "bool",
             "HipHeight": "unknown",
             "RigType": "unknown",
-            "WalkToPoint": "unknown",
-            "PlatformStatePointer": "unsigned __int64"
+            "TargetPoint": "Vector3",
+            "WalkToPoint": "Vector3",
+            "PlatformStatePointer": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Seat": {
-            "Occupant": "unsigned __int64"
+            "Occupant": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "VehicleSeat": {
             "MaxSpeed": "float",
             "SteerFloat": "float",
             "ThrottleFloat": "float",
             "Torque": "float",
-            "TurnSpeed": "float"
+            "TurnSpeed": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Tool": {
             "Tooltip": "string",
@@ -260,18 +314,27 @@
             "Enabled": "bool",
             "ManualActivationOnly": "bool",
             "RequiresHandle": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int",
             "Activate": "unsigned __int64",
             "Deactivate": "unsigned __int64"
         },
         "Clothing": {
             "Template": "string",
-            "Color3": "Color3"
+            "Color3": "Color3",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "CharacterMesh": {
             "BaseTextureId": "string",
             "OverlayTextureId": "string",
             "MeshId": "string",
-            "BodyPart": "int"
+            "BodyPart": "int",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Camera": {
             "Rotation": "Matrix3x3",
@@ -282,18 +345,23 @@
             "ImagePlaneDepth": "float",
             "CameraType": "int",
             "Viewport": "short",
-            "ViewportSize": "Vector2"
+            "ViewportSize": "Vector2",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "BasePart": {
             "Primitive": "unsigned __int64",
             "Transparency": "float",
             "Color3": "unsigned char",
-            "Shape": "int",
             "Massless": "bool",
             "CastShadow": "bool",
             "Locked": "bool",
             "Reflectance": "float",
-            "ClusterNode": "unsigned __int64"
+            "ClusterNode": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Primitive": {
             "Position": "Vector3",
@@ -317,35 +385,59 @@
         "MeshPart": {
             "MeshId": "string",
             "Texture": "string",
-            "MeshSize": "Vector3"
+            "MeshSize": "Vector3",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Model": {
             "PrimaryPart": "unsigned __int64",
-            "Scale": "float"
+            "Scale": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "SpecialMesh": {
             "Scale": "Vector3",
             "MeshId": "string",
-            "Offset": "unknown"
+            "Offset": "Vector3",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Attachment": {
-            "Position": "Vector3"
+            "Position": "Vector3",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "JointInstance": {
             "Part0": "unsigned __int64",
-            "Part1": "unsigned __int64"
+            "Part1": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "WeldConstraint": {
             "Part0": "unsigned __int64",
-            "Part1": "unsigned __int64"
+            "Part1": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "UnionOperation": {
-            "AssetId": "string"
+            "AssetId": "string",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "MouseService": {
             "InputObject": "unsigned __int64",
             "InputObject2": "unsigned __int64",
             "MousePosition": "Vector2",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int",
             "Sensitivity": "float"
         },
         "PlayerMouse": {
@@ -370,15 +462,18 @@
             "SelectionOrder": "int",
             "Active": "bool",
             "Visible": "bool",
-            "Selectable": "bool",
             "ClipsDescendants": "bool",
             "Interactable": "bool",
+            "Selectable": "bool",
             "AnchorPoint": "Vector2",
             "AutomaticSize": "int",
             "BorderMode": "int",
-            "ImageRectOffset": "unknown",
+            "ImageRectOffset": "Vector2",
             "GuiState": "unknown",
-            "SizeConstraint": "unknown"
+            "SizeConstraint": "unknown",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "GuiBase2D": {
             "AbsoluteSize": "float",
@@ -386,7 +481,10 @@
             "AbsoluteRotation": "float"
         },
         "UserInputService": {
-            "WindowInputState": "unsigned __int64"
+            "WindowInputState": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "WindowInputState": {
             "CurrentTextBox": "unsigned __int64",
@@ -401,7 +499,6 @@
             "TextStrokeColor3": "Color3",
             "TextStrokeTransparency": "float",
             "TextTransparency": "float",
-            "TextScaled": "bool",
             "TextDirection": "int",
             "LineHeight": "float",
             "MaxVisibleGraphemes": "unknown",
@@ -409,10 +506,15 @@
             "TextTruncate": "unknown",
             "ContentText": "unknown",
             "LocalizedText": "unknown",
-            "RichText": "unknown",
+            "RichText": "bool",
+            "TextScaled": "bool",
             "TextSize": "unknown",
             "Text": "unknown",
-            "TextWrapped": "unknown"
+            "TextWrapped": "bool",
+            "TextYAlignment": "unknown",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "TextButton": {
             "TextColor3": "Color3",
@@ -423,18 +525,21 @@
             "Modal": "bool",
             "LineHeight": "float",
             "MaxVisibleGraphemes": "int",
-            "TextScaled": "unknown",
             "TextDirection": "unknown",
-            "Selected": "unknown",
+            "Selected": "bool",
             "ContentText": "unknown",
             "LocalizedText": "unknown",
-            "RichText": "unknown",
+            "RichText": "bool",
+            "TextScaled": "bool",
             "TextSize": "unknown",
             "Text": "unknown",
             "TextTruncate": "unknown",
-            "TextWrapped": "unknown",
+            "TextWrapped": "bool",
             "TextXAlignment": "unknown",
-            "TextYAlignment": "unknown"
+            "TextYAlignment": "unknown",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Highlight": {
             "FillColor": "Color3",
@@ -443,11 +548,17 @@
             "OutlineTransparency": "float",
             "OutlineColor": "Color3",
             "DepthMode": "unknown",
-            "Enabled": "unknown"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Weld": {
             "Part0": "unsigned __int64",
-            "Part1": "unsigned __int64"
+            "Part1": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Lighting": {
             "ShadowSoftness": "float",
@@ -472,7 +583,10 @@
             "MoonPosition": "Vector3",
             "SunPosition": "Vector3",
             "Source": "int",
-            "Sky": "unsigned __int64"
+            "Sky": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Sky": {
             "SkyboxBk": "string",
@@ -487,7 +601,9 @@
             "MoonTextureId": "string",
             "SkyboxOrientation": "Vector3",
             "StarCount": "int",
-            "DrawAdv": "unsigned __int64"
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Atmosphere": {
             "Density": "float",
@@ -495,39 +611,60 @@
             "Color": "Color3",
             "Decay": "Color3",
             "Glare": "float",
-            "Haze": "float"
+            "Haze": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "BloomEffect": {
             "Intensity": "float",
             "Size": "float",
             "Threshold": "float",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "DepthOfFieldEffect": {
             "FocusDistance": "float",
             "FarIntensity": "float",
             "NearIntensity": "float",
             "InFocusRadius": "float",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "SunRaysEffect": {
             "Intensity": "float",
             "Spread": "float",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ColorCorrectionEffect": {
             "Brightness": "float",
             "Contrast": "float",
             "TintColor": "Color3",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ColorGradingEffect": {
             "TonemapperPreset": "int",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "BlurEffect": {
             "Size": "float",
-            "Enabled": "bool"
+            "Enabled": "bool",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ProximityPrompt": {
             "ActionText": "string",
@@ -538,12 +675,16 @@
             "GamepadKeyCode": "int",
             "Enabled": "bool",
             "RequiresLineOfSight": "bool",
-            "InputHoldBegin": "unsigned __int64",
-            "InputHoldEnd": "unsigned __int64"
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ClickDetector": {
             "MaxActivationDistance": "float",
-            "MouseIcon": "string"
+            "MouseIcon": "string",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "DragDetector": {
             "ReferenceInstance": "unsigned __int64",
@@ -556,7 +697,10 @@
             "CursorIcon": "string",
             "MaxForce": "float",
             "MaxTorque": "float",
-            "Responsiveness": "float"
+            "Responsiveness": "float",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "AnimationTrack": {
             "Animation": "unsigned __int64",
@@ -567,23 +711,31 @@
             "IsPlaying": "bool"
         },
         "Animator": {
-            "ActiveAnimations": "unsigned __int64"
+            "ActiveAnimations": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "LocalScript": {
             "GUID": "string",
             "Hash": "string",
-            "ByteCode": "unsigned __int64"
+            "ByteCode": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Script": {
             "GUID": "string",
             "Hash": "string",
-            "ByteCode": "unsigned __int64"
+            "ByteCode": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "TerrainGrid": {
             "Grid": "unsigned __int64",
             "MapHead": "unsigned __int64",
             "MapSize": "unsigned __int64",
-            "NodeNext": "unsigned __int64",
             "NodeKey": "int",
             "NodeRowIndices": "unsigned __int64",
             "NodeRows": "unsigned __int64",
@@ -592,9 +744,6 @@
             "SharedRowsRva": "unsigned __int64"
         },
         "Luau": {
-            "StateTop": "unsigned __int64",
-            "StateBase": "unsigned __int64",
-            "TValueSize": "unsigned __int64",
             "luaB_assert": "unsigned __int64",
             "luaB_error": "unsigned __int64",
             "luaB_gcinfo": "unsigned __int64",
@@ -614,16 +763,13 @@
             "luaB_tostring": "unsigned __int64",
             "luaB_type": "unsigned __int64",
             "luaB_typeof": "unsigned __int64",
-            "TValue_Value": "unsigned __int64",
-            "TValue_Tag": "unsigned __int64",
-            "TValue_Size": "unsigned __int64",
-            "TValue_TagNumber": "int",
-            "TValue_TagString": "int",
-            "TValue_TagTable": "int",
-            "Table_Tag": "unsigned __int64",
-            "Table_SizeArray": "unsigned __int64",
-            "Table_Array": "unsigned __int64",
-            "Table_NodeArray": "unsigned __int64"
+            "print_wrap": "unsigned __int64",
+            "loadstring": "unsigned __int64",
+            "require": "unsigned __int64",
+            "collectgarbage_wrap": "unsigned __int64",
+            "StateTop": "unsigned __int64",
+            "StateBase": "unsigned __int64",
+            "TValueSize": "unsigned __int64"
         },
         "LuaB": {
             "LuaBAssert": "unsigned __int64",
@@ -686,7 +832,17 @@
             "GlobalSetFenv": "unsigned __int64"
         },
         "ScriptContext": {
-            "VTable": "unsigned __int64"
+            "VmWrapper": "unsigned __int64",
+            "VTable": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LuaState": {
+            "Stack": "unsigned __int64"
+        },
+        "lua_State": {
+            "Stack": "unsigned __int64"
         },
         "SmoothClusterGeometry": {
             "GridOld": "unsigned __int64",
@@ -702,7 +858,6 @@
             "Entry": "unsigned __int64"
         },
         "ChunkEntry": {
-            "X": "int",
             "Y": "int",
             "Z": "int",
             "State": "int",
@@ -717,9 +872,6 @@
         "TriangleMesh": {
             "Data": "unsigned __int64"
         },
-        "TriangleMeshData": {
-            "CompoundShape": "unsigned __int64"
-        },
         "btGImpactCompoundShape": {
             "HullsBegin": "unsigned __int64",
             "HullsEnd": "unsigned __int64",
@@ -728,14 +880,6 @@
         "btConvexHullShape": {
             "PointCount": "unsigned int",
             "Points": "unsigned __int64"
-        },
-        "MaterialLayer": {
-            "Stride": "unsigned __int64",
-            "FillModeByte": "BYTE",
-            "MatFlags": "int",
-            "Param": "int",
-            "Flags2": "int",
-            "ColorData": "int"
         },
         "FastClusterBinding": {
             "Owner": "unsigned __int64"
@@ -757,7 +901,10 @@
             "Cache": "unsigned __int64",
             "AssetID": "unsigned __int64",
             "MeshData": "unsigned __int64",
-            "ToMeshData": "unsigned __int64"
+            "ToMeshData": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "LRUHolder": {
             "MemEnforcedLRUCache": "unknown"
@@ -766,7 +913,6 @@
             "Head": "unknown"
         },
         "LRUNode": {
-            "Next": "unknown",
             "AssetID": "unknown",
             "CachedItem": "unknown"
         },
@@ -805,12 +951,13 @@
             "VTableRva": "unsigned __int64",
             "VTableRvaSub": "unsigned __int64",
             "BindingSubobject": "int",
-            "EntityBegin": "unsigned __int64",
-            "EntityEnd": "unsigned __int64"
+            "EntityBeginVote": "unsigned __int64",
+            "EntityEndVote": "unsigned __int64"
         },
         "FastClusterEntity": {
             "VTableRva": "unsigned __int64",
             "MeshVTableRva": "unsigned __int64",
+            "EntityVTableVote": "unsigned __int64",
             "ContextPtr": "unsigned __int64",
             "PrimitivePtr": "unsigned __int64",
             "MaterialPtr": "unsigned __int64",
@@ -849,13 +996,26 @@
             "VTableRva": "unsigned __int64"
         },
         "TechniqueArray": {
-            "BeginOffset": "unsigned __int64",
             "EndOffset": "unsigned __int64",
             "EntryStride": "unsigned __int64"
+        },
+        "MaterialLayer": {
+            "Stride": "unsigned __int64",
+            "FillModeByte": "BYTE",
+            "MatFlags": "int",
+            "Param": "int",
+            "Flags2": "int",
+            "ColorData": "int"
         },
         "Descriptor": {
             "Name": "unknown",
             "Invoke": "unknown"
+        },
+        "StatsItem": {
+            "Value": "double",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "ByteCode": {
             "Pointer": "unsigned __int64",
@@ -863,24 +1023,1370 @@
         },
         "RunService": {
             "HeartbeatTask": "unsigned __int64",
-            "HeartbeatFPS": "double"
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "Raycast": {
             "RaycastBoundDesc": "unsigned __int64",
             "RaycastBoundFn": "unsigned __int64",
             "RaycastBoundFnRva": "unsigned __int64",
-            "RaycastDescriptorRva": "unsigned __int64"
+            "RaycastDescriptorRva": "unsigned __int64",
+            "BoundDescName": "unsigned __int64"
         },
         "RemoteEvent": {
             "OnClientEvent": "unsigned __int64",
             "OnServerEvent": "unsigned __int64",
             "FireServer": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int",
             "InstanceArgumentMeta0": "unsigned __int64",
             "InstanceArgumentMeta1": "unsigned __int64"
         },
         "RemoteFunction": {
             "InvokeServer": "unsigned __int64",
-            "OnClientInvoke": "unsigned __int64"
+            "OnClientInvoke": "unsigned __int64",
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GetHit": {
+            "GetImplPtrRva": "unsigned __int64",
+            "GetImplPtrRva2": "unsigned __int64",
+            "FallbackOriginalGetterRva": "unsigned __int64"
+        },
+        "Accessory": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AccessoryDescription": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Accoutrement": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AchievementService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AdService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AnalyticsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Animation": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AnimationClipProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AnimationConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AppLifecycleObserverService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AppStorageService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AppUpdateService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AssetService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AudioAnalyzer": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AudioDeviceInput": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AudioDeviceOutput": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AudioFocusService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AudioListener": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarAbilityRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarAccessoryRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarAnimationRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarBodyRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarChatService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarClothingRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarCollisionRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarCreationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarEditorService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarRules": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "AvatarSettings": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Backpack": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BackpackItem": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BadgeService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BallSocketConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BasePlayerGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BaseRemoteEvent": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BaseScript": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BaseWrap": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BillboardGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BindableEvent": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BindableFunction": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BodyColors": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BodyPartDescription": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BoolValue": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BoxHandleAdornment": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BrowserService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "BubbleChatConfiguration": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CSGDictionaryService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CacheableContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CanvasGroup": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CaptureService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ChangeHistoryService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ChannelTabsConfiguration": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Chat": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ChatInputBarConfiguration": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ChatWindowConfiguration": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ClientReplicator": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CloudLocalizationTable": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CollectionService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CommerceService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ContextActionService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Controller": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ControllerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CookiesService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CoreGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CorePackages": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CoreScript": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "CreatorStoreService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "DataModelMesh": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Debris": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Decal": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "DeferredAssetManagerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "EditableService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "EventIngestService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ExperienceAuthService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ExperienceNotificationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ExperienceService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ExperienceStateCaptureService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FaceAnimatorService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FaceControls": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FaceInstance": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FacialAgeEstimationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FeatureRestrictionManager": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FileMesh": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FlyweightService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Folder": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FormFactorPart": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Frame": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "FriendService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GamePassService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GamepadService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GenerationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GenericChallengeService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GroupService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiBase": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiBase2d": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiBase3d": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiButton": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiLabel": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuiService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "GuidRegistryService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HSRDataContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HapticService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HeapProfilerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HeatmapService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HttpRbxApiService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HttpService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HumanoidController": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "HumanoidDescription": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "IXPService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ImageButton": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ImageLabel": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "InsertService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "IntValue": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "JointsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "KeyboardService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "KeyframeSequenceProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LineHandleAdornment": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LinkingService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LocalStorageService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LocalizationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LocalizationTable": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LodDataService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LogService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "LuaSourceContainer": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MarketplaceService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MaterialService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MemStorageConnection": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MemStorageService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MessageBusService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "MicroProfilerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ModerationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Motor": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Motor6D": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "NetworkClient": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "NoCollisionConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "NonReplicatedCSGDictionaryService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "NotificationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "NumberValue": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Object": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ObjectValue": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PVAdornment": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PVInstance": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Packages": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Pants": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Part": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PartOperation": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PathfindingService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PermissionsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PhysicsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlaceSettings": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlatformCloudStorageService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlatformFriendsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlatformLibraries": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlayerEmulatorService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlayerGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlayerHydrationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PlayerScripts": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Players": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PointsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "PolicyService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ProximityPromptService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RbxAnalyticsService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RecommendationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ReplicatedFirst": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ReplicatedStorage": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RigidConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RobloxReplicatedStorage": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RobloxServerStorage": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RtMessagingService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RunningAverageItemDouble": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RunningAverageItemInt": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RuntimeContentService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "RuntimeScriptService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SafetyService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScreenGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScreenshotHud": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScriptProfilerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScriptRegistrationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScriptService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ScrollingFrame": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Selection": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ServiceProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SessionService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SharedTableRegistry": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Shirt": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SlimAnimationReplicationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SlimContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SlimReplicationService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Snap": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SocialService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SolidModelContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SoundGroup": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SoundService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "SpawnerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterCharacterScripts": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterGear": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterGui": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterPack": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterPlayer": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StarterPlayerScripts": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Stats": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Status": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StringValue": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StudioData": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StyleLink": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StyleRule": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StyleSheet": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "StylingService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Teams": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TelemetryService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TeleportService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TemporaryCageMeshProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TestService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextBox": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextBoxService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextChannel": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextChatCommand": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextChatConfigurations": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextChatService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TextSource": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Texture": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ThirdPartyUserService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TimerService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TotalCountTimeIntervalItem": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TouchInputService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TouchTransmitter": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TraceRouteService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TrackerLodController": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TriangleMeshPart": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "TweenService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIAspectRatioConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIBase": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIComponent": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UICorner": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIDragDetectorService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIFlexItem": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIGradient": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIGridLayout": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIGridStyleLayout": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UILayout": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIListLayout": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIPadding": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIScale": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UISizeConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UIStroke": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UITextSizeConstraint": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "UserService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VRService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ValueBase": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Vector3Value": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VideoCaptureService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VideoScreenCaptureService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VideoService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "ViewportFrame": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Visit": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VoiceChatInternal": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "VoiceChatService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "WebViewService": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "Wire": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "WorldRoot": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int",
+            "RaycastBoundDesc": "unsigned __int64",
+            "RaycastBoundFn": "unsigned __int64"
+        },
+        "WrapContentProvider": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "WrapLayer": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
+        },
+        "WrapTarget": {
+            "VTableRva": "unsigned int",
+            "TypeDescriptorRva": "unsigned int",
+            "BaseClassRva": "unsigned int"
         },
         "PlayerConfigurer": {
             "Pointer": "unsigned __int64"
@@ -891,7 +2397,6 @@
         "FFlagList": {
             "Pointer": "unsigned __int64",
             "Head": "unsigned __int64",
-            "NodeNext": "unsigned __int64",
             "NodeName": "string",
             "NodeValue": "unsigned __int64",
             "ValueOffset": "unsigned __int64"
