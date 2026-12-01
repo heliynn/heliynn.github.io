@@ -2,7 +2,7 @@
   "live": {
     "version": "version-a6be0dc9d0dd480e",
     "dumper": "2.2.6",
-    "dumped": "2026-12-01T22:44:20",
+    "dumped": "22:44 01/12/2026",
     "path": "./",
     "files": {
       "offsets": "Offsets.json",
@@ -21,7 +21,7 @@
     {
       "version": "version-a6be0dc9d0dd480e",
       "dumper": "2.2.6",
-      "dumped": "2026-12-01T22:44:20",
+      "dumped": "22:44 01/12/2026",
       "path": "version-a6be0dc9d0dd480e/",
       "files": {
         "offsets": "offsets.json",
