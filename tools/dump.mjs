@@ -149,11 +149,13 @@ const stampLine = (family) => '    <p class="status">'
   + ' · <a href="../' + family + '.html">newest build</a>'
   + ' · <a href="../versions.html">all builds</a></p>';
 
+const upper = (word) => word.charAt(0).toUpperCase() + word.slice(1);
+
 const tablePage = (family) => fill(tableTemplate, {
   ...stamps,
   '%%BASE%%': '../',
   '%%TITLE%%': esc(family + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc('The ' + family + ' dump from ' + versionLabel + ', kept so you can look up what a value used to be.'),
+  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', kept for looking up old values.'),
   '%%H1%%': family,
   '%%LEDE%%': 'Live values from ' + esc(versionLabel) + ', by heliynn <3',
   '%%SOURCE%%': family + '.json',
@@ -168,7 +170,7 @@ const textPage = (family, format) => fill(textTemplate, {
   ...stamps,
   '%%BASE%%': '../',
   '%%TITLE%%': esc(family + '.' + format + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc('The ' + family + ' dump from ' + versionLabel + ' as ' + format + '.'),
+  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', as ' + format + '.'),
   '%%H1%%': family + '.' + format,
   '%%LEDE%%': LEDE[format],
   '%%SOURCE%%': family + '.' + format,

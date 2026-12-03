@@ -106,30 +106,33 @@ html[data-theme="xmas"] .pill__play:hover:not(:disabled) {
   background: rgba(255, 255, 255, .1);
 }
 
-/* the tree stands in the bottom corner, behind the page and behind the cat,
-   so it is texture with a shape rather than a second illustration */
+/* the tree stands in the middle of the page, behind everything: it is a text
+   drawing, so it is sized in characters and never in pixels */
 .xmas-tree {
   position: fixed;
-  right: clamp(8px, 2.4vw, 28px);
+  left: 50%;
   bottom: 0;
   z-index: 0;
-  height: clamp(330px, 65vh, 600px);
+  transform: translateX(-50%);
   pointer-events: none;
   opacity: 0;
   transition: opacity .5s var(--ease, ease);
 }
 
-html[data-theme="xmas"] .xmas-tree {
-  opacity: .45;
-  filter: brightness(.6) saturate(.85);
-}
+html[data-theme="xmas"] .xmas-tree { opacity: .4; }
 
 body:has(.pill) .xmas-tree { bottom: 96px; }
 
-.xmas-tree img {
-  display: block;
-  height: 100%;
-  width: auto;
+.xmas-tree__art {
+  margin: 0;
+  color: #a8d5ae;
+  font-family: var(--mono);
+  /* the drawing is 127 characters wide and 100 lines tall, so it is sized
+     against both edges: whichever runs out first sets the size, and the star
+     on top is never the part that gets cut off */
+  font-size: clamp(3px, min(.68vh, 1.05vw), 9px);
+  line-height: 1.02;
+  white-space: pre;
 }
 
 /* the hat sits on the mascot's head. theme.js gives it a left, top and width

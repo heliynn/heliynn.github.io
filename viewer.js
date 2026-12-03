@@ -16,7 +16,7 @@
   const search = $('#search');
   const lede = $('#lede');
 
-  const state = { categories: [], forms: [], total: 0, text: [], lines: [] };
+  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [] };
 
   /* A compact dump has no *Rva rows at all; a full one carries them, and this
      switch decides whether they are part of the page. */
@@ -156,19 +156,25 @@
     try { document.execCommand('copy'); } finally { field.remove(); }
   };
 
-  /* A query is matched loosely: hex with or without 0x, the same number written
-     in decimal, and . or :: between the class and the field. A near miss that
-     looks like missing data is worse than a search that takes a moment longer. */
+  /* A name or a path is matched loosely, with . or :: between the class and
+     the field. A number is not: every value on a dump page starts with 0x, so
+     a loose match on "0x0" also found 0x1 and 0x8E3F2 and returned the whole
+     page, which reads as a search that does nothing. */
   const queryForms = (raw) => {
     const q = raw.trim().toLowerCase();
     if (!q) return [];
-    const forms = new Set();
-    const bare = q.replace(/^0x/, '');
-    forms.add(q.replace(/::/g, '.'));
-    forms.add(bare.replace(/::/g, '.'));
-    if (/^[0-9a-f]+$/.test(bare)) forms.add('0x' + bare);
-    if (/^\d+$/.test(bare)) forms.add('0x' + Number(bare).toString(16));
-    return [...forms];
+    return [q.replace(/::/g, '.')];
+  };
+
+  /* A number is matched where the value starts: 0x0 finds 0x0, and 0x80ec
+     finds 0x80EC238. Digits that are not hex are the value in decimal, which
+     is how 135184952 (copied out of a tool) finds 0x80EC238. */
+  const queryNumbers = (raw) => {
+    const q = raw.trim().toLowerCase().replace(/^0x/, '');
+    if (!q) return [];
+    if (/^[0-9a-f]+$/.test(q)) return ['0x' + q];
+    if (/^\d+$/.test(q)) return ['0x' + Number(q).toString(16)];
+    return [];
   };
 
   const hasQuery = (text) => {
@@ -177,9 +183,15 @@
     return state.forms.some((form) => hay.includes(form));
   };
 
+  const valueMatches = (value) => {
+    const hay = value.toLowerCase();
+    if (state.numbers.length) return state.numbers.some((number) => hay.startsWith(number));
+    return hasQuery(value);
+  };
+
   /* the whole Cat::Name is checked first, so typing the dotted path works */
   const matches = (category, entry) => hasQuery(category.name + '::' + entry.name)
-    || hasQuery(entry.value);
+    || valueMatches(entry.value);
 
   const rowNode = (entry) => {
     const row = el('div', 'row');
@@ -455,6 +467,7 @@
       clearTimeout(typing);
       typing = setTimeout(() => {
         state.forms = queryForms(search.value);
+        state.numbers = queryNumbers(search.value);
         render();
       }, 120);
     });
@@ -467,6 +480,7 @@
       if (event.key === 'Escape' && document.activeElement === search) {
         search.value = '';
         state.forms = [];
+        state.numbers = [];
         clearTimeout(typing);
         render();
         search.blur();

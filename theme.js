@@ -37,8 +37,12 @@
   const here = document.currentScript ? document.currentScript.src : location.href;
   const asset = (name) => new URL('assets/' + name, here).href;
 
-  const TREE = '<img src="' + asset('tree.png') + '" alt="" width="221" height="320"'
-    + ' decoding="async" />';
+  /* The tree is the point cloud from the python drawing, written out as text:
+     one character a point, in assets/xmas-tree.txt. It is asked for the first
+     time the season is turned on, so a visit in July never fetches it, and a
+     fetch that fails leaves the page without a tree rather than an empty box
+     in the middle of it. */
+  const TREE = '<pre class="xmas-tree__art"></pre>';
 
   const SNOWFLAKE = '<img src="' + asset('snowflake.webp') + '" alt="" width="63" height="64"'
     + ' decoding="async" />';
@@ -84,6 +88,24 @@
   hat.innerHTML = HAT;
 
   document.body.append(tree, hat, button);
+
+  let treeAsked = false;
+
+  const drawTree = () => {
+    if (treeAsked || !root.dataset.theme) return;
+    treeAsked = true;
+    const art = tree.querySelector('.xmas-tree__art');
+    fetch(asset('xmas-tree.txt'))
+      .then((response) => (response.ok ? response.text() : ''))
+      .then((text) => {
+        if (!text || !art) {
+          tree.remove();
+          return;
+        }
+        art.textContent = text;
+      })
+      .catch(() => tree.remove());
+  };
 
   let mascot = null;
   let watcher = null;
@@ -212,6 +234,7 @@
     if (remember) save(on ? 'xmas' : '');
     watch();
     kick();
+    drawTree();
     /* turning it on is the moment to choose the corners again */
     art(on);
     document.dispatchEvent(new CustomEvent('themechange', { detail: { on } }));

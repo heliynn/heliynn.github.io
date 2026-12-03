@@ -278,32 +278,47 @@ a { color: inherit; }
   text-wrap: pretty;
 }
 
+/* the chips at the top of a dump: one row of targets wide enough to hit and
+   solid enough to see over the halftone, rather than four faint outlines */
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
+  gap: 10px;
+  margin-top: 20px;
 }
 
 .btn {
-  padding: 7px 11px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  color: var(--ink-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 104px;
+  padding: 11px 20px;
+  border: 1px solid rgba(238, 240, 245, .18);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, .055);
+  color: var(--ink);
   font-family: var(--mono);
-  font-size: .72rem;
+  font-size: .82rem;
+  letter-spacing: .01em;
   text-decoration: none;
   transition: color .14s, border-color .14s, background-color .14s;
 }
 
 button.btn {
-  background: none;
+  background: rgba(255, 255, 255, .055);
   cursor: pointer;
+}
+
+/* the format you are already looking at */
+.btn[aria-current="page"] {
+  color: #fff;
+  border-color: rgba(238, 240, 245, .32);
+  background: rgba(255, 255, 255, .1);
 }
 
 .btn:hover,
 .btn:focus-visible {
-  color: var(--red-soft);
+  color: #fff;
   border-color: var(--red-line);
   background: var(--red-wash);
 }
