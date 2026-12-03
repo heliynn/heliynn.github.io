@@ -1,15 +1,18 @@
 {
     "Roblox Version": "version-a6be0dc9d0dd480e",
-    "Dumper Version": "2.2.6",
-    "Dumped At": "22:44 01/12/2026",
-    "Total Offsets": 1639,
+    "Dumper Version": "2.5.1",
+    "Dumped At": "20:56 03/12/2026",
+    "Total Offsets": 1928,
     "Proved Zeros": [
         "CachedItem.FileMeshData",
         "FileMeshData.Vertices",
         "Instance.Creator_create",
+        "Instance.Name",
         "MeshContentProvider.MeshData",
         "MeshContentProvider.ToMeshData",
-        "MeshData.VertexStart"
+        "MeshData.VertexStart",
+        "Reflection.TableEmpty",
+        "Reflection.TableStart"
     ],
     "Offsets": {
         "TaskScheduler": {
@@ -17,7 +20,7 @@
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
-            "MaxFPS": 176
+            "Creator": 149408112
         },
         "VisualEngine": {
             "Pointer": 144733464,
@@ -41,27 +44,32 @@
             "ByteCode": 288,
             "VTableRva": 119127864,
             "TypeDescriptorRva": 139209448,
-            "BaseClassRva": 139197096
+            "BaseClassRva": 139197096,
+            "Creator": 149736272
         },
         "Instance": {
             "This": 8,
             "NameContainer": 104,
+            "Name": 0,
             "ChildrenStart": 112,
             "ChildrenEnd": 8,
             "Parent": 96,
             "ClassDescriptor": 24,
             "ClassName": 8,
             "ClassBase": 440,
+            "Creator_create": 0,
+            "Creator_isCreatable": 16,
             "New": 33119488,
             "FromExisting": 33123680,
             "ClassByName": 21561200,
             "CreatorFromClass": 58133424,
-            "Creator_create": 0,
             "GetAttribute": 30325776,
             "SetParent": 30292944,
             "VTableRva": 119095288,
             "TypeDescriptorRva": 137501336,
-            "BaseClassRva": 137624880
+            "BaseClassRva": 137624880,
+            "Ctrl": 16,
+            "SetAttribute": 30319424
         },
         "Misc": {
             "StringLength": 16,
@@ -77,7 +85,8 @@
         },
         "Alloc": {
             "Malloc": 7523072,
-            "Free": 79519328
+            "Free": 79519328,
+            "DefaultArena": 150119312
         },
         "DataModel": {
             "PlaceId": 416,
@@ -99,7 +108,9 @@
         "RenderJob": {
             "RenderView": 480,
             "FakeDataModel": 56,
-            "RealDataModel": 496
+            "RealDataModel": 496,
+            "FrameDtAlt": 184,
+            "FrameDt": 192
         },
         "Workspace": {
             "World": 1032,
@@ -131,7 +142,8 @@
             "MaterialColors": 1192,
             "VTableRva": 119621192,
             "TypeDescriptorRva": 139531624,
-            "BaseClassRva": 137503816
+            "BaseClassRva": 137503816,
+            "Creator": 149375456
         },
         "MaterialColors": {
             "Asphalt": 48,
@@ -167,17 +179,19 @@
             "Looped": 277,
             "VTableRva": 120082944,
             "TypeDescriptorRva": 139696056,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149710048
         },
         "SpawnLocation": {
-            "Enabled": 325,
+            "Enabled": 473,
             "AllowTeamChangeOnTouch": 472,
             "Neutral": 474,
             "ForcefieldDuration": 464,
             "TeamColor": 468,
             "VTableRva": 118346608,
             "TypeDescriptorRva": 138485784,
-            "BaseClassRva": 138485752
+            "BaseClassRva": 138485752,
+            "Creator": 149648848
         },
         "SurfaceAppearance": {
             "AlphaMode": 472,
@@ -191,7 +205,8 @@
             "RoughnessMap": 368,
             "VTableRva": 119400248,
             "TypeDescriptorRva": 139468968,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149409904
         },
         "ParticleEmitter": {
             "Brightness": 1348,
@@ -211,7 +226,8 @@
             "VelocityInheritance": 1416,
             "VTableRva": 119321840,
             "TypeDescriptorRva": 139454536,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149451024
         },
         "Beam": {
             "Brightness": 360,
@@ -229,7 +245,8 @@
             "Width1": 404,
             "VTableRva": 119835104,
             "TypeDescriptorRva": 139617992,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149524464
         },
         "Player": {
             "LocalPlayer": 280,
@@ -240,21 +257,23 @@
             "ModelInstance": 704,
             "Team": 768,
             "TeamColor": 984,
-            "LocaleId": 1888,
             "AccountAge": 900,
             "MinZoomDistance": 916,
             "MaxZoomDistance": 912,
             "CameraMode": 920,
             "Mouse": 4912,
+            "LocaleId": 1888,
             "VTableRva": 119867448,
             "TypeDescriptorRva": 139626280,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149348800
         },
         "Team": {
             "BrickColor": 160,
             "VTableRva": 119392048,
             "TypeDescriptorRva": 139467792,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149406928
         },
         "Humanoid": {
             "Health": 388,
@@ -298,13 +317,15 @@
             "PlatformStatePointer": 2216,
             "VTableRva": 118992368,
             "TypeDescriptorRva": 139126512,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149741088
         },
         "Seat": {
             "Occupant": 512,
             "VTableRva": 118359744,
             "TypeDescriptorRva": 138486960,
-            "BaseClassRva": 138485752
+            "BaseClassRva": 138485752,
+            "Creator": 149651984
         },
         "VehicleSeat": {
             "MaxSpeed": 528,
@@ -314,7 +335,8 @@
             "TurnSpeed": 544,
             "VTableRva": 118324712,
             "TypeDescriptorRva": 138482312,
-            "BaseClassRva": 137503816
+            "BaseClassRva": 137503816,
+            "Creator": 149643440
         },
         "Tool": {
             "Tooltip": 1112,
@@ -327,6 +349,7 @@
             "VTableRva": 119381760,
             "TypeDescriptorRva": 139465184,
             "BaseClassRva": 138417640,
+            "Creator": 149395504,
             "Activate": 55967360,
             "Deactivate": 55967536
         },
@@ -344,7 +367,8 @@
             "BodyPart": 304,
             "VTableRva": 119005224,
             "TypeDescriptorRva": 139131968,
-            "BaseClassRva": 139131824
+            "BaseClassRva": 139131824,
+            "Creator": 149761120
         },
         "Camera": {
             "Rotation": 192,
@@ -358,7 +382,9 @@
             "ViewportSize": 708,
             "VTableRva": 119607688,
             "TypeDescriptorRva": 139462672,
-            "BaseClassRva": 137503776
+            "BaseClassRva": 137503776,
+            "Creator": 149521408,
+            "ViewportInt16": 644
         },
         "BasePart": {
             "Primitive": 376,
@@ -384,7 +410,9 @@
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236,
             "Geometry": 528,
-            "MaterialType": 598
+            "MaterialType": 598,
+            "Orientation": 176,
+            "PrimitiveFlags": 446
         },
         "PrimitiveFlags": {
             "Anchored": 2,
@@ -398,14 +426,16 @@
             "MeshSize": 520,
             "VTableRva": 118414824,
             "TypeDescriptorRva": 138492504,
-            "BaseClassRva": 138483792
+            "BaseClassRva": 138483792,
+            "Creator": 149666704
         },
         "Model": {
             "PrimaryPart": 584,
             "Scale": 308,
             "VTableRva": 119613624,
             "TypeDescriptorRva": 138416560,
-            "BaseClassRva": 137503776
+            "BaseClassRva": 137503776,
+            "Creator": 149665872
         },
         "SpecialMesh": {
             "Scale": 172,
@@ -413,13 +443,15 @@
             "Offset": 160,
             "VTableRva": 119693040,
             "TypeDescriptorRva": 139580464,
-            "BaseClassRva": 139580592
+            "BaseClassRva": 139580592,
+            "Creator": 149329472
         },
         "Attachment": {
             "Position": 172,
             "VTableRva": 118479648,
             "TypeDescriptorRva": 137502384,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149690656
         },
         "JointInstance": {
             "Part0": 256,
@@ -433,13 +465,15 @@
             "Part1": 176,
             "VTableRva": 118317240,
             "TypeDescriptorRva": 137502480,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149641504
         },
         "UnionOperation": {
             "AssetId": 784,
             "VTableRva": 118396688,
             "TypeDescriptorRva": 138491880,
-            "BaseClassRva": 138491264
+            "BaseClassRva": 138491264,
+            "Creator": 149328880
         },
         "MouseService": {
             "InputObject": 232,
@@ -448,6 +482,7 @@
             "VTableRva": 119723096,
             "TypeDescriptorRva": 139588336,
             "BaseClassRva": 137692008,
+            "Creator": 149338432,
             "Sensitivity": 532
         },
         "PlayerMouse": {
@@ -471,13 +506,13 @@
             "BorderSizePixel": 772,
             "SelectionOrder": 816,
             "Active": 832,
-            "Visible": 837,
             "ClipsDescendants": 833,
             "Interactable": 835,
             "Selectable": 836,
             "AnchorPoint": 752,
             "AutomaticSize": 760,
             "BorderMode": 768,
+            "Visible": 837,
             "ImageRectOffset": 1988,
             "GuiState": 784,
             "SizeConstraint": 824,
@@ -494,7 +529,8 @@
             "WindowInputState": 648,
             "VTableRva": 119718512,
             "TypeDescriptorRva": 139587800,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149337200
         },
         "WindowInputState": {
             "CurrentTextBox": 72,
@@ -509,6 +545,8 @@
             "TextStrokeColor3": 2796,
             "TextStrokeTransparency": 2824,
             "TextTransparency": 2828,
+            "RichText": 2845,
+            "TextScaled": 2847,
             "TextDirection": 2816,
             "LineHeight": 2808,
             "MaxVisibleGraphemes": 2812,
@@ -516,15 +554,14 @@
             "TextTruncate": 2832,
             "ContentText": 2608,
             "LocalizedText": 2704,
-            "RichText": 2845,
-            "TextScaled": 2847,
             "TextSize": 2820,
             "Text": 2736,
             "TextWrapped": 2848,
             "TextYAlignment": 2840,
             "VTableRva": 119945360,
             "TypeDescriptorRva": 139646344,
-            "BaseClassRva": 139646576
+            "BaseClassRva": 139646576,
+            "Creator": 149288080
         },
         "TextButton": {
             "TextColor3": 3424,
@@ -535,12 +572,12 @@
             "Modal": 1709,
             "LineHeight": 3448,
             "MaxVisibleGraphemes": 3452,
+            "RichText": 3485,
+            "TextScaled": 3487,
             "TextDirection": 3456,
             "Selected": 1710,
             "ContentText": 3248,
             "LocalizedText": 3344,
-            "RichText": 3485,
-            "TextScaled": 3487,
             "TextSize": 3460,
             "Text": 3376,
             "TextTruncate": 3472,
@@ -549,7 +586,8 @@
             "TextYAlignment": 3480,
             "VTableRva": 119987240,
             "TypeDescriptorRva": 139653304,
-            "BaseClassRva": 139653560
+            "BaseClassRva": 139653560,
+            "Creator": 149289936
         },
         "Highlight": {
             "FillColor": 176,
@@ -561,14 +599,16 @@
             "Enabled": 220,
             "VTableRva": 119824096,
             "TypeDescriptorRva": 139617200,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149481296
         },
         "Weld": {
             "Part0": 256,
             "Part1": 272,
             "VTableRva": 118435672,
             "TypeDescriptorRva": 138494784,
-            "BaseClassRva": 138495496
+            "BaseClassRva": 138495496,
+            "Creator": 149640912
         },
         "Lighting": {
             "ShadowSoftness": 296,
@@ -596,7 +636,8 @@
             "Sky": 440,
             "VTableRva": 119485592,
             "TypeDescriptorRva": 139488216,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149468608
         },
         "Sky": {
             "SkyboxBk": 224,
@@ -613,7 +654,9 @@
             "StarCount": 560,
             "VTableRva": 119817856,
             "TypeDescriptorRva": 139616024,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149423216,
+            "DrawSkyEnv": 63763488
         },
         "Atmosphere": {
             "Density": 184,
@@ -624,7 +667,8 @@
             "Haze": 192,
             "VTableRva": 119550976,
             "TypeDescriptorRva": 139504664,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149532352
         },
         "BloomEffect": {
             "Intensity": 160,
@@ -633,7 +677,8 @@
             "Enabled": 152,
             "VTableRva": 119329232,
             "TypeDescriptorRva": 139455824,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149328288
         },
         "DepthOfFieldEffect": {
             "FocusDistance": 164,
@@ -643,7 +688,8 @@
             "Enabled": 152,
             "VTableRva": 119324304,
             "TypeDescriptorRva": 139455080,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149325920
         },
         "SunRaysEffect": {
             "Intensity": 160,
@@ -651,7 +697,8 @@
             "Enabled": 152,
             "VTableRva": 119323072,
             "TypeDescriptorRva": 139454712,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149324144
         },
         "ColorCorrectionEffect": {
             "Brightness": 220,
@@ -660,21 +707,24 @@
             "Enabled": 152,
             "VTableRva": 119326152,
             "TypeDescriptorRva": 139455472,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149327104
         },
         "ColorGradingEffect": {
             "TonemapperPreset": 160,
             "Enabled": 152,
             "VTableRva": 119325536,
             "TypeDescriptorRva": 139455272,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149326512
         },
         "BlurEffect": {
             "Size": 160,
             "Enabled": 152,
             "VTableRva": 119328000,
             "TypeDescriptorRva": 139455520,
-            "BaseClassRva": 139454888
+            "BaseClassRva": 139454888,
+            "Creator": 149327696
         },
         "ProximityPrompt": {
             "ActionText": 152,
@@ -687,14 +737,16 @@
             "RequiresLineOfSight": 287,
             "VTableRva": 119447728,
             "TypeDescriptorRva": 139477192,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149444320
         },
         "ClickDetector": {
             "MaxActivationDistance": 208,
             "MouseIcon": 176,
             "VTableRva": 119728424,
             "TypeDescriptorRva": 139589672,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149344128
         },
         "DragDetector": {
             "ReferenceInstance": 440,
@@ -710,7 +762,8 @@
             "Responsiveness": 648,
             "VTableRva": 120165848,
             "TypeDescriptorRva": 139722392,
-            "BaseClassRva": 139589672
+            "BaseClassRva": 139589672,
+            "Creator": 149502912
         },
         "AnimationTrack": {
             "Animation": 160,
@@ -724,7 +777,8 @@
             "ActiveAnimations": 2336,
             "VTableRva": 118977232,
             "TypeDescriptorRva": 139119336,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149255232
         },
         "LocalScript": {
             "GUID": 184,
@@ -732,7 +786,8 @@
             "ByteCode": 376,
             "VTableRva": 119132464,
             "TypeDescriptorRva": 139210720,
-            "BaseClassRva": 139198528
+            "BaseClassRva": 139198528,
+            "Creator": 149739312
         },
         "Script": {
             "GUID": 184,
@@ -740,7 +795,8 @@
             "ByteCode": 376,
             "VTableRva": 119118216,
             "TypeDescriptorRva": 139198528,
-            "BaseClassRva": 139197232
+            "BaseClassRva": 139197232,
+            "Creator": 149716128
         },
         "TerrainGrid": {
             "Grid": 568,
@@ -779,7 +835,8 @@
             "collectgarbage_wrap": 33990720,
             "StateTop": 96,
             "StateBase": 88,
-            "TValueSize": 16
+            "TValueSize": 16,
+            "lua_checkstack": 32143312
         },
         "LuaB": {
             "LuaBAssert": 37529776,
@@ -842,11 +899,13 @@
             "GlobalSetFenv": 34009120
         },
         "ScriptContext": {
-            "VmWrapper": 1376,
+            "VmWrapper": 2136,
             "VTable": 119114072,
             "VTableRva": 119114072,
             "TypeDescriptorRva": 139197496,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149718576,
+            "Resume": 33252512
         },
         "LuaState": {
             "Stack": 80
@@ -955,7 +1014,8 @@
             "Shutdown": 47839632,
             "Send": 47844112,
             "Receive": 47845888,
-            "DeallocatePacket": 47847584
+            "DeallocatePacket": 47847584,
+            "ConvertItemEnumToString": 78133424
         },
         "FastCluster": {
             "VTableRva": 119667712,
@@ -987,6 +1047,7 @@
         },
         "Signals": {
             "IsLegalSendEvent": 68573312,
+            "Disconnect": 32175840,
             "FireMouseClick": 248,
             "FireRightMouseClick": 256,
             "FireMouseHoverEnter": 264,
@@ -1000,7 +1061,10 @@
         },
         "RenderView": {
             "VisualEngine": 32,
-            "DeviceD3D11": 16
+            "DeviceD3D11": 16,
+            "SkyValid": 0,
+            "LightingValid": 0,
+            "RenderValid": 0
         },
         "FastClusterMeshGenerator": {
             "VTableRva": 119672680
@@ -1021,6 +1085,15 @@
             "Name": 8,
             "Invoke": 176
         },
+        "Reflection": {
+            "CreatorTable": 149927688,
+            "TableStart": 0,
+            "TableEnd": 8,
+            "TableStride": 16,
+            "EntryValue": 8,
+            "TableEmpty": 0,
+            "ClassDescCreatable": 452
+        },
         "StatsItem": {
             "Value": 152,
             "VTableRva": 119585056,
@@ -1035,15 +1108,15 @@
             "HeartbeatTask": 216,
             "VTableRva": 119633720,
             "TypeDescriptorRva": 139533960,
-            "BaseClassRva": 137692008,
-            "HeartbeatFPS": 200
+            "BaseClassRva": 137692008
         },
         "Raycast": {
             "RaycastBoundDesc": 141539168,
             "RaycastBoundFn": 176,
             "RaycastBoundFnRva": 13725472,
             "RaycastDescriptorRva": 141539168,
-            "BoundDescName": 8
+            "BoundDescName": 8,
+            "SphereCast": 13727040
         },
         "RemoteEvent": {
             "OnClientEvent": 60260592,
@@ -1052,6 +1125,7 @@
             "VTableRva": 119635728,
             "TypeDescriptorRva": 139534392,
             "BaseClassRva": 139530608,
+            "Creator": 149439568,
             "InstanceArgumentMeta0": 149927936,
             "InstanceArgumentMeta1": 149086784
         },
@@ -1060,7 +1134,8 @@
             "OnClientInvoke": 61127968,
             "VTableRva": 119635048,
             "TypeDescriptorRva": 139534208,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149438976
         },
         "GetHit": {
             "GetImplPtrRva": 140931528,
@@ -1070,37 +1145,44 @@
         "Accessory": {
             "VTableRva": 119499904,
             "TypeDescriptorRva": 139491408,
-            "BaseClassRva": 139491288
+            "BaseClassRva": 139491288,
+            "Creator": 149623408
         },
         "AccessoryDescription": {
             "VTableRva": 119059048,
             "TypeDescriptorRva": 139142400,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149833648
         },
         "Accoutrement": {
             "VTableRva": 119500936,
             "TypeDescriptorRva": 139491288,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149622816
         },
         "AchievementService": {
             "VTableRva": 119573040,
             "TypeDescriptorRva": 139509336,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149833056
         },
         "AdService": {
             "VTableRva": 118779344,
             "TypeDescriptorRva": 138882184,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149838144
         },
         "AnalyticsService": {
             "VTableRva": 119687464,
             "TypeDescriptorRva": 139575888,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149621632
         },
         "Animation": {
             "VTableRva": 118984064,
             "TypeDescriptorRva": 139122072,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149259040
         },
         "AnimationClipProvider": {
             "VTableRva": 118986968,
@@ -1110,12 +1192,14 @@
         "AnimationConstraint": {
             "VTableRva": 117947840,
             "TypeDescriptorRva": 137961544,
-            "BaseClassRva": 137502424
+            "BaseClassRva": 137502424,
+            "Creator": 149832384
         },
         "AppLifecycleObserverService": {
             "VTableRva": 120225168,
             "TypeDescriptorRva": 139773416,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149826640
         },
         "AppStorageService": {
             "VTableRva": 119903144,
@@ -1125,7 +1209,8 @@
         "AppUpdateService": {
             "VTableRva": 119554088,
             "TypeDescriptorRva": 139505760,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149533536
         },
         "AssetService": {
             "VTableRva": 119599112,
@@ -1135,87 +1220,104 @@
         "AudioAnalyzer": {
             "VTableRva": 120150928,
             "TypeDescriptorRva": 139714808,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149792192
         },
         "AudioDeviceInput": {
             "VTableRva": 120141800,
             "TypeDescriptorRva": 139711664,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149789152
         },
         "AudioDeviceOutput": {
             "VTableRva": 120140800,
             "TypeDescriptorRva": 139711048,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149788480
         },
         "AudioFocusService": {
             "VTableRva": 120477160,
             "TypeDescriptorRva": 140061488,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150781504
         },
         "AudioListener": {
             "VTableRva": 120123368,
             "TypeDescriptorRva": 139705648,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149782320
         },
         "AvatarAbilityRules": {
             "VTableRva": 119056096,
             "TypeDescriptorRva": 139141984,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149773744
         },
         "AvatarAccessoryRules": {
             "VTableRva": 119054248,
             "TypeDescriptorRva": 139141688,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149773152
         },
         "AvatarAnimationRules": {
             "VTableRva": 119053632,
             "TypeDescriptorRva": 139141584,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149772560
         },
         "AvatarBodyRules": {
             "VTableRva": 119051784,
             "TypeDescriptorRva": 139141296,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149771968
         },
         "AvatarChatService": {
             "VTableRva": 119051136,
             "TypeDescriptorRva": 139141096,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149771376
         },
         "AvatarClothingRules": {
             "VTableRva": 119048928,
             "TypeDescriptorRva": 139140928,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149770784
         },
         "AvatarCollisionRules": {
             "VTableRva": 119047664,
             "TypeDescriptorRva": 139140640,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149770192
         },
         "AvatarCreationService": {
             "VTableRva": 118999592,
             "TypeDescriptorRva": 139130536,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149529904
         },
         "AvatarEditorService": {
             "VTableRva": 119002656,
             "TypeDescriptorRva": 139131600,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149769504
         },
         "AvatarRules": {
             "VTableRva": 119047048,
             "TypeDescriptorRva": 139140400,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149768912
         },
         "AvatarSettings": {
             "VTableRva": 119045800,
             "TypeDescriptorRva": 139140264,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149768320
         },
         "Backpack": {
             "VTableRva": 119835736,
             "TypeDescriptorRva": 139618144,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149527520
         },
         "BackpackItem": {
             "VTableRva": 118263824,
@@ -1225,12 +1327,14 @@
         "BadgeService": {
             "VTableRva": 119547168,
             "TypeDescriptorRva": 139504056,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149526928
         },
         "BallSocketConstraint": {
             "VTableRva": 118476336,
             "TypeDescriptorRva": 138499968,
-            "BaseClassRva": 137502424
+            "BaseClassRva": 137502424,
+            "Creator": 149690064
         },
         "BasePlayerGui": {
             "VTableRva": 119998704,
@@ -1255,37 +1359,44 @@
         "BillboardGui": {
             "VTableRva": 120050368,
             "TypeDescriptorRva": 139658792,
-            "BaseClassRva": 138883856
+            "BaseClassRva": 138883856,
+            "Creator": 149308560
         },
         "BindableEvent": {
             "VTableRva": 119544048,
             "TypeDescriptorRva": 139503696,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149523872
         },
         "BindableFunction": {
             "VTableRva": 119543432,
             "TypeDescriptorRva": 139503872,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149523280
         },
         "BodyColors": {
             "VTableRva": 119020816,
             "TypeDescriptorRva": 139136640,
-            "BaseClassRva": 139136680
+            "BaseClassRva": 139136680,
+            "Creator": 149766528
         },
         "BodyPartDescription": {
             "VTableRva": 119044408,
             "TypeDescriptorRva": 139139928,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149765856
         },
         "BoolValue": {
             "VTableRva": 119919136,
             "TypeDescriptorRva": 139639080,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149632192
         },
         "BoxHandleAdornment": {
             "VTableRva": 119346488,
             "TypeDescriptorRva": 139457456,
-            "BaseClassRva": 139457880
+            "BaseClassRva": 139457880,
+            "Creator": 149522688
         },
         "BrowserService": {
             "VTableRva": 119317288,
@@ -1295,12 +1406,14 @@
         "BubbleChatConfiguration": {
             "VTableRva": 120249288,
             "TypeDescriptorRva": 139780928,
-            "BaseClassRva": 138639512
+            "BaseClassRva": 138639512,
+            "Creator": 149765264
         },
         "CSGDictionaryService": {
             "VTableRva": 119702624,
             "TypeDescriptorRva": 139582416,
-            "BaseClassRva": 139536368
+            "BaseClassRva": 139536368,
+            "Creator": 149335408
         },
         "CacheableContentProvider": {
             "VTableRva": 118821616,
@@ -1310,37 +1423,44 @@
         "CanvasGroup": {
             "VTableRva": 120047168,
             "TypeDescriptorRva": 139658528,
-            "BaseClassRva": 139604048
+            "BaseClassRva": 139604048,
+            "Creator": 149307968
         },
         "CaptureService": {
             "VTableRva": 120045032,
             "TypeDescriptorRva": 139658200,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149307376
         },
         "ChangeHistoryService": {
             "VTableRva": 119539816,
             "TypeDescriptorRva": 139503208,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149519040
         },
         "ChannelTabsConfiguration": {
             "VTableRva": 120249936,
             "TypeDescriptorRva": 139781096,
-            "BaseClassRva": 138639512
+            "BaseClassRva": 138639512,
+            "Creator": 149762304
         },
         "Chat": {
             "VTableRva": 119320576,
             "TypeDescriptorRva": 139454408,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149518448
         },
         "ChatInputBarConfiguration": {
             "VTableRva": 120248608,
             "TypeDescriptorRva": 139781264,
-            "BaseClassRva": 138639512
+            "BaseClassRva": 138639512,
+            "Creator": 149760368
         },
         "ChatWindowConfiguration": {
             "VTableRva": 120250568,
             "TypeDescriptorRva": 139781440,
-            "BaseClassRva": 138639512
+            "BaseClassRva": 138639512,
+            "Creator": 149759776
         },
         "ClientReplicator": {
             "VTableRva": 120176304,
@@ -1360,7 +1480,8 @@
         "CommerceService": {
             "VTableRva": 118846800,
             "TypeDescriptorRva": 138965408,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149854016
         },
         "ContentProvider": {
             "VTableRva": 118820040,
@@ -1405,7 +1526,8 @@
         "CreatorStoreService": {
             "VTableRva": 118907576,
             "TypeDescriptorRva": 139067128,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149870400
         },
         "DataModelMesh": {
             "VTableRva": 119700112,
@@ -1420,52 +1542,62 @@
         "Decal": {
             "VTableRva": 119803040,
             "TypeDescriptorRva": 139614432,
-            "BaseClassRva": 138497368
+            "BaseClassRva": 138497368,
+            "Creator": 149506592
         },
         "DeferredAssetManagerService": {
             "VTableRva": 120291400,
             "TypeDescriptorRva": 139822328,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150546160
         },
         "EditableService": {
             "VTableRva": 119520192,
             "TypeDescriptorRva": 139495936,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149501728
         },
         "EventIngestService": {
             "VTableRva": 118814800,
             "TypeDescriptorRva": 138914792,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149848448
         },
         "ExperienceAuthService": {
             "VTableRva": 118216448,
             "TypeDescriptorRva": 138354632,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149500544
         },
         "ExperienceNotificationService": {
             "VTableRva": 118213704,
             "TypeDescriptorRva": 138350096,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149499360
         },
         "ExperienceService": {
             "VTableRva": 120075312,
             "TypeDescriptorRva": 139687400,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150338000
         },
         "ExperienceStateCaptureService": {
             "VTableRva": 118585544,
             "TypeDescriptorRva": 138604904,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149694848
         },
         "FaceAnimatorService": {
             "VTableRva": 119040208,
             "TypeDescriptorRva": 139139576,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149748896
         },
         "FaceControls": {
             "VTableRva": 119038640,
             "TypeDescriptorRva": 139139200,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149748304
         },
         "FaceInstance": {
             "VTableRva": 118457112,
@@ -1475,27 +1607,32 @@
         "FacialAgeEstimationService": {
             "VTableRva": 119566080,
             "TypeDescriptorRva": 139508472,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149747712
         },
         "FeatureRestrictionManager": {
             "VTableRva": 119517960,
             "TypeDescriptorRva": 139495136,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149498768
         },
         "FileMesh": {
             "VTableRva": 119698408,
             "TypeDescriptorRva": 139580592,
-            "BaseClassRva": 137923304
+            "BaseClassRva": 137923304,
+            "Creator": 149333024
         },
         "FlyweightService": {
             "VTableRva": 119642832,
             "TypeDescriptorRva": 139536368,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149495120
         },
         "Folder": {
             "VTableRva": 119317920,
             "TypeDescriptorRva": 139453824,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149494528
         },
         "FormFactorPart": {
             "VTableRva": 118408728,
@@ -1505,37 +1642,44 @@
         "Frame": {
             "VTableRva": 120041304,
             "TypeDescriptorRva": 139657856,
-            "BaseClassRva": 139604048
+            "BaseClassRva": 139604048,
+            "Creator": 149306096
         },
         "FriendService": {
             "VTableRva": 119350336,
             "TypeDescriptorRva": 139458424,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149493936
         },
         "GamePassService": {
             "VTableRva": 118845184,
             "TypeDescriptorRva": 138965232,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149853424
         },
         "GamepadService": {
             "VTableRva": 119720504,
             "TypeDescriptorRva": 139588080,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149342928
         },
         "GenerationService": {
             "VTableRva": 120232856,
             "TypeDescriptorRva": 139776520,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149744752
         },
         "GenericChallengeService": {
             "VTableRva": 119506656,
             "TypeDescriptorRva": 139493680,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149489792
         },
         "GroupService": {
             "VTableRva": 119505928,
             "TypeDescriptorRva": 139493024,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149487376
         },
         "GuiBase": {
             "VTableRva": 120014592,
@@ -1580,62 +1724,74 @@
         "HapticService": {
             "VTableRva": 119733048,
             "TypeDescriptorRva": 139590264,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149484928
         },
         "HeapProfilerService": {
             "VTableRva": 119134080,
             "TypeDescriptorRva": 139210896,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149742944
         },
         "HeatmapService": {
             "VTableRva": 119684576,
             "TypeDescriptorRva": 139574888,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149482560
         },
         "HttpRbxApiService": {
             "VTableRva": 119743976,
             "TypeDescriptorRva": 139592992,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149478912
         },
         "HttpService": {
             "VTableRva": 119740784,
             "TypeDescriptorRva": 139592032,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149477728
         },
         "HumanoidController": {
             "VTableRva": 119374360,
             "TypeDescriptorRva": 139464168,
-            "BaseClassRva": 139463976
+            "BaseClassRva": 139463976,
+            "Creator": 149477136
         },
         "HumanoidDescription": {
             "VTableRva": 118988568,
             "TypeDescriptorRva": 139124728,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149741760
         },
         "IXPService": {
             "VTableRva": 119494184,
             "TypeDescriptorRva": 139490520,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149476464
         },
         "ImageButton": {
             "VTableRva": 120031320,
             "TypeDescriptorRva": 139657112,
-            "BaseClassRva": 139653560
+            "BaseClassRva": 139653560,
+            "Creator": 149300352
         },
         "ImageLabel": {
             "VTableRva": 120026616,
             "TypeDescriptorRva": 139656776,
-            "BaseClassRva": 139646576
+            "BaseClassRva": 139646576,
+            "Creator": 149299760
         },
         "InsertService": {
             "VTableRva": 119641568,
             "TypeDescriptorRva": 139536184,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149474096
         },
         "IntValue": {
             "VTableRva": 119911616,
             "TypeDescriptorRva": 139638288,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149628640
         },
         "JointsService": {
             "VTableRva": 118421640,
@@ -1655,12 +1811,14 @@
         "LineHandleAdornment": {
             "VTableRva": 119344768,
             "TypeDescriptorRva": 139456976,
-            "BaseClassRva": 139457880
+            "BaseClassRva": 139457880,
+            "Creator": 149468016
         },
         "LinkingService": {
             "VTableRva": 120326840,
             "TypeDescriptorRva": 139861368,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150764176
         },
         "LocalStorageService": {
             "VTableRva": 119890904,
@@ -1670,22 +1828,26 @@
         "LocalizationService": {
             "VTableRva": 118874096,
             "TypeDescriptorRva": 139023632,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149857568
         },
         "LocalizationTable": {
             "VTableRva": 118871000,
             "TypeDescriptorRva": 139019544,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149856896
         },
         "LodDataService": {
             "VTableRva": 119482176,
             "TypeDescriptorRva": 139487912,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149466672
         },
         "LogService": {
             "VTableRva": 119640656,
             "TypeDescriptorRva": 139535832,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149466080
         },
         "LuaSourceContainer": {
             "VTableRva": 119112544,
@@ -1695,12 +1857,14 @@
         "MarketplaceService": {
             "VTableRva": 118841968,
             "TypeDescriptorRva": 138962520,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149852832
         },
         "MaterialService": {
             "VTableRva": 119478432,
             "TypeDescriptorRva": 139487224,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149463696
         },
         "MemStorageConnection": {
             "VTableRva": 119889624,
@@ -1710,47 +1874,56 @@
         "MemStorageService": {
             "VTableRva": 119888992,
             "TypeDescriptorRva": 139633672,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149360368
         },
         "MessageBusService": {
             "VTableRva": 118889224,
             "TypeDescriptorRva": 139042368,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149861456
         },
         "MicroProfilerService": {
             "VTableRva": 120238152,
             "TypeDescriptorRva": 139778200,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149736864
         },
         "ModerationService": {
             "VTableRva": 119464968,
             "TypeDescriptorRva": 139482856,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149457136
         },
         "Motor": {
             "VTableRva": 118431920,
             "TypeDescriptorRva": 138493544,
-            "BaseClassRva": 138495496
+            "BaseClassRva": 138495496,
+            "Creator": 149664096
         },
         "Motor6D": {
             "VTableRva": 118431056,
             "TypeDescriptorRva": 138493616,
-            "BaseClassRva": 138493544
+            "BaseClassRva": 138493544,
+            "Creator": 149665280
         },
         "NetworkClient": {
             "VTableRva": 120185592,
             "TypeDescriptorRva": 139738240,
-            "BaseClassRva": 139738016
+            "BaseClassRva": 139738016,
+            "Creator": 150351216
         },
         "NoCollisionConstraint": {
             "VTableRva": 118411056,
             "TypeDescriptorRva": 137502536,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149663424
         },
         "NonReplicatedCSGDictionaryService": {
             "VTableRva": 119694272,
             "TypeDescriptorRva": 139580680,
-            "BaseClassRva": 139536368
+            "BaseClassRva": 139536368,
+            "Creator": 149330064
         },
         "NotificationService": {
             "VTableRva": 119462616,
@@ -1760,7 +1933,8 @@
         "NumberValue": {
             "VTableRva": 119909752,
             "TypeDescriptorRva": 139638168,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149628048
         },
         "Object": {
             "VTableRva": 119092496,
@@ -1770,7 +1944,8 @@
         "ObjectValue": {
             "VTableRva": 119907872,
             "TypeDescriptorRva": 139637872,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149627376
         },
         "PVAdornment": {
             "VTableRva": 119575808,
@@ -1785,27 +1960,32 @@
         "Packages": {
             "VTableRva": 119562280,
             "TypeDescriptorRva": 139507800,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149733216
         },
         "Pants": {
             "VTableRva": 119021472,
             "TypeDescriptorRva": 139136816,
-            "BaseClassRva": 139136944
+            "BaseClassRva": 139136944,
+            "Creator": 149732624
         },
         "Part": {
             "VTableRva": 118406096,
             "TypeDescriptorRva": 138485752,
-            "BaseClassRva": 138485584
+            "BaseClassRva": 138485584,
+            "Creator": 149661056
         },
         "PartOperation": {
             "VTableRva": 118399744,
             "TypeDescriptorRva": 138491264,
-            "BaseClassRva": 138483792
+            "BaseClassRva": 138483792,
+            "Creator": 149661648
         },
         "PathfindingService": {
             "VTableRva": 117738976,
             "TypeDescriptorRva": 137692696,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149264672
         },
         "PermissionsService": {
             "VTableRva": 119457728,
@@ -1820,42 +2000,50 @@
         "PlaceSettings": {
             "VTableRva": 119561488,
             "TypeDescriptorRva": 139507576,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149731440
         },
         "PlatformCloudStorageService": {
             "VTableRva": 120312880,
             "TypeDescriptorRva": 139841528,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150626640
         },
         "PlatformFriendsService": {
             "VTableRva": 120313768,
             "TypeDescriptorRva": 139842560,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150627232
         },
         "PlatformLibraries": {
             "VTableRva": 119454568,
             "TypeDescriptorRva": 139478368,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149448640
         },
         "PlayerEmulatorService": {
             "VTableRva": 118867176,
             "TypeDescriptorRva": 139014560,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149856304
         },
         "PlayerGui": {
             "VTableRva": 120000088,
             "TypeDescriptorRva": 139653936,
-            "BaseClassRva": 139653896
+            "BaseClassRva": 139653896,
+            "Creator": 149295440
         },
         "PlayerHydrationService": {
             "VTableRva": 119683960,
             "TypeDescriptorRva": 139574688,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149350912
         },
         "PlayerScripts": {
             "VTableRva": 119862744,
             "TypeDescriptorRva": 139625872,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149348208
         },
         "Players": {
             "VTableRva": 119860248,
@@ -1865,57 +2053,68 @@
         "PointsService": {
             "VTableRva": 119453280,
             "TypeDescriptorRva": 139478280,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149446848
         },
         "PolicyService": {
             "VTableRva": 118865712,
             "TypeDescriptorRva": 139014232,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149855712
         },
         "ProximityPromptService": {
             "VTableRva": 119446456,
             "TypeDescriptorRva": 139476928,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149443728
         },
         "RbxAnalyticsService": {
             "VTableRva": 118803000,
             "TypeDescriptorRva": 138907952,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149844272
         },
         "RecommendationService": {
             "VTableRva": 120208296,
             "TypeDescriptorRva": 139753536,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150347952
         },
         "ReplicatedFirst": {
             "VTableRva": 119442872,
             "TypeDescriptorRva": 139476352,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149437792
         },
         "ReplicatedStorage": {
             "VTableRva": 119881512,
             "TypeDescriptorRva": 139630856,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149359152
         },
         "RigidConstraint": {
             "VTableRva": 118370752,
             "TypeDescriptorRva": 138487816,
-            "BaseClassRva": 137502424
+            "BaseClassRva": 137502424,
+            "Creator": 149656288
         },
         "RobloxReplicatedStorage": {
             "VTableRva": 119879600,
             "TypeDescriptorRva": 139630800,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149358560
         },
         "RobloxServerStorage": {
             "VTableRva": 119878936,
             "TypeDescriptorRva": 139630424,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149357968
         },
         "RtMessagingService": {
             "VTableRva": 119029712,
             "TypeDescriptorRva": 139137632,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149720368
         },
         "RunningAverageItemDouble": {
             "VTableRva": 119408664,
@@ -1930,7 +2129,8 @@
         "RuntimeContentService": {
             "VTableRva": 119630840,
             "TypeDescriptorRva": 139533672,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149432960
         },
         "RuntimeScriptService": {
             "VTableRva": 118631224,
@@ -1940,12 +2140,14 @@
         "SafetyService": {
             "VTableRva": 119150616,
             "TypeDescriptorRva": 139219648,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149719168
         },
         "ScreenGui": {
             "VTableRva": 120009952,
             "TypeDescriptorRva": 139655288,
-            "BaseClassRva": 138883856
+            "BaseClassRva": 138883856,
+            "Creator": 149294256
         },
         "ScreenshotHud": {
             "VTableRva": 119436440,
@@ -1955,12 +2157,14 @@
         "ScriptProfilerService": {
             "VTableRva": 119119752,
             "TypeDescriptorRva": 139198752,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149716720
         },
         "ScriptRegistrationService": {
             "VTableRva": 119116704,
             "TypeDescriptorRva": 139198472,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149715536
         },
         "ScriptService": {
             "VTableRva": 118622952,
@@ -1970,7 +2174,8 @@
         "ScrollingFrame": {
             "VTableRva": 120002112,
             "TypeDescriptorRva": 139654776,
-            "BaseClassRva": 139604048
+            "BaseClassRva": 139604048,
+            "Creator": 149293664
         },
         "Selection": {
             "VTableRva": 119331184,
@@ -1985,42 +2190,50 @@
         "SessionService": {
             "VTableRva": 117753808,
             "TypeDescriptorRva": 137705384,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149269712
         },
         "SharedTableRegistry": {
             "VTableRva": 119115432,
             "TypeDescriptorRva": 139198168,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149713696
         },
         "Shirt": {
             "VTableRva": 119023632,
             "TypeDescriptorRva": 139136200,
-            "BaseClassRva": 139136944
+            "BaseClassRva": 139136944,
+            "Creator": 149712512
         },
         "SlimAnimationReplicationService": {
             "VTableRva": 119420312,
             "TypeDescriptorRva": 139472768,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149421952
         },
         "SlimContentProvider": {
             "VTableRva": 118798424,
             "TypeDescriptorRva": 138904672,
-            "BaseClassRva": 138904456
+            "BaseClassRva": 138904456,
+            "Creator": 149842496
         },
         "SlimReplicationService": {
             "VTableRva": 119417800,
             "TypeDescriptorRva": 139472080,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149420768
         },
         "Snap": {
             "VTableRva": 118434712,
             "TypeDescriptorRva": 138494816,
-            "BaseClassRva": 138495496
+            "BaseClassRva": 138495496,
+            "Creator": 149649440
         },
         "SocialService": {
             "VTableRva": 119628504,
             "TypeDescriptorRva": 139532936,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149418400
         },
         "SolidModelContentProvider": {
             "VTableRva": 119413208,
@@ -2030,12 +2243,14 @@
         "SoundGroup": {
             "VTableRva": 120101168,
             "TypeDescriptorRva": 139698152,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149710736
         },
         "SoundService": {
             "VTableRva": 120080808,
             "TypeDescriptorRva": 139694968,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149417088
         },
         "SpawnerService": {
             "VTableRva": 118345008,
@@ -2045,12 +2260,14 @@
         "StarterCharacterScripts": {
             "VTableRva": 119863360,
             "TypeDescriptorRva": 139625432,
-            "BaseClassRva": 139625544
+            "BaseClassRva": 139625544,
+            "Creator": 149413504
         },
         "StarterGear": {
             "VTableRva": 119812872,
             "TypeDescriptorRva": 139615384,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149412912
         },
         "StarterGui": {
             "VTableRva": 120000768,
@@ -2065,12 +2282,14 @@
         "StarterPlayer": {
             "VTableRva": 119865352,
             "TypeDescriptorRva": 139626080,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149346192
         },
         "StarterPlayerScripts": {
             "VTableRva": 119863976,
             "TypeDescriptorRva": 139625544,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149345600
         },
         "Stats": {
             "VTableRva": 119406112,
@@ -2080,47 +2299,56 @@
         "Status": {
             "VTableRva": 119018760,
             "TypeDescriptorRva": 139135928,
-            "BaseClassRva": 138416560
+            "BaseClassRva": 138416560,
+            "Creator": 149708272
         },
         "StringValue": {
             "VTableRva": 119907240,
             "TypeDescriptorRva": 139638000,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149626192
         },
         "StudioData": {
             "VTableRva": 119400904,
             "TypeDescriptorRva": 139469112,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149410496
         },
         "StyleLink": {
             "VTableRva": 118932208,
             "TypeDescriptorRva": 139082776,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149879264
         },
         "StyleRule": {
             "VTableRva": 118930880,
             "TypeDescriptorRva": 139082584,
-            "BaseClassRva": 139082168
+            "BaseClassRva": 139082168,
+            "Creator": 149878672
         },
         "StyleSheet": {
             "VTableRva": 118930248,
             "TypeDescriptorRva": 139082064,
-            "BaseClassRva": 139082168
+            "BaseClassRva": 139082168,
+            "Creator": 149878080
         },
         "StylingService": {
             "VTableRva": 118928944,
             "TypeDescriptorRva": 139081208,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149877456
         },
         "Teams": {
             "VTableRva": 119390064,
             "TypeDescriptorRva": 139466888,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149406336
         },
         "TelemetryService": {
             "VTableRva": 120317360,
             "TypeDescriptorRva": 139846576,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150628480
         },
         "TeleportService": {
             "VTableRva": 119615992,
@@ -2135,37 +2363,44 @@
         "TestService": {
             "VTableRva": 119625160,
             "TypeDescriptorRva": 139532616,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149400288
         },
         "TextBox": {
             "VTableRva": 119936648,
             "TypeDescriptorRva": 139645808,
-            "BaseClassRva": 139604048
+            "BaseClassRva": 139604048,
+            "Creator": 149290528
         },
         "TextBoxService": {
             "VTableRva": 119387016,
             "TypeDescriptorRva": 139465944,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149399104
         },
         "TextChannel": {
             "VTableRva": 120258992,
             "TypeDescriptorRva": 139781992,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149706400
         },
         "TextChatCommand": {
             "VTableRva": 120253672,
             "TypeDescriptorRva": 139781608,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149705136
         },
         "TextChatConfigurations": {
             "VTableRva": 118608400,
             "TypeDescriptorRva": 138639512,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149704544
         },
         "TextChatService": {
             "VTableRva": 120242904,
             "TypeDescriptorRva": 139779056,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149702448
         },
         "TextService": {
             "VTableRva": 119986432,
@@ -2175,12 +2410,14 @@
         "TextSource": {
             "VTableRva": 120239000,
             "TypeDescriptorRva": 137524584,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149701856
         },
         "Texture": {
             "VTableRva": 119802080,
             "TypeDescriptorRva": 139614312,
-            "BaseClassRva": 139614432
+            "BaseClassRva": 139614432,
+            "Creator": 149397328
         },
         "ThirdPartyUserService": {
             "VTableRva": 119691696,
@@ -2190,7 +2427,8 @@
         "TimerService": {
             "VTableRva": 119383208,
             "TypeDescriptorRva": 139465384,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149396128
         },
         "TotalCountTimeIntervalItem": {
             "VTableRva": 119407384,
@@ -2205,12 +2443,14 @@
         "TouchTransmitter": {
             "VTableRva": 119729888,
             "TypeDescriptorRva": 139589920,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149394320
         },
         "TraceRouteService": {
             "VTableRva": 120203008,
             "TypeDescriptorRva": 139747984,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150355392
         },
         "TrackerLodController": {
             "VTableRva": 119016672,
@@ -2230,7 +2470,8 @@
         "UIAspectRatioConstraint": {
             "VTableRva": 119982032,
             "TypeDescriptorRva": 139651824,
-            "BaseClassRva": 139649008
+            "BaseClassRva": 139649008,
+            "Creator": 149286816
         },
         "UIBase": {
             "VTableRva": 119980120,
@@ -2250,27 +2491,32 @@
         "UICorner": {
             "VTableRva": 119975704,
             "TypeDescriptorRva": 139651616,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149283808
         },
         "UIDragDetectorService": {
             "VTableRva": 120161872,
             "TypeDescriptorRva": 139721712,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149282464
         },
         "UIFlexItem": {
             "VTableRva": 119973792,
             "TypeDescriptorRva": 139651488,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149281872
         },
         "UIGradient": {
             "VTableRva": 119973160,
             "TypeDescriptorRva": 139651312,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149281280
         },
         "UIGridLayout": {
             "VTableRva": 119971848,
             "TypeDescriptorRva": 139651144,
-            "BaseClassRva": 139649696
+            "BaseClassRva": 139649696,
+            "Creator": 149280688
         },
         "UIGridStyleLayout": {
             "VTableRva": 119970536,
@@ -2285,42 +2531,50 @@
         "UIListLayout": {
             "VTableRva": 119968504,
             "TypeDescriptorRva": 139651016,
-            "BaseClassRva": 139649696
+            "BaseClassRva": 139649696,
+            "Creator": 149278912
         },
         "UIPadding": {
             "VTableRva": 119967872,
             "TypeDescriptorRva": 139650848,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149278320
         },
         "UIScale": {
             "VTableRva": 119965280,
             "TypeDescriptorRva": 139650472,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149277056
         },
         "UISizeConstraint": {
             "VTableRva": 119962736,
             "TypeDescriptorRva": 139650216,
-            "BaseClassRva": 139649008
+            "BaseClassRva": 139649008,
+            "Creator": 149275872
         },
         "UIStroke": {
             "VTableRva": 119961440,
             "TypeDescriptorRva": 139650080,
-            "BaseClassRva": 139649136
+            "BaseClassRva": 139649136,
+            "Creator": 149275280
         },
         "UITextSizeConstraint": {
             "VTableRva": 119958736,
             "TypeDescriptorRva": 139649536,
-            "BaseClassRva": 139649008
+            "BaseClassRva": 139649008,
+            "Creator": 149274096
         },
         "UserService": {
             "VTableRva": 119375712,
             "TypeDescriptorRva": 139464416,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149389392
         },
         "VRService": {
             "VTableRva": 119330528,
             "TypeDescriptorRva": 139455960,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149388192
         },
         "ValueBase": {
             "VTableRva": 118041768,
@@ -2330,74 +2584,126 @@
         "Vector3Value": {
             "VTableRva": 119904760,
             "TypeDescriptorRva": 139637744,
-            "BaseClassRva": 138100792
+            "BaseClassRva": 138100792,
+            "Creator": 149625600
         },
         "VideoCaptureService": {
             "VTableRva": 119927280,
             "TypeDescriptorRva": 139641320,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149637552
         },
         "VideoScreenCaptureService": {
             "VTableRva": 119781616,
             "TypeDescriptorRva": 139602440,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149634000
         },
         "VideoService": {
             "VTableRva": 119921616,
             "TypeDescriptorRva": 139641080,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149633376
         },
         "ViewportFrame": {
             "VTableRva": 119950544,
             "TypeDescriptorRva": 139646744,
-            "BaseClassRva": 139604048
+            "BaseClassRva": 139604048,
+            "Creator": 149273424
         },
         "Visit": {
             "VTableRva": 119365184,
             "TypeDescriptorRva": 139462288,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149384624
         },
         "VoiceChatInternal": {
             "VTableRva": 120339856,
             "TypeDescriptorRva": 139879296,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 150768032
         },
         "VoiceChatService": {
             "VTableRva": 120336192,
             "TypeDescriptorRva": 139875704,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149382256
         },
         "WebViewService": {
             "VTableRva": 119745168,
             "TypeDescriptorRva": 139593384,
-            "BaseClassRva": 137692008
+            "BaseClassRva": 137692008,
+            "Creator": 149700032
         },
         "Wire": {
             "VTableRva": 119801104,
             "TypeDescriptorRva": 139614280,
-            "BaseClassRva": 137501336
+            "BaseClassRva": 137501336,
+            "Creator": 149379216
         },
         "WorldRoot": {
             "VTableRva": 118313728,
             "TypeDescriptorRva": 138481464,
             "BaseClassRva": 138416560,
+            "VbPtr": 160,
             "RaycastBoundDesc": 141539168,
             "RaycastBoundFn": 176
         },
         "WrapContentProvider": {
             "VTableRva": 119014552,
             "TypeDescriptorRva": 139134888,
-            "BaseClassRva": 138904456
+            "BaseClassRva": 138904456,
+            "Creator": 149699440
         },
         "WrapLayer": {
             "VTableRva": 119010608,
             "TypeDescriptorRva": 139133936,
-            "BaseClassRva": 139127400
+            "BaseClassRva": 139127400,
+            "Creator": 149698256
         },
         "WrapTarget": {
             "VTableRva": 119008360,
             "TypeDescriptorRva": 139133440,
-            "BaseClassRva": 139127400
+            "BaseClassRva": 139127400,
+            "Creator": 149697632
+        },
+        "LightingParameters": {
+            "TrueSunPosition": 360,
+            "TrueMoonPosition": 372,
+            "LightDirection": 344,
+            "LightColor": 332,
+            "SkyAmbient": 320,
+            "GeographicLatitude": 284,
+            "Source": 356
+        },
+        "Value": {
+            "Value": 160
+        },
+        "LuauObject": {
+            "page_size": 32,
+            "page_block": 36,
+            "page_data": 64,
+            "string_len": 20,
+            "string_data": 24
+        },
+        "LuauGlobal": {
+            "page_next_all": 8,
+            "dummynode": 109416240
+        },
+        "RobloxString": {
+            "Size": 16,
+            "SsoCapacity": 15
+        },
+        "Task": {
+            "Wait": 34033760,
+            "Desynchronize": 34027056,
+            "Synchronize": 34025680
+        },
+        "RBXtransport": {
+            "ClientRtti": 127293656,
+            "ClientVTable": 119675576,
+            "ClientDestructor": 67047952,
+            "AppRTTI": 126823456
         },
         "PlayerConfigurer": {
             "Pointer": 149221000
@@ -2412,10 +2718,5 @@
             "NodeValue": 48,
             "ValueOffset": 32
         }
-    },
-    "Inherited": {
-        "U749J": [
-            "RunService.HeartbeatFPS"
-        ]
     }
 }

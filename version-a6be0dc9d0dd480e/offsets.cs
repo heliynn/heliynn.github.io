@@ -8,9 +8,9 @@
 /* -------------------------------------------------------------
 /*  Dumped by       : servyy <3                                 
 /*  Roblox Version  : version-a6be0dc9d0dd480e
-/*  Dumper Version  : 2.2.6
-/*  Dumped At       : 22:44 01/12/2026 (GMT)
-/*  Total Offsets   : 1637
+/*  Dumper Version  : 2.5.1
+/*  Dumped At       : 20:56 03/12/2026 (GMT)
+/*  Total Offsets   : 1925
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -23,30 +23,35 @@ namespace Offsets {
 
     public static class Accessory {
          public const long BaseClassRva = 0x85077d8;
+         public const long Creator = 0x8eb1270;
          public const long TypeDescriptorRva = 0x8507850;
          public const long VTableRva = 0x71f6c80;
     }
 
     public static class AccessoryDescription {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ee47b0;
          public const long TypeDescriptorRva = 0x84b2500;
          public const long VTableRva = 0x718b268;
     }
 
     public static class Accoutrement {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8eb1020;
          public const long TypeDescriptorRva = 0x85077d8;
          public const long VTableRva = 0x71f7088;
     }
 
     public static class AchievementService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee4560;
          public const long TypeDescriptorRva = 0x850be58;
          public const long VTableRva = 0x7208a30;
     }
 
     public static class AdService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee5940;
          public const long TypeDescriptorRva = 0x8472c88;
          public const long VTableRva = 0x7146dd0;
     }
@@ -57,18 +62,21 @@ namespace Offsets {
     }
 
     public static class Alloc {
+         public const long DefaultArena = 0x8f2a390;
          public const long Free = 0x4bd5e60;
          public const long Malloc = 0x72cb00;
     }
 
     public static class AnalyticsService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eb0b80;
          public const long TypeDescriptorRva = 0x851c250;
          public const long VTableRva = 0x7224928;
     }
 
     public static class Animation {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e58320;
          public const long TypeDescriptorRva = 0x84ad598;
          public const long VTableRva = 0x7178d80;
     }
@@ -81,6 +89,7 @@ namespace Offsets {
 
     public static class AnimationConstraint {
          public const long BaseClassRva = 0x8321ed8;
+         public const long Creator = 0x8ee42c0;
          public const long TypeDescriptorRva = 0x8392048;
          public const long VTableRva = 0x707bdc0;
     }
@@ -97,12 +106,14 @@ namespace Offsets {
     public static class Animator {
          public const long ActiveAnimations = 0x920;
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e57440;
          public const long TypeDescriptorRva = 0x84acae8;
          public const long VTableRva = 0x71772d0;
     }
 
     public static class AppLifecycleObserverService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee2c50;
          public const long TypeDescriptorRva = 0x854c5e8;
          public const long VTableRva = 0x72a7d90;
     }
@@ -115,6 +126,7 @@ namespace Offsets {
 
     public static class AppUpdateService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e9b360;
          public const long TypeDescriptorRva = 0x850b060;
          public const long VTableRva = 0x7204028;
     }
@@ -128,6 +140,7 @@ namespace Offsets {
     public static class Atmosphere {
          public const long BaseClassRva = 0x8321a98;
          public const long Color = 0xa0;
+         public const long Creator = 0x8e9aec0;
          public const long Decay = 0xac;
          public const long Density = 0xb8;
          public const long Glare = 0xbc;
@@ -139,6 +152,7 @@ namespace Offsets {
 
     public static class Attachment {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec1920;
          public const long Position = 0xac;
          public const long TypeDescriptorRva = 0x8321eb0;
          public const long VTableRva = 0x70fdb20;
@@ -146,102 +160,119 @@ namespace Offsets {
 
     public static class AudioAnalyzer {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8eda5c0;
          public const long TypeDescriptorRva = 0x853e0f8;
          public const long VTableRva = 0x7295b90;
     }
 
     public static class AudioDeviceInput {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed99e0;
          public const long TypeDescriptorRva = 0x853d4b0;
          public const long VTableRva = 0x72937e8;
     }
 
     public static class AudioDeviceOutput {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed9740;
          public const long TypeDescriptorRva = 0x853d248;
          public const long VTableRva = 0x7293400;
     }
 
     public static class AudioFocusService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fcbe40;
          public const long TypeDescriptorRva = 0x8592b30;
          public const long VTableRva = 0x72e55e8;
     }
 
     public static class AudioListener {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed7f30;
          public const long TypeDescriptorRva = 0x853bd30;
          public const long VTableRva = 0x728efe8;
     }
 
     public static class AvatarAbilityRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed5db0;
          public const long TypeDescriptorRva = 0x84b2360;
          public const long VTableRva = 0x718a6e0;
     }
 
     public static class AvatarAccessoryRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed5b60;
          public const long TypeDescriptorRva = 0x84b2238;
          public const long VTableRva = 0x7189fa8;
     }
 
     public static class AvatarAnimationRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed5910;
          public const long TypeDescriptorRva = 0x84b21d0;
          public const long VTableRva = 0x7189d40;
     }
 
     public static class AvatarBodyRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed56c0;
          public const long TypeDescriptorRva = 0x84b20b0;
          public const long VTableRva = 0x7189608;
     }
 
     public static class AvatarChatService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ed5470;
          public const long TypeDescriptorRva = 0x84b1fe8;
          public const long VTableRva = 0x7189380;
     }
 
     public static class AvatarClothingRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed5220;
          public const long TypeDescriptorRva = 0x84b1f40;
          public const long VTableRva = 0x7188ae0;
     }
 
     public static class AvatarCollisionRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed4fd0;
          public const long TypeDescriptorRva = 0x84b1e20;
          public const long VTableRva = 0x71885f0;
     }
 
     public static class AvatarCreationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e9a530;
          public const long TypeDescriptorRva = 0x84af6a8;
          public const long VTableRva = 0x717ca28;
     }
 
     public static class AvatarEditorService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ed4d20;
          public const long TypeDescriptorRva = 0x84afad0;
          public const long VTableRva = 0x717d620;
     }
 
     public static class AvatarRules {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed4ad0;
          public const long TypeDescriptorRva = 0x84b1d30;
          public const long VTableRva = 0x7188388;
     }
 
     public static class AvatarSettings {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ed4880;
          public const long TypeDescriptorRva = 0x84b1ca8;
          public const long VTableRva = 0x7187ea8;
     }
 
     public static class Backpack {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e99be0;
          public const long TypeDescriptorRva = 0x8526760;
          public const long VTableRva = 0x7248c58;
     }
@@ -254,12 +285,14 @@ namespace Offsets {
 
     public static class BadgeService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e99990;
          public const long TypeDescriptorRva = 0x850a9b8;
          public const long VTableRva = 0x7202520;
     }
 
     public static class BallSocketConstraint {
          public const long BaseClassRva = 0x8321ed8;
+         public const long Creator = 0x8ec16d0;
          public const long TypeDescriptorRva = 0x8415780;
          public const long VTableRva = 0x70fce30;
     }
@@ -307,6 +340,7 @@ namespace Offsets {
          public const long Attachment1 = 0x158;
          public const long BaseClassRva = 0x8321a98;
          public const long Brightness = 0x168;
+         public const long Creator = 0x8e98ff0;
          public const long CurveSize0 = 0x16c;
          public const long CurveSize1 = 0x170;
          public const long LightEmission = 0x174;
@@ -323,24 +357,28 @@ namespace Offsets {
 
     public static class BillboardGui {
          public const long BaseClassRva = 0x8473310;
+         public const long Creator = 0x8e64490;
          public const long TypeDescriptorRva = 0x8530628;
          public const long VTableRva = 0x727d2c0;
     }
 
     public static class BindableEvent {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e98da0;
          public const long TypeDescriptorRva = 0x850a850;
          public const long VTableRva = 0x72018f0;
     }
 
     public static class BindableFunction {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e98b50;
          public const long TypeDescriptorRva = 0x850a900;
          public const long VTableRva = 0x7201688;
     }
 
     public static class BloomEffect {
          public const long BaseClassRva = 0x84fe9a8;
+         public const long Creator = 0x8e691a0;
          public const long Enabled = 0x98;
          public const long Intensity = 0xa0;
          public const long Size = 0xa4;
@@ -351,6 +389,7 @@ namespace Offsets {
 
     public static class BlurEffect {
          public const long BaseClassRva = 0x84fe9a8;
+         public const long Creator = 0x8e68f50;
          public const long Enabled = 0x98;
          public const long Size = 0xa0;
          public const long TypeDescriptorRva = 0x84fec20;
@@ -359,18 +398,21 @@ namespace Offsets {
 
     public static class BodyColors {
          public const long BaseClassRva = 0x84b0ea8;
+         public const long Creator = 0x8ed4180;
          public const long TypeDescriptorRva = 0x84b0e80;
          public const long VTableRva = 0x7181d10;
     }
 
     public static class BodyPartDescription {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ed3ee0;
          public const long TypeDescriptorRva = 0x84b1b58;
          public const long VTableRva = 0x7187938;
     }
 
     public static class BoolValue {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb34c0;
          public const long TypeDescriptorRva = 0x852b928;
          public const long VTableRva = 0x725d220;
     }
@@ -382,6 +424,7 @@ namespace Offsets {
 
     public static class BoxHandleAdornment {
          public const long BaseClassRva = 0x84ff558;
+         public const long Creator = 0x8e98900;
          public const long TypeDescriptorRva = 0x84ff3b0;
          public const long VTableRva = 0x71d1538;
     }
@@ -394,6 +437,7 @@ namespace Offsets {
 
     public static class BubbleChatConfiguration {
          public const long BaseClassRva = 0x8437898;
+         public const long Creator = 0x8ed3c90;
          public const long TypeDescriptorRva = 0x854e340;
          public const long VTableRva = 0x72adbc8;
     }
@@ -405,6 +449,7 @@ namespace Offsets {
 
     public static class CSGDictionaryService {
          public const long BaseClassRva = 0x85127f0;
+         public const long Creator = 0x8e6ad70;
          public const long TypeDescriptorRva = 0x851dbd0;
          public const long VTableRva = 0x7228460;
     }
@@ -424,6 +469,7 @@ namespace Offsets {
          public const long CFrame = 0xc0;
          public const long CameraSubject = 0xb0;
          public const long CameraType = 0x120;
+         public const long Creator = 0x8e98400;
          public const long FieldOfView = 0x128;
          public const long ImagePlaneDepth = 0x2d4;
          public const long Position = 0xe4;
@@ -431,29 +477,34 @@ namespace Offsets {
          public const long TypeDescriptorRva = 0x8500810;
          public const long VTableRva = 0x7211188;
          public const long Viewport = 0x284;
+         public const long ViewportInt16 = 0x284;
          public const long ViewportSize = 0x2c4;
     }
 
     public static class CanvasGroup {
          public const long BaseClassRva = 0x8523050;
+         public const long Creator = 0x8e64240;
          public const long TypeDescriptorRva = 0x8530520;
          public const long VTableRva = 0x727c640;
     }
 
     public static class CaptureService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e63ff0;
          public const long TypeDescriptorRva = 0x85303d8;
          public const long VTableRva = 0x727bde8;
     }
 
     public static class ChangeHistoryService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e97ac0;
          public const long TypeDescriptorRva = 0x850a668;
          public const long VTableRva = 0x7200868;
     }
 
     public static class ChannelTabsConfiguration {
          public const long BaseClassRva = 0x8437898;
+         public const long Creator = 0x8ed3100;
          public const long TypeDescriptorRva = 0x854e3e8;
          public const long VTableRva = 0x72ade50;
     }
@@ -462,6 +513,7 @@ namespace Offsets {
          public const long BaseClassRva = 0x84afbb0;
          public const long BaseTextureId = 0xb0;
          public const long BodyPart = 0x130;
+         public const long Creator = 0x8ed2c60;
          public const long MeshId = 0xe0;
          public const long OverlayTextureId = 0x110;
          public const long TypeDescriptorRva = 0x84afc40;
@@ -470,18 +522,21 @@ namespace Offsets {
 
     public static class Chat {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e97870;
          public const long TypeDescriptorRva = 0x84fe7c8;
          public const long VTableRva = 0x71cb000;
     }
 
     public static class ChatInputBarConfiguration {
          public const long BaseClassRva = 0x8437898;
+         public const long Creator = 0x8ed2970;
          public const long TypeDescriptorRva = 0x854e490;
          public const long VTableRva = 0x72ad920;
     }
 
     public static class ChatWindowConfiguration {
          public const long BaseClassRva = 0x8437898;
+         public const long Creator = 0x8ed2720;
          public const long TypeDescriptorRva = 0x854e540;
          public const long VTableRva = 0x72ae0c8;
     }
@@ -507,6 +562,7 @@ namespace Offsets {
 
     public static class ClickDetector {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e6cf80;
          public const long MaxActivationDistance = 0xd0;
          public const long MouseIcon = 0xb0;
          public const long TypeDescriptorRva = 0x851f828;
@@ -543,6 +599,7 @@ namespace Offsets {
          public const long BaseClassRva = 0x84fe9a8;
          public const long Brightness = 0xdc;
          public const long Contrast = 0xe4;
+         public const long Creator = 0x8e68d00;
          public const long Enabled = 0x98;
          public const long TintColor = 0xd0;
          public const long TypeDescriptorRva = 0x84febf0;
@@ -551,6 +608,7 @@ namespace Offsets {
 
     public static class ColorGradingEffect {
          public const long BaseClassRva = 0x84fe9a8;
+         public const long Creator = 0x8e68ab0;
          public const long Enabled = 0x98;
          public const long TonemapperPreset = 0xa0;
          public const long TypeDescriptorRva = 0x84feb28;
@@ -559,6 +617,7 @@ namespace Offsets {
 
     public static class CommerceService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee9740;
          public const long TypeDescriptorRva = 0x84871a0;
          public const long VTableRva = 0x7157550;
     }
@@ -623,6 +682,7 @@ namespace Offsets {
 
     public static class CreatorStoreService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eed740;
          public const long TypeDescriptorRva = 0x849fef8;
          public const long VTableRva = 0x71662b8;
     }
@@ -659,18 +719,21 @@ namespace Offsets {
 
     public static class Decal {
          public const long BaseClassRva = 0x8414d58;
+         public const long Creator = 0x8e94a20;
          public const long TypeDescriptorRva = 0x85258e0;
          public const long VTableRva = 0x7240ca0;
     }
 
     public static class DeferredAssetManagerService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8f926f0;
          public const long TypeDescriptorRva = 0x85584f8;
          public const long VTableRva = 0x72b8048;
     }
 
     public static class DepthOfFieldEffect {
          public const long BaseClassRva = 0x84fe9a8;
+         public const long Creator = 0x8e68860;
          public const long Enabled = 0x98;
          public const long FarIntensity = 0xa0;
          public const long FocusDistance = 0xa4;
@@ -697,6 +760,7 @@ namespace Offsets {
     public static class DragDetector {
          public const long ActivatedCursorIcon = 0x188;
          public const long BaseClassRva = 0x851f828;
+         public const long Creator = 0x8e93bc0;
          public const long CursorIcon = 0xb0;
          public const long MaxActivationDistance = 0xd0;
          public const long MaxDragAngle = 0x270;
@@ -713,36 +777,42 @@ namespace Offsets {
 
     public static class EditableService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e93720;
          public const long TypeDescriptorRva = 0x8508a00;
          public const long VTableRva = 0x71fbbc0;
     }
 
     public static class EventIngestService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee8180;
          public const long TypeDescriptorRva = 0x847abe8;
          public const long VTableRva = 0x714f850;
     }
 
     public static class ExperienceAuthService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e93280;
          public const long TypeDescriptorRva = 0x83f1fc8;
          public const long VTableRva = 0x70bd700;
     }
 
     public static class ExperienceNotificationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e92de0;
          public const long TypeDescriptorRva = 0x83f0e10;
          public const long VTableRva = 0x70bcc48;
     }
 
     public static class ExperienceService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8f5f9d0;
          public const long TypeDescriptorRva = 0x85375e8;
          public const long VTableRva = 0x7283430;
     }
 
     public static class ExperienceStateCaptureService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec2980;
          public const long TypeDescriptorRva = 0x842f168;
          public const long VTableRva = 0x71178c8;
     }
@@ -757,12 +827,14 @@ namespace Offsets {
 
     public static class FaceAnimatorService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ecfca0;
          public const long TypeDescriptorRva = 0x84b19f8;
          public const long VTableRva = 0x71868d0;
     }
 
     public static class FaceControls {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ecfa50;
          public const long TypeDescriptorRva = 0x84b1880;
          public const long VTableRva = 0x71862b0;
     }
@@ -775,6 +847,7 @@ namespace Offsets {
 
     public static class FacialAgeEstimationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ecf800;
          public const long TypeDescriptorRva = 0x850baf8;
          public const long VTableRva = 0x7206f00;
     }
@@ -824,12 +897,14 @@ namespace Offsets {
 
     public static class FeatureRestrictionManager {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e92b90;
          public const long TypeDescriptorRva = 0x85086e0;
          public const long VTableRva = 0x71fb308;
     }
 
     public static class FileMesh {
          public const long BaseClassRva = 0x8388ae8;
+         public const long Creator = 0x8e6a420;
          public const long TypeDescriptorRva = 0x851d4b0;
          public const long VTableRva = 0x72273e8;
     }
@@ -845,12 +920,14 @@ namespace Offsets {
 
     public static class FlyweightService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e91d50;
          public const long TypeDescriptorRva = 0x85127f0;
          public const long VTableRva = 0x7219ad0;
     }
 
     public static class Folder {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e91b00;
          public const long TypeDescriptorRva = 0x84fe580;
          public const long VTableRva = 0x71ca5a0;
     }
@@ -863,12 +940,14 @@ namespace Offsets {
 
     public static class Frame {
          public const long BaseClassRva = 0x8523050;
+         public const long Creator = 0x8e63af0;
          public const long TypeDescriptorRva = 0x8530280;
          public const long VTableRva = 0x727af58;
     }
 
     public static class FriendService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e918b0;
          public const long TypeDescriptorRva = 0x84ff778;
          public const long VTableRva = 0x71d2440;
     }
@@ -901,24 +980,28 @@ namespace Offsets {
 
     public static class GamePassService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee94f0;
          public const long TypeDescriptorRva = 0x84870f0;
          public const long VTableRva = 0x7156f00;
     }
 
     public static class GamepadService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e6cad0;
          public const long TypeDescriptorRva = 0x851f1f0;
          public const long VTableRva = 0x722ca38;
     }
 
     public static class GenerationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ecec70;
          public const long TypeDescriptorRva = 0x854d208;
          public const long VTableRva = 0x72a9b98;
     }
 
     public static class GenericChallengeService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e90880;
          public const long TypeDescriptorRva = 0x8508130;
          public const long VTableRva = 0x71f86e0;
     }
@@ -935,6 +1018,7 @@ namespace Offsets {
 
     public static class GroupService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8ff10;
          public const long TypeDescriptorRva = 0x8507ea0;
          public const long VTableRva = 0x71f8408;
     }
@@ -1034,18 +1118,21 @@ namespace Offsets {
 
     public static class HapticService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8f580;
          public const long TypeDescriptorRva = 0x851fa78;
          public const long VTableRva = 0x722fb38;
     }
 
     public static class HeapProfilerService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ece560;
          public const long TypeDescriptorRva = 0x84c3090;
          public const long VTableRva = 0x719d780;
     }
 
     public static class HeatmapService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8ec40;
          public const long TypeDescriptorRva = 0x851be68;
          public const long VTableRva = 0x7223de0;
     }
@@ -1053,6 +1140,7 @@ namespace Offsets {
     public static class Highlight {
          public const long Adornee = 0xa0;
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e8e750;
          public const long DepthMode = 0xc8;
          public const long Enabled = 0xdc;
          public const long FillColor = 0xb0;
@@ -1065,12 +1153,14 @@ namespace Offsets {
 
     public static class HttpRbxApiService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8de00;
          public const long TypeDescriptorRva = 0x8520520;
          public const long VTableRva = 0x72325e8;
     }
 
     public static class HttpService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8d960;
          public const long TypeDescriptorRva = 0x8520160;
          public const long VTableRva = 0x7231970;
     }
@@ -1082,6 +1172,7 @@ namespace Offsets {
          public const long BaseClassRva = 0x8321a98;
          public const long BreakJointsOnDeath = 0x1d0;
          public const long CameraOffset = 0x110;
+         public const long Creator = 0x8ecde20;
          public const long DisplayDistanceType = 0x174;
          public const long DisplayName = 0xa0;
          public const long EvaluateStateMachine = 0x1d1;
@@ -1122,36 +1213,42 @@ namespace Offsets {
 
     public static class HumanoidController {
          public const long BaseClassRva = 0x8500d28;
+         public const long Creator = 0x8e8d710;
          public const long TypeDescriptorRva = 0x8500de8;
          public const long VTableRva = 0x71d8218;
     }
 
     public static class HumanoidDescription {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ece0c0;
          public const long TypeDescriptorRva = 0x84adff8;
          public const long VTableRva = 0x7179f18;
     }
 
     public static class IXPService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8d470;
          public const long TypeDescriptorRva = 0x85074d8;
          public const long VTableRva = 0x71f5628;
     }
 
     public static class ImageButton {
          public const long BaseClassRva = 0x852f1b8;
+         public const long Creator = 0x8e62480;
          public const long TypeDescriptorRva = 0x852ff98;
          public const long VTableRva = 0x7278858;
     }
 
     public static class ImageLabel {
          public const long BaseClassRva = 0x852d670;
+         public const long Creator = 0x8e62230;
          public const long TypeDescriptorRva = 0x852fe48;
          public const long VTableRva = 0x72775f8;
     }
 
     public static class InsertService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8cb30;
          public const long TypeDescriptorRva = 0x8512738;
          public const long VTableRva = 0x72195e0;
     }
@@ -1166,11 +1263,15 @@ namespace Offsets {
          public const long ClassName = 0x8;
          public const long CreatorFromClass = 0x3770bb0;
          public const long Creator_create = 0x0;
+         public const long Creator_isCreatable = 0x10;
+         public const long Ctrl = 0x10;
          public const long FromExisting = 0x1f96d60;
          public const long GetAttribute = 0x1cebc10;
+         public const long Name = 0x0;
          public const long NameContainer = 0x68;
          public const long New = 0x1f95d00;
          public const long Parent = 0x60;
+         public const long SetAttribute = 0x1cea340;
          public const long SetParent = 0x1ce3bd0;
          public const long This = 0x8;
          public const long TypeDescriptorRva = 0x8321a98;
@@ -1179,6 +1280,7 @@ namespace Offsets {
 
     public static class IntValue {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb26e0;
          public const long TypeDescriptorRva = 0x852b610;
          public const long VTableRva = 0x725b4c0;
     }
@@ -1225,6 +1327,7 @@ namespace Offsets {
          public const long ClockTime = 0xb0;
          public const long ColorShift_Bottom = 0xc4;
          public const long ColorShift_Top = 0xd0;
+         public const long Creator = 0x8e8b5c0;
          public const long EnvironmentDiffuseScale = 0x104;
          public const long EnvironmentSpecularScale = 0x108;
          public const long ExposureCompensation = 0x10c;
@@ -1247,14 +1350,26 @@ namespace Offsets {
          public const long VTableRva = 0x71f3498;
     }
 
+    public static class LightingParameters {
+         public const long GeographicLatitude = 0x11c;
+         public const long LightColor = 0x14c;
+         public const long LightDirection = 0x158;
+         public const long SkyAmbient = 0x140;
+         public const long Source = 0x164;
+         public const long TrueMoonPosition = 0x174;
+         public const long TrueSunPosition = 0x168;
+    }
+
     public static class LineHandleAdornment {
          public const long BaseClassRva = 0x84ff558;
+         public const long Creator = 0x8e8b370;
          public const long TypeDescriptorRva = 0x84ff1d0;
          public const long VTableRva = 0x71d0e80;
     }
 
     public static class LinkingService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fc7a90;
          public const long TypeDescriptorRva = 0x8561d78;
          public const long VTableRva = 0x72c0ab8;
     }
@@ -1262,6 +1377,7 @@ namespace Offsets {
     public static class LocalScript {
          public const long BaseClassRva = 0x84c0040;
          public const long ByteCode = 0x178;
+         public const long Creator = 0x8ecd730;
          public const long GUID = 0xb8;
          public const long Hash = 0x188;
          public const long TypeDescriptorRva = 0x84c2fe0;
@@ -1276,24 +1392,28 @@ namespace Offsets {
 
     public static class LocalizationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eea520;
          public const long TypeDescriptorRva = 0x8495510;
          public const long VTableRva = 0x715dff0;
     }
 
     public static class LocalizationTable {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8eea280;
          public const long TypeDescriptorRva = 0x8494518;
          public const long VTableRva = 0x715d3d8;
     }
 
     public static class LodDataService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8ae30;
          public const long TypeDescriptorRva = 0x8506aa8;
          public const long VTableRva = 0x71f2740;
     }
 
     public static class LogService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8abe0;
          public const long TypeDescriptorRva = 0x85125d8;
          public const long VTableRva = 0x7219250;
     }
@@ -1365,12 +1485,27 @@ namespace Offsets {
          public const long luaB_tostring = 0x23cb450;
          public const long luaB_type = 0x23c88b0;
          public const long luaB_typeof = 0x23c9360;
+         public const long lua_checkstack = 0x1ea77d0;
          public const long print_wrap = 0x206c480;
          public const long require = 0x206c5a0;
     }
 
+    public static class LuauGlobal {
+         public const long dummynode = 0x6858f30;
+         public const long page_next_all = 0x8;
+    }
+
+    public static class LuauObject {
+         public const long page_block = 0x24;
+         public const long page_data = 0x40;
+         public const long page_size = 0x20;
+         public const long string_data = 0x18;
+         public const long string_len = 0x14;
+    }
+
     public static class MarketplaceService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee92a0;
          public const long TypeDescriptorRva = 0x8486658;
          public const long VTableRva = 0x7156270;
     }
@@ -1410,6 +1545,7 @@ namespace Offsets {
 
     public static class MaterialService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e8a290;
          public const long TypeDescriptorRva = 0x85067f8;
          public const long VTableRva = 0x71f18a0;
     }
@@ -1426,6 +1562,7 @@ namespace Offsets {
 
     public static class MemStorageService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e70ef0;
          public const long TypeDescriptorRva = 0x852a408;
          public const long VTableRva = 0x7255c60;
     }
@@ -1451,6 +1588,7 @@ namespace Offsets {
 
     public static class MeshPart {
          public const long BaseClassRva = 0x8411850;
+         public const long Creator = 0x8ebbb90;
          public const long MeshId = 0x310;
          public const long MeshSize = 0x208;
          public const long Texture = 0x340;
@@ -1460,12 +1598,14 @@ namespace Offsets {
 
     public static class MessageBusService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eeb450;
          public const long TypeDescriptorRva = 0x8499e40;
          public const long VTableRva = 0x7161b08;
     }
 
     public static class MicroProfilerService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eccda0;
          public const long TypeDescriptorRva = 0x854d898;
          public const long VTableRva = 0x72ab048;
     }
@@ -1479,6 +1619,7 @@ namespace Offsets {
 
     public static class Model {
          public const long BaseClassRva = 0x8322420;
+         public const long Creator = 0x8ebb850;
          public const long PrimaryPart = 0x248;
          public const long Scale = 0x134;
          public const long TypeDescriptorRva = 0x84011b0;
@@ -1487,6 +1628,7 @@ namespace Offsets {
 
     public static class ModerationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e888f0;
          public const long TypeDescriptorRva = 0x85056e8;
          public const long VTableRva = 0x71ee408;
     }
@@ -1494,6 +1636,7 @@ namespace Offsets {
     public static class ModuleScript {
          public const long BaseClassRva = 0x84bfaa8;
          public const long ByteCode = 0x120;
+         public const long Creator = 0x8eccb50;
          public const long GUID = 0xb8;
          public const long IsCoreScript = 0x93;
          public const long TypeDescriptorRva = 0x84c2ae8;
@@ -1502,18 +1645,21 @@ namespace Offsets {
 
     public static class Motor {
          public const long BaseClassRva = 0x8414608;
+         public const long Creator = 0x8ebb160;
          public const long TypeDescriptorRva = 0x8413e68;
          public const long VTableRva = 0x70f20b0;
     }
 
     public static class Motor6D {
          public const long BaseClassRva = 0x8413e68;
+         public const long Creator = 0x8ebb600;
          public const long TypeDescriptorRva = 0x8413eb0;
          public const long VTableRva = 0x70f1d50;
     }
 
     public static class MouseService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e6b940;
          public const long InputObject = 0xe8;
          public const long InputObject2 = 0xf8;
          public const long MousePosition = 0xbc;
@@ -1524,18 +1670,21 @@ namespace Offsets {
 
     public static class NetworkClient {
          public const long BaseClassRva = 0x8543ba0;
+         public const long Creator = 0x8f62d70;
          public const long TypeDescriptorRva = 0x8543c80;
          public const long VTableRva = 0x729e2f8;
     }
 
     public static class NoCollisionConstraint {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ebaec0;
          public const long TypeDescriptorRva = 0x8321f48;
          public const long VTableRva = 0x70ecf30;
     }
 
     public static class NonReplicatedCSGDictionaryService {
          public const long BaseClassRva = 0x85127f0;
+         public const long Creator = 0x8e69890;
          public const long TypeDescriptorRva = 0x851d508;
          public const long VTableRva = 0x72263c0;
     }
@@ -1548,6 +1697,7 @@ namespace Offsets {
 
     public static class NumberValue {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb2490;
          public const long TypeDescriptorRva = 0x852b598;
          public const long VTableRva = 0x725ad78;
     }
@@ -1560,6 +1710,7 @@ namespace Offsets {
 
     public static class ObjectValue {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb21f0;
          public const long TypeDescriptorRva = 0x852b470;
          public const long VTableRva = 0x725a620;
     }
@@ -1578,24 +1729,28 @@ namespace Offsets {
 
     public static class Packages {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ecbf60;
          public const long TypeDescriptorRva = 0x850b858;
          public const long VTableRva = 0x7206028;
     }
 
     public static class Pants {
          public const long BaseClassRva = 0x84b0fb0;
+         public const long Creator = 0x8ecbd10;
          public const long TypeDescriptorRva = 0x84b0f30;
          public const long VTableRva = 0x7181fa0;
     }
 
     public static class Part {
          public const long BaseClassRva = 0x8411f50;
+         public const long Creator = 0x8eba580;
          public const long TypeDescriptorRva = 0x8411ff8;
          public const long VTableRva = 0x70ebbd0;
     }
 
     public static class PartOperation {
          public const long BaseClassRva = 0x8411850;
+         public const long Creator = 0x8eba7d0;
          public const long TypeDescriptorRva = 0x8413580;
          public const long VTableRva = 0x70ea300;
     }
@@ -1604,6 +1759,7 @@ namespace Offsets {
          public const long Acceleration = 0x4e8;
          public const long BaseClassRva = 0x8321a98;
          public const long Brightness = 0x544;
+         public const long Creator = 0x8e87110;
          public const long Drag = 0x548;
          public const long Lifetime = 0x50c;
          public const long LightEmission = 0x560;
@@ -1623,6 +1779,7 @@ namespace Offsets {
 
     public static class PathfindingService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e59920;
          public const long TypeDescriptorRva = 0x8350618;
          public const long VTableRva = 0x7048de0;
     }
@@ -1641,24 +1798,28 @@ namespace Offsets {
 
     public static class PlaceSettings {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ecb870;
          public const long TypeDescriptorRva = 0x850b778;
          public const long VTableRva = 0x7205d10;
     }
 
     public static class PlatformCloudStorageService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fa6150;
          public const long TypeDescriptorRva = 0x855cff8;
          public const long VTableRva = 0x72bd430;
     }
 
     public static class PlatformFriendsService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fa63a0;
          public const long TypeDescriptorRva = 0x855d400;
          public const long VTableRva = 0x72bd7a8;
     }
 
     public static class PlatformLibraries {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e867c0;
          public const long TypeDescriptorRva = 0x8504560;
          public const long VTableRva = 0x71ebb68;
     }
@@ -1667,6 +1828,7 @@ namespace Offsets {
          public const long AccountAge = 0x384;
          public const long BaseClassRva = 0x8321a98;
          public const long CameraMode = 0x398;
+         public const long Creator = 0x8e6e1c0;
          public const long DisplayName = 0x120;
          public const long HealthDisplayDistance = 0x3c0;
          public const long LocalPlayer = 0x118;
@@ -1689,18 +1851,21 @@ namespace Offsets {
 
     public static class PlayerEmulatorService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eea030;
          public const long TypeDescriptorRva = 0x84931a0;
          public const long VTableRva = 0x715c4e8;
     }
 
     public static class PlayerGui {
          public const long BaseClassRva = 0x852f308;
+         public const long Creator = 0x8e61150;
          public const long TypeDescriptorRva = 0x852f330;
          public const long VTableRva = 0x7270e58;
     }
 
     public static class PlayerHydrationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e6ea00;
          public const long TypeDescriptorRva = 0x851bda0;
          public const long VTableRva = 0x7223b78;
     }
@@ -1712,6 +1877,7 @@ namespace Offsets {
 
     public static class PlayerScripts {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e6df70;
          public const long TypeDescriptorRva = 0x8528590;
          public const long VTableRva = 0x724f5d8;
     }
@@ -1724,12 +1890,14 @@ namespace Offsets {
 
     public static class PointsService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e860c0;
          public const long TypeDescriptorRva = 0x8504508;
          public const long VTableRva = 0x71eb660;
     }
 
     public static class PolicyService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee9de0;
          public const long TypeDescriptorRva = 0x8493058;
          public const long VTableRva = 0x715bf30;
     }
@@ -1741,8 +1909,10 @@ namespace Offsets {
          public const long Geometry = 0x210;
          public const long Material = 0x256;
          public const long MaterialType = 0x256;
+         public const long Orientation = 0xb0;
          public const long Owner = 0x220;
          public const long Position = 0xd4;
+         public const long PrimitiveFlags = 0x1be;
          public const long Rotation = 0xb0;
          public const long Size = 0x1c4;
          public const long Validate = 0x6;
@@ -1758,6 +1928,7 @@ namespace Offsets {
     public static class ProximityPrompt {
          public const long ActionText = 0x98;
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e856e0;
          public const long Enabled = 0x11e;
          public const long GamepadKeyCode = 0x104;
          public const long HoldDuration = 0x108;
@@ -1771,12 +1942,21 @@ namespace Offsets {
 
     public static class ProximityPromptService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e85490;
          public const long TypeDescriptorRva = 0x8503fc0;
          public const long VTableRva = 0x71e9bb8;
     }
 
+    public static class RBXtransport {
+         public const long AppRTTI = 0x78f2c20;
+         public const long ClientDestructor = 0x3ff1210;
+         public const long ClientRtti = 0x79658d8;
+         public const long ClientVTable = 0x7221ab8;
+    }
+
     public static class RakNet {
          public const long Connect = 0x2d9f1c0;
+         public const long ConvertItemEnumToString = 0x4a838b0;
          public const long DeallocatePacket = 0x2da18a0;
          public const long Receive = 0x2da1200;
          public const long Send = 0x2da0b10;
@@ -1791,18 +1971,31 @@ namespace Offsets {
          public const long RaycastBoundFn = 0xb0;
          public const long RaycastBoundFnRva = 0xd16f20;
          public const long RaycastDescriptorRva = 0x86fb760;
+         public const long SphereCast = 0xd17540;
     }
 
     public static class RbxAnalyticsService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ee7130;
          public const long TypeDescriptorRva = 0x8479130;
          public const long VTableRva = 0x714ca38;
     }
 
     public static class RecommendationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8f620b0;
          public const long TypeDescriptorRva = 0x8547840;
          public const long VTableRva = 0x72a3ba8;
+    }
+
+    public static class Reflection {
+         public const long ClassDescCreatable = 0x1c4;
+         public const long CreatorTable = 0x8efb708;
+         public const long EntryValue = 0x8;
+         public const long TableEmpty = 0x0;
+         public const long TableEnd = 0x8;
+         public const long TableStart = 0x0;
+         public const long TableStride = 0x10;
     }
 
     public static class RegionNode {
@@ -1817,6 +2010,7 @@ namespace Offsets {
 
     public static class RemoteEvent {
          public const long BaseClassRva = 0x8511170;
+         public const long Creator = 0x8e84450;
          public const long FireServer = 0x3979000;
          public const long InstanceArgumentMeta0 = 0x8efb800;
          public const long InstanceArgumentMeta1 = 0x8e2e240;
@@ -1828,6 +2022,7 @@ namespace Offsets {
 
     public static class RemoteFunction {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e84200;
          public const long InvokeServer = 0x3a4b5b0;
          public const long OnClientInvoke = 0x3a4bd20;
          public const long TypeDescriptorRva = 0x8511f80;
@@ -1840,47 +2035,63 @@ namespace Offsets {
 
     public static class RenderJob {
          public const long FakeDataModel = 0x38;
+         public const long FrameDt = 0xc0;
+         public const long FrameDtAlt = 0xb8;
          public const long RealDataModel = 0x1f0;
          public const long RenderView = 0x1e0;
     }
 
     public static class RenderView {
          public const long DeviceD3D11 = 0x10;
+         public const long LightingValid = 0x0;
+         public const long RenderValid = 0x0;
+         public const long SkyValid = 0x0;
          public const long VisualEngine = 0x20;
     }
 
     public static class ReplicatedFirst {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e83d60;
          public const long TypeDescriptorRva = 0x8503d80;
          public const long VTableRva = 0x71e8db8;
     }
 
     public static class ReplicatedStorage {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e70a30;
          public const long TypeDescriptorRva = 0x8529908;
          public const long VTableRva = 0x7253f28;
     }
 
     public static class RigidConstraint {
          public const long BaseClassRva = 0x8321ed8;
+         public const long Creator = 0x8eb92e0;
          public const long TypeDescriptorRva = 0x8412808;
          public const long VTableRva = 0x70e31c0;
     }
 
     public static class RobloxReplicatedStorage {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e707e0;
          public const long TypeDescriptorRva = 0x85298d0;
          public const long VTableRva = 0x72537b0;
     }
 
     public static class RobloxServerStorage {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e70590;
          public const long TypeDescriptorRva = 0x8529758;
          public const long VTableRva = 0x7253518;
     }
 
+    public static class RobloxString {
+         public const long Size = 0x10;
+         public const long SsoCapacity = 0xf;
+    }
+
     public static class RtMessagingService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec8d30;
          public const long TypeDescriptorRva = 0x84b1260;
          public const long VTableRva = 0x7183fd0;
     }
@@ -1906,6 +2117,7 @@ namespace Offsets {
 
     public static class RuntimeContentService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e82a80;
          public const long TypeDescriptorRva = 0x8511d68;
          public const long VTableRva = 0x7216bf8;
     }
@@ -1918,12 +2130,14 @@ namespace Offsets {
 
     public static class SafetyService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec8880;
          public const long TypeDescriptorRva = 0x84c52c0;
          public const long VTableRva = 0x71a1818;
     }
 
     public static class ScreenGui {
          public const long BaseClassRva = 0x8473310;
+         public const long Creator = 0x8e60cb0;
          public const long TypeDescriptorRva = 0x852f878;
          public const long VTableRva = 0x72734e0;
     }
@@ -1937,6 +2151,7 @@ namespace Offsets {
     public static class Script {
          public const long BaseClassRva = 0x84bfb30;
          public const long ByteCode = 0x178;
+         public const long Creator = 0x8ec7ca0;
          public const long GUID = 0xb8;
          public const long Hash = 0x188;
          public const long TypeDescriptorRva = 0x84c0040;
@@ -1945,20 +2160,24 @@ namespace Offsets {
 
     public static class ScriptContext {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec8630;
+         public const long Resume = 0x1fb64a0;
          public const long TypeDescriptorRva = 0x84bfc38;
          public const long VTable = 0x7198958;
          public const long VTableRva = 0x7198958;
-         public const long VmWrapper = 0x560;
+         public const long VmWrapper = 0x858;
     }
 
     public static class ScriptProfilerService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec7ef0;
          public const long TypeDescriptorRva = 0x84c0120;
          public const long VTableRva = 0x7199f88;
     }
 
     public static class ScriptRegistrationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec7a50;
          public const long TypeDescriptorRva = 0x84c0008;
          public const long VTableRva = 0x71993a0;
     }
@@ -1971,12 +2190,14 @@ namespace Offsets {
 
     public static class ScrollingFrame {
          public const long BaseClassRva = 0x8523050;
+         public const long Creator = 0x8e60a60;
          public const long TypeDescriptorRva = 0x852f678;
          public const long VTableRva = 0x7271640;
     }
 
     public static class Seat {
          public const long BaseClassRva = 0x8411ff8;
+         public const long Creator = 0x8eb8210;
          public const long Occupant = 0x200;
          public const long TypeDescriptorRva = 0x84124b0;
          public const long VTableRva = 0x70e06c0;
@@ -1996,23 +2217,27 @@ namespace Offsets {
 
     public static class SessionService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e5acd0;
          public const long TypeDescriptorRva = 0x83537a8;
          public const long VTableRva = 0x704c7d0;
     }
 
     public static class SharedTableRegistry {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec7320;
          public const long TypeDescriptorRva = 0x84bfed8;
          public const long VTableRva = 0x7198ea8;
     }
 
     public static class Shirt {
          public const long BaseClassRva = 0x84b0fb0;
+         public const long Creator = 0x8ec6e80;
          public const long TypeDescriptorRva = 0x84b0cc8;
          public const long VTableRva = 0x7182810;
     }
 
     public static class Signals {
+         public const long Disconnect = 0x1eaf6e0;
          public const long FireMouseClick = 0xf8;
          public const long FireMouseHoverEnter = 0x108;
          public const long FireMouseHoverLeave = 0x110;
@@ -2022,6 +2247,8 @@ namespace Offsets {
 
     public static class Sky {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e80470;
+         public const long DrawSkyEnv = 0x3ccf420;
          public const long MoonAngularSize = 0x22c;
          public const long MoonTextureId = 0xb0;
          public const long SkyboxBk = 0xe0;
@@ -2040,18 +2267,21 @@ namespace Offsets {
 
     public static class SlimAnimationReplicationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7ff80;
          public const long TypeDescriptorRva = 0x8502f80;
          public const long VTableRva = 0x71e3598;
     }
 
     public static class SlimContentProvider {
          public const long BaseClassRva = 0x8478388;
+         public const long Creator = 0x8ee6a40;
          public const long TypeDescriptorRva = 0x8478460;
          public const long VTableRva = 0x714b858;
     }
 
     public static class SlimReplicationService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7fae0;
          public const long TypeDescriptorRva = 0x8502cd0;
          public const long VTableRva = 0x71e2bc8;
     }
@@ -2064,12 +2294,14 @@ namespace Offsets {
 
     public static class Snap {
          public const long BaseClassRva = 0x8414608;
+         public const long Creator = 0x8eb7820;
          public const long TypeDescriptorRva = 0x8414360;
          public const long VTableRva = 0x70f2b98;
     }
 
     public static class SocialService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7f1a0;
          public const long TypeDescriptorRva = 0x8511a88;
          public const long VTableRva = 0x72162d8;
     }
@@ -2082,6 +2314,7 @@ namespace Offsets {
 
     public static class Sound {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec64e0;
          public const long IsPlaying = 0x118;
          public const long Looped = 0x115;
          public const long PlaybackSpeed = 0xfc;
@@ -2096,12 +2329,14 @@ namespace Offsets {
 
     public static class SoundGroup {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec6790;
          public const long TypeDescriptorRva = 0x8539fe8;
          public const long VTableRva = 0x7289930;
     }
 
     public static class SoundService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7ec80;
          public const long TypeDescriptorRva = 0x8539378;
          public const long VTableRva = 0x72849a8;
     }
@@ -2109,7 +2344,8 @@ namespace Offsets {
     public static class SpawnLocation {
          public const long AllowTeamChangeOnTouch = 0x1d8;
          public const long BaseClassRva = 0x8411ff8;
-         public const long Enabled = 0x145;
+         public const long Creator = 0x8eb75d0;
+         public const long Enabled = 0x1d9;
          public const long ForcefieldDuration = 0x1d0;
          public const long Neutral = 0x1da;
          public const long TeamColor = 0x1d4;
@@ -2125,6 +2361,7 @@ namespace Offsets {
 
     public static class SpecialMesh {
          public const long BaseClassRva = 0x851d4b0;
+         public const long Creator = 0x8e69640;
          public const long MeshId = 0xe0;
          public const long Offset = 0xa0;
          public const long Scale = 0xac;
@@ -2134,12 +2371,14 @@ namespace Offsets {
 
     public static class StarterCharacterScripts {
          public const long BaseClassRva = 0x8528448;
+         public const long Creator = 0x8e7de80;
          public const long TypeDescriptorRva = 0x85283d8;
          public const long VTableRva = 0x724f840;
     }
 
     public static class StarterGear {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e7dc30;
          public const long TypeDescriptorRva = 0x8525c98;
          public const long VTableRva = 0x7243308;
     }
@@ -2158,12 +2397,14 @@ namespace Offsets {
 
     public static class StarterPlayer {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e6d790;
          public const long TypeDescriptorRva = 0x8528660;
          public const long VTableRva = 0x7250008;
     }
 
     public static class StarterPlayerScripts {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e6d540;
          public const long TypeDescriptorRva = 0x8528448;
          public const long VTableRva = 0x724faa8;
     }
@@ -2183,48 +2424,56 @@ namespace Offsets {
 
     public static class Status {
          public const long BaseClassRva = 0x84011b0;
+         public const long Creator = 0x8ec5df0;
          public const long TypeDescriptorRva = 0x84b0bb8;
          public const long VTableRva = 0x7181508;
     }
 
     public static class StringValue {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb1d50;
          public const long TypeDescriptorRva = 0x852b4f0;
          public const long VTableRva = 0x725a3a8;
     }
 
     public static class StudioData {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7d2c0;
          public const long TypeDescriptorRva = 0x8502138;
          public const long VTableRva = 0x71de9c8;
     }
 
     public static class StyleLink {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8eef9e0;
          public const long TypeDescriptorRva = 0x84a3c18;
          public const long VTableRva = 0x716c2f0;
     }
 
     public static class StyleRule {
          public const long BaseClassRva = 0x84a39b8;
+         public const long Creator = 0x8eef790;
          public const long TypeDescriptorRva = 0x84a3b58;
          public const long VTableRva = 0x716bdc0;
     }
 
     public static class StyleSheet {
          public const long BaseClassRva = 0x84a39b8;
+         public const long Creator = 0x8eef540;
          public const long TypeDescriptorRva = 0x84a3950;
          public const long VTableRva = 0x716bb48;
     }
 
     public static class StylingService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eef2d0;
          public const long TypeDescriptorRva = 0x84a35f8;
          public const long VTableRva = 0x716b630;
     }
 
     public static class SunRaysEffect {
          public const long BaseClassRva = 0x84fe9a8;
+         public const long Creator = 0x8e68170;
          public const long Enabled = 0x98;
          public const long Intensity = 0xa0;
          public const long Spread = 0xa4;
@@ -2237,6 +2486,7 @@ namespace Offsets {
          public const long BaseClassRva = 0x8321a98;
          public const long Color = 0x1c0;
          public const long ColorMap = 0xb0;
+         public const long Creator = 0x8e7d070;
          public const long EmissiveMaskContent = 0xe0;
          public const long EmissiveStrength = 0x1dc;
          public const long EmissiveTint = 0x1cc;
@@ -2247,23 +2497,31 @@ namespace Offsets {
          public const long VTableRva = 0x71de738;
     }
 
+    public static class Task {
+         public const long Desynchronize = 0x2073630;
+         public const long Synchronize = 0x20730d0;
+         public const long Wait = 0x2075060;
+    }
+
     public static class TaskScheduler {
+         public const long Creator = 0x8e7c970;
          public const long JobEnd = 0xd0;
          public const long JobName = 0x18;
          public const long JobStart = 0xc8;
-         public const long MaxFPS = 0xb0;
          public const long Pointer = 0x8f17a58;
     }
 
     public static class Team {
          public const long BaseClassRva = 0x8321a98;
          public const long BrickColor = 0xa0;
+         public const long Creator = 0x8e7c4d0;
          public const long TypeDescriptorRva = 0x8501c10;
          public const long VTableRva = 0x71dc730;
     }
 
     public static class Teams {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7c280;
          public const long TypeDescriptorRva = 0x8501888;
          public const long VTableRva = 0x71dbf70;
     }
@@ -2275,6 +2533,7 @@ namespace Offsets {
 
     public static class TelemetryService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fa6880;
          public const long TypeDescriptorRva = 0x855e3b0;
          public const long VTableRva = 0x72be5b0;
     }
@@ -2293,6 +2552,7 @@ namespace Offsets {
 
     public static class Terrain {
          public const long BaseClassRva = 0x8322448;
+         public const long Creator = 0x8e749e0;
          public const long GrassLength = 0x1d8;
          public const long MaterialColors = 0x4a8;
          public const long TypeDescriptorRva = 0x8511568;
@@ -2318,18 +2578,21 @@ namespace Offsets {
 
     public static class TestService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7aae0;
          public const long TypeDescriptorRva = 0x8511948;
          public const long VTableRva = 0x72155c8;
     }
 
     public static class TextBox {
          public const long BaseClassRva = 0x8523050;
+         public const long Creator = 0x8e5fe20;
          public const long TypeDescriptorRva = 0x852d370;
          public const long VTableRva = 0x7261688;
     }
 
     public static class TextBoxService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e7a640;
          public const long TypeDescriptorRva = 0x85014d8;
          public const long VTableRva = 0x71db388;
     }
@@ -2338,6 +2601,7 @@ namespace Offsets {
          public const long AutoButtonColor = 0x6ac;
          public const long BaseClassRva = 0x852f1b8;
          public const long ContentText = 0xcb0;
+         public const long Creator = 0x8e5fbd0;
          public const long LineHeight = 0xd78;
          public const long LocalizedText = 0xd10;
          public const long MaxVisibleGraphemes = 0xd7c;
@@ -2362,24 +2626,28 @@ namespace Offsets {
 
     public static class TextChannel {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec56a0;
          public const long TypeDescriptorRva = 0x854e768;
          public const long VTableRva = 0x72b01b0;
     }
 
     public static class TextChatCommand {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec51b0;
          public const long TypeDescriptorRva = 0x854e5e8;
          public const long VTableRva = 0x72aece8;
     }
 
     public static class TextChatConfigurations {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec4f60;
          public const long TypeDescriptorRva = 0x8437898;
          public const long VTableRva = 0x711d210;
     }
 
     public static class TextChatService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec4730;
          public const long TypeDescriptorRva = 0x854dbf0;
          public const long VTableRva = 0x72ac2d8;
     }
@@ -2387,6 +2655,7 @@ namespace Offsets {
     public static class TextLabel {
          public const long BaseClassRva = 0x852d670;
          public const long ContentText = 0xa30;
+         public const long Creator = 0x8e5f490;
          public const long LineHeight = 0xaf8;
          public const long LocalizedText = 0xa90;
          public const long MaxVisibleGraphemes = 0xafc;
@@ -2415,12 +2684,14 @@ namespace Offsets {
 
     public static class TextSource {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8ec44e0;
          public const long TypeDescriptorRva = 0x8327568;
          public const long VTableRva = 0x72ab398;
     }
 
     public static class Texture {
          public const long BaseClassRva = 0x85258e0;
+         public const long Creator = 0x8e79f50;
          public const long TypeDescriptorRva = 0x8525868;
          public const long VTableRva = 0x72408e0;
     }
@@ -2438,6 +2709,7 @@ namespace Offsets {
 
     public static class TimerService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e79aa0;
          public const long TypeDescriptorRva = 0x85012a8;
          public const long VTableRva = 0x71da4a8;
     }
@@ -2446,6 +2718,7 @@ namespace Offsets {
          public const long Activate = 0x355fe80;
          public const long BaseClassRva = 0x84015e8;
          public const long CanBeDropped = 0x4a8;
+         public const long Creator = 0x8e79830;
          public const long Deactivate = 0x355ff30;
          public const long Enabled = 0x4a9;
          public const long Grip = 0x49c;
@@ -2471,12 +2744,14 @@ namespace Offsets {
 
     public static class TouchTransmitter {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e79390;
          public const long TypeDescriptorRva = 0x851f920;
          public const long VTableRva = 0x722eee0;
     }
 
     public static class TraceRouteService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8f63dc0;
          public const long TypeDescriptorRva = 0x8546290;
          public const long VTableRva = 0x72a2700;
     }
@@ -2505,6 +2780,7 @@ namespace Offsets {
 
     public static class UIAspectRatioConstraint {
          public const long BaseClassRva = 0x852dff0;
+         public const long Creator = 0x8e5efa0;
          public const long TypeDescriptorRva = 0x852eaf0;
          public const long VTableRva = 0x726c7d0;
     }
@@ -2529,30 +2805,35 @@ namespace Offsets {
 
     public static class UICorner {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5e3e0;
          public const long TypeDescriptorRva = 0x852ea20;
          public const long VTableRva = 0x726af18;
     }
 
     public static class UIDragDetectorService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e5dea0;
          public const long TypeDescriptorRva = 0x853fbf0;
          public const long VTableRva = 0x7298650;
     }
 
     public static class UIFlexItem {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5dc50;
          public const long TypeDescriptorRva = 0x852e9a0;
          public const long VTableRva = 0x726a7a0;
     }
 
     public static class UIGradient {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5da00;
          public const long TypeDescriptorRva = 0x852e8f0;
          public const long VTableRva = 0x726a528;
     }
 
     public static class UIGridLayout {
          public const long BaseClassRva = 0x852e2a0;
+         public const long Creator = 0x8e5d7b0;
          public const long TypeDescriptorRva = 0x852e848;
          public const long VTableRva = 0x726a008;
     }
@@ -2571,36 +2852,42 @@ namespace Offsets {
 
     public static class UIListLayout {
          public const long BaseClassRva = 0x852e2a0;
+         public const long Creator = 0x8e5d0c0;
          public const long TypeDescriptorRva = 0x852e7c8;
          public const long VTableRva = 0x72692f8;
     }
 
     public static class UIPadding {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5ce70;
          public const long TypeDescriptorRva = 0x852e720;
          public const long VTableRva = 0x7269080;
     }
 
     public static class UIScale {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5c980;
          public const long TypeDescriptorRva = 0x852e5a8;
          public const long VTableRva = 0x7268660;
     }
 
     public static class UISizeConstraint {
          public const long BaseClassRva = 0x852dff0;
+         public const long Creator = 0x8e5c4e0;
          public const long TypeDescriptorRva = 0x852e4a8;
          public const long VTableRva = 0x7267c70;
     }
 
     public static class UIStroke {
          public const long BaseClassRva = 0x852e070;
+         public const long Creator = 0x8e5c290;
          public const long TypeDescriptorRva = 0x852e420;
          public const long VTableRva = 0x7267760;
     }
 
     public static class UITextSizeConstraint {
          public const long BaseClassRva = 0x852dff0;
+         public const long Creator = 0x8e5bdf0;
          public const long TypeDescriptorRva = 0x852e200;
          public const long VTableRva = 0x7266cd0;
     }
@@ -2608,12 +2895,14 @@ namespace Offsets {
     public static class UnionOperation {
          public const long AssetId = 0x310;
          public const long BaseClassRva = 0x8413580;
+         public const long Creator = 0x8e693f0;
          public const long TypeDescriptorRva = 0x84137e8;
          public const long VTableRva = 0x70e9710;
     }
 
     public static class UserInputService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e6b470;
          public const long TypeDescriptorRva = 0x851f0d8;
          public const long VTableRva = 0x722c270;
          public const long WindowInputState = 0x288;
@@ -2621,14 +2910,20 @@ namespace Offsets {
 
     public static class UserService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e78050;
          public const long TypeDescriptorRva = 0x8500ee0;
          public const long VTableRva = 0x71d8760;
     }
 
     public static class VRService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e77ba0;
          public const long TypeDescriptorRva = 0x84fedd8;
          public const long VTableRva = 0x71cd6e0;
+    }
+
+    public static class Value {
+         public const long Value = 0xa0;
     }
 
     public static class ValueBase {
@@ -2639,12 +2934,14 @@ namespace Offsets {
 
     public static class Vector3Value {
          public const long BaseClassRva = 0x83b4038;
+         public const long Creator = 0x8eb1b00;
          public const long TypeDescriptorRva = 0x852b3f0;
          public const long VTableRva = 0x72599f8;
     }
 
     public static class VehicleSeat {
          public const long BaseClassRva = 0x8322448;
+         public const long Creator = 0x8eb60b0;
          public const long MaxSpeed = 0x210;
          public const long SteerFloat = 0x214;
          public const long ThrottleFloat = 0x218;
@@ -2656,30 +2953,35 @@ namespace Offsets {
 
     public static class VideoCaptureService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eb49b0;
          public const long TypeDescriptorRva = 0x852c1e8;
          public const long VTableRva = 0x725f1f0;
     }
 
     public static class VideoScreenCaptureService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eb3bd0;
          public const long TypeDescriptorRva = 0x8522a08;
          public const long VTableRva = 0x723b8f0;
     }
 
     public static class VideoService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8eb3960;
          public const long TypeDescriptorRva = 0x852c0f8;
          public const long VTableRva = 0x725dbd0;
     }
 
     public static class ViewportFrame {
          public const long BaseClassRva = 0x8523050;
+         public const long Creator = 0x8e5bb50;
          public const long TypeDescriptorRva = 0x852d718;
          public const long VTableRva = 0x7264cd0;
     }
 
     public static class Visit {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e76db0;
          public const long TypeDescriptorRva = 0x8500690;
          public const long VTableRva = 0x71d5e40;
     }
@@ -2699,24 +3001,28 @@ namespace Offsets {
 
     public static class VoiceChatInternal {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8fc89a0;
          public const long TypeDescriptorRva = 0x8566380;
          public const long VTableRva = 0x72c3d90;
     }
 
     public static class VoiceChatService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8e76470;
          public const long TypeDescriptorRva = 0x8565578;
          public const long VTableRva = 0x72c2f40;
     }
 
     public static class WebViewService {
          public const long BaseClassRva = 0x8350368;
+         public const long Creator = 0x8ec3dc0;
          public const long TypeDescriptorRva = 0x85206a8;
          public const long VTableRva = 0x7232a90;
     }
 
     public static class Weld {
          public const long BaseClassRva = 0x8414608;
+         public const long Creator = 0x8eb56d0;
          public const long Part0 = 0x100;
          public const long Part1 = 0x110;
          public const long TypeDescriptorRva = 0x8414340;
@@ -2725,6 +3031,7 @@ namespace Offsets {
 
     public static class WeldConstraint {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8eb5920;
          public const long Part0 = 0xa0;
          public const long Part1 = 0xb0;
          public const long TypeDescriptorRva = 0x8321f10;
@@ -2738,6 +3045,7 @@ namespace Offsets {
 
     public static class Wire {
          public const long BaseClassRva = 0x8321a98;
+         public const long Creator = 0x8e75890;
          public const long TypeDescriptorRva = 0x8525848;
          public const long VTableRva = 0x7240510;
     }
@@ -2766,22 +3074,26 @@ namespace Offsets {
          public const long RaycastBoundFn = 0xb0;
          public const long TypeDescriptorRva = 0x8410f38;
          public const long VTableRva = 0x70d5300;
+         public const long VbPtr = 0xa0;
     }
 
     public static class WrapContentProvider {
          public const long BaseClassRva = 0x8478388;
+         public const long Creator = 0x8ec3b70;
          public const long TypeDescriptorRva = 0x84b07a8;
          public const long VTableRva = 0x7180498;
     }
 
     public static class WrapLayer {
          public const long BaseClassRva = 0x84aea68;
+         public const long Creator = 0x8ec36d0;
          public const long TypeDescriptorRva = 0x84b03f0;
          public const long VTableRva = 0x717f530;
     }
 
     public static class WrapTarget {
          public const long BaseClassRva = 0x84aea68;
+         public const long Creator = 0x8ec3460;
          public const long TypeDescriptorRva = 0x84b0200;
          public const long VTableRva = 0x717ec68;
     }

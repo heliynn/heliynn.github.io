@@ -15448,7 +15448,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXBackgroundsHidePlusUpsellsWhenGuacDisabled = 0x1;
          inline constexpr uintptr_t AXBackgroundsInAvatarBustThumbnails = 0x1;
          inline constexpr uintptr_t AXBackgroundsInAvatarThumbnails = 0x1;
-         inline constexpr uintptr_t AXBackgroundsInHeadshotThumbnails = 0x1;
          inline constexpr uintptr_t AXBackgroundsInOutfitDetails = 0x1;
          inline constexpr uintptr_t AXBackgroundsInOutfitThumbnails = 0x1;
          inline constexpr uintptr_t AXBackgroundsInRevampedOutfitDetails = 0x1;
@@ -15562,6 +15561,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXDeferLookImpressionsForHydration = 0x1;
          inline constexpr uintptr_t AXDeferWidgetLoadedUntilMarketplaceEntered = 0x1;
          inline constexpr uintptr_t AXDeprecateAnalyticsFiltersEnums = 0x1;
+         inline constexpr uintptr_t AXDeprecateAvatarEditorServiceTelemetryV1 = 0x1;
          inline constexpr uintptr_t AXDeregisterSurfacesWhenNotVisible = 0x1;
          inline constexpr uintptr_t AXDisableActionButtonOnOwnedItemInCustomize = 0x1;
          inline constexpr uintptr_t AXDisableAlwaysRenderedScreensIXP2 = 0x1;
@@ -15881,6 +15881,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXHeadRefinementPaddingFixes = 0x1;
          inline constexpr uintptr_t AXHeadRefinementResizeFix = 0x1;
          inline constexpr uintptr_t AXHeroBugfixesRemoveAdditionalAssetInfoCall = 0x1;
+         inline constexpr uintptr_t AXHeroUnitActionButton = 0x1;
          inline constexpr uintptr_t AXHeroUnitHeaderCenterAbsolute = 0x1;
          inline constexpr uintptr_t AXHeroUnitHeaderWrapText = 0x1;
          inline constexpr uintptr_t AXHeroUnitUIBloxDarkScope = 0x1;
@@ -15944,6 +15945,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXItemDetailsSduiScrollSuppression = 0x1;
          inline constexpr uintptr_t AXItemDetailsSduiTryOnSimpleView = 0x1;
          inline constexpr uintptr_t AXItemDetailsShouldNotHaveQuickMenuButton = 0x1;
+         inline constexpr uintptr_t AXItemInfoListUnknownItemSubType = 0x1;
          inline constexpr uintptr_t AXItemInfoRowWrapInfoData = 0x1;
          inline constexpr uintptr_t AXItemListOrganicImpressionSearchUUID = 0x1;
          inline constexpr uintptr_t AXItemMediaHeaderDefaultAspectRatio = 0x1;
@@ -16129,6 +16131,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXPhotoboothMomentsTryOnAccessoryAdjustments = 0x1;
          inline constexpr uintptr_t AXPhotoboothMomentsTryOnEmotes = 0x1;
          inline constexpr uintptr_t AXPickStateInsteadOfOmit = 0x1;
+         inline constexpr uintptr_t AXPlusBannerItemDetailsPolish = 0x1;
          inline constexpr uintptr_t AXPlusExclusiveBackgroundTryOn = 0x1;
          inline constexpr uintptr_t AXPlusSubscribeBannerRestyle = 0x1;
          inline constexpr uintptr_t AXPrefetchMarketplaceIXP2 = 0x1;
@@ -16218,6 +16221,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AXSduiCatalogScrollImpressions = 0x1;
          inline constexpr uintptr_t AXSduiCatalogSearchShowWidgets = 0x1;
          inline constexpr uintptr_t AXSduiCatalogTaxonomyFromServer = 0x1;
+         inline constexpr uintptr_t AXSduiClaimEventItemAction = 0x1;
          inline constexpr uintptr_t AXSduiFeedBackToTopAndNavClearance = 0x1;
          inline constexpr uintptr_t AXSduiFeedMaintainScrollOnSeeAll = 0x1;
          inline constexpr uintptr_t AXSduiFeedPublishesBreakpoint = 0x1;
@@ -16403,7 +16407,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AbuseReportListNodeFullBleed = 0x1;
          inline constexpr uintptr_t AbuseReportMenuOpenCloseSignal = 0x1;
          inline constexpr uintptr_t AbuseReportMenuScreenshotReduceMotionFix = 0x1;
-         inline constexpr uintptr_t AbuseReportMenuV2 = 0x1;
          inline constexpr uintptr_t AbuseReportSceneSelectionNextOnFailure = 0x1;
          inline constexpr uintptr_t AbuseReportSceneSelectionSubmitTracking = 0x1;
          inline constexpr uintptr_t AbuseReportSelectItemAddId = 0x1;
@@ -16598,7 +16601,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AddFriendsBannersNewUI_exp = 0x1;
          inline constexpr uintptr_t AddFriendsBannersPropsChange = 0x1;
          inline constexpr uintptr_t AddFriendsBannersRefactor = 0x1;
-         inline constexpr uintptr_t AddFriendsCINewIcon_exp = 0x1;
          inline constexpr uintptr_t AddFriendsClassmateFriendRequestSource = 0x1;
          inline constexpr uintptr_t AddFriendsConsistentFocusActions = 0x1;
          inline constexpr uintptr_t AddFriendsContactImporterAcceptTrustedFriendToast = 0x1;
@@ -16615,14 +16617,11 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AddFriendsPYMKPresenceAnalytics_v1 = 0x1;
          inline constexpr uintptr_t AddFriendsPageCapitalization = 0x1;
          inline constexpr uintptr_t AddFriendsPageFriendRequestsLimitPlus = 0x1;
-         inline constexpr uintptr_t AddFriendsPageHighlightUnseenRequests_v3 = 0x1;
          inline constexpr uintptr_t AddFriendsPageHighlightUnseenTrustedRequests = 0x1;
          inline constexpr uintptr_t AddFriendsPageTrustedFriendRequestSection_v10 = 0x1;
          inline constexpr uintptr_t AddFriendsPageUpdateAmpRules = 0x1;
-         inline constexpr uintptr_t AddFriendsPageUseSections_v3 = 0x1;
          inline constexpr uintptr_t AddFriendsPresenceRefreshOnRemount = 0x1;
          inline constexpr uintptr_t AddFriendsPresenceStoreMigration_v3 = 0x0;
-         inline constexpr uintptr_t AddFriendsPresenceStoreMigration_v5 = 0x1;
          inline constexpr uintptr_t AddFriendsPymkSessionService_v2 = 0x1;
          inline constexpr uintptr_t AddFriendsRefreshRequestOrder = 0x1;
          inline constexpr uintptr_t AddFriendsRemoveFriendsCountCalls = 0x1;
@@ -16638,7 +16637,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AddFriendsUnifySomeUIConsole = 0x1;
          inline constexpr uintptr_t AddFriendsUse10ftUiCheck = 0x1;
          inline constexpr uintptr_t AddFriendsUseProfileFrameThumbnail = 0x1;
-         inline constexpr uintptr_t AddFriendsUserListEnabled_v2 = 0x1;
          inline constexpr uintptr_t AddFriendsUserTileRefactor = 0x1;
          inline constexpr uintptr_t AddFrustumPerfTelemetry = 0x1;
          inline constexpr uintptr_t AddFrustumStreamingAPI = 0x1;
@@ -16799,7 +16797,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AdditionalPrePauseStats = 0x1;
          inline constexpr uintptr_t AdditionalUserFieldsSafeAccessStateUserId = 0x1;
          inline constexpr uintptr_t AdjustHipTranslation = 0x1;
-         inline constexpr uintptr_t AdjustHorizontalUserListSizeForMobile = 0x1;
          inline constexpr uintptr_t AdjustInferredHangBehavior = 0x1;
          inline constexpr uintptr_t AdjustOnScreenKeyboardPositionForDeviceInset = 0x1;
          inline constexpr uintptr_t AdjustPathLabelWidth = 0x1;
@@ -16888,6 +16885,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AmpV2WizardFullPageHeaderAlign = 0x1;
          inline constexpr uintptr_t AmpV2WizardNoCanvasGroupDim = 0x1;
          inline constexpr uintptr_t AmpV2WizardParentModeNavTheme = 0x1;
+         inline constexpr uintptr_t AmpV2WizardRateLimitedOutcome = 0x1;
+         inline constexpr uintptr_t AmpV2WizardRetryAmp = 0x1;
          inline constexpr uintptr_t AmpV2WizardServerParentFacing = 0x1;
          inline constexpr uintptr_t AmpV2WizardTerminalOutcome = 0x1;
          inline constexpr uintptr_t AmpV2WizardVendorOverlay = 0x1;
@@ -16898,6 +16897,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AmpWizardRetryKeepsNameSpace = 0x1;
          inline constexpr uintptr_t AmpWizardV2VpcHandoff = 0x1;
          inline constexpr uintptr_t AmrAcceptFriendlyEnumNames = 0x1;
+         inline constexpr uintptr_t AmrAddCopyUriOption2 = 0x1;
          inline constexpr uintptr_t AmrAddToExperience = 0x1;
          inline constexpr uintptr_t AmrAssetDetailView = 0x1;
          inline constexpr uintptr_t AmrAssetIdAndTypeRename = 0x1;
@@ -17231,7 +17231,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppChatBehaviorCollectionEnabledMaster = 0x1;
          inline constexpr uintptr_t AppChatBetterListPerformance = 0x1;
          inline constexpr uintptr_t AppChatBindingFacePileUserTileParity = 0x1;
-         inline constexpr uintptr_t AppChatBlueSentBubbles = 0x1;
          inline constexpr uintptr_t AppChatBubbleThemeTokens = 0x1;
          inline constexpr uintptr_t AppChatCatchSendMessageSyncError = 0x1;
          inline constexpr uintptr_t AppChatChatLandingScreenRenameFixEnabled = 0x1;
@@ -17422,7 +17421,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppChatPlusReferralAssetCard = 0x1;
          inline constexpr uintptr_t AppChatPlusReferralLargerPictogram = 0x1;
          inline constexpr uintptr_t AppChatPresenceBubbleCellFlexLayout = 0x1;
-         inline constexpr uintptr_t AppChatPresenceStoreMigration_v1 = 0x1;
          inline constexpr uintptr_t AppChatPreventOverlaySwitching = 0x1;
          inline constexpr uintptr_t AppChatReactToFaeForOsa1 = 0x1;
          inline constexpr uintptr_t AppChatReactiveFeatureRestrictions = 0x1;
@@ -17513,10 +17511,13 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppChatUseTCUserTileForOSACard = 0x1;
          inline constexpr uintptr_t AppChatUseTCUserTileForOSACard1 = 0x1;
          inline constexpr uintptr_t AppChatUseTextBoxTextOnSend = 0x1;
+         inline constexpr uintptr_t AppChatUseUserProfileHydration = 0x1;
          inline constexpr uintptr_t AppChatUseViewRecyclerConversationList = 0x1;
          inline constexpr uintptr_t AppChatUserTileCustomTitleTruncation = 0x1;
+         inline constexpr uintptr_t AppChatVisibleIsInConversation = 0x1;
          inline constexpr uintptr_t AppChatWideAlwaysVisibleSearchBoxV1 = 0x1;
          inline constexpr uintptr_t AppChatWideModalTabBarVisible = 0x1;
+         inline constexpr uintptr_t AppCompositionContainerWidth = 0x1;
          inline constexpr uintptr_t AppConfigurationFetchFromLambda = 0x1;
          inline constexpr uintptr_t AppConfigurationReloadDevelopmentConfigSignal = 0x1;
          inline constexpr uintptr_t AppConfigurationUseBranchConfiguration = 0x1;
@@ -17526,6 +17527,11 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppFocusWrapperRefactor = 0x1;
          inline constexpr uintptr_t AppHeaderBarSinkInput = 0x1;
          inline constexpr uintptr_t AppHeaderBarUseSizeFull = 0x0;
+         inline constexpr uintptr_t AppIaHomeCampaignDeepLink2 = 0x1;
+         inline constexpr uintptr_t AppIaHomeCampaignSubTab3 = 0x1;
+         inline constexpr uintptr_t AppIaHomeCampaignTabAnalytics = 0x1;
+         inline constexpr uintptr_t AppIaHomeCampaignTabNewBadge = 0x1;
+         inline constexpr uintptr_t AppIaHomeShowCampaignTab3 = 0x1;
          inline constexpr uintptr_t AppIaHomeSubTabAnalytics = 0x1;
          inline constexpr uintptr_t AppIaHomeSubTabFrame = 0x1;
          inline constexpr uintptr_t AppIaHomeSubTabLazy = 0x1;
@@ -17542,6 +17548,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppIaScrollAwayPinHeader = 0x1;
          inline constexpr uintptr_t AppIaStatusBar = 0x1;
          inline constexpr uintptr_t AppIconResetToDefault = 0x1;
+         inline constexpr uintptr_t AppIconSelectionPage2 = 0x1;
          inline constexpr uintptr_t AppLifecycleStateManagerUsesRuntime = 0x1;
          inline constexpr uintptr_t AppNavBarFooterVisibleWithoutScrollAway = 0x1;
          inline constexpr uintptr_t AppNavBarGateFooterVisibleOnPlacement = 0x1;
@@ -17590,6 +17597,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AppThemeIconSnapshot = 0x1;
          inline constexpr uintptr_t AppThemeIconTelemetry = 0x1;
          inline constexpr uintptr_t AppThemeUseFoundationThemeName = 0x1;
+         inline constexpr uintptr_t AppThemesAccessFromAmp = 0x1;
          inline constexpr uintptr_t AppUpdateAdapterAutoBackgroundDownload2 = 0x1;
          inline constexpr uintptr_t AppealsLinkAlwaysAvailable = 0x1;
          inline constexpr uintptr_t AppendSourceIdToRequireLog = 0x0;
@@ -18166,7 +18174,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t BlackbirdUpsellGateResalePurchaseType = 0x1;
          inline constexpr uintptr_t BlackbirdUpsellProd2 = 0x1;
          inline constexpr uintptr_t BlanketFSExceptCatch = 0x1;
-         inline constexpr uintptr_t BlockEDPClickthrough = 0x0;
          inline constexpr uintptr_t BlockFireServerAfterHttp = 0x1;
          inline constexpr uintptr_t BlockLoadWhenAdIsPlaying = 0x1;
          inline constexpr uintptr_t BlockOldPdk = 0x1;
@@ -18257,6 +18264,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t BugfixCLI184305 = 0x1;
          inline constexpr uintptr_t BuildAdUpsell4 = 0x1;
          inline constexpr uintptr_t BuildAddSearchIconAndMoveSearchbar = 0x1;
+         inline constexpr uintptr_t BuildAdsFundedNotCreatedError = 0x1;
          inline constexpr uintptr_t BuildAgentAdCampaignCard4 = 0x1;
          inline constexpr uintptr_t BuildAgentRollback = 0x1;
          inline constexpr uintptr_t BuildAnalyticsCreatorHubWindowFix = 0x1;
@@ -18275,6 +18283,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t BuildExperienceAnswerFormStableInput = 0x1;
          inline constexpr uintptr_t BuildExperienceBuyMoreRobuxCardLayout = 0x1;
          inline constexpr uintptr_t BuildExperienceBuyRobuxContext = 0x1;
+         inline constexpr uintptr_t BuildExperienceChainOfThought = 0x1;
          inline constexpr uintptr_t BuildExperienceChatCaptureGalleryEmptyEducation = 0x1;
          inline constexpr uintptr_t BuildExperienceChatCaptureGalleryNewestFirst = 0x1;
          inline constexpr uintptr_t BuildExperienceChatCardEmphasis2 = 0x1;
@@ -18303,6 +18312,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t BuildExperienceFTUXChipConversationIdTelemetry = 0x1;
          inline constexpr uintptr_t BuildExperienceFTUXChipExhaustedTelemetry = 0x1;
          inline constexpr uintptr_t BuildExperienceFTUXChipLoadInAnimation = 0x1;
+         inline constexpr uintptr_t BuildExperienceFiltersSaveLabel = 0x1;
          inline constexpr uintptr_t BuildExperienceFixChatBottomLock = 0x1;
          inline constexpr uintptr_t BuildExperienceFixChatComposerInitialSendState = 0x1;
          inline constexpr uintptr_t BuildExperienceFocusNewGameComposer = 0x1;
@@ -18363,9 +18373,12 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t BuildExperienceSinglePlaytestCard = 0x1;
          inline constexpr uintptr_t BuildExperienceSkipLatestQuestionnaireSubmission = 0x1;
          inline constexpr uintptr_t BuildExperienceStableMyCreationsListItems2 = 0x1;
+         inline constexpr uintptr_t BuildExperienceThoughtStatus = 0x1;
+         inline constexpr uintptr_t BuildExperienceToolDisplaySummary = 0x1;
          inline constexpr uintptr_t BuildExperienceToolLocalization = 0x1;
          inline constexpr uintptr_t BuildExperienceToolResultFailureRecovery = 0x1;
          inline constexpr uintptr_t BuildExperienceTooltipsLightDismiss = 0x1;
+         inline constexpr uintptr_t BuildExperienceTurnWorkTelemetry = 0x1;
          inline constexpr uintptr_t BuildExperienceUseCommonTextArea = 0x1;
          inline constexpr uintptr_t BuildExperienceUseFoundationSheet = 0x1;
          inline constexpr uintptr_t BuildExperienceUserMessageHapticFeedback = 0x1;
@@ -18738,6 +18751,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t CallTeamCreateServerShutdownWhenRCCVerificationFailed = 0x1;
          inline constexpr uintptr_t CallVoiceLeaveOnNetworkDisconnect = 0x1;
          inline constexpr uintptr_t CallVoiceLeaveOnNetworkDisconnect2 = 0x1;
+         inline constexpr uintptr_t CampaignDeepLinkRefreshEligibility = 0x1;
+         inline constexpr uintptr_t CampaignRefetchOnPlusUpgrade = 0x1;
          inline constexpr uintptr_t CanCollideChangedSkipsUnregisteredAssembly = 0x1;
          inline constexpr uintptr_t CanForceUseCagedRig = 0x1;
          inline constexpr uintptr_t CanGetGuidForObjectInVariantValueGetter = 0x1;
@@ -18800,6 +18815,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t CaptureModePublishNativeExitReason = 0x1;
          inline constexpr uintptr_t CapturePermissionsPromptFreeMouse = 0x1;
          inline constexpr uintptr_t CapturePermissionsPromptUseFoundation = 0x1;
+         inline constexpr uintptr_t CapturePromptItemUseFit = 0x1;
          inline constexpr uintptr_t CaptureServiceContentObjectEnabled5 = 0x1;
          inline constexpr uintptr_t CaptureServiceEnableTakeCaptureApi2 = 0x1;
          inline constexpr uintptr_t CaptureServiceFireUploadApiEvents = 0x1;
@@ -18846,7 +18862,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t CapturesVideoCaptureTriggerHandlerEnabled = 0x1;
          inline constexpr uintptr_t CapturesVideoDeleteAsync = 0x1;
          inline constexpr uintptr_t CapturesVideoShareToastEventsFixEnabled = 0x1;
-         inline constexpr uintptr_t CarouselUseNewUserTileWithPresenceIcon = 0x1;
          inline constexpr uintptr_t CarouselUserTileUseProfileFrameThumbnail = 0x1;
          inline constexpr uintptr_t CatchAsyncConvexDecompErrors = 0x1;
          inline constexpr uintptr_t CategoryLoggingInShopPurchase = 0x1;
@@ -19009,8 +19024,11 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t CinOmitAliasCreationForAssetManagerBeta2 = 0x1;
          inline constexpr uintptr_t CinOperationIdInError = 0x1;
          inline constexpr uintptr_t CinPhysicsDataMeshUnder20k = 0x1;
+         inline constexpr uintptr_t CinReportUniqueMeshCount = 0x1;
          inline constexpr uintptr_t CinReportUploadedAssetIds = 0x1;
          inline constexpr uintptr_t CinUploadSessionInstanceApi = 0x1;
+         inline constexpr uintptr_t ClaimSheetNoPaymentRequiredPill = 0x1;
+         inline constexpr uintptr_t ClaimSheetWaitForCampaignStrings = 0x1;
          inline constexpr uintptr_t ClampEdgePlaneIntersection = 0x1;
          inline constexpr uintptr_t ClampGuiImageOriginalSize = 0x1;
          inline constexpr uintptr_t ClampHealthPercentage = 0x1;
@@ -19120,6 +19138,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t CollectionViewMathChanges = 0x0;
          inline constexpr uintptr_t CollectionWatcherDirtyFlush = 0x1;
          inline constexpr uintptr_t CollectionWatcherTagSignals = 0x1;
+         inline constexpr uintptr_t CollectionsBetaFeature = 0x0;
          inline constexpr uintptr_t CollidableGroupsChangedRemoteSignalClient = 0x1;
          inline constexpr uintptr_t CollidableGroupsChangedRemoteSignalServer = 0x1;
          inline constexpr uintptr_t ColliderAudioCanCollide = 0x1;
@@ -19213,7 +19232,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ConnectionScriptEnabled = 0x1;
          inline constexpr uintptr_t ConnectionStateServerFix = 0x1;
          inline constexpr uintptr_t ConnectionUpsellAnalytics = 0x1;
-         inline constexpr uintptr_t ConnectionsHubLayerExposure = 0x1;
          inline constexpr uintptr_t ConnectionsToFriendsRename1 = 0x1;
          inline constexpr uintptr_t ConnectionsToFriendsRenameP1_v1 = 0x1;
          inline constexpr uintptr_t ConnectivityV2Metering = 0x1;
@@ -19239,6 +19257,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ContactsToastPolicyEnabled = 0x1;
          inline constexpr uintptr_t ContainerTotalsTopLevelStat = 0x1;
          inline constexpr uintptr_t ContentFeedTransitionFeedNilCheck = 0x1;
+         inline constexpr uintptr_t ContentFeedUseCreatorUserProfilesFetch = 0x1;
          inline constexpr uintptr_t ContentIdAssetTypeFromSchema = 0x1;
          inline constexpr uintptr_t ContentIdConflictDetection = 0x0;
          inline constexpr uintptr_t ContentIdFormatterEngineModule2 = 0x0;
@@ -20189,6 +20208,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableAccountUnlockDeepLink = 0x1;
          inline constexpr uintptr_t EnableActiveFreeTrialBlueDot = 0x1;
          inline constexpr uintptr_t EnableActiveFreeTrialShopMenuBadge = 0x1;
+         inline constexpr uintptr_t EnableActiveFreeTrialTooltip = 0x1;
          inline constexpr uintptr_t EnableAdAvailabilityUseNoFill = 0x1;
          inline constexpr uintptr_t EnableAdConsentAttribution = 0x1;
          inline constexpr uintptr_t EnableAdConsentUserSettingsPublish = 0x1;
@@ -20377,6 +20397,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableCageMeshFetchRequestFetchRetries = 0x1;
          inline constexpr uintptr_t EnableCallbackInputBoxSelectionFixes = 0x1;
          inline constexpr uintptr_t EnableCameraOnlyRecording2 = 0x0;
+         inline constexpr uintptr_t EnableCampaignGameItemPurchaseLocation = 0x1;
          inline constexpr uintptr_t EnableCanEditAssetAsync = 0x1;
          inline constexpr uintptr_t EnableCanSendGameInviteAsync429ErrorMarshalingFix = 0x1;
          inline constexpr uintptr_t EnableCancelSubscriptionAppLua = 0x1;
@@ -20520,7 +20541,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableCreatorLogGroups = 0x1;
          inline constexpr uintptr_t EnableCreatorStoreProductApiUpdate = 0x1;
          inline constexpr uintptr_t EnableCreatorStorePurchasingCutover = 0x1;
-         inline constexpr uintptr_t EnableCreatorSubtitleNavigation_v2 = 0x1;
          inline constexpr uintptr_t EnableCredentialsProtocolLoggingFix = 0x1;
          inline constexpr uintptr_t EnableCredentialsProtocolPasswords = 0x1;
          inline constexpr uintptr_t EnableCredentialsV2InterfaceDetectionFix = 0x1;
@@ -20600,7 +20620,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableDemoModeRegionalAvailability = 0x1;
          inline constexpr uintptr_t EnableDeprecateIos13 = 0x1;
          inline constexpr uintptr_t EnableDesignFoundations = 0x1;
-         inline constexpr uintptr_t EnableDesktopGameJoinCard_v5 = 0x1;
          inline constexpr uintptr_t EnableDesktopNotificationWeakThisFix = 0x1;
          inline constexpr uintptr_t EnableDesktopSsoSignupDialog = 0x1;
          inline constexpr uintptr_t EnableDestroyLuaAppV2Experiment2 = 0x0;
@@ -20737,6 +20756,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableFlyoutMenuRobuxCardRefactor = 0x1;
          inline constexpr uintptr_t EnableFlyoutNavRailBumperNavigation = 0x1;
          inline constexpr uintptr_t EnableFlyoutOnNavRail = 0x1;
+         inline constexpr uintptr_t EnableFlyoutSessionTracking = 0x1;
          inline constexpr uintptr_t EnableFlyoutSidePanel15 = 0x1;
          inline constexpr uintptr_t EnableFlyoutUncheckedBadge2 = 0x1;
          inline constexpr uintptr_t EnableFlyoutWithScrollAway = 0x0;
@@ -20754,6 +20774,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableFreeTrialBlueDot = 0x1;
          inline constexpr uintptr_t EnableFreeTrialChipReveal = 0x1;
          inline constexpr uintptr_t EnableFreeTrialShopMenuBadge = 0x1;
+         inline constexpr uintptr_t EnableFreeTrialTooltip = 0x1;
          inline constexpr uintptr_t EnableFreeTrialTopBarChip = 0x1;
          inline constexpr uintptr_t EnableFriendCarouselInGameFriendExposureLogging_v2 = 0x1;
          inline constexpr uintptr_t EnableFriendServiceTelemetry = 0x1;
@@ -20941,7 +20962,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableLaunchAfterPurchase2 = 0x1;
          inline constexpr uintptr_t EnableLaunchAppValidCookieCheck = 0x1;
          inline constexpr uintptr_t EnableLazyWorkManagerInit = 0x1;
-         inline constexpr uintptr_t EnableLeaveGameUpsellEntrypoint = 0x0;
          inline constexpr uintptr_t EnableLeftNavOnConsole14 = 0x1;
          inline constexpr uintptr_t EnableLegacyBlendingAttribute = 0x1;
          inline constexpr uintptr_t EnableLegacyDependencyInjectorIOS = 0x1;
@@ -21023,7 +21043,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableMinApiLevelCheckForCredentialManagerOnTv = 0x1;
          inline constexpr uintptr_t EnableMobileGameJoinCard_V14 = 0x1;
          inline constexpr uintptr_t EnableMobileLegacyLoginOtherSignInOptions = 0x1;
-         inline constexpr uintptr_t EnableMobilePlayerListOnConsole = 0x0;
+         inline constexpr uintptr_t EnableMobilePlayerListOnConsole = 0x1;
          inline constexpr uintptr_t EnableMobileReaper = 0x1;
          inline constexpr uintptr_t EnableModerateChatRemoteEvent = 0x1;
          inline constexpr uintptr_t EnableModerateChatUseChatService = 0x1;
@@ -21126,6 +21146,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableNotificationCountCrashFix = 0x1;
          inline constexpr uintptr_t EnableNotificationSettingsTypeDeeplink = 0x1;
          inline constexpr uintptr_t EnableNotificationStyledTextUtf16Offsets = 0x1;
+         inline constexpr uintptr_t EnableNotificationsBuyModalSurface = 0x1;
          inline constexpr uintptr_t EnableNotificationsDeeplink = 0x1;
          inline constexpr uintptr_t EnableNotificationsOrchestratorUnifiedLogging = 0x1;
          inline constexpr uintptr_t EnableNotificationsToastTTLFix = 0x1;
@@ -21341,6 +21362,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableRecordSquadExperienceInviteChanges = 0x1;
          inline constexpr uintptr_t EnableRecreatePinShortcutCoroutine = 0x1;
          inline constexpr uintptr_t EnableRedeemedFreeTrialShopMenuBadge = 0x1;
+         inline constexpr uintptr_t EnableRedeemedFreeTrialTooltip = 0x1;
          inline constexpr uintptr_t EnableRedirectToLoginPageOn2SV = 0x1;
          inline constexpr uintptr_t EnableRefactorAdServiceLogic = 0x1;
          inline constexpr uintptr_t EnableRefactorAdServiceLogicFollowups = 0x1;
@@ -21360,6 +21382,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableRemoveCurrentAccount3 = 0x1;
          inline constexpr uintptr_t EnableRemoveIsFromToastNotification = 0x1;
          inline constexpr uintptr_t EnableRemoveUnusedIntentResults = 0x1;
+         inline constexpr uintptr_t EnableRemoveV1CallKitHandler = 0x1;
          inline constexpr uintptr_t EnableRenderApiUsageTelemetryV2 = 0x1;
          inline constexpr uintptr_t EnableRenderNativeChallenge = 0x1;
          inline constexpr uintptr_t EnableRenderThermalStateReporting = 0x1;
@@ -21571,6 +21594,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t EnableStylingAnalytics6 = 0x1;
          inline constexpr uintptr_t EnableStylingEverywhere = 0x1;
          inline constexpr uintptr_t EnableStylingSavePublishEvent = 0x1;
+         inline constexpr uintptr_t EnableSubTabOverride = 0x1;
          inline constexpr uintptr_t EnableSubscriptionPurchaseFlowEventIngest = 0x1;
          inline constexpr uintptr_t EnableSubscriptionPurchaseInstrumentation = 0x1;
          inline constexpr uintptr_t EnableSubscriptionPurchasePromptDisclosure = 0x1;
@@ -21853,6 +21877,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExpChatClearMessagesOnLeave = 0x1;
          inline constexpr uintptr_t ExpChatClearStaleSelectionOnClose = 0x1;
          inline constexpr uintptr_t ExpChatClientRenderedEventFix = 0x1;
+         inline constexpr uintptr_t ExpChatComposerReportFocusAfterPick = 0x1;
          inline constexpr uintptr_t ExpChatConditionallyMountAppLayout2 = 0x1;
          inline constexpr uintptr_t ExpChatConnectInitCommands = 0x1;
          inline constexpr uintptr_t ExpChatContextMenuFocusFix3 = 0x1;
@@ -21860,7 +21885,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExpChatDedupChannelConnections = 0x1;
          inline constexpr uintptr_t ExpChatDictatedSpeechEnabled = 0x1;
          inline constexpr uintptr_t ExpChatDictation3 = 0x1;
-         inline constexpr uintptr_t ExpChatDictationExplicitFinish2 = 0x0;
          inline constexpr uintptr_t ExpChatDictationFTUX2 = 0x1;
          inline constexpr uintptr_t ExpChatDictationFadeOverride = 0x1;
          inline constexpr uintptr_t ExpChatDictationGrafanaMetrics = 0x1;
@@ -21947,7 +21971,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExpChatMessageEffectChatWindowEnlargeLineHeight = 0x1;
          inline constexpr uintptr_t ExpChatMessageEffectChatWindowEnlargePadding = 0x1;
          inline constexpr uintptr_t ExpChatMessageHistoryExperiment = 0x1;
-         inline constexpr uintptr_t ExpChatMessageListScrollParity = 0x1;
          inline constexpr uintptr_t ExpChatMessageV2PerfTracking2 = 0x0;
          inline constexpr uintptr_t ExpChatMessageV2PerfTracking3 = 0x1;
          inline constexpr uintptr_t ExpChatMessagesStoreKeepInByMessageId = 0x1;
@@ -21974,6 +21997,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExpChatPresetChatAutocompleteEnabled2 = 0x1;
          inline constexpr uintptr_t ExpChatPresetChatAutocompleteEnabled3 = 0x1;
          inline constexpr uintptr_t ExpChatPresetChatBadgeExperimentCleanup = 0x1;
+         inline constexpr uintptr_t ExpChatPresetChatCircleFaceEmojiEntryPointRolloutEnabled = 0x1;
          inline constexpr uintptr_t ExpChatPresetChatEmojiEffectExperimentEnabled = 0x1;
          inline constexpr uintptr_t ExpChatPresetChatEmojiTabExperimentEnabled = 0x1;
          inline constexpr uintptr_t ExpChatPresetChatEnabled10 = 0x1;
@@ -22092,6 +22116,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExplorerExposeDoubleClick = 0x1;
          inline constexpr uintptr_t ExplorerFastSearch = 0x1;
          inline constexpr uintptr_t ExplorerFilterActionContext = 0x1;
+         inline constexpr uintptr_t ExplorerFilterContentProperties = 0x1;
          inline constexpr uintptr_t ExplorerFilterHasIncrementalSearch = 0x1;
          inline constexpr uintptr_t ExplorerFixContextMenu = 0x1;
          inline constexpr uintptr_t ExplorerFixPackageLinkIconColor = 0x1;
@@ -22139,7 +22164,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ExtractNSExceptionInformation = 0x1;
          inline constexpr uintptr_t ExtractTweenEvaluation = 0x1;
          inline constexpr uintptr_t EyebrowEyelashRequiresSpecialJoints = 0x1;
-         inline constexpr uintptr_t FCBatchingExtraction = 0x1;
          inline constexpr uintptr_t FCColorParametrization = 0x0;
          inline constexpr uintptr_t FCColorParametrization3 = 0x1;
          inline constexpr uintptr_t FCDecrementVertexCount = 0x1;
@@ -22230,6 +22254,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FRMMigrateToPushModel = 0x1;
          inline constexpr uintptr_t FRMRemoveIndirectQualityLevelUsage = 0x1;
          inline constexpr uintptr_t FRMRemoveIndirectQualityLevelUsageTwo = 0x1;
+         inline constexpr uintptr_t FTFEnableUniqueIdCollisionsDetection = 0x1;
          inline constexpr uintptr_t FaceAnimatorEnableBoundingBoxResult = 0x1;
          inline constexpr uintptr_t FaceAnimatorIncludeDisableToastEventPrompt = 0x1;
          inline constexpr uintptr_t FaceAnimatorUseVideoBufferPool = 0x1;
@@ -23166,6 +23191,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FlyoutHamburgerEnableProfileEntry = 0x1;
          inline constexpr uintptr_t FlyoutHeaderFixPadding = 0x1;
          inline constexpr uintptr_t FlyoutHideFriendsHeader = 0x1;
+         inline constexpr uintptr_t FlyoutKeepSwitchAccountBottomButton = 0x1;
          inline constexpr uintptr_t FlyoutLogOutUseConsoleDisconnect = 0x1;
          inline constexpr uintptr_t FlyoutRemoveMomentsForArgoEnabled = 0x1;
          inline constexpr uintptr_t FlyoutResolveItemContextOnActivation = 0x1;
@@ -23284,6 +23310,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FoundationBaseMenuSubmenuSupport = 0x1;
          inline constexpr uintptr_t FoundationBindableStateLayer = 0x1;
          inline constexpr uintptr_t FoundationBottomSheetCapToOverlayHeight = 0x1;
+         inline constexpr uintptr_t FoundationBottomSheetClearsActionsHeight = 0x1;
          inline constexpr uintptr_t FoundationBottomSheetFixHeightCap = 0x1;
          inline constexpr uintptr_t FoundationBottomSheetGestureInteractionSink = 0x1;
          inline constexpr uintptr_t FoundationBottomSheetImproveSpring = 0x0;
@@ -23605,7 +23632,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FreeTypeIncludeTopLeft = 0x1;
          inline constexpr uintptr_t FriendRequestModalRevampV4 = 0x1;
          inline constexpr uintptr_t FriendRequestsEventReceiverListenTrustedFriends = 0x1;
-         inline constexpr uintptr_t FriendSortedByPresenceSignalsImplementation_v2 = 0x1;
          inline constexpr uintptr_t FriendingOSAUseHook = 0x1;
          inline constexpr uintptr_t FriendsCarouselDeprecateUnusedReducers = 0x1;
          inline constexpr uintptr_t FriendsCarouselFixFriendsRenameTooltip = 0x1;
@@ -23626,13 +23652,11 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FriendsChatIxpParallelScreenLayers = 0x1;
          inline constexpr uintptr_t FriendsChatIxpScreenExposure = 0x1;
          inline constexpr uintptr_t FriendsChatLandingTelemetryFields = 0x1;
-         inline constexpr uintptr_t FriendsChatMessageListHeaderFade = 0x1;
          inline constexpr uintptr_t FriendsChatMessageSendPerfTracking = 0x1;
          inline constexpr uintptr_t FriendsChatNavIconSizeFixEnabled = 0x1;
          inline constexpr uintptr_t FriendsChatOsaSystemMessage = 0x1;
          inline constexpr uintptr_t FriendsChatPlaceholderRenameFix = 0x1;
          inline constexpr uintptr_t FriendsChatRefreshListForNewConversation = 0x1;
-         inline constexpr uintptr_t FriendsChatScreenExitLoadedMessageCount = 0x1;
          inline constexpr uintptr_t FriendsChatServerSideConversationSearch4 = 0x1;
          inline constexpr uintptr_t FriendsCountDataHydrationMigrationEnabled = 0x1;
          inline constexpr uintptr_t FriendsDeepLinkInitialFilter = 0x1;
@@ -23646,15 +23670,15 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t FriendsPageAlwaysOpenPPV = 0x1;
          inline constexpr uintptr_t FriendsPageUnifiedOpenProfileLogic = 0x1;
          inline constexpr uintptr_t FriendsPageUserListEnabled_v2 = 0x1;
-         inline constexpr uintptr_t FriendsPageViewBtnEnabled = 0x1;
-         inline constexpr uintptr_t FriendsPageViewBtnWidth = 0x1;
          inline constexpr uintptr_t FriendsRenameInfoModal_v4 = 0x1;
          inline constexpr uintptr_t FriendsRenameModalUnboldText = 0x1;
          inline constexpr uintptr_t FriendsRenameSocgraphEnabledForAll_3 = 0x1;
          inline constexpr uintptr_t FriendsRenameSocgraph_6 = 0x1;
          inline constexpr uintptr_t FriendsRequestsMergeListsWithoutDuplicates = 0x1;
+         inline constexpr uintptr_t FriendsRequestsRemoveRedundantParams = 0x1;
          inline constexpr uintptr_t FriendsRoduxFixBlock = 0x1;
          inline constexpr uintptr_t FriendsSignalMigrationTelemetry_v1 = 0x1;
+         inline constexpr uintptr_t FriendsSkipInvalidUserIdFetches = 0x1;
          inline constexpr uintptr_t FriendsSortFeatureLoggingEnabled = 0x1;
          inline constexpr uintptr_t FriendsSortFriendsApiFeatureLoggingEnabled = 0x1;
          inline constexpr uintptr_t FriendsStoreRteRequestStatusUpdates_v1 = 0x1;
@@ -23769,6 +23793,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t GenerationServiceDeveloperMessageErrorMapping = 0x1;
          inline constexpr uintptr_t GenerationServiceEnableGenerateModel = 0x1;
          inline constexpr uintptr_t GenerationServiceEnableOptionsPassthrough = 0x1;
+         inline constexpr uintptr_t GenericAbuseReportingAvatarHumanoidDescription = 0x1;
          inline constexpr uintptr_t GenericAbuseReportingUnifyReportTags = 0x1;
          inline constexpr uintptr_t GenericNavigationDeepLinkEnabled = 0x1;
          inline constexpr uintptr_t GetBalanceInfoV2 = 0x1;
@@ -24017,6 +24042,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t HlsPlaylistNoCacheByDefault = 0x1;
          inline constexpr uintptr_t HlsSetSourceVideoTypeEarly = 0x1;
          inline constexpr uintptr_t HlsUseAllowListForMediaSegmentType = 0x1;
+         inline constexpr uintptr_t HomeFriendNamesUseUserProfileHydration = 0x1;
          inline constexpr uintptr_t HomePYMKUseProfileFrameThumbnail = 0x1;
          inline constexpr uintptr_t HomePagePromptsHandlerEnabled = 0x1;
          inline constexpr uintptr_t HomePageRefetchOnDataHydrationAccountReset = 0x0;
@@ -24025,8 +24051,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t HomePromptsHandlerRestrictPromptStyles = 0x1;
          inline constexpr uintptr_t HomeSduiOfflineCache = 0x1;
          inline constexpr uintptr_t HomepagePYMKPresenceAnalytics = 0x1;
-         inline constexpr uintptr_t HomepagePYMKPresence_2 = 0x1;
-         inline constexpr uintptr_t HomepagePYMKUseHorizontalUserList_V7 = 0x1;
          inline constexpr uintptr_t HomepagePromptsHalloween2026Theme = 0x1;
          inline constexpr uintptr_t HomepagePromptsHandlerPassClientAttributes = 0x1;
          inline constexpr uintptr_t HomepagePromptsPaddingFix = 0x1;
@@ -24131,6 +24155,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t HumanoidMassPropertiesNewLocation2 = 0x1;
          inline constexpr uintptr_t HumanoidOnlyStepInWorkspace = 0x0;
          inline constexpr uintptr_t HumanoidParentNil = 0x1;
+         inline constexpr uintptr_t HumanoidPoseHistoryReuseJointStorage = 0x1;
          inline constexpr uintptr_t HumanoidRigDescriptionEnabled = 0x1;
          inline constexpr uintptr_t HumanoidSimWorld = 0x1;
          inline constexpr uintptr_t HumanoidStateUseRuntimeSyncPrims = 0x1;
@@ -24235,7 +24260,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t IEMSelectorUnchangedByMouseWheel = 0x1;
          inline constexpr uintptr_t IEMSettingsAddPlaySessionID = 0x1;
          inline constexpr uintptr_t IEMSettingsAddUniverseId = 0x1;
-         inline constexpr uintptr_t IEMSettingsGroups709 = 0x1;
          inline constexpr uintptr_t IEMSettingsPageDisplaying = 0x1;
          inline constexpr uintptr_t IGMChangeCapturesToGallery = 0x1;
          inline constexpr uintptr_t IGMChangeGalleryHeaderIcon = 0x1;
@@ -24349,6 +24373,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ImportFromFileWithRestPoseInAnimationEditor = 0x1;
          inline constexpr uintptr_t ImportMeshPivot = 0x1;
          inline constexpr uintptr_t ImportMoveJointTranslation = 0x0;
+         inline constexpr uintptr_t ImportQueueReportFileNames = 0x1;
          inline constexpr uintptr_t ImportQueueUXClarity = 0x1;
          inline constexpr uintptr_t ImportWrapTextureTransfer3 = 0x1;
          inline constexpr uintptr_t ImporterAceRestPoseFromRig = 0x0;
@@ -24438,6 +24463,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t InitializeShowDomainAsTitle = 0x1;
          inline constexpr uintptr_t InitializedOptions = 0x1;
          inline constexpr uintptr_t InlineNetAssetsForReplicatedFirst = 0x1;
+         inline constexpr uintptr_t InlineRichTextSkipPlaintextEscape = 0x1;
          inline constexpr uintptr_t InlineRichTextUseWebViewService = 0x1;
          inline constexpr uintptr_t InlineRichTextVerticalPaddingFix1 = 0x1;
          inline constexpr uintptr_t InlineSurveyBranching = 0x1;
@@ -24569,7 +24595,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t JDIDeque = 0x1;
          inline constexpr uintptr_t JapaneseIMECorrectCommitWithKeyEvent = 0x1;
          inline constexpr uintptr_t JavaAudioDeviceSelection2 = 0x0;
-         inline constexpr uintptr_t JoinCardAgeCheckUpsell_V3 = 0x1;
          inline constexpr uintptr_t JoinDataItemEarlyReturnAllocation = 0x1;
          inline constexpr uintptr_t JoinGameCardPassThroughUniversePlaceInfoFromFriendsCarousel = 0x1;
          inline constexpr uintptr_t JoinGameCardViewProfileEnableExposureLogging = 0x1;
@@ -24695,6 +24720,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LastGroupMemberSendAttemptCanBeNonzeroInAssert = 0x1;
          inline constexpr uintptr_t LayerCollectorGetGuiObjectsAtPosition = 0x1;
          inline constexpr uintptr_t LayeredClothingCacheHarmonyControl = 0x1;
+         inline constexpr uintptr_t LayeredClothingEditorRespectAutoSkin = 0x1;
+         inline constexpr uintptr_t LayeredClothingEditorSelectionRejectionReasons = 0x1;
          inline constexpr uintptr_t LayeredClothingRbxStorageRefactor = 0x1;
          inline constexpr uintptr_t LayoutNodeChildVisibilityConsiderRotation2 = 0x0;
          inline constexpr uintptr_t LayoutNodeChildVisibilityConsiderRotation3 = 0x1;
@@ -24729,6 +24756,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LegacyRatingPromptEmitEvent = 0x1;
          inline constexpr uintptr_t LegacyRetargeterFrameFilterForTargetPose = 0x1;
          inline constexpr uintptr_t LegacyTextSubpixelRendering = 0x0;
+         inline constexpr uintptr_t LegalDisclosureKeepPunctuationWithLink = 0x1;
          inline constexpr uintptr_t LessDataPingTrace = 0x1;
          inline constexpr uintptr_t LetClientAcceptServerUnassignedUpdates = 0x1;
          inline constexpr uintptr_t LetRagdolledHumanoidsSleep = 0x1;
@@ -24806,6 +24834,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LogFailureMessages = 0x1;
          inline constexpr uintptr_t LogFocusNavExitTriggerKey = 0x1;
          inline constexpr uintptr_t LogFragmentAutocompleteAtALowerLevel = 0x1;
+         inline constexpr uintptr_t LogFreeTrialDotAndMenuItemClick = 0x1;
          inline constexpr uintptr_t LogGenerationTypePromptCreate = 0x0;
          inline constexpr uintptr_t LogGenerationTypePromptCreate2 = 0x1;
          inline constexpr uintptr_t LogHandshakeMessages = 0x1;
@@ -24975,7 +25004,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuaAppChangeRecommendedGamesTitleLogExposure = 0x0;
          inline constexpr uintptr_t LuaAppChartsActiveFilterChips3 = 0x1;
          inline constexpr uintptr_t LuaAppChartsAppPage = 0x1;
-         inline constexpr uintptr_t LuaAppChartsAppUseHoverTile = 0x1;
          inline constexpr uintptr_t LuaAppChartsAppUseHoverTileIxpEnabled = 0x0;
          inline constexpr uintptr_t LuaAppChartsFilterOptionTextTag2 = 0x1;
          inline constexpr uintptr_t LuaAppChartsHandheldFixes = 0x1;
@@ -25560,6 +25588,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuaAppSentryAddUserContext = 0x1;
          inline constexpr uintptr_t LuaAppSentryAddVersionChannelTags = 0x1;
          inline constexpr uintptr_t LuaAppSentryQueueMetrics = 0x1;
+         inline constexpr uintptr_t LuaAppSentryReportIxpLayersAsFeatureFlags = 0x1;
          inline constexpr uintptr_t LuaAppSentryReporterIncludeInTags = 0x1;
          inline constexpr uintptr_t LuaAppSentryStampOccurrenceTime = 0x1;
          inline constexpr uintptr_t LuaAppSentryUserIdFromInstallationId = 0x1;
@@ -25703,6 +25732,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuaAppsEnableDynamicLogoWidth = 0x1;
          inline constexpr uintptr_t LuaAppsEnableMarkButtonSeq = 0x0;
          inline constexpr uintptr_t LuaAppsEnableParentalControlsTab = 0x1;
+         inline constexpr uintptr_t LuaAppsEnablePromptVIPServerPurchase10 = 0x1;
          inline constexpr uintptr_t LuaAppsMarkButtonStartWithHat = 0x0;
          inline constexpr uintptr_t LuaAppsRemoteAllowListTemporaryExceptionsEnable = 0x1;
          inline constexpr uintptr_t LuaAppsServerTriggeredModals = 0x1;
@@ -25935,6 +25965,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuauCompileCapturedCallTarget = 0x1;
          inline constexpr uintptr_t LuauCompileCleanBlockDeadClose = 0x1;
          inline constexpr uintptr_t LuauCompileConcatTargetTop = 0x1;
+         inline constexpr uintptr_t LuauCompileConstantModelIife = 0x1;
+         inline constexpr uintptr_t LuauCompileConstantRecordFix = 0x1;
          inline constexpr uintptr_t LuauCompileContinueEagerClose = 0x1;
          inline constexpr uintptr_t LuauCompileCorrectLocalPc = 0x1;
          inline constexpr uintptr_t LuauCompileDuptableConstantPack2 = 0x1;
@@ -25974,6 +26006,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuauCompileStringCharSubFold = 0x1;
          inline constexpr uintptr_t LuauCompileStringInterpTargetTop = 0x1;
          inline constexpr uintptr_t LuauCompileStringInterpWithZero = 0x1;
+         inline constexpr uintptr_t LuauCompileTableBuiltinsCreateClear = 0x1;
          inline constexpr uintptr_t LuauCompileTableFoldFix = 0x1;
          inline constexpr uintptr_t LuauCompileTableIndexTemp = 0x1;
          inline constexpr uintptr_t LuauCompileTypeAliases = 0x1;
@@ -26011,6 +26044,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuauDoNotOverwriteAstDefs = 0x1;
          inline constexpr uintptr_t LuauDoNotSuggestGenericsInAnonFuncs = 0x1;
          inline constexpr uintptr_t LuauDoNotUseApplyTypeFunctionToClone = 0x1;
+         inline constexpr uintptr_t LuauDoesCallErrorUnwrapsGroups = 0x1;
          inline constexpr uintptr_t LuauDontBlockRefinementUnconditionally = 0x1;
          inline constexpr uintptr_t LuauDontReferenceScopePtrFromHashTable = 0x1;
          inline constexpr uintptr_t LuauDropUnionSubtypeReasoning = 0x1;
@@ -26022,6 +26056,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuauEnableWriteOnlyProperties = 0x1;
          inline constexpr uintptr_t LuauEnumMoreEdges = 0x1;
          inline constexpr uintptr_t LuauErrorTolerantPrettyPrinting = 0x1;
+         inline constexpr uintptr_t LuauExperimentalIfLocalAnalysis3 = 0x1;
+         inline constexpr uintptr_t LuauExperimentalWhileLocalAnalysis2 = 0x1;
          inline constexpr uintptr_t LuauExplicitTypeInstantiationSupport = 0x1;
          inline constexpr uintptr_t LuauExplicitTypeInstantiationSyntax = 0x1;
          inline constexpr uintptr_t LuauExpressionServiceEnabled2 = 0x1;
@@ -26115,6 +26151,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t LuauPropertyModifierMismatchErrors = 0x1;
          inline constexpr uintptr_t LuauQueryLocalFunctionBinding = 0x1;
          inline constexpr uintptr_t LuauRawGetHandlesNil = 0x1;
+         inline constexpr uintptr_t LuauReduceTypeFunctionToSyntheticError = 0x1;
          inline constexpr uintptr_t LuauRefactorAutocompleteAncestry = 0x1;
          inline constexpr uintptr_t LuauRefactorStringSemanticSubtyping = 0x1;
          inline constexpr uintptr_t LuauReferenceCountInitializerIsIterative = 0x1;
@@ -26266,7 +26303,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MacSyncLaunchAtStartupWithSystem = 0x1;
          inline constexpr uintptr_t MacSystemThemeEnabled3 = 0x1;
          inline constexpr uintptr_t MacTextBoxTabFix = 0x1;
-         inline constexpr uintptr_t MacUnifyKeyCodeMapping = 0x1;
          inline constexpr uintptr_t MainSwitchNavigationOptionsFix = 0x1;
          inline constexpr uintptr_t MakeFacsExportGeneric = 0x1;
          inline constexpr uintptr_t MakeIsTypeLogicWorkForObject = 0x1;
@@ -26301,6 +26337,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MarkdownAssistantParity = 0x1;
          inline constexpr uintptr_t MarkdownCodeImprovements = 0x1;
          inline constexpr uintptr_t MarkdownCommonMarkCompliance = 0x1;
+         inline constexpr uintptr_t MarkdownFormattingTags = 0x1;
          inline constexpr uintptr_t MarketplaceAssetStoreKeepOnAccountReset = 0x1;
          inline constexpr uintptr_t MarketplaceCatalogCategoryTrackLastReceived = 0x1;
          inline constexpr uintptr_t MarketplaceCatalogSortTrackLastReceived = 0x1;
@@ -26605,7 +26642,9 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsDescriptionKeyboardAvoidanceFix = 0x1;
          inline constexpr uintptr_t MomentsDesktopWheelPaging = 0x1;
          inline constexpr uintptr_t MomentsEmojiSetsApi = 0x1;
+         inline constexpr uintptr_t MomentsEngagementDigestToast = 0x1;
          inline constexpr uintptr_t MomentsEngagementMetricsFeature = 0x1;
+         inline constexpr uintptr_t MomentsEngagementToastAnalytics = 0x1;
          inline constexpr uintptr_t MomentsEngagementToastSwipe = 0x1;
          inline constexpr uintptr_t MomentsEntryImmersiveNav = 0x1;
          inline constexpr uintptr_t MomentsFeedAboveNavBar = 0x1;
@@ -26618,6 +26657,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsFilterUnavailableFeedItems = 0x1;
          inline constexpr uintptr_t MomentsFixBackgroundFeedInput = 0x1;
          inline constexpr uintptr_t MomentsFixBatchedGetMomentsQueryParams = 0x1;
+         inline constexpr uintptr_t MomentsFixDeepLinkRefocusStaleNavigation = 0x1;
          inline constexpr uintptr_t MomentsFixDeeplinkRefocus = 0x1;
          inline constexpr uintptr_t MomentsFixDelete = 0x1;
          inline constexpr uintptr_t MomentsFixDeleteToastCopy = 0x1;
@@ -26661,7 +26701,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsNonInfiniteScroll = 0x1;
          inline constexpr uintptr_t MomentsNonInfiniteScrollEndStateFixes = 0x1;
          inline constexpr uintptr_t MomentsOptimisticProfilePending = 0x1;
-         inline constexpr uintptr_t MomentsOverflowButtonAnalytics = 0x1;
          inline constexpr uintptr_t MomentsOverlayContainerScaleFallback = 0x1;
          inline constexpr uintptr_t MomentsOverlaysInTopShellOnly = 0x1;
          inline constexpr uintptr_t MomentsParentTimeLimit = 0x1;
@@ -26690,7 +26729,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsRenderAvatarPostsInFeed = 0x1;
          inline constexpr uintptr_t MomentsRenderAvatarPostsInFeed2 = 0x1;
          inline constexpr uintptr_t MomentsRenderCreatePostStatus = 0x1;
-         inline constexpr uintptr_t MomentsRenderPostAssets2 = 0x1;
          inline constexpr uintptr_t MomentsRenderUseVideoFrameSampler = 0x1;
          inline constexpr uintptr_t MomentsReportButtonAnalytics = 0x1;
          inline constexpr uintptr_t MomentsReportWithFeedId = 0x1;
@@ -26723,7 +26761,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsTextOverlayChipGrowAboveKeyboard = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayChipGrowWidth = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayClampToBounds = 0x1;
-         inline constexpr uintptr_t MomentsTextOverlayColorPickerIcon = 0x0;
+         inline constexpr uintptr_t MomentsTextOverlayColorPickerIcon = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayDragToDeleteRefinement = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayEdgeClipFix = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayFixedContrast = 0x1;
@@ -26735,7 +26773,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t MomentsTextOverlayTopNav = 0x1;
          inline constexpr uintptr_t MomentsTextOverlayV2RedesignPhase1 = 0x1;
          inline constexpr uintptr_t MomentsTileSkeletonPoster = 0x1;
-         inline constexpr uintptr_t MomentsUpdateExperienceActionLabelText = 0x1;
          inline constexpr uintptr_t MomentsUpdateReactionIllustrationQuality = 0x1;
          inline constexpr uintptr_t MomentsUpdateReactionTrayOrder = 0x1;
          inline constexpr uintptr_t MomentsUploadOutcomeTelemetry = 0x1;
@@ -26854,6 +26891,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t NavigateToLuaFriendsPageFromMore = 0x1;
          inline constexpr uintptr_t NavigateToSafetyDashboardForAppeals3 = 0x1;
          inline constexpr uintptr_t NavigationAnalyticsAddPlaceId = 0x1;
+         inline constexpr uintptr_t NavigationCallbackParam = 0x1;
          inline constexpr uintptr_t NavigationFixInvalidPolyRef = 0x1;
          inline constexpr uintptr_t NavigationFixNarrowGapIssue = 0x1;
          inline constexpr uintptr_t NavigationImprovedSearchCounter = 0x1;
@@ -26949,6 +26987,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t NewThumbnailForBodies = 0x1;
          inline constexpr uintptr_t NewToolCursors = 0x1;
          inline constexpr uintptr_t NewUIRenderPipeline9 = 0x1;
+         inline constexpr uintptr_t NewUploadApiParity = 0x1;
          inline constexpr uintptr_t NewUpsellModalExperimentForDesktopV2 = 0x1;
          inline constexpr uintptr_t NextGenReplicationDisableInCloudEdit = 0x1;
          inline constexpr uintptr_t NextGenReplicatorEnabledRead3 = 0x1;
@@ -27054,6 +27093,8 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t OnInvokeSuspendOverride = 0x1;
          inline constexpr uintptr_t OnScreenKeyboardFixReleaseFocus = 0x1;
          inline constexpr uintptr_t OnScreenKeyboardHeightForLoginPageScrollingFix = 0x1;
+         inline constexpr uintptr_t OnboardingSheetCompactHero = 0x1;
+         inline constexpr uintptr_t OnboardingSheetLayout = 0x1;
          inline constexpr uintptr_t OnlyAllowMeshParts = 0x1;
          inline constexpr uintptr_t OnlyDecrementCompletenessIfReplicating = 0x1;
          inline constexpr uintptr_t OnlyEnableJoinVoiceInVoiceEnabledUniversesV2 = 0x1;
@@ -27193,6 +27234,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PYMKAddFriendsEntry_v3 = 0x1;
          inline constexpr uintptr_t PYMKCarouselContextRemoveIcon = 0x1;
          inline constexpr uintptr_t PYMKFriendsToastRename = 0x1;
+         inline constexpr uintptr_t PYMKHeaderSettingsMenuEnabled = 0x1;
          inline constexpr uintptr_t PackageHasUpdateIconOnSelection = 0x1;
          inline constexpr uintptr_t PackageModificationIgnoreReadOnlyProperties = 0x1;
          inline constexpr uintptr_t PackageScriptUnlinkAfterLinkRemoved = 0x1;
@@ -27406,6 +27448,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PerformanceControlWrapDeformTunableScope = 0x1;
          inline constexpr uintptr_t PerformanceTelemetryHandleSpuriousWake = 0x1;
          inline constexpr uintptr_t PermissionAlertContentUpgrade = 0x1;
+         inline constexpr uintptr_t PermissionsProtocolNonStickyResponses = 0x1;
          inline constexpr uintptr_t PersistDeferredBit = 0x1;
          inline constexpr uintptr_t PersistExternalIdentityAccountBlob = 0x1;
          inline constexpr uintptr_t PersonaLivenessFocusNavigation = 0x1;
@@ -27439,6 +27482,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PinGmaExperimentVariantAndDebugVariant2 = 0x1;
          inline constexpr uintptr_t PinnedShortcutDeepLinkTelemetry = 0x1;
          inline constexpr uintptr_t PioneerLeaveOnInExpFaeDownAge2 = 0x1;
+         inline constexpr uintptr_t PioneerLogoutButtonLabel = 0x1;
          inline constexpr uintptr_t PivotEditorFixButtonState = 0x1;
          inline constexpr uintptr_t PivotEditorReleaseCallout = 0x1;
          inline constexpr uintptr_t PivotToImplToUseSetCoordinateFrameRoot = 0x1;
@@ -27451,9 +27495,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PlatformAccountRouterSubflow = 0x1;
          inline constexpr uintptr_t PlatformEventEnabled2 = 0x0;
          inline constexpr uintptr_t PlatformLeaderboardDisplayNameEnabled = 0x1;
-         inline constexpr uintptr_t PlatformLeaderboardEnabled = 0x1;
-         inline constexpr uintptr_t PlatformLeaderboardLocalizedUnitEnabled = 0x1;
-         inline constexpr uintptr_t PlatformLeaderboardPersistStoreOnRemount = 0x1;
          inline constexpr uintptr_t PlatformLeaderboardRccEnabled = 0x0;
          inline constexpr uintptr_t PlatformLeaderboardsExposure2Enabled_V2 = 0x1;
          inline constexpr uintptr_t PlatformRestrictedUseProfileFrameThumbnail = 0x1;
@@ -27478,7 +27519,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PlayerHumanoidPropertyUpdateRestrict = 0x1;
          inline constexpr uintptr_t PlayerIconAvatarFix = 0x1;
          inline constexpr uintptr_t PlayerListAddConnectionButtonFocusNav = 0x1;
-         inline constexpr uintptr_t PlayerListClosedNoRenderWithTenFoot = 0x1;
          inline constexpr uintptr_t PlayerListContrastingTeamText = 0x1;
          inline constexpr uintptr_t PlayerListDropDownShowPlatformName = 0x1;
          inline constexpr uintptr_t PlayerListFilterInputServiceDispatches = 0x1;
@@ -27492,7 +27532,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PlayerListIgnoreDevGamepadBindings = 0x1;
          inline constexpr uintptr_t PlayerListIgnoreDevGamepadBindings2 = 0x1;
          inline constexpr uintptr_t PlayerListKeepModalHiddenOnRemount = 0x1;
-         inline constexpr uintptr_t PlayerListPersistVisibility = 0x1;
          inline constexpr uintptr_t PlayerListPersistVisibilityDesktopOnly = 0x1;
          inline constexpr uintptr_t PlayerListRemoveTopStat = 0x1;
          inline constexpr uintptr_t PlayerListReskinMobileLayoutFix = 0x1;
@@ -27501,7 +27540,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PlayerListSortByLowercaseDisplayName = 0x1;
          inline constexpr uintptr_t PlayerListSortByLowercaseUsername = 0x1;
          inline constexpr uintptr_t PlayerListTopStatCheckGamepad = 0x1;
-         inline constexpr uintptr_t PlayerListTwoTabsOnLegacy = 0x1;
          inline constexpr uintptr_t PlayerListTwoTabsOnLegacyPerformance = 0x1;
          inline constexpr uintptr_t PlayerListUseFocusNavHook2 = 0x1;
          inline constexpr uintptr_t PlayerListUseMobileOnSmallDisplay = 0x0;
@@ -27544,6 +27582,10 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PluginRenderSelectedObject = 0x1;
          inline constexpr uintptr_t PluginStyleSheetIsActive = 0x1;
          inline constexpr uintptr_t PluginVerbComponents = 0x1;
+         inline constexpr uintptr_t PlusMembershipConfigChangeCheck2 = 0x1;
+         inline constexpr uintptr_t PlusSubscribeDeepLinkIncludeUpgrades2 = 0x1;
+         inline constexpr uintptr_t PlusSubscribeDeepLinkPurchaseOptions = 0x1;
+         inline constexpr uintptr_t PlusUpsellSheetHomePrompt = 0x1;
          inline constexpr uintptr_t PointsServiceDisabled = 0x1;
          inline constexpr uintptr_t PoisonLegacyVoiceMethods = 0x0;
          inline constexpr uintptr_t PolicyServiceGIEndpointsDisabled2 = 0x1;
@@ -27593,6 +27635,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PrefetchCredentialsProtocolAvailabilityOnLaunch = 0x1;
          inline constexpr uintptr_t PrefetchFlagsOnChannelChange = 0x1;
          inline constexpr uintptr_t PrefetchProfileNamesOnStartup = 0x0;
+         inline constexpr uintptr_t PrefetchProfileNamesOnStartup_v2 = 0x1;
          inline constexpr uintptr_t PrefetchSendStatus = 0x1;
          inline constexpr uintptr_t PrefetchWaitForAppStorage = 0x1;
          inline constexpr uintptr_t PrefillPreciseSelectionChoices = 0x1;
@@ -27683,6 +27726,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfileInspectAndBuyRefreshBalanceAfterPurchase = 0x1;
          inline constexpr uintptr_t ProfileInspectAndBuyTooltipGamepadFocus = 0x1;
          inline constexpr uintptr_t ProfileInspectAvatarBackground = 0x1;
+         inline constexpr uintptr_t ProfileModalViewBottomSafeArea = 0x1;
          inline constexpr uintptr_t ProfileModalViewStatusBarOffset = 0x1;
          inline constexpr uintptr_t ProfileMomentSceneOutfitPoster = 0x1;
          inline constexpr uintptr_t ProfileMomentsFeedAboveSplitPane = 0x1;
@@ -27693,7 +27737,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfileMomentsMuteCarouselAudio = 0x1;
          inline constexpr uintptr_t ProfileMomentsOrderingAndReactions = 0x1;
          inline constexpr uintptr_t ProfileMomentsVideoPlaybackFix = 0x1;
-         inline constexpr uintptr_t ProfilePlatformAboutBeforeActionClient = 0x1;
          inline constexpr uintptr_t ProfilePlatformAddCatalogClickProfileEvents = 0x1;
          inline constexpr uintptr_t ProfilePlatformAddFriendErrorToasts_v2 = 0x1;
          inline constexpr uintptr_t ProfilePlatformAddNewToast = 0x1;
@@ -27702,7 +27745,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfilePlatformAdjustPeekViewHeightByProfileType = 0x1;
          inline constexpr uintptr_t ProfilePlatformBluePrimaryCTAIXPEnabled = 0x1;
          inline constexpr uintptr_t ProfilePlatformBluePrimaryCTAIXPSetupEnabled = 0x1;
-         inline constexpr uintptr_t ProfilePlatformCTAsRefactor_V3 = 0x1;
          inline constexpr uintptr_t ProfilePlatformContextualMenuRenderingFix = 0x1;
          inline constexpr uintptr_t ProfilePlatformContextualMutualFriendsTruncationLogic = 0x1;
          inline constexpr uintptr_t ProfilePlatformDisableCurrentlyWearingOnConsole = 0x1;
@@ -27711,7 +27753,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfilePlatformEmitOrganicEvents = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableAvatarBackground = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableBundlesInAssetsCarousel = 0x1;
-         inline constexpr uintptr_t ProfilePlatformEnableChipSocialRow_v6 = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableClickToCopyUsername = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableCommunityProfileCopyLink = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableCommunityProfilePage_v2 = 0x1;
@@ -27719,7 +27760,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfilePlatformEnableCoverPhoto_v2 = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableCurrencyTransferV1 = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableEditAppearanceAnalytics = 0x1;
-         inline constexpr uintptr_t ProfilePlatformEnableEditAppearanceMenu = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableExperiencesFooter = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableFavoriteExperiences_V3 = 0x0;
          inline constexpr uintptr_t ProfilePlatformEnableImpressions = 0x1;
@@ -27735,9 +27775,9 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfilePlatformEnableTradeItems = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableTransferTooltipContrast = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableTransferTooltipV1 = 0x1;
-         inline constexpr uintptr_t ProfilePlatformEnableUnlockChat_V2 = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnableVR_v2 = 0x1;
          inline constexpr uintptr_t ProfilePlatformEnabledBlockedOnPlatformUnblockErrorMessage = 0x1;
+         inline constexpr uintptr_t ProfilePlatformExitStandaloneEditor = 0x1;
          inline constexpr uintptr_t ProfilePlatformExperiencesGamesLabel = 0x1;
          inline constexpr uintptr_t ProfilePlatformFavoritesEnableGameDetailAnalytics = 0x1;
          inline constexpr uintptr_t ProfilePlatformFavoritesEnableProfilePlatformClickAnalytics = 0x1;
@@ -27766,12 +27806,9 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ProfilePlatformMeTabMobileProfileHero = 0x1;
          inline constexpr uintptr_t ProfilePlatformMeTabScrollAway = 0x1;
          inline constexpr uintptr_t ProfilePlatformNavigateToMarketplaceWebView_V2 = 0x1;
-         inline constexpr uintptr_t ProfilePlatformNewAboutSection_v9 = 0x1;
          inline constexpr uintptr_t ProfilePlatformNewProfileHeader_V18 = 0x0;
-         inline constexpr uintptr_t ProfilePlatformNewProfileHeader_v4 = 0x1;
          inline constexpr uintptr_t ProfilePlatformOnlyUseFollowOnSupportedProfileTypes = 0x1;
          inline constexpr uintptr_t ProfilePlatformPassPresenceToJoinUserInExperience = 0x1;
-         inline constexpr uintptr_t ProfilePlatformPresenceStoreMigration_v1 = 0x1;
          inline constexpr uintptr_t ProfilePlatformProfileActionButtonsUseFoundation = 0x1;
          inline constexpr uintptr_t ProfilePlatformRefactorPresenceEventListener = 0x1;
          inline constexpr uintptr_t ProfilePlatformRefreshActionsRespectPolicies = 0x1;
@@ -27871,7 +27908,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PushPermissionTriggerEnabled = 0x1;
          inline constexpr uintptr_t PushPop3dAuxiliaryWindowVisible = 0x1;
          inline constexpr uintptr_t PwrToastConsumeOnGameLoaded = 0x1;
-         inline constexpr uintptr_t PymkCarouselPresenceStoreMigration_v2 = 0x1;
+         inline constexpr uintptr_t PymkCarouselExtendProps = 0x1;
          inline constexpr uintptr_t QRCodeCopyUpdates_v2 = 0x1;
          inline constexpr uintptr_t QRCodeFriendRequestNotificationV2 = 0x1;
          inline constexpr uintptr_t QRCodeHideBannerForTrustedFriendRequest = 0x1;
@@ -28019,6 +28056,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t RbxStorageAvailableSpaceCreatePath = 0x1;
          inline constexpr uintptr_t RbxStorageAvailableSpaceError = 0x1;
          inline constexpr uintptr_t RbxStorageBlockForInitOnShutdown = 0x1;
+         inline constexpr uintptr_t RbxStorageBrowserCacheSyncHandleReads = 0x1;
          inline constexpr uintptr_t RbxStorageBypassCacheSizeBytes = 0x1;
          inline constexpr uintptr_t RbxStorageCheckFailedWriteId = 0x1;
          inline constexpr uintptr_t RbxStorageCleanupBeforeCleanup = 0x1;
@@ -28544,6 +28582,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t RemoveInputListenerDeviceTimestamps = 0x1;
          inline constexpr uintptr_t RemoveKeystoreIxpLogic = 0x1;
          inline constexpr uintptr_t RemoveLeaveShortcutFromLeaveConfirm = 0x1;
+         inline constexpr uintptr_t RemoveLegacyCallProtocoliOS = 0x1;
          inline constexpr uintptr_t RemoveLegacyChatConsoleCheck = 0x1;
          inline constexpr uintptr_t RemoveLegacyChatInNewStudioExp = 0x1;
          inline constexpr uintptr_t RemoveLoadingTimeout = 0x1;
@@ -28873,6 +28912,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ReportDummyClientConnectionAttemptResult = 0x1;
          inline constexpr uintptr_t ReportDurationCallbackToBWStats = 0x1;
          inline constexpr uintptr_t ReportFirstExperienceCancelled = 0x1;
+         inline constexpr uintptr_t ReportFocusNavCloseButton = 0x1;
          inline constexpr uintptr_t ReportGameServerInitializationSuccessAsV2Counter = 0x1;
          inline constexpr uintptr_t ReportGpuLimitedToPerfControl = 0x1;
          inline constexpr uintptr_t ReportHatMeshPartAccessoryFetch = 0x1;
@@ -29079,6 +29119,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t RobloxExperienceKickOverride = 0x1;
          inline constexpr uintptr_t RobloxInputClearStaleFocusEventBuffer = 0x1;
          inline constexpr uintptr_t RobloxInputUsesRuntime3 = 0x1;
+         inline constexpr uintptr_t RobloxPlusAmpSubscriptionCheck2 = 0x1;
          inline constexpr uintptr_t RobloxPlusAppIconBenefit2 = 0x1;
          inline constexpr uintptr_t RobloxPlusDynamicFreeTrialLength = 0x1;
          inline constexpr uintptr_t RobloxPlusEnableNewFeatureList = 0x1;
@@ -29088,6 +29129,11 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t RobloxPlusUpdateDiscountIcons = 0x1;
          inline constexpr uintptr_t RobloxPlusUpsellBannerUseTryItForFree = 0x1;
          inline constexpr uintptr_t RobloxPlusUpsellRefreshOnComplete = 0x1;
+         inline constexpr uintptr_t RobloxSubscriptionOnboardingSheet2 = 0x1;
+         inline constexpr uintptr_t RobloxSubscriptionOnboardingSheetGrabber = 0x1;
+         inline constexpr uintptr_t RobloxSubscriptionOnboardingSheetLookAnalytics = 0x1;
+         inline constexpr uintptr_t RobloxSubscriptionOnboardingSheetOpenInPlace = 0x1;
+         inline constexpr uintptr_t RobloxSubscriptionOnboardingSnackbar = 0x1;
          inline constexpr uintptr_t RobloxSubscriptionProductsDirectFetch = 0x1;
          inline constexpr uintptr_t RobloxTelemetryAddAppBuildVariantToPoints = 0x1;
          inline constexpr uintptr_t RobloxTelemetryAddDeviceRAM = 0x1;
@@ -29300,6 +29346,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SchoolMemberListMutualFriends = 0x1;
          inline constexpr uintptr_t SchoolSelectionInteractionLogging = 0x1;
          inline constexpr uintptr_t SchoolsCantFindSchoolInterestSheet = 0x1;
+         inline constexpr uintptr_t SchoolsCollegeCopy = 0x1;
          inline constexpr uintptr_t SchoolsEntryDecisionRedirectOnce = 0x1;
          inline constexpr uintptr_t SchoolsFunnelAnalytics = 0x1;
          inline constexpr uintptr_t SchoolsGraduationYearAlumniCaption = 0x1;
@@ -29412,6 +29459,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SduiCollectionCarouselPlaceholderItem = 0x1;
          inline constexpr uintptr_t SduiCollectionGridMaxNumRows = 0x1;
          inline constexpr uintptr_t SduiCollectionGridRevealRows = 0x1;
+         inline constexpr uintptr_t SduiCollectionSlotsLayout = 0x1;
          inline constexpr uintptr_t SduiComponentFiltering = 0x1;
          inline constexpr uintptr_t SduiComponentList3 = 0x1;
          inline constexpr uintptr_t SduiComponentSkipParseLocalProps = 0x1;
@@ -29519,12 +29567,14 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SduiListComponents = 0x1;
          inline constexpr uintptr_t SduiLocalizedLiterals5 = 0x1;
          inline constexpr uintptr_t SduiLoggerRemoveContext = 0x1;
+         inline constexpr uintptr_t SduiMarkdownRobloxProfile = 0x1;
          inline constexpr uintptr_t SduiMarkdownTextComponentEnabled = 0x1;
          inline constexpr uintptr_t SduiMarketplaceCatalogActions4 = 0x1;
          inline constexpr uintptr_t SduiMarketplaceCatalogCategorySupport2 = 0x1;
          inline constexpr uintptr_t SduiMarketplaceCatalogSortSupport6 = 0x1;
          inline constexpr uintptr_t SduiMilestoneCountActions = 0x1;
          inline constexpr uintptr_t SduiMoreFeedErrors2 = 0x1;
+         inline constexpr uintptr_t SduiMuralSection = 0x1;
          inline constexpr uintptr_t SduiNavigate = 0x1;
          inline constexpr uintptr_t SduiNestedComponentListProp = 0x1;
          inline constexpr uintptr_t SduiNilHydrationGuard = 0x1;
@@ -29533,6 +29583,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SduiOneofPropSupport = 0x1;
          inline constexpr uintptr_t SduiOpenFaeShouldIncludeVpcParam = 0x1;
          inline constexpr uintptr_t SduiOpenIncomingTransferUpsellAction = 0x1;
+         inline constexpr uintptr_t SduiOpenProfileFramesEditorSkipImpression = 0x1;
          inline constexpr uintptr_t SduiOpenSearchResultsTabAction = 0x1;
          inline constexpr uintptr_t SduiOptionSelectorAnchorTag = 0x1;
          inline constexpr uintptr_t SduiOptionSelectorCollection = 0x1;
@@ -29619,6 +29670,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SduiTileTitleTextAlignment = 0x1;
          inline constexpr uintptr_t SduiTooltipComponentEnabled = 0x1;
          inline constexpr uintptr_t SduiUniversalPageEntry = 0x1;
+         inline constexpr uintptr_t SduiUniverseItemConnectionsPlayed = 0x1;
          inline constexpr uintptr_t SduiUnwrapStructPropEnvelope = 0x1;
          inline constexpr uintptr_t SduiUsageTelemetry = 0x1;
          inline constexpr uintptr_t SduiUseHttpClient = 0x1;
@@ -29869,7 +29921,9 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ShareLinkV2Enabled = 0x1;
          inline constexpr uintptr_t ShareLinkV2FixInvalidModal = 0x1;
          inline constexpr uintptr_t ShareRbxTransport = 0x1;
+         inline constexpr uintptr_t ShareSheetDesktopReadiness3 = 0x1;
          inline constexpr uintptr_t ShareSheetFixPeoplePickerCenterSheetOverflow = 0x1;
+         inline constexpr uintptr_t ShareSheetFoundationDevice = 0x1;
          inline constexpr uintptr_t ShareSheetFriendsSort2 = 0x1;
          inline constexpr uintptr_t ShareSheetHoldRecipientsWhileSending = 0x1;
          inline constexpr uintptr_t ShareSheetLocalizeStrings = 0x1;
@@ -29956,9 +30010,13 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SiblingWarning = 0x0;
          inline constexpr uintptr_t SideModalDropdownVisualUpdate2 = 0x1;
          inline constexpr uintptr_t SideSheetAndroidBack = 0x1;
+         inline constexpr uintptr_t SideSheetCloseOtherWindows = 0x1;
          inline constexpr uintptr_t SideSheetFocusNav2 = 0x1;
+         inline constexpr uintptr_t SideSheetHeaderChatIcon = 0x1;
          inline constexpr uintptr_t SideSheetOpenPeoplePageRestoreChat = 0x0;
+         inline constexpr uintptr_t SideSheetOpenPeoplePageRestoreChat2 = 0x1;
          inline constexpr uintptr_t SideSheetSwapGalleryOrder = 0x1;
+         inline constexpr uintptr_t SideSheetUnifiedMenuOrder = 0x1;
          inline constexpr uintptr_t SignCaptureMetadata2 = 0x1;
          inline constexpr uintptr_t SignUpBirthdayPickerRequireManualSelection = 0x1;
          inline constexpr uintptr_t SignUpBirthdayPickerShowAgeCalculator = 0x1;
@@ -30561,6 +30619,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SocialCarouselUnselectableSkeleton = 0x1;
          inline constexpr uintptr_t SocialCarouselUpdateVerticalSpacing = 0x0;
          inline constexpr uintptr_t SocialCarouselUpdateVerticalSpacing_v2 = 0x1;
+         inline constexpr uintptr_t SocialCarouselUseProfileStore_v2 = 0x1;
          inline constexpr uintptr_t SocialContextToastEventStream3 = 0x1;
          inline constexpr uintptr_t SocialCounterpartyManagerOptimizationPairwiseRequests = 0x1;
          inline constexpr uintptr_t SocialCounterpartyManagerPopulateOnChatSignal = 0x1;
@@ -30570,7 +30629,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SocialEnableProfileInspectAndBuyAnalyticsV2 = 0x0;
          inline constexpr uintptr_t SocialEnableProfileInspectAndBuyAnalyticsV3 = 0x1;
          inline constexpr uintptr_t SocialEnableProfileInspectAndBuyConsoleFocusNav = 0x1;
-         inline constexpr uintptr_t SocialExperienceJoinPresenceStoreMigration_v1 = 0x1;
          inline constexpr uintptr_t SocialFollowAttribution = 0x1;
          inline constexpr uintptr_t SocialJoinPassPlaceIdToLaunch = 0x1;
          inline constexpr uintptr_t SocialJoinUseUnifiedPurchaseFlow = 0x1;
@@ -30655,9 +30713,14 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SplitPaneAvatarOnlyAlwaysExpanded = 0x1;
          inline constexpr uintptr_t SplitPaneBadgesSeeAllSupportRegion = 0x1;
          inline constexpr uintptr_t SplitPaneDevStoreSeeAllSupportRegion = 0x1;
+         inline constexpr uintptr_t SplitPaneEducationalTour = 0x1;
+         inline constexpr uintptr_t SplitPaneEducationalTourPreloadVideos = 0x1;
+         inline constexpr uintptr_t SplitPaneEducationalTourSkipOnDeepLink = 0x1;
+         inline constexpr uintptr_t SplitPaneEducationalTourTelemetry = 0x1;
          inline constexpr uintptr_t SplitPaneFullBleedEditProfile = 0x1;
          inline constexpr uintptr_t SplitPaneHostChromeYieldsInExpanded = 0x1;
          inline constexpr uintptr_t SplitPaneIneligibleStackFallback = 0x1;
+         inline constexpr uintptr_t SplitPaneLeaderboardSeeAllSupportRegion = 0x1;
          inline constexpr uintptr_t SplitPaneOpaqueExpandedPages = 0x1;
          inline constexpr uintptr_t SplitPaneProfileChipFixes = 0x1;
          inline constexpr uintptr_t SplitPaneProfileEditFillPane = 0x1;
@@ -30674,7 +30737,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SquadLobbyActionBarFixMicLevelRerender2 = 0x1;
          inline constexpr uintptr_t SquadStartedCardBgFixEnabled = 0x1;
          inline constexpr uintptr_t SquadThirdPartySettingsChangesEnabled2 = 0x1;
-         inline constexpr uintptr_t SquadsPresenceStoreMigration = 0x1;
          inline constexpr uintptr_t SquadsUseProfileFrameThumbnail = 0x1;
          inline constexpr uintptr_t StableIdempotencyKeyForProductAndGamePass = 0x1;
          inline constexpr uintptr_t StaleCacheStateHandling = 0x1;
@@ -30830,6 +30892,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t StudioAuthGate = 0x1;
          inline constexpr uintptr_t StudioAutoRecoveryFlowRefactor2 = 0x1;
          inline constexpr uintptr_t StudioAutoUpdateWithNoEmergencyDialog = 0x1;
+         inline constexpr uintptr_t StudioAvatarJointUpgradeOptOutNotice = 0x1;
          inline constexpr uintptr_t StudioAvatarSettingsToggleEditModeOnly = 0x1;
          inline constexpr uintptr_t StudioBackgroundUpdates9 = 0x1;
          inline constexpr uintptr_t StudioBackgroundUpdatesAdditionalLog = 0x1;
@@ -30934,6 +30997,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t StudioFoundationPluginPropSupport = 0x1;
          inline constexpr uintptr_t StudioFoundationThemeFix = 0x1;
          inline constexpr uintptr_t StudioGetPlaceFilePathAsync = 0x1;
+         inline constexpr uintptr_t StudioGrantVersionedMeshPartProperties = 0x1;
          inline constexpr uintptr_t StudioHandleEndTestRequestFromManualTest = 0x1;
          inline constexpr uintptr_t StudioHasTeamTestChildProcess2 = 0x1;
          inline constexpr uintptr_t StudioHavePinch = 0x1;
@@ -31185,6 +31249,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SubFlowDurationLoggerReportFlowStart = 0x1;
          inline constexpr uintptr_t SubTabAddDesktopTopMargin = 0x1;
          inline constexpr uintptr_t SubTabFixMissingProfileWidget = 0x1;
+         inline constexpr uintptr_t SubTabHideChartsForNonArgo = 0x1;
          inline constexpr uintptr_t SubTabNavigationTTITracking = 0x1;
          inline constexpr uintptr_t SubTabRemoveFlyoutDependency = 0x1;
          inline constexpr uintptr_t SubTabSizeSmall = 0x0;
@@ -31192,7 +31257,9 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t SubmenuFixInvisibleButtons = 0x1;
          inline constexpr uintptr_t SubmenuFixVectorConversion = 0x1;
          inline constexpr uintptr_t SubmenuFocusNavFixes2 = 0x1;
+         inline constexpr uintptr_t SubscriptionPurchaseFollowsAppTheme = 0x1;
          inline constexpr uintptr_t SubscriptionPurchaseModalLiveStatus = 0x1;
+         inline constexpr uintptr_t SubscriptionSheetCampaignLocalizations = 0x1;
          inline constexpr uintptr_t SubscriptionUpsellCounterWithErrorReasonV2 = 0x1;
          inline constexpr uintptr_t SuggestedCalleeBugFixEnabledV2 = 0x1;
          inline constexpr uintptr_t SuggestionsFrameHorizontalPadding = 0x1;
@@ -31362,6 +31429,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t TTITrackerDropEventsOnAppHide = 0x1;
          inline constexpr uintptr_t TTITrackerDropEventsOnJoinAttempt = 0x1;
          inline constexpr uintptr_t TTITrackerMemoryTracking3 = 0x1;
+         inline constexpr uintptr_t TTOnboardingSheet2 = 0x1;
          inline constexpr uintptr_t TTranscoderBluesteinExactChirpPhase = 0x1;
          inline constexpr uintptr_t TTranscoderCleanup = 0x1;
          inline constexpr uintptr_t TTranscoderProfiling = 0x1;
@@ -31631,6 +31699,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t ToolboxAnimationRemoveModelWrapper = 0x1;
          inline constexpr uintptr_t ToolboxAssetConfigDeferFailureDialog = 0x1;
          inline constexpr uintptr_t ToolboxAssetConfigGroupOwnership = 0x1;
+         inline constexpr uintptr_t ToolboxAvatarItemSection = 0x1;
          inline constexpr uintptr_t ToolboxCapabilities9 = 0x1;
          inline constexpr uintptr_t ToolboxCodeUnderstandingSummary3 = 0x1;
          inline constexpr uintptr_t ToolboxContentManagementCombineTabs2 = 0x1;
@@ -31823,6 +31892,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UGCValidateAQCageQualityAvatar = 0x1;
          inline constexpr uintptr_t UGCValidateAQCageQualityLC = 0x1;
          inline constexpr uintptr_t UGCValidateAQMeshQualityBlockUpload = 0x1;
+         inline constexpr uintptr_t UGCValidateAQSRequiresOnlySummary = 0x1;
          inline constexpr uintptr_t UGCValidateAccessoriesRCCOwnership2 = 0x1;
          inline constexpr uintptr_t UGCValidateAccessoryAssetSurfaceAppearanceTextureLimits = 0x1;
          inline constexpr uintptr_t UGCValidateAccessoryAssetTextureLimit = 0x1;
@@ -31857,8 +31927,10 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UGCValidateCurveAnimFinalFrameBug = 0x1;
          inline constexpr uintptr_t UGCValidateCurveAnimLoopingRequired = 0x1;
          inline constexpr uintptr_t UGCValidateCurveAnimMinTimeFix = 0x1;
+         inline constexpr uintptr_t UGCValidateCurveAnimRenderedFrameChecks = 0x1;
          inline constexpr uintptr_t UGCValidateCurveAnimSingleRoot = 0x1;
          inline constexpr uintptr_t UGCValidateCurveAnimTimeErrorMessageFix = 0x1;
+         inline constexpr uintptr_t UGCValidateDisableCurveAnimBonesAllowed = 0x1;
          inline constexpr uintptr_t UGCValidateDisallowAeroMeshData = 0x1;
          inline constexpr uintptr_t UGCValidateDontUseRestrictedUserTable2 = 0x1;
          inline constexpr uintptr_t UGCValidateDuplicatesInAnimation = 0x1;
@@ -31935,6 +32007,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UGCValidateRestrictNumMarkersInsideMarkerCurves = 0x1;
          inline constexpr uintptr_t UGCValidateRigAttachmentRotationUsesDiff = 0x1;
          inline constexpr uintptr_t UGCValidateRigidNonSkinned = 0x1;
+         inline constexpr uintptr_t UGCValidateRunValidationsOnSecondaryCurveAnimations = 0x1;
          inline constexpr uintptr_t UGCValidateSerializedAssetSizeBounded2 = 0x1;
          inline constexpr uintptr_t UGCValidateSingleAnimationRigData = 0x1;
          inline constexpr uintptr_t UGCValidateStopNaNsInfsInAnimationKeys = 0x1;
@@ -31952,12 +32025,14 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UGCValidateUseDataCache = 0x1;
          inline constexpr uintptr_t UGCValidateUseMeshSizeProperty = 0x1;
          inline constexpr uintptr_t UGCValidateWrapDataCaps = 0x1;
+         inline constexpr uintptr_t UGCValidateWrapLayerDeformationMapsEmpty = 0x1;
          inline constexpr uintptr_t UGCValidateWrapLayersEnabled = 0x1;
          inline constexpr uintptr_t UGCValidationAddGeometryToExports = 0x1;
          inline constexpr uintptr_t UGCValidationAddPBRToSharedData = 0x1;
          inline constexpr uintptr_t UGCValidationAddThumbnailFrustumCheckingv2 = 0x1;
          inline constexpr uintptr_t UGCValidationAdjustLegBounds = 0x1;
          inline constexpr uintptr_t UGCValidationAllowEngineDefaultPartSurfaces = 0x1;
+         inline constexpr uintptr_t UGCValidationAllowFullVaas = 0x1;
          inline constexpr uintptr_t UGCValidationAllowHRDUpload3 = 0x1;
          inline constexpr uintptr_t UGCValidationAnalytics = 0x1;
          inline constexpr uintptr_t UGCValidationAnimationAssetDisableModelStructure = 0x1;
@@ -32027,7 +32102,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UIBloxTruncateExperienceTileMetadataTextFooter = 0x1;
          inline constexpr uintptr_t UIBloxUseColorTokensForThemeMapping2 = 0x1;
          inline constexpr uintptr_t UIBloxUseEngineRichTextBounds = 0x1;
-         inline constexpr uintptr_t UIBloxUseFoundationSkeleton = 0x1;
          inline constexpr uintptr_t UIBloxUseFoundationStatusIndicator3 = 0x1;
          inline constexpr uintptr_t UIBloxUseGridInfoForTile = 0x1;
          inline constexpr uintptr_t UIBloxUseNewZindex = 0x1;
@@ -32539,6 +32613,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UserAgreementsIgnorePlatformService = 0x1;
          inline constexpr uintptr_t UserAgreementsOnAppForegrounded = 0x1;
          inline constexpr uintptr_t UserAgreementsPopupCloseFix = 0x1;
+         inline constexpr uintptr_t UserAgreementsUpdatedPopupFoundation = 0x1;
          inline constexpr uintptr_t UserAllCamerasInLua = 0x1;
          inline constexpr uintptr_t UserAndPlaceCanUserVoiceRefactor2 = 0x1;
          inline constexpr uintptr_t UserAnimateScriptEmoteHook = 0x1;
@@ -32689,6 +32764,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t UserSearchRefreshPendingFriendshipStatus = 0x1;
          inline constexpr uintptr_t UserSearchReportRowOnPage = 0x1;
          inline constexpr uintptr_t UserSearchResetStorage = 0x1;
+         inline constexpr uintptr_t UserSearchResultsHeaderEnabled = 0x1;
          inline constexpr uintptr_t UserSearchResultsUseDifferentKey = 0x1;
          inline constexpr uintptr_t UserSearchScreenBarAnalytics = 0x1;
          inline constexpr uintptr_t UserSearchTileActivatedWebviewCheck = 0x1;
@@ -33304,6 +33380,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t WarnDropSpecialJointsBodyPartSkinnedOnly = 0x1;
          inline constexpr uintptr_t WarningDeprecationIEBrowser = 0x1;
          inline constexpr uintptr_t WarningDeprecationIEBrowserOnDialog = 0x1;
+         inline constexpr uintptr_t WasmPreferWebGPU = 0x1;
          inline constexpr uintptr_t WatchPageSessionTrackingEnabled = 0x1;
          inline constexpr uintptr_t WaveEmoteOnAvatarContextMenuWithExpChat = 0x1;
          inline constexpr uintptr_t WeCanHaveFonts = 0x1;
@@ -33347,7 +33424,6 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t WebParserEncodeInvalidJsonInfNanLua = 0x1;
          inline constexpr uintptr_t WebParserInvalidJsonMetricsEnableUniverseIdLabel = 0x1;
          inline constexpr uintptr_t WebRTCHackDtlsTransportToNotForeverLoopDangerouslyEnabled = 0x1;
-         inline constexpr uintptr_t WebRtcBackgroundNoiseGenerationSkipped = 0x1;
          inline constexpr uintptr_t WebRtcRobloxAudioJitterBufferSizeDecreaseEnabled = 0x1;
          inline constexpr uintptr_t WebRtcRobloxNeteqDynamicMemoryEnabled = 0x1;
          inline constexpr uintptr_t WebSocketClientUsesRuntime = 0x1;

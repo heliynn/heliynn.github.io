@@ -14,30 +14,35 @@ namespace Offsets {
 
     namespace Accessory {
          inline constexpr uintptr_t BaseClassRva = 0x85077d8;
+         inline constexpr uintptr_t Creator = 0x8eb1270;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8507850;
          inline constexpr uintptr_t VTableRva = 0x71f6c80;
     }
 
     namespace AccessoryDescription {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ee47b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b2500;
          inline constexpr uintptr_t VTableRva = 0x718b268;
     }
 
     namespace Accoutrement {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8eb1020;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85077d8;
          inline constexpr uintptr_t VTableRva = 0x71f7088;
     }
 
     namespace AchievementService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee4560;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850be58;
          inline constexpr uintptr_t VTableRva = 0x7208a30;
     }
 
     namespace AdService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee5940;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8472c88;
          inline constexpr uintptr_t VTableRva = 0x7146dd0;
     }
@@ -48,18 +53,21 @@ namespace Offsets {
     }
 
     namespace Alloc {
+         inline constexpr uintptr_t DefaultArena = 0x8f2a390;
          inline constexpr uintptr_t Free = 0x4bd5e60;
          inline constexpr uintptr_t Malloc = 0x72cb00;
     }
 
     namespace AnalyticsService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eb0b80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851c250;
          inline constexpr uintptr_t VTableRva = 0x7224928;
     }
 
     namespace Animation {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e58320;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84ad598;
          inline constexpr uintptr_t VTableRva = 0x7178d80;
     }
@@ -72,6 +80,7 @@ namespace Offsets {
 
     namespace AnimationConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x8321ed8;
+         inline constexpr uintptr_t Creator = 0x8ee42c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8392048;
          inline constexpr uintptr_t VTableRva = 0x707bdc0;
     }
@@ -88,12 +97,14 @@ namespace Offsets {
     namespace Animator {
          inline constexpr uintptr_t ActiveAnimations = 0x920;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e57440;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84acae8;
          inline constexpr uintptr_t VTableRva = 0x71772d0;
     }
 
     namespace AppLifecycleObserverService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee2c50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854c5e8;
          inline constexpr uintptr_t VTableRva = 0x72a7d90;
     }
@@ -106,6 +117,7 @@ namespace Offsets {
 
     namespace AppUpdateService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e9b360;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850b060;
          inline constexpr uintptr_t VTableRva = 0x7204028;
     }
@@ -119,6 +131,7 @@ namespace Offsets {
     namespace Atmosphere {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t Color = 0xa0;
+         inline constexpr uintptr_t Creator = 0x8e9aec0;
          inline constexpr uintptr_t Decay = 0xac;
          inline constexpr uintptr_t Density = 0xb8;
          inline constexpr uintptr_t Glare = 0xbc;
@@ -130,6 +143,7 @@ namespace Offsets {
 
     namespace Attachment {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec1920;
          inline constexpr uintptr_t Position = 0xac;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8321eb0;
          inline constexpr uintptr_t VTableRva = 0x70fdb20;
@@ -137,102 +151,119 @@ namespace Offsets {
 
     namespace AudioAnalyzer {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8eda5c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x853e0f8;
          inline constexpr uintptr_t VTableRva = 0x7295b90;
     }
 
     namespace AudioDeviceInput {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed99e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x853d4b0;
          inline constexpr uintptr_t VTableRva = 0x72937e8;
     }
 
     namespace AudioDeviceOutput {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed9740;
          inline constexpr uintptr_t TypeDescriptorRva = 0x853d248;
          inline constexpr uintptr_t VTableRva = 0x7293400;
     }
 
     namespace AudioFocusService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fcbe40;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8592b30;
          inline constexpr uintptr_t VTableRva = 0x72e55e8;
     }
 
     namespace AudioListener {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed7f30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x853bd30;
          inline constexpr uintptr_t VTableRva = 0x728efe8;
     }
 
     namespace AvatarAbilityRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed5db0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b2360;
          inline constexpr uintptr_t VTableRva = 0x718a6e0;
     }
 
     namespace AvatarAccessoryRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed5b60;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b2238;
          inline constexpr uintptr_t VTableRva = 0x7189fa8;
     }
 
     namespace AvatarAnimationRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed5910;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b21d0;
          inline constexpr uintptr_t VTableRva = 0x7189d40;
     }
 
     namespace AvatarBodyRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed56c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b20b0;
          inline constexpr uintptr_t VTableRva = 0x7189608;
     }
 
     namespace AvatarChatService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ed5470;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1fe8;
          inline constexpr uintptr_t VTableRva = 0x7189380;
     }
 
     namespace AvatarClothingRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed5220;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1f40;
          inline constexpr uintptr_t VTableRva = 0x7188ae0;
     }
 
     namespace AvatarCollisionRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed4fd0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1e20;
          inline constexpr uintptr_t VTableRva = 0x71885f0;
     }
 
     namespace AvatarCreationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e9a530;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84af6a8;
          inline constexpr uintptr_t VTableRva = 0x717ca28;
     }
 
     namespace AvatarEditorService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ed4d20;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84afad0;
          inline constexpr uintptr_t VTableRva = 0x717d620;
     }
 
     namespace AvatarRules {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed4ad0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1d30;
          inline constexpr uintptr_t VTableRva = 0x7188388;
     }
 
     namespace AvatarSettings {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ed4880;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1ca8;
          inline constexpr uintptr_t VTableRva = 0x7187ea8;
     }
 
     namespace Backpack {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e99be0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8526760;
          inline constexpr uintptr_t VTableRva = 0x7248c58;
     }
@@ -245,12 +276,14 @@ namespace Offsets {
 
     namespace BadgeService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e99990;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850a9b8;
          inline constexpr uintptr_t VTableRva = 0x7202520;
     }
 
     namespace BallSocketConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x8321ed8;
+         inline constexpr uintptr_t Creator = 0x8ec16d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8415780;
          inline constexpr uintptr_t VTableRva = 0x70fce30;
     }
@@ -298,6 +331,7 @@ namespace Offsets {
          inline constexpr uintptr_t Attachment1 = 0x158;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t Brightness = 0x168;
+         inline constexpr uintptr_t Creator = 0x8e98ff0;
          inline constexpr uintptr_t CurveSize0 = 0x16c;
          inline constexpr uintptr_t CurveSize1 = 0x170;
          inline constexpr uintptr_t LightEmission = 0x174;
@@ -314,24 +348,28 @@ namespace Offsets {
 
     namespace BillboardGui {
          inline constexpr uintptr_t BaseClassRva = 0x8473310;
+         inline constexpr uintptr_t Creator = 0x8e64490;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8530628;
          inline constexpr uintptr_t VTableRva = 0x727d2c0;
     }
 
     namespace BindableEvent {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e98da0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850a850;
          inline constexpr uintptr_t VTableRva = 0x72018f0;
     }
 
     namespace BindableFunction {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e98b50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850a900;
          inline constexpr uintptr_t VTableRva = 0x7201688;
     }
 
     namespace BloomEffect {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
+         inline constexpr uintptr_t Creator = 0x8e691a0;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t Intensity = 0xa0;
          inline constexpr uintptr_t Size = 0xa4;
@@ -342,6 +380,7 @@ namespace Offsets {
 
     namespace BlurEffect {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
+         inline constexpr uintptr_t Creator = 0x8e68f50;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t Size = 0xa0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84fec20;
@@ -350,18 +389,21 @@ namespace Offsets {
 
     namespace BodyColors {
          inline constexpr uintptr_t BaseClassRva = 0x84b0ea8;
+         inline constexpr uintptr_t Creator = 0x8ed4180;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b0e80;
          inline constexpr uintptr_t VTableRva = 0x7181d10;
     }
 
     namespace BodyPartDescription {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ed3ee0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1b58;
          inline constexpr uintptr_t VTableRva = 0x7187938;
     }
 
     namespace BoolValue {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb34c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b928;
          inline constexpr uintptr_t VTableRva = 0x725d220;
     }
@@ -373,6 +415,7 @@ namespace Offsets {
 
     namespace BoxHandleAdornment {
          inline constexpr uintptr_t BaseClassRva = 0x84ff558;
+         inline constexpr uintptr_t Creator = 0x8e98900;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84ff3b0;
          inline constexpr uintptr_t VTableRva = 0x71d1538;
     }
@@ -385,6 +428,7 @@ namespace Offsets {
 
     namespace BubbleChatConfiguration {
          inline constexpr uintptr_t BaseClassRva = 0x8437898;
+         inline constexpr uintptr_t Creator = 0x8ed3c90;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e340;
          inline constexpr uintptr_t VTableRva = 0x72adbc8;
     }
@@ -396,6 +440,7 @@ namespace Offsets {
 
     namespace CSGDictionaryService {
          inline constexpr uintptr_t BaseClassRva = 0x85127f0;
+         inline constexpr uintptr_t Creator = 0x8e6ad70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851dbd0;
          inline constexpr uintptr_t VTableRva = 0x7228460;
     }
@@ -415,6 +460,7 @@ namespace Offsets {
          inline constexpr uintptr_t CFrame = 0xc0;
          inline constexpr uintptr_t CameraSubject = 0xb0;
          inline constexpr uintptr_t CameraType = 0x120;
+         inline constexpr uintptr_t Creator = 0x8e98400;
          inline constexpr uintptr_t FieldOfView = 0x128;
          inline constexpr uintptr_t ImagePlaneDepth = 0x2d4;
          inline constexpr uintptr_t Position = 0xe4;
@@ -422,29 +468,34 @@ namespace Offsets {
          inline constexpr uintptr_t TypeDescriptorRva = 0x8500810;
          inline constexpr uintptr_t VTableRva = 0x7211188;
          inline constexpr uintptr_t Viewport = 0x284;
+         inline constexpr uintptr_t ViewportInt16 = 0x284;
          inline constexpr uintptr_t ViewportSize = 0x2c4;
     }
 
     namespace CanvasGroup {
          inline constexpr uintptr_t BaseClassRva = 0x8523050;
+         inline constexpr uintptr_t Creator = 0x8e64240;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8530520;
          inline constexpr uintptr_t VTableRva = 0x727c640;
     }
 
     namespace CaptureService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e63ff0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85303d8;
          inline constexpr uintptr_t VTableRva = 0x727bde8;
     }
 
     namespace ChangeHistoryService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e97ac0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850a668;
          inline constexpr uintptr_t VTableRva = 0x7200868;
     }
 
     namespace ChannelTabsConfiguration {
          inline constexpr uintptr_t BaseClassRva = 0x8437898;
+         inline constexpr uintptr_t Creator = 0x8ed3100;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e3e8;
          inline constexpr uintptr_t VTableRva = 0x72ade50;
     }
@@ -453,6 +504,7 @@ namespace Offsets {
          inline constexpr uintptr_t BaseClassRva = 0x84afbb0;
          inline constexpr uintptr_t BaseTextureId = 0xb0;
          inline constexpr uintptr_t BodyPart = 0x130;
+         inline constexpr uintptr_t Creator = 0x8ed2c60;
          inline constexpr uintptr_t MeshId = 0xe0;
          inline constexpr uintptr_t OverlayTextureId = 0x110;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84afc40;
@@ -461,18 +513,21 @@ namespace Offsets {
 
     namespace Chat {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e97870;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84fe7c8;
          inline constexpr uintptr_t VTableRva = 0x71cb000;
     }
 
     namespace ChatInputBarConfiguration {
          inline constexpr uintptr_t BaseClassRva = 0x8437898;
+         inline constexpr uintptr_t Creator = 0x8ed2970;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e490;
          inline constexpr uintptr_t VTableRva = 0x72ad920;
     }
 
     namespace ChatWindowConfiguration {
          inline constexpr uintptr_t BaseClassRva = 0x8437898;
+         inline constexpr uintptr_t Creator = 0x8ed2720;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e540;
          inline constexpr uintptr_t VTableRva = 0x72ae0c8;
     }
@@ -498,6 +553,7 @@ namespace Offsets {
 
     namespace ClickDetector {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e6cf80;
          inline constexpr uintptr_t MaxActivationDistance = 0xd0;
          inline constexpr uintptr_t MouseIcon = 0xb0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851f828;
@@ -534,6 +590,7 @@ namespace Offsets {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
          inline constexpr uintptr_t Brightness = 0xdc;
          inline constexpr uintptr_t Contrast = 0xe4;
+         inline constexpr uintptr_t Creator = 0x8e68d00;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t TintColor = 0xd0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84febf0;
@@ -542,6 +599,7 @@ namespace Offsets {
 
     namespace ColorGradingEffect {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
+         inline constexpr uintptr_t Creator = 0x8e68ab0;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t TonemapperPreset = 0xa0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84feb28;
@@ -550,6 +608,7 @@ namespace Offsets {
 
     namespace CommerceService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee9740;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84871a0;
          inline constexpr uintptr_t VTableRva = 0x7157550;
     }
@@ -614,6 +673,7 @@ namespace Offsets {
 
     namespace CreatorStoreService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eed740;
          inline constexpr uintptr_t TypeDescriptorRva = 0x849fef8;
          inline constexpr uintptr_t VTableRva = 0x71662b8;
     }
@@ -650,18 +710,21 @@ namespace Offsets {
 
     namespace Decal {
          inline constexpr uintptr_t BaseClassRva = 0x8414d58;
+         inline constexpr uintptr_t Creator = 0x8e94a20;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85258e0;
          inline constexpr uintptr_t VTableRva = 0x7240ca0;
     }
 
     namespace DeferredAssetManagerService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8f926f0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85584f8;
          inline constexpr uintptr_t VTableRva = 0x72b8048;
     }
 
     namespace DepthOfFieldEffect {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
+         inline constexpr uintptr_t Creator = 0x8e68860;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t FarIntensity = 0xa0;
          inline constexpr uintptr_t FocusDistance = 0xa4;
@@ -688,6 +751,7 @@ namespace Offsets {
     namespace DragDetector {
          inline constexpr uintptr_t ActivatedCursorIcon = 0x188;
          inline constexpr uintptr_t BaseClassRva = 0x851f828;
+         inline constexpr uintptr_t Creator = 0x8e93bc0;
          inline constexpr uintptr_t CursorIcon = 0xb0;
          inline constexpr uintptr_t MaxActivationDistance = 0xd0;
          inline constexpr uintptr_t MaxDragAngle = 0x270;
@@ -704,36 +768,42 @@ namespace Offsets {
 
     namespace EditableService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e93720;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8508a00;
          inline constexpr uintptr_t VTableRva = 0x71fbbc0;
     }
 
     namespace EventIngestService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee8180;
          inline constexpr uintptr_t TypeDescriptorRva = 0x847abe8;
          inline constexpr uintptr_t VTableRva = 0x714f850;
     }
 
     namespace ExperienceAuthService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e93280;
          inline constexpr uintptr_t TypeDescriptorRva = 0x83f1fc8;
          inline constexpr uintptr_t VTableRva = 0x70bd700;
     }
 
     namespace ExperienceNotificationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e92de0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x83f0e10;
          inline constexpr uintptr_t VTableRva = 0x70bcc48;
     }
 
     namespace ExperienceService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8f5f9d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85375e8;
          inline constexpr uintptr_t VTableRva = 0x7283430;
     }
 
     namespace ExperienceStateCaptureService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec2980;
          inline constexpr uintptr_t TypeDescriptorRva = 0x842f168;
          inline constexpr uintptr_t VTableRva = 0x71178c8;
     }
@@ -748,12 +818,14 @@ namespace Offsets {
 
     namespace FaceAnimatorService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ecfca0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b19f8;
          inline constexpr uintptr_t VTableRva = 0x71868d0;
     }
 
     namespace FaceControls {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ecfa50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1880;
          inline constexpr uintptr_t VTableRva = 0x71862b0;
     }
@@ -766,6 +838,7 @@ namespace Offsets {
 
     namespace FacialAgeEstimationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ecf800;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850baf8;
          inline constexpr uintptr_t VTableRva = 0x7206f00;
     }
@@ -815,12 +888,14 @@ namespace Offsets {
 
     namespace FeatureRestrictionManager {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e92b90;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85086e0;
          inline constexpr uintptr_t VTableRva = 0x71fb308;
     }
 
     namespace FileMesh {
          inline constexpr uintptr_t BaseClassRva = 0x8388ae8;
+         inline constexpr uintptr_t Creator = 0x8e6a420;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851d4b0;
          inline constexpr uintptr_t VTableRva = 0x72273e8;
     }
@@ -836,12 +911,14 @@ namespace Offsets {
 
     namespace FlyweightService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e91d50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85127f0;
          inline constexpr uintptr_t VTableRva = 0x7219ad0;
     }
 
     namespace Folder {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e91b00;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84fe580;
          inline constexpr uintptr_t VTableRva = 0x71ca5a0;
     }
@@ -854,12 +931,14 @@ namespace Offsets {
 
     namespace Frame {
          inline constexpr uintptr_t BaseClassRva = 0x8523050;
+         inline constexpr uintptr_t Creator = 0x8e63af0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8530280;
          inline constexpr uintptr_t VTableRva = 0x727af58;
     }
 
     namespace FriendService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e918b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84ff778;
          inline constexpr uintptr_t VTableRva = 0x71d2440;
     }
@@ -892,24 +971,28 @@ namespace Offsets {
 
     namespace GamePassService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee94f0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84870f0;
          inline constexpr uintptr_t VTableRva = 0x7156f00;
     }
 
     namespace GamepadService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e6cad0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851f1f0;
          inline constexpr uintptr_t VTableRva = 0x722ca38;
     }
 
     namespace GenerationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ecec70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854d208;
          inline constexpr uintptr_t VTableRva = 0x72a9b98;
     }
 
     namespace GenericChallengeService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e90880;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8508130;
          inline constexpr uintptr_t VTableRva = 0x71f86e0;
     }
@@ -926,6 +1009,7 @@ namespace Offsets {
 
     namespace GroupService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8ff10;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8507ea0;
          inline constexpr uintptr_t VTableRva = 0x71f8408;
     }
@@ -1025,18 +1109,21 @@ namespace Offsets {
 
     namespace HapticService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8f580;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851fa78;
          inline constexpr uintptr_t VTableRva = 0x722fb38;
     }
 
     namespace HeapProfilerService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ece560;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c3090;
          inline constexpr uintptr_t VTableRva = 0x719d780;
     }
 
     namespace HeatmapService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8ec40;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851be68;
          inline constexpr uintptr_t VTableRva = 0x7223de0;
     }
@@ -1044,6 +1131,7 @@ namespace Offsets {
     namespace Highlight {
          inline constexpr uintptr_t Adornee = 0xa0;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e8e750;
          inline constexpr uintptr_t DepthMode = 0xc8;
          inline constexpr uintptr_t Enabled = 0xdc;
          inline constexpr uintptr_t FillColor = 0xb0;
@@ -1056,12 +1144,14 @@ namespace Offsets {
 
     namespace HttpRbxApiService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8de00;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8520520;
          inline constexpr uintptr_t VTableRva = 0x72325e8;
     }
 
     namespace HttpService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8d960;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8520160;
          inline constexpr uintptr_t VTableRva = 0x7231970;
     }
@@ -1073,6 +1163,7 @@ namespace Offsets {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t BreakJointsOnDeath = 0x1d0;
          inline constexpr uintptr_t CameraOffset = 0x110;
+         inline constexpr uintptr_t Creator = 0x8ecde20;
          inline constexpr uintptr_t DisplayDistanceType = 0x174;
          inline constexpr uintptr_t DisplayName = 0xa0;
          inline constexpr uintptr_t EvaluateStateMachine = 0x1d1;
@@ -1113,36 +1204,42 @@ namespace Offsets {
 
     namespace HumanoidController {
          inline constexpr uintptr_t BaseClassRva = 0x8500d28;
+         inline constexpr uintptr_t Creator = 0x8e8d710;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8500de8;
          inline constexpr uintptr_t VTableRva = 0x71d8218;
     }
 
     namespace HumanoidDescription {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ece0c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84adff8;
          inline constexpr uintptr_t VTableRva = 0x7179f18;
     }
 
     namespace IXPService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8d470;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85074d8;
          inline constexpr uintptr_t VTableRva = 0x71f5628;
     }
 
     namespace ImageButton {
          inline constexpr uintptr_t BaseClassRva = 0x852f1b8;
+         inline constexpr uintptr_t Creator = 0x8e62480;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852ff98;
          inline constexpr uintptr_t VTableRva = 0x7278858;
     }
 
     namespace ImageLabel {
          inline constexpr uintptr_t BaseClassRva = 0x852d670;
+         inline constexpr uintptr_t Creator = 0x8e62230;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852fe48;
          inline constexpr uintptr_t VTableRva = 0x72775f8;
     }
 
     namespace InsertService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8cb30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8512738;
          inline constexpr uintptr_t VTableRva = 0x72195e0;
     }
@@ -1157,11 +1254,15 @@ namespace Offsets {
          inline constexpr uintptr_t ClassName = 0x8;
          inline constexpr uintptr_t CreatorFromClass = 0x3770bb0;
          inline constexpr uintptr_t Creator_create = 0x0;
+         inline constexpr uintptr_t Creator_isCreatable = 0x10;
+         inline constexpr uintptr_t Ctrl = 0x10;
          inline constexpr uintptr_t FromExisting = 0x1f96d60;
          inline constexpr uintptr_t GetAttribute = 0x1cebc10;
+         inline constexpr uintptr_t Name = 0x0;
          inline constexpr uintptr_t NameContainer = 0x68;
          inline constexpr uintptr_t New = 0x1f95d00;
          inline constexpr uintptr_t Parent = 0x60;
+         inline constexpr uintptr_t SetAttribute = 0x1cea340;
          inline constexpr uintptr_t SetParent = 0x1ce3bd0;
          inline constexpr uintptr_t This = 0x8;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8321a98;
@@ -1170,6 +1271,7 @@ namespace Offsets {
 
     namespace IntValue {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb26e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b610;
          inline constexpr uintptr_t VTableRva = 0x725b4c0;
     }
@@ -1216,6 +1318,7 @@ namespace Offsets {
          inline constexpr uintptr_t ClockTime = 0xb0;
          inline constexpr uintptr_t ColorShift_Bottom = 0xc4;
          inline constexpr uintptr_t ColorShift_Top = 0xd0;
+         inline constexpr uintptr_t Creator = 0x8e8b5c0;
          inline constexpr uintptr_t EnvironmentDiffuseScale = 0x104;
          inline constexpr uintptr_t EnvironmentSpecularScale = 0x108;
          inline constexpr uintptr_t ExposureCompensation = 0x10c;
@@ -1238,14 +1341,26 @@ namespace Offsets {
          inline constexpr uintptr_t VTableRva = 0x71f3498;
     }
 
+    namespace LightingParameters {
+         inline constexpr uintptr_t GeographicLatitude = 0x11c;
+         inline constexpr uintptr_t LightColor = 0x14c;
+         inline constexpr uintptr_t LightDirection = 0x158;
+         inline constexpr uintptr_t SkyAmbient = 0x140;
+         inline constexpr uintptr_t Source = 0x164;
+         inline constexpr uintptr_t TrueMoonPosition = 0x174;
+         inline constexpr uintptr_t TrueSunPosition = 0x168;
+    }
+
     namespace LineHandleAdornment {
          inline constexpr uintptr_t BaseClassRva = 0x84ff558;
+         inline constexpr uintptr_t Creator = 0x8e8b370;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84ff1d0;
          inline constexpr uintptr_t VTableRva = 0x71d0e80;
     }
 
     namespace LinkingService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fc7a90;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8561d78;
          inline constexpr uintptr_t VTableRva = 0x72c0ab8;
     }
@@ -1253,6 +1368,7 @@ namespace Offsets {
     namespace LocalScript {
          inline constexpr uintptr_t BaseClassRva = 0x84c0040;
          inline constexpr uintptr_t ByteCode = 0x178;
+         inline constexpr uintptr_t Creator = 0x8ecd730;
          inline constexpr uintptr_t GUID = 0xb8;
          inline constexpr uintptr_t Hash = 0x188;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c2fe0;
@@ -1267,24 +1383,28 @@ namespace Offsets {
 
     namespace LocalizationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eea520;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8495510;
          inline constexpr uintptr_t VTableRva = 0x715dff0;
     }
 
     namespace LocalizationTable {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8eea280;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8494518;
          inline constexpr uintptr_t VTableRva = 0x715d3d8;
     }
 
     namespace LodDataService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8ae30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8506aa8;
          inline constexpr uintptr_t VTableRva = 0x71f2740;
     }
 
     namespace LogService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8abe0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85125d8;
          inline constexpr uintptr_t VTableRva = 0x7219250;
     }
@@ -1356,12 +1476,27 @@ namespace Offsets {
          inline constexpr uintptr_t luaB_tostring = 0x23cb450;
          inline constexpr uintptr_t luaB_type = 0x23c88b0;
          inline constexpr uintptr_t luaB_typeof = 0x23c9360;
+         inline constexpr uintptr_t lua_checkstack = 0x1ea77d0;
          inline constexpr uintptr_t print_wrap = 0x206c480;
          inline constexpr uintptr_t require = 0x206c5a0;
     }
 
+    namespace LuauGlobal {
+         inline constexpr uintptr_t dummynode = 0x6858f30;
+         inline constexpr uintptr_t page_next_all = 0x8;
+    }
+
+    namespace LuauObject {
+         inline constexpr uintptr_t page_block = 0x24;
+         inline constexpr uintptr_t page_data = 0x40;
+         inline constexpr uintptr_t page_size = 0x20;
+         inline constexpr uintptr_t string_data = 0x18;
+         inline constexpr uintptr_t string_len = 0x14;
+    }
+
     namespace MarketplaceService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee92a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8486658;
          inline constexpr uintptr_t VTableRva = 0x7156270;
     }
@@ -1401,6 +1536,7 @@ namespace Offsets {
 
     namespace MaterialService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e8a290;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85067f8;
          inline constexpr uintptr_t VTableRva = 0x71f18a0;
     }
@@ -1417,6 +1553,7 @@ namespace Offsets {
 
     namespace MemStorageService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e70ef0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852a408;
          inline constexpr uintptr_t VTableRva = 0x7255c60;
     }
@@ -1442,6 +1579,7 @@ namespace Offsets {
 
     namespace MeshPart {
          inline constexpr uintptr_t BaseClassRva = 0x8411850;
+         inline constexpr uintptr_t Creator = 0x8ebbb90;
          inline constexpr uintptr_t MeshId = 0x310;
          inline constexpr uintptr_t MeshSize = 0x208;
          inline constexpr uintptr_t Texture = 0x340;
@@ -1451,12 +1589,14 @@ namespace Offsets {
 
     namespace MessageBusService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eeb450;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8499e40;
          inline constexpr uintptr_t VTableRva = 0x7161b08;
     }
 
     namespace MicroProfilerService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eccda0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854d898;
          inline constexpr uintptr_t VTableRva = 0x72ab048;
     }
@@ -1470,6 +1610,7 @@ namespace Offsets {
 
     namespace Model {
          inline constexpr uintptr_t BaseClassRva = 0x8322420;
+         inline constexpr uintptr_t Creator = 0x8ebb850;
          inline constexpr uintptr_t PrimaryPart = 0x248;
          inline constexpr uintptr_t Scale = 0x134;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84011b0;
@@ -1478,6 +1619,7 @@ namespace Offsets {
 
     namespace ModerationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e888f0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85056e8;
          inline constexpr uintptr_t VTableRva = 0x71ee408;
     }
@@ -1485,6 +1627,7 @@ namespace Offsets {
     namespace ModuleScript {
          inline constexpr uintptr_t BaseClassRva = 0x84bfaa8;
          inline constexpr uintptr_t ByteCode = 0x120;
+         inline constexpr uintptr_t Creator = 0x8eccb50;
          inline constexpr uintptr_t GUID = 0xb8;
          inline constexpr uintptr_t IsCoreScript = 0x93;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c2ae8;
@@ -1493,18 +1636,21 @@ namespace Offsets {
 
     namespace Motor {
          inline constexpr uintptr_t BaseClassRva = 0x8414608;
+         inline constexpr uintptr_t Creator = 0x8ebb160;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8413e68;
          inline constexpr uintptr_t VTableRva = 0x70f20b0;
     }
 
     namespace Motor6D {
          inline constexpr uintptr_t BaseClassRva = 0x8413e68;
+         inline constexpr uintptr_t Creator = 0x8ebb600;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8413eb0;
          inline constexpr uintptr_t VTableRva = 0x70f1d50;
     }
 
     namespace MouseService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e6b940;
          inline constexpr uintptr_t InputObject = 0xe8;
          inline constexpr uintptr_t InputObject2 = 0xf8;
          inline constexpr uintptr_t MousePosition = 0xbc;
@@ -1515,18 +1661,21 @@ namespace Offsets {
 
     namespace NetworkClient {
          inline constexpr uintptr_t BaseClassRva = 0x8543ba0;
+         inline constexpr uintptr_t Creator = 0x8f62d70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8543c80;
          inline constexpr uintptr_t VTableRva = 0x729e2f8;
     }
 
     namespace NoCollisionConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ebaec0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8321f48;
          inline constexpr uintptr_t VTableRva = 0x70ecf30;
     }
 
     namespace NonReplicatedCSGDictionaryService {
          inline constexpr uintptr_t BaseClassRva = 0x85127f0;
+         inline constexpr uintptr_t Creator = 0x8e69890;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851d508;
          inline constexpr uintptr_t VTableRva = 0x72263c0;
     }
@@ -1539,6 +1688,7 @@ namespace Offsets {
 
     namespace NumberValue {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb2490;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b598;
          inline constexpr uintptr_t VTableRva = 0x725ad78;
     }
@@ -1551,6 +1701,7 @@ namespace Offsets {
 
     namespace ObjectValue {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb21f0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b470;
          inline constexpr uintptr_t VTableRva = 0x725a620;
     }
@@ -1569,24 +1720,28 @@ namespace Offsets {
 
     namespace Packages {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ecbf60;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850b858;
          inline constexpr uintptr_t VTableRva = 0x7206028;
     }
 
     namespace Pants {
          inline constexpr uintptr_t BaseClassRva = 0x84b0fb0;
+         inline constexpr uintptr_t Creator = 0x8ecbd10;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b0f30;
          inline constexpr uintptr_t VTableRva = 0x7181fa0;
     }
 
     namespace Part {
          inline constexpr uintptr_t BaseClassRva = 0x8411f50;
+         inline constexpr uintptr_t Creator = 0x8eba580;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8411ff8;
          inline constexpr uintptr_t VTableRva = 0x70ebbd0;
     }
 
     namespace PartOperation {
          inline constexpr uintptr_t BaseClassRva = 0x8411850;
+         inline constexpr uintptr_t Creator = 0x8eba7d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8413580;
          inline constexpr uintptr_t VTableRva = 0x70ea300;
     }
@@ -1595,6 +1750,7 @@ namespace Offsets {
          inline constexpr uintptr_t Acceleration = 0x4e8;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t Brightness = 0x544;
+         inline constexpr uintptr_t Creator = 0x8e87110;
          inline constexpr uintptr_t Drag = 0x548;
          inline constexpr uintptr_t Lifetime = 0x50c;
          inline constexpr uintptr_t LightEmission = 0x560;
@@ -1614,6 +1770,7 @@ namespace Offsets {
 
     namespace PathfindingService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e59920;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8350618;
          inline constexpr uintptr_t VTableRva = 0x7048de0;
     }
@@ -1632,24 +1789,28 @@ namespace Offsets {
 
     namespace PlaceSettings {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ecb870;
          inline constexpr uintptr_t TypeDescriptorRva = 0x850b778;
          inline constexpr uintptr_t VTableRva = 0x7205d10;
     }
 
     namespace PlatformCloudStorageService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fa6150;
          inline constexpr uintptr_t TypeDescriptorRva = 0x855cff8;
          inline constexpr uintptr_t VTableRva = 0x72bd430;
     }
 
     namespace PlatformFriendsService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fa63a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x855d400;
          inline constexpr uintptr_t VTableRva = 0x72bd7a8;
     }
 
     namespace PlatformLibraries {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e867c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8504560;
          inline constexpr uintptr_t VTableRva = 0x71ebb68;
     }
@@ -1658,6 +1819,7 @@ namespace Offsets {
          inline constexpr uintptr_t AccountAge = 0x384;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t CameraMode = 0x398;
+         inline constexpr uintptr_t Creator = 0x8e6e1c0;
          inline constexpr uintptr_t DisplayName = 0x120;
          inline constexpr uintptr_t HealthDisplayDistance = 0x3c0;
          inline constexpr uintptr_t LocalPlayer = 0x118;
@@ -1680,18 +1842,21 @@ namespace Offsets {
 
     namespace PlayerEmulatorService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eea030;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84931a0;
          inline constexpr uintptr_t VTableRva = 0x715c4e8;
     }
 
     namespace PlayerGui {
          inline constexpr uintptr_t BaseClassRva = 0x852f308;
+         inline constexpr uintptr_t Creator = 0x8e61150;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852f330;
          inline constexpr uintptr_t VTableRva = 0x7270e58;
     }
 
     namespace PlayerHydrationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e6ea00;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851bda0;
          inline constexpr uintptr_t VTableRva = 0x7223b78;
     }
@@ -1703,6 +1868,7 @@ namespace Offsets {
 
     namespace PlayerScripts {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e6df70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8528590;
          inline constexpr uintptr_t VTableRva = 0x724f5d8;
     }
@@ -1715,12 +1881,14 @@ namespace Offsets {
 
     namespace PointsService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e860c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8504508;
          inline constexpr uintptr_t VTableRva = 0x71eb660;
     }
 
     namespace PolicyService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee9de0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8493058;
          inline constexpr uintptr_t VTableRva = 0x715bf30;
     }
@@ -1732,8 +1900,10 @@ namespace Offsets {
          inline constexpr uintptr_t Geometry = 0x210;
          inline constexpr uintptr_t Material = 0x256;
          inline constexpr uintptr_t MaterialType = 0x256;
+         inline constexpr uintptr_t Orientation = 0xb0;
          inline constexpr uintptr_t Owner = 0x220;
          inline constexpr uintptr_t Position = 0xd4;
+         inline constexpr uintptr_t PrimitiveFlags = 0x1be;
          inline constexpr uintptr_t Rotation = 0xb0;
          inline constexpr uintptr_t Size = 0x1c4;
          inline constexpr uintptr_t Validate = 0x6;
@@ -1749,6 +1919,7 @@ namespace Offsets {
     namespace ProximityPrompt {
          inline constexpr uintptr_t ActionText = 0x98;
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e856e0;
          inline constexpr uintptr_t Enabled = 0x11e;
          inline constexpr uintptr_t GamepadKeyCode = 0x104;
          inline constexpr uintptr_t HoldDuration = 0x108;
@@ -1762,12 +1933,21 @@ namespace Offsets {
 
     namespace ProximityPromptService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e85490;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8503fc0;
          inline constexpr uintptr_t VTableRva = 0x71e9bb8;
     }
 
+    namespace RBXtransport {
+         inline constexpr uintptr_t AppRTTI = 0x78f2c20;
+         inline constexpr uintptr_t ClientDestructor = 0x3ff1210;
+         inline constexpr uintptr_t ClientRtti = 0x79658d8;
+         inline constexpr uintptr_t ClientVTable = 0x7221ab8;
+    }
+
     namespace RakNet {
          inline constexpr uintptr_t Connect = 0x2d9f1c0;
+         inline constexpr uintptr_t ConvertItemEnumToString = 0x4a838b0;
          inline constexpr uintptr_t DeallocatePacket = 0x2da18a0;
          inline constexpr uintptr_t Receive = 0x2da1200;
          inline constexpr uintptr_t Send = 0x2da0b10;
@@ -1782,18 +1962,31 @@ namespace Offsets {
          inline constexpr uintptr_t RaycastBoundFn = 0xb0;
          inline constexpr uintptr_t RaycastBoundFnRva = 0xd16f20;
          inline constexpr uintptr_t RaycastDescriptorRva = 0x86fb760;
+         inline constexpr uintptr_t SphereCast = 0xd17540;
     }
 
     namespace RbxAnalyticsService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ee7130;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8479130;
          inline constexpr uintptr_t VTableRva = 0x714ca38;
     }
 
     namespace RecommendationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8f620b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8547840;
          inline constexpr uintptr_t VTableRva = 0x72a3ba8;
+    }
+
+    namespace Reflection {
+         inline constexpr uintptr_t ClassDescCreatable = 0x1c4;
+         inline constexpr uintptr_t CreatorTable = 0x8efb708;
+         inline constexpr uintptr_t EntryValue = 0x8;
+         inline constexpr uintptr_t TableEmpty = 0x0;
+         inline constexpr uintptr_t TableEnd = 0x8;
+         inline constexpr uintptr_t TableStart = 0x0;
+         inline constexpr uintptr_t TableStride = 0x10;
     }
 
     namespace RegionNode {
@@ -1808,6 +2001,7 @@ namespace Offsets {
 
     namespace RemoteEvent {
          inline constexpr uintptr_t BaseClassRva = 0x8511170;
+         inline constexpr uintptr_t Creator = 0x8e84450;
          inline constexpr uintptr_t FireServer = 0x3979000;
          inline constexpr uintptr_t InstanceArgumentMeta0 = 0x8efb800;
          inline constexpr uintptr_t InstanceArgumentMeta1 = 0x8e2e240;
@@ -1819,6 +2013,7 @@ namespace Offsets {
 
     namespace RemoteFunction {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e84200;
          inline constexpr uintptr_t InvokeServer = 0x3a4b5b0;
          inline constexpr uintptr_t OnClientInvoke = 0x3a4bd20;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511f80;
@@ -1831,47 +2026,63 @@ namespace Offsets {
 
     namespace RenderJob {
          inline constexpr uintptr_t FakeDataModel = 0x38;
+         inline constexpr uintptr_t FrameDt = 0xc0;
+         inline constexpr uintptr_t FrameDtAlt = 0xb8;
          inline constexpr uintptr_t RealDataModel = 0x1f0;
          inline constexpr uintptr_t RenderView = 0x1e0;
     }
 
     namespace RenderView {
          inline constexpr uintptr_t DeviceD3D11 = 0x10;
+         inline constexpr uintptr_t LightingValid = 0x0;
+         inline constexpr uintptr_t RenderValid = 0x0;
+         inline constexpr uintptr_t SkyValid = 0x0;
          inline constexpr uintptr_t VisualEngine = 0x20;
     }
 
     namespace ReplicatedFirst {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e83d60;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8503d80;
          inline constexpr uintptr_t VTableRva = 0x71e8db8;
     }
 
     namespace ReplicatedStorage {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e70a30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8529908;
          inline constexpr uintptr_t VTableRva = 0x7253f28;
     }
 
     namespace RigidConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x8321ed8;
+         inline constexpr uintptr_t Creator = 0x8eb92e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8412808;
          inline constexpr uintptr_t VTableRva = 0x70e31c0;
     }
 
     namespace RobloxReplicatedStorage {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e707e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85298d0;
          inline constexpr uintptr_t VTableRva = 0x72537b0;
     }
 
     namespace RobloxServerStorage {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e70590;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8529758;
          inline constexpr uintptr_t VTableRva = 0x7253518;
     }
 
+    namespace RobloxString {
+         inline constexpr uintptr_t Size = 0x10;
+         inline constexpr uintptr_t SsoCapacity = 0xf;
+    }
+
     namespace RtMessagingService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec8d30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b1260;
          inline constexpr uintptr_t VTableRva = 0x7183fd0;
     }
@@ -1881,7 +2092,6 @@ namespace Offsets {
          inline constexpr uintptr_t HeartbeatTask = 0xd8;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511e88;
          inline constexpr uintptr_t VTableRva = 0x7217738;
-         inline constexpr uintptr_t HeartbeatFPS = 0xC8;
     }
 
     namespace RunningAverageItemDouble {
@@ -1898,6 +2108,7 @@ namespace Offsets {
 
     namespace RuntimeContentService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e82a80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511d68;
          inline constexpr uintptr_t VTableRva = 0x7216bf8;
     }
@@ -1910,12 +2121,14 @@ namespace Offsets {
 
     namespace SafetyService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec8880;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c52c0;
          inline constexpr uintptr_t VTableRva = 0x71a1818;
     }
 
     namespace ScreenGui {
          inline constexpr uintptr_t BaseClassRva = 0x8473310;
+         inline constexpr uintptr_t Creator = 0x8e60cb0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852f878;
          inline constexpr uintptr_t VTableRva = 0x72734e0;
     }
@@ -1929,6 +2142,7 @@ namespace Offsets {
     namespace Script {
          inline constexpr uintptr_t BaseClassRva = 0x84bfb30;
          inline constexpr uintptr_t ByteCode = 0x178;
+         inline constexpr uintptr_t Creator = 0x8ec7ca0;
          inline constexpr uintptr_t GUID = 0xb8;
          inline constexpr uintptr_t Hash = 0x188;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c0040;
@@ -1937,20 +2151,24 @@ namespace Offsets {
 
     namespace ScriptContext {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec8630;
+         inline constexpr uintptr_t Resume = 0x1fb64a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84bfc38;
          inline constexpr uintptr_t VTable = 0x7198958;
          inline constexpr uintptr_t VTableRva = 0x7198958;
-         inline constexpr uintptr_t VmWrapper = 0x560;
+         inline constexpr uintptr_t VmWrapper = 0x858;
     }
 
     namespace ScriptProfilerService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec7ef0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c0120;
          inline constexpr uintptr_t VTableRva = 0x7199f88;
     }
 
     namespace ScriptRegistrationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec7a50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84c0008;
          inline constexpr uintptr_t VTableRva = 0x71993a0;
     }
@@ -1963,12 +2181,14 @@ namespace Offsets {
 
     namespace ScrollingFrame {
          inline constexpr uintptr_t BaseClassRva = 0x8523050;
+         inline constexpr uintptr_t Creator = 0x8e60a60;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852f678;
          inline constexpr uintptr_t VTableRva = 0x7271640;
     }
 
     namespace Seat {
          inline constexpr uintptr_t BaseClassRva = 0x8411ff8;
+         inline constexpr uintptr_t Creator = 0x8eb8210;
          inline constexpr uintptr_t Occupant = 0x200;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84124b0;
          inline constexpr uintptr_t VTableRva = 0x70e06c0;
@@ -1988,23 +2208,27 @@ namespace Offsets {
 
     namespace SessionService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e5acd0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x83537a8;
          inline constexpr uintptr_t VTableRva = 0x704c7d0;
     }
 
     namespace SharedTableRegistry {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec7320;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84bfed8;
          inline constexpr uintptr_t VTableRva = 0x7198ea8;
     }
 
     namespace Shirt {
          inline constexpr uintptr_t BaseClassRva = 0x84b0fb0;
+         inline constexpr uintptr_t Creator = 0x8ec6e80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b0cc8;
          inline constexpr uintptr_t VTableRva = 0x7182810;
     }
 
     namespace Signals {
+         inline constexpr uintptr_t Disconnect = 0x1eaf6e0;
          inline constexpr uintptr_t FireMouseClick = 0xf8;
          inline constexpr uintptr_t FireMouseHoverEnter = 0x108;
          inline constexpr uintptr_t FireMouseHoverLeave = 0x110;
@@ -2014,6 +2238,8 @@ namespace Offsets {
 
     namespace Sky {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e80470;
+         inline constexpr uintptr_t DrawSkyEnv = 0x3ccf420;
          inline constexpr uintptr_t MoonAngularSize = 0x22c;
          inline constexpr uintptr_t MoonTextureId = 0xb0;
          inline constexpr uintptr_t SkyboxBk = 0xe0;
@@ -2032,18 +2258,21 @@ namespace Offsets {
 
     namespace SlimAnimationReplicationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7ff80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8502f80;
          inline constexpr uintptr_t VTableRva = 0x71e3598;
     }
 
     namespace SlimContentProvider {
          inline constexpr uintptr_t BaseClassRva = 0x8478388;
+         inline constexpr uintptr_t Creator = 0x8ee6a40;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8478460;
          inline constexpr uintptr_t VTableRva = 0x714b858;
     }
 
     namespace SlimReplicationService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7fae0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8502cd0;
          inline constexpr uintptr_t VTableRva = 0x71e2bc8;
     }
@@ -2056,12 +2285,14 @@ namespace Offsets {
 
     namespace Snap {
          inline constexpr uintptr_t BaseClassRva = 0x8414608;
+         inline constexpr uintptr_t Creator = 0x8eb7820;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8414360;
          inline constexpr uintptr_t VTableRva = 0x70f2b98;
     }
 
     namespace SocialService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7f1a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511a88;
          inline constexpr uintptr_t VTableRva = 0x72162d8;
     }
@@ -2074,6 +2305,7 @@ namespace Offsets {
 
     namespace Sound {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec64e0;
          inline constexpr uintptr_t IsPlaying = 0x118;
          inline constexpr uintptr_t Looped = 0x115;
          inline constexpr uintptr_t PlaybackSpeed = 0xfc;
@@ -2088,12 +2320,14 @@ namespace Offsets {
 
     namespace SoundGroup {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec6790;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8539fe8;
          inline constexpr uintptr_t VTableRva = 0x7289930;
     }
 
     namespace SoundService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7ec80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8539378;
          inline constexpr uintptr_t VTableRva = 0x72849a8;
     }
@@ -2101,7 +2335,8 @@ namespace Offsets {
     namespace SpawnLocation {
          inline constexpr uintptr_t AllowTeamChangeOnTouch = 0x1d8;
          inline constexpr uintptr_t BaseClassRva = 0x8411ff8;
-         inline constexpr uintptr_t Enabled = 0x145;
+         inline constexpr uintptr_t Creator = 0x8eb75d0;
+         inline constexpr uintptr_t Enabled = 0x1d9;
          inline constexpr uintptr_t ForcefieldDuration = 0x1d0;
          inline constexpr uintptr_t Neutral = 0x1da;
          inline constexpr uintptr_t TeamColor = 0x1d4;
@@ -2117,6 +2352,7 @@ namespace Offsets {
 
     namespace SpecialMesh {
          inline constexpr uintptr_t BaseClassRva = 0x851d4b0;
+         inline constexpr uintptr_t Creator = 0x8e69640;
          inline constexpr uintptr_t MeshId = 0xe0;
          inline constexpr uintptr_t Offset = 0xa0;
          inline constexpr uintptr_t Scale = 0xac;
@@ -2126,12 +2362,14 @@ namespace Offsets {
 
     namespace StarterCharacterScripts {
          inline constexpr uintptr_t BaseClassRva = 0x8528448;
+         inline constexpr uintptr_t Creator = 0x8e7de80;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85283d8;
          inline constexpr uintptr_t VTableRva = 0x724f840;
     }
 
     namespace StarterGear {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e7dc30;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8525c98;
          inline constexpr uintptr_t VTableRva = 0x7243308;
     }
@@ -2150,12 +2388,14 @@ namespace Offsets {
 
     namespace StarterPlayer {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e6d790;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8528660;
          inline constexpr uintptr_t VTableRva = 0x7250008;
     }
 
     namespace StarterPlayerScripts {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e6d540;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8528448;
          inline constexpr uintptr_t VTableRva = 0x724faa8;
     }
@@ -2175,48 +2415,56 @@ namespace Offsets {
 
     namespace Status {
          inline constexpr uintptr_t BaseClassRva = 0x84011b0;
+         inline constexpr uintptr_t Creator = 0x8ec5df0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b0bb8;
          inline constexpr uintptr_t VTableRva = 0x7181508;
     }
 
     namespace StringValue {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb1d50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b4f0;
          inline constexpr uintptr_t VTableRva = 0x725a3a8;
     }
 
     namespace StudioData {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7d2c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8502138;
          inline constexpr uintptr_t VTableRva = 0x71de9c8;
     }
 
     namespace StyleLink {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8eef9e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84a3c18;
          inline constexpr uintptr_t VTableRva = 0x716c2f0;
     }
 
     namespace StyleRule {
          inline constexpr uintptr_t BaseClassRva = 0x84a39b8;
+         inline constexpr uintptr_t Creator = 0x8eef790;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84a3b58;
          inline constexpr uintptr_t VTableRva = 0x716bdc0;
     }
 
     namespace StyleSheet {
          inline constexpr uintptr_t BaseClassRva = 0x84a39b8;
+         inline constexpr uintptr_t Creator = 0x8eef540;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84a3950;
          inline constexpr uintptr_t VTableRva = 0x716bb48;
     }
 
     namespace StylingService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eef2d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84a35f8;
          inline constexpr uintptr_t VTableRva = 0x716b630;
     }
 
     namespace SunRaysEffect {
          inline constexpr uintptr_t BaseClassRva = 0x84fe9a8;
+         inline constexpr uintptr_t Creator = 0x8e68170;
          inline constexpr uintptr_t Enabled = 0x98;
          inline constexpr uintptr_t Intensity = 0xa0;
          inline constexpr uintptr_t Spread = 0xa4;
@@ -2229,6 +2477,7 @@ namespace Offsets {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t Color = 0x1c0;
          inline constexpr uintptr_t ColorMap = 0xb0;
+         inline constexpr uintptr_t Creator = 0x8e7d070;
          inline constexpr uintptr_t EmissiveMaskContent = 0xe0;
          inline constexpr uintptr_t EmissiveStrength = 0x1dc;
          inline constexpr uintptr_t EmissiveTint = 0x1cc;
@@ -2239,23 +2488,31 @@ namespace Offsets {
          inline constexpr uintptr_t VTableRva = 0x71de738;
     }
 
+    namespace Task {
+         inline constexpr uintptr_t Desynchronize = 0x2073630;
+         inline constexpr uintptr_t Synchronize = 0x20730d0;
+         inline constexpr uintptr_t Wait = 0x2075060;
+    }
+
     namespace TaskScheduler {
+         inline constexpr uintptr_t Creator = 0x8e7c970;
          inline constexpr uintptr_t JobEnd = 0xd0;
          inline constexpr uintptr_t JobName = 0x18;
          inline constexpr uintptr_t JobStart = 0xc8;
-         inline constexpr uintptr_t MaxFPS = 0xb0;
          inline constexpr uintptr_t Pointer = 0x8f17a58;
     }
 
     namespace Team {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
          inline constexpr uintptr_t BrickColor = 0xa0;
+         inline constexpr uintptr_t Creator = 0x8e7c4d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8501c10;
          inline constexpr uintptr_t VTableRva = 0x71dc730;
     }
 
     namespace Teams {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7c280;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8501888;
          inline constexpr uintptr_t VTableRva = 0x71dbf70;
     }
@@ -2267,6 +2524,7 @@ namespace Offsets {
 
     namespace TelemetryService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fa6880;
          inline constexpr uintptr_t TypeDescriptorRva = 0x855e3b0;
          inline constexpr uintptr_t VTableRva = 0x72be5b0;
     }
@@ -2285,6 +2543,7 @@ namespace Offsets {
 
     namespace Terrain {
          inline constexpr uintptr_t BaseClassRva = 0x8322448;
+         inline constexpr uintptr_t Creator = 0x8e749e0;
          inline constexpr uintptr_t GrassLength = 0x1d8;
          inline constexpr uintptr_t MaterialColors = 0x4a8;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511568;
@@ -2310,18 +2569,21 @@ namespace Offsets {
 
     namespace TestService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7aae0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8511948;
          inline constexpr uintptr_t VTableRva = 0x72155c8;
     }
 
     namespace TextBox {
          inline constexpr uintptr_t BaseClassRva = 0x8523050;
+         inline constexpr uintptr_t Creator = 0x8e5fe20;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852d370;
          inline constexpr uintptr_t VTableRva = 0x7261688;
     }
 
     namespace TextBoxService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e7a640;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85014d8;
          inline constexpr uintptr_t VTableRva = 0x71db388;
     }
@@ -2330,6 +2592,7 @@ namespace Offsets {
          inline constexpr uintptr_t AutoButtonColor = 0x6ac;
          inline constexpr uintptr_t BaseClassRva = 0x852f1b8;
          inline constexpr uintptr_t ContentText = 0xcb0;
+         inline constexpr uintptr_t Creator = 0x8e5fbd0;
          inline constexpr uintptr_t LineHeight = 0xd78;
          inline constexpr uintptr_t LocalizedText = 0xd10;
          inline constexpr uintptr_t MaxVisibleGraphemes = 0xd7c;
@@ -2354,24 +2617,28 @@ namespace Offsets {
 
     namespace TextChannel {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec56a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e768;
          inline constexpr uintptr_t VTableRva = 0x72b01b0;
     }
 
     namespace TextChatCommand {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec51b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854e5e8;
          inline constexpr uintptr_t VTableRva = 0x72aece8;
     }
 
     namespace TextChatConfigurations {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec4f60;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8437898;
          inline constexpr uintptr_t VTableRva = 0x711d210;
     }
 
     namespace TextChatService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec4730;
          inline constexpr uintptr_t TypeDescriptorRva = 0x854dbf0;
          inline constexpr uintptr_t VTableRva = 0x72ac2d8;
     }
@@ -2379,6 +2646,7 @@ namespace Offsets {
     namespace TextLabel {
          inline constexpr uintptr_t BaseClassRva = 0x852d670;
          inline constexpr uintptr_t ContentText = 0xa30;
+         inline constexpr uintptr_t Creator = 0x8e5f490;
          inline constexpr uintptr_t LineHeight = 0xaf8;
          inline constexpr uintptr_t LocalizedText = 0xa90;
          inline constexpr uintptr_t MaxVisibleGraphemes = 0xafc;
@@ -2407,12 +2675,14 @@ namespace Offsets {
 
     namespace TextSource {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8ec44e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8327568;
          inline constexpr uintptr_t VTableRva = 0x72ab398;
     }
 
     namespace Texture {
          inline constexpr uintptr_t BaseClassRva = 0x85258e0;
+         inline constexpr uintptr_t Creator = 0x8e79f50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8525868;
          inline constexpr uintptr_t VTableRva = 0x72408e0;
     }
@@ -2430,6 +2700,7 @@ namespace Offsets {
 
     namespace TimerService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e79aa0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85012a8;
          inline constexpr uintptr_t VTableRva = 0x71da4a8;
     }
@@ -2438,6 +2709,7 @@ namespace Offsets {
          inline constexpr uintptr_t Activate = 0x355fe80;
          inline constexpr uintptr_t BaseClassRva = 0x84015e8;
          inline constexpr uintptr_t CanBeDropped = 0x4a8;
+         inline constexpr uintptr_t Creator = 0x8e79830;
          inline constexpr uintptr_t Deactivate = 0x355ff30;
          inline constexpr uintptr_t Enabled = 0x4a9;
          inline constexpr uintptr_t Grip = 0x49c;
@@ -2463,12 +2735,14 @@ namespace Offsets {
 
     namespace TouchTransmitter {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e79390;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851f920;
          inline constexpr uintptr_t VTableRva = 0x722eee0;
     }
 
     namespace TraceRouteService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8f63dc0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8546290;
          inline constexpr uintptr_t VTableRva = 0x72a2700;
     }
@@ -2497,6 +2771,7 @@ namespace Offsets {
 
     namespace UIAspectRatioConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x852dff0;
+         inline constexpr uintptr_t Creator = 0x8e5efa0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852eaf0;
          inline constexpr uintptr_t VTableRva = 0x726c7d0;
     }
@@ -2521,30 +2796,35 @@ namespace Offsets {
 
     namespace UICorner {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5e3e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852ea20;
          inline constexpr uintptr_t VTableRva = 0x726af18;
     }
 
     namespace UIDragDetectorService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e5dea0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x853fbf0;
          inline constexpr uintptr_t VTableRva = 0x7298650;
     }
 
     namespace UIFlexItem {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5dc50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e9a0;
          inline constexpr uintptr_t VTableRva = 0x726a7a0;
     }
 
     namespace UIGradient {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5da00;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e8f0;
          inline constexpr uintptr_t VTableRva = 0x726a528;
     }
 
     namespace UIGridLayout {
          inline constexpr uintptr_t BaseClassRva = 0x852e2a0;
+         inline constexpr uintptr_t Creator = 0x8e5d7b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e848;
          inline constexpr uintptr_t VTableRva = 0x726a008;
     }
@@ -2563,36 +2843,42 @@ namespace Offsets {
 
     namespace UIListLayout {
          inline constexpr uintptr_t BaseClassRva = 0x852e2a0;
+         inline constexpr uintptr_t Creator = 0x8e5d0c0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e7c8;
          inline constexpr uintptr_t VTableRva = 0x72692f8;
     }
 
     namespace UIPadding {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5ce70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e720;
          inline constexpr uintptr_t VTableRva = 0x7269080;
     }
 
     namespace UIScale {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5c980;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e5a8;
          inline constexpr uintptr_t VTableRva = 0x7268660;
     }
 
     namespace UISizeConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x852dff0;
+         inline constexpr uintptr_t Creator = 0x8e5c4e0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e4a8;
          inline constexpr uintptr_t VTableRva = 0x7267c70;
     }
 
     namespace UIStroke {
          inline constexpr uintptr_t BaseClassRva = 0x852e070;
+         inline constexpr uintptr_t Creator = 0x8e5c290;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e420;
          inline constexpr uintptr_t VTableRva = 0x7267760;
     }
 
     namespace UITextSizeConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x852dff0;
+         inline constexpr uintptr_t Creator = 0x8e5bdf0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852e200;
          inline constexpr uintptr_t VTableRva = 0x7266cd0;
     }
@@ -2600,12 +2886,14 @@ namespace Offsets {
     namespace UnionOperation {
          inline constexpr uintptr_t AssetId = 0x310;
          inline constexpr uintptr_t BaseClassRva = 0x8413580;
+         inline constexpr uintptr_t Creator = 0x8e693f0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84137e8;
          inline constexpr uintptr_t VTableRva = 0x70e9710;
     }
 
     namespace UserInputService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e6b470;
          inline constexpr uintptr_t TypeDescriptorRva = 0x851f0d8;
          inline constexpr uintptr_t VTableRva = 0x722c270;
          inline constexpr uintptr_t WindowInputState = 0x288;
@@ -2613,14 +2901,20 @@ namespace Offsets {
 
     namespace UserService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e78050;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8500ee0;
          inline constexpr uintptr_t VTableRva = 0x71d8760;
     }
 
     namespace VRService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e77ba0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84fedd8;
          inline constexpr uintptr_t VTableRva = 0x71cd6e0;
+    }
+
+    namespace Value {
+         inline constexpr uintptr_t Value = 0xa0;
     }
 
     namespace ValueBase {
@@ -2631,12 +2925,14 @@ namespace Offsets {
 
     namespace Vector3Value {
          inline constexpr uintptr_t BaseClassRva = 0x83b4038;
+         inline constexpr uintptr_t Creator = 0x8eb1b00;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852b3f0;
          inline constexpr uintptr_t VTableRva = 0x72599f8;
     }
 
     namespace VehicleSeat {
          inline constexpr uintptr_t BaseClassRva = 0x8322448;
+         inline constexpr uintptr_t Creator = 0x8eb60b0;
          inline constexpr uintptr_t MaxSpeed = 0x210;
          inline constexpr uintptr_t SteerFloat = 0x214;
          inline constexpr uintptr_t ThrottleFloat = 0x218;
@@ -2648,30 +2944,35 @@ namespace Offsets {
 
     namespace VideoCaptureService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eb49b0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852c1e8;
          inline constexpr uintptr_t VTableRva = 0x725f1f0;
     }
 
     namespace VideoScreenCaptureService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eb3bd0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8522a08;
          inline constexpr uintptr_t VTableRva = 0x723b8f0;
     }
 
     namespace VideoService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8eb3960;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852c0f8;
          inline constexpr uintptr_t VTableRva = 0x725dbd0;
     }
 
     namespace ViewportFrame {
          inline constexpr uintptr_t BaseClassRva = 0x8523050;
+         inline constexpr uintptr_t Creator = 0x8e5bb50;
          inline constexpr uintptr_t TypeDescriptorRva = 0x852d718;
          inline constexpr uintptr_t VTableRva = 0x7264cd0;
     }
 
     namespace Visit {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e76db0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8500690;
          inline constexpr uintptr_t VTableRva = 0x71d5e40;
     }
@@ -2691,24 +2992,28 @@ namespace Offsets {
 
     namespace VoiceChatInternal {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8fc89a0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8566380;
          inline constexpr uintptr_t VTableRva = 0x72c3d90;
     }
 
     namespace VoiceChatService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8e76470;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8565578;
          inline constexpr uintptr_t VTableRva = 0x72c2f40;
     }
 
     namespace WebViewService {
          inline constexpr uintptr_t BaseClassRva = 0x8350368;
+         inline constexpr uintptr_t Creator = 0x8ec3dc0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x85206a8;
          inline constexpr uintptr_t VTableRva = 0x7232a90;
     }
 
     namespace Weld {
          inline constexpr uintptr_t BaseClassRva = 0x8414608;
+         inline constexpr uintptr_t Creator = 0x8eb56d0;
          inline constexpr uintptr_t Part0 = 0x100;
          inline constexpr uintptr_t Part1 = 0x110;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8414340;
@@ -2717,6 +3022,7 @@ namespace Offsets {
 
     namespace WeldConstraint {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8eb5920;
          inline constexpr uintptr_t Part0 = 0xa0;
          inline constexpr uintptr_t Part1 = 0xb0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8321f10;
@@ -2730,6 +3036,7 @@ namespace Offsets {
 
     namespace Wire {
          inline constexpr uintptr_t BaseClassRva = 0x8321a98;
+         inline constexpr uintptr_t Creator = 0x8e75890;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8525848;
          inline constexpr uintptr_t VTableRva = 0x7240510;
     }
@@ -2758,22 +3065,26 @@ namespace Offsets {
          inline constexpr uintptr_t RaycastBoundFn = 0xb0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x8410f38;
          inline constexpr uintptr_t VTableRva = 0x70d5300;
+         inline constexpr uintptr_t VbPtr = 0xa0;
     }
 
     namespace WrapContentProvider {
          inline constexpr uintptr_t BaseClassRva = 0x8478388;
+         inline constexpr uintptr_t Creator = 0x8ec3b70;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b07a8;
          inline constexpr uintptr_t VTableRva = 0x7180498;
     }
 
     namespace WrapLayer {
          inline constexpr uintptr_t BaseClassRva = 0x84aea68;
+         inline constexpr uintptr_t Creator = 0x8ec36d0;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b03f0;
          inline constexpr uintptr_t VTableRva = 0x717f530;
     }
 
     namespace WrapTarget {
          inline constexpr uintptr_t BaseClassRva = 0x84aea68;
+         inline constexpr uintptr_t Creator = 0x8ec3460;
          inline constexpr uintptr_t TypeDescriptorRva = 0x84b0200;
          inline constexpr uintptr_t VTableRva = 0x717ec68;
     }
