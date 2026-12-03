@@ -44,6 +44,11 @@
      leaves the page without a tree rather than an empty box in the middle. */
   const TREE = '<pre class="xmas-tree__art"></pre>';
 
+  /* The front page and the 404 are one notice each; a tree behind them is
+     clutter, and neither asks for the drawing at all. Every other page has a
+     kind on its body, so that attribute is the whole test. */
+  const TREE_PAGE = document.body.hasAttribute('data-kind');
+
   const SNOWFLAKE = '<img src="' + asset('snowflake.webp') + '" alt="" width="63" height="64"'
     + ' decoding="async" />';
 
@@ -87,7 +92,8 @@
   hat.setAttribute('aria-hidden', 'true');
   hat.innerHTML = HAT;
 
-  document.body.append(tree, hat, button);
+  document.body.append(hat, button);
+  if (TREE_PAGE) document.body.append(tree);
 
   /* ---- the tree --------------------------------------------------------
      Every point is x, y, z as a 16-bit fixed number, a byte of ink and a byte
@@ -214,7 +220,7 @@
   };
 
   const startTree = () => {
-    if (!root.dataset.theme) return;
+    if (!root.dataset.theme || !TREE_PAGE) return;
 
     if (!cloud) {
       if (fetching) return;
