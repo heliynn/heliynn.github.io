@@ -5,7 +5,7 @@
     "dumped": "20:56 03/12/2026",
     "path": "./",
     "files": {
-      "offsets": "Offsets.json",
+      "offsets": "offsets.json",
       "offsets.hpp": "offsets.hpp",
       "offsets.cs": "Offsets.cs",
       "offsets.txt": "Offsets.txt",
