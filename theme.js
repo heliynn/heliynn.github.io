@@ -37,11 +37,11 @@
   const here = document.currentScript ? document.currentScript.src : location.href;
   const asset = (name) => new URL('assets/' + name, here).href;
 
-  /* The tree is the point cloud from the python drawing, written out as text:
-     one character a point, in assets/xmas-tree.txt. It is asked for the first
-     time the season is turned on, so a visit in July never fetches it, and a
-     fetch that fails leaves the page without a tree rather than an empty box
-     in the middle of it. */
+  /* The tree is the point cloud the python drawing builds, written out once
+     into assets/xmas-tree.bin and spun here with the same rotation, tilt and
+     perspective that script uses. It is asked for the first time the season
+     is turned on, so a visit in July never fetches it, and a fetch that fails
+     leaves the page without a tree rather than an empty box in the middle. */
   const TREE = '<pre class="xmas-tree__art"></pre>';
 
   const SNOWFLAKE = '<img src="' + asset('snowflake.webp') + '" alt="" width="63" height="64"'
@@ -89,22 +89,122 @@
 
   document.body.append(tree, hat, button);
 
-  let treeAsked = false;
+  /* ---- the tree --------------------------------------------------------
+     Every point is x, y, z as a 16-bit fixed number and one byte of ink, in
+     that order: seven bytes a point, about 20,000 of them. Rotating that many
+     points a frame is cheaper than sorting them, so each cell simply keeps
+     whichever point is nearest the camera. */
+  const TREE_COLS = 127;
+  const TREE_ROWS = 100;
+  const TREE_SIDE = 805;                    /* the square the python drew in */
+  const TREE_HALF = TREE_SIDE / 2;
+  const TREE_CAM = 9;
+  const TREE_FOCAL = 2250 * TREE_SIDE / 900;
+  const TREE_TILT = 0.22;
+  const TREE_SCALE = 2048;
+  const TREE_INK = " .`',:;!|/([{1tfjrcxuvzXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
 
-  const drawTree = () => {
-    if (treeAsked || !root.dataset.theme) return;
-    treeAsked = true;
-    const art = tree.querySelector('.xmas-tree__art');
-    fetch(asset('xmas-tree.txt'))
-      .then((response) => (response.ok ? response.text() : ''))
-      .then((text) => {
-        if (!text || !art) {
-          tree.remove();
-          return;
-        }
-        art.textContent = text;
-      })
-      .catch(() => tree.remove());
+  const treeArt = tree.querySelector(".xmas-tree__art");
+  const shade = new Int16Array(TREE_COLS * TREE_ROWS);
+  const depth = new Float32Array(TREE_COLS * TREE_ROWS);
+
+  let cloud = null;      /* x, y, z interleaved */
+  let ink = null;        /* one ramp index per point */
+  let points = 0;
+  let fetching = false;
+  let frame = 0;
+  let angle = 0;
+  let clock = 0;
+
+  const paintTree = () => {
+    if (!cloud) return;
+    const c = Math.cos(angle);
+    const s = Math.sin(angle);
+    const ct = Math.cos(TREE_TILT);
+    const st = Math.sin(TREE_TILT);
+    shade.fill(0);
+    depth.fill(-Infinity);
+
+    for (let i = 0; i < points; i += 1) {
+      const x = cloud[i * 3] / TREE_SCALE;
+      const y = cloud[i * 3 + 1] / TREE_SCALE;
+      const z = cloud[i * 3 + 2] / TREE_SCALE;
+
+      const rx = x * c + z * s;
+      const rz = z * c - x * s;
+      const ry = y * ct - rz * st;
+      const near = y * st + rz * ct;
+      const k = TREE_FOCAL / (TREE_CAM - near);
+
+      const col = ((TREE_HALF + rx * k) * TREE_COLS / TREE_SIDE) | 0;
+      const row = ((TREE_HALF - ry * k) * TREE_ROWS / TREE_SIDE) | 0;
+      if (col < 0 || col >= TREE_COLS || row < 0 || row >= TREE_ROWS) continue;
+
+      const cell = row * TREE_COLS + col;
+      if (near <= depth[cell]) continue;
+      depth[cell] = near;
+      shade[cell] = ink[i];
+    }
+
+    const lines = [];
+    for (let row = 0; row < TREE_ROWS; row += 1) {
+      let line = '';
+      for (let col = 0; col < TREE_COLS; col += 1) {
+        const value = shade[row * TREE_COLS + col];
+        line += value ? TREE_INK[value] : ' ';
+      }
+      lines.push(line.replace(/\s+$/, ''));
+    }
+    treeArt.textContent = lines.join('\n');
+  };
+
+  /* the script this came from aims at 30 frames a second, and repainting a
+     12,700-character pre any faster is work nobody sees */
+  const spin = (now) => {
+    if (!root.dataset.theme) {
+      frame = 0;
+      clock = 0;
+      return;
+    }
+    if (!clock || now - clock >= 30) {
+      const step = clock ? Math.min(.05, (now - clock) / 1000) : .016;
+      clock = now;
+      angle = (angle + step * .5) % (Math.PI * 2);
+      paintTree();
+    }
+    frame = requestAnimationFrame(spin);
+  };
+
+  const startTree = () => {
+    if (!root.dataset.theme) return;
+
+    if (!cloud) {
+      if (fetching) return;
+      fetching = true;
+      fetch(asset('xmas-tree.bin'))
+        .then((response) => (response.ok ? response.arrayBuffer() : null))
+        .then((buffer) => {
+          if (!buffer) {
+            tree.remove();
+            return;
+          }
+          points = Math.floor(buffer.byteLength / 7);
+          cloud = new Int16Array(buffer, 0, points * 3);
+          ink = new Uint8Array(buffer, points * 6, points);
+          /* the first frame is drawn here rather than on the next animation
+             frame: a background tab never gets one, and the tree would be
+             missing until you came back to it */
+          paintTree();
+          startTree();
+        })
+        .catch(() => tree.remove());
+      return;
+    }
+
+    if (frame) return;
+    /* it turns under reduced motion too, like the backdrop: spent once as a
+       still tree, the season reads as a picture that failed to load */
+    frame = requestAnimationFrame(spin);
   };
 
   let mascot = null;
@@ -234,7 +334,7 @@
     if (remember) save(on ? 'xmas' : '');
     watch();
     kick();
-    drawTree();
+    startTree();
     /* turning it on is the moment to choose the corners again */
     art(on);
     document.dispatchEvent(new CustomEvent('themechange', { detail: { on } }));

@@ -126,11 +126,13 @@ body:has(.pill) .xmas-tree { bottom: 96px; }
 .xmas-tree__art {
   margin: 0;
   color: #a8d5ae;
-  font-family: var(--mono);
-  /* the drawing is 127 characters wide and 100 lines tall, so it is sized
-     against both edges: whichever runs out first sets the size, and the star
-     on top is never the part that gets cut off */
-  font-size: clamp(3px, min(.68vh, 1.05vw), 9px);
+  /* a monospace stack of its own, and not --mono alone: the drawing is a
+     grid of characters, and the home page has no mono declared, so it was
+     falling back to the display face and shearing the tree out of shape */
+  font-family: var(--mono, ui-monospace), SFMono-Regular, Menlo, Consolas, monospace;
+  /* 100 lines and about 99 characters, so it is sized against both edges:
+     whichever runs out first sets the size, and the star is never cut off */
+  font-size: clamp(3px, min(.66vh, .95vw), 9px);
   line-height: 1.02;
   white-space: pre;
 }

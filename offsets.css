@@ -278,24 +278,26 @@ a { color: inherit; }
   text-wrap: pretty;
 }
 
-/* the chips at the top of a dump: one row of targets wide enough to hit and
-   solid enough to see over the halftone, rather than four faint outlines */
+/* the chips at the top of a dump: centred, and solid like the category cards
+   rather than a wash of the page behind them, so four of them read as four
+   things you can click */
 .actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
-  margin-top: 20px;
+  margin-top: 22px;
 }
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 104px;
-  padding: 11px 20px;
-  border: 1px solid rgba(238, 240, 245, .18);
+  min-width: 108px;
+  padding: 12px 22px;
+  border: 1px solid rgba(238, 240, 245, .22);
   border-radius: 7px;
-  background: rgba(255, 255, 255, .055);
+  background: rgba(9, 9, 11, .9);
   color: var(--ink);
   font-family: var(--mono);
   font-size: .82rem;
@@ -305,15 +307,15 @@ a { color: inherit; }
 }
 
 button.btn {
-  background: rgba(255, 255, 255, .055);
+  background: rgba(9, 9, 11, .9);
   cursor: pointer;
 }
 
 /* the format you are already looking at */
 .btn[aria-current="page"] {
   color: #fff;
-  border-color: rgba(238, 240, 245, .32);
-  background: rgba(255, 255, 255, .1);
+  border-color: rgba(238, 240, 245, .45);
+  background: rgba(26, 26, 31, .92);
 }
 
 .btn:hover,
