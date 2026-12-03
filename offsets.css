@@ -929,10 +929,6 @@ button.btn {
   .diff__from { transition: none; }
 }
 
-/* a row that is not a link: the build listing, where the files inside it are */
-.hub__row--plain:hover { background-color: transparent; }
-.hub__row--plain .hub__name { cursor: default; }
-
 .hub__what a {
   color: var(--ink-soft);
   text-decoration: none;

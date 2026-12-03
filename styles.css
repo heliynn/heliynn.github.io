@@ -381,15 +381,12 @@ button.panel__row:focus-visible .panel__label {
   line-height: 1.35;
   text-align: left;
   text-decoration: none;
-  --cta-x: 0px;
-  --cta-y: 0px;
   background: none;
   appearance: none;
   -webkit-appearance: none;
   cursor: pointer;
   position: relative;
   overflow: hidden;
-  transform: translate3d(var(--cta-x), var(--cta-y), 0);
   transition: color .15s var(--ease), border-color .15s var(--ease), background-color .15s var(--ease), transform .18s var(--ease);
 }
 
@@ -398,34 +395,8 @@ button.panel__row:focus-visible .panel__label {
   z-index: 1;
 }
 
-.panel__cta.is-magnetized { will-change: transform; }
-
-.panel__cta::after {
-  content: "";
-  position: absolute;
-  top: var(--ring-y, 50%);
-  left: var(--ring-x, 50%);
-  width: 10px;
-  height: 10px;
-  margin: -5px 0 0 -5px;
-  border: 1px solid rgba(255, 255, 255, .5);
-  border-radius: 50%;
-  opacity: 0;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.panel__cta.is-rippling::after {
-  animation: cta-ring .48s var(--ease);
-}
-
-@keyframes cta-ring {
-  from { opacity: .55; transform: scale(.6); }
-  to { opacity: 0; transform: scale(9); }
-}
-
 .panel__cta:active {
-  transform: translate3d(var(--cta-x), var(--cta-y), 0) scale(.985);
+  transform: scale(.985);
 }
 
 .panel__cta:hover,
@@ -578,16 +549,6 @@ button.panel__row:focus-visible .panel__label {
   color: var(--muted);
   font-size: .75rem;
 }
-
-.modal__server-invite {
-  justify-self: end;
-  align-self: center;
-  color: var(--ink-soft);
-  font-size: .75rem;
-  text-decoration: none;
-}
-
-.modal__server-invite:hover { color: var(--ink); }
 
 .noscript {
   position: fixed;
