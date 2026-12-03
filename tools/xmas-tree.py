@@ -10,8 +10,10 @@ ground. That script draws it in colour at 805x805 and a character cell every
 browser, which rotates them a frame at a time and puts one character in the
 cell nearest each point.
 
-Seven bytes a point: x, y, z as 16-bit fixed point (2048 to the unit), then one
-byte saying where the point sits on the ink ramp in theme.js.
+Eight bytes a point: x, y, z as 16-bit fixed point (2048 to the unit), then one
+byte for where the point sits on the ink ramp, then one byte for which of the
+colours below it is. theme.js draws a layer a colour, so the presents, the
+ribbons, the baubles and the star keep the colours they have in the drawing.
 
 The point counts below are not the drawing's: at 127x100 characters a box
 surface does not need 3,200 points to read as a box, and the ground is a field
@@ -47,6 +49,20 @@ GROUND, TRUNK, BODY, GARLAND, BAUBLE, STAR, GIFT, BOW = 3000, 120, 12000, 2500, 
 
 RAMP = " .`',:;!|/([{1tfjrcxuvzXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 SCALE = 2048
+
+# the colours a point can be, in the order theme.js draws its layers: the
+# scene's snow, trunk, needles, garland, star, baubles and the six presents
+HUES = [
+    (200, 215, 225),   # snow
+    (110, 70, 40),     # trunk
+    (45, 150, 65),     # needles, and the green present
+    (230, 45, 50),     # garland, and the red present and ribbon
+    (255, 205, 70),    # star, and the gold ribbon and bauble
+    (70, 120, 240),    # blue bauble and present
+    (170, 90, 230),    # purple bauble and present
+    (255, 125, 190),   # pink bauble
+    (255, 150, 40),    # orange bauble and present
+]
 
 
 def rot_y(p, a):
@@ -191,8 +207,13 @@ def main():
     t = np.clip(0.15 + 0.85 * (point - lo) / max(1e-6, hi - lo), 0, 1)
     ink = (1 + np.rint(t * (len(RAMP) - 2))).astype(np.uint8)
 
+    # each point takes the nearest colour it was given
+    palette = np.array(HUES, float)
+    distance = ((col[:, None, :] - palette[None, :, :]) ** 2).sum(2)
+    hue = distance.argmin(1).astype(np.uint8)
+
     xyz = np.rint(pos * SCALE).astype('<i2').reshape(-1)
-    data = xyz.tobytes() + ink.tobytes()
+    data = xyz.tobytes() + ink.tobytes() + hue.tobytes()
 
     with open('assets/xmas-tree.bin', 'wb') as out:
         out.write(data)

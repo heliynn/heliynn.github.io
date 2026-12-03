@@ -90,10 +90,13 @@
   document.body.append(tree, hat, button);
 
   /* ---- the tree --------------------------------------------------------
-     Every point is x, y, z as a 16-bit fixed number and one byte of ink, in
-     that order: seven bytes a point, about 20,000 of them. Rotating that many
-     points a frame is cheaper than sorting them, so each cell simply keeps
-     whichever point is nearest the camera. */
+     Every point is x, y, z as a 16-bit fixed number, a byte of ink and a byte
+     of colour, in that order: eight bytes a point, about 30,000 of them.
+     Rotating that many points a frame is cheaper than sorting them, so each
+     cell simply keeps whichever point is nearest the camera. The colour is a
+     layer of its own, each left blank wherever a point of another colour won
+     the cell, so the snow, the needles, the presents and the star keep the
+     colours they have in the drawing. */
   const TREE_COLS = 127;
   const TREE_ROWS = 100;
   const TREE_SIDE = 805;                    /* the square the python drew in */
@@ -103,13 +106,39 @@
   const TREE_TILT = 0.22;
   const TREE_SCALE = 2048;
   const TREE_INK = " .`',:;!|/([{1tfjrcxuvzXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$";
+  /* the same order as the HUES table in tools/xmas-tree.py */
+  const TREE_HUES = ['#dfe9f0', '#7a4f2a', '#4fb862', '#e6302f', '#ffcf52',
+    '#5b8dff', '#b26bff', '#ff8cc8', '#ff9a2e'];
 
-  const treeArt = tree.querySelector(".xmas-tree__art");
-  const shade = new Int16Array(TREE_COLS * TREE_ROWS);
-  const depth = new Float32Array(TREE_COLS * TREE_ROWS);
+  const CELLS = TREE_COLS * TREE_ROWS;
+  const treeArt = tree.querySelector('.xmas-tree__art');
+  const shade = new Int16Array(CELLS);
+  const depth = new Float32Array(CELLS);
+  const hue = new Uint8Array(CELLS);
+
+  /* the character a cell holds, by ink byte; the ramp starts with a space, so
+     a point of the palest ink still paints nothing at all */
+  const glyph = new Uint8Array(TREE_INK.length);
+  for (let i = 0; i < TREE_INK.length; i += 1) glyph[i] = TREE_INK.charCodeAt(i);
+
+  /* one pre a colour, all on the same grid: the first one is in the flow and
+     gives the tree its size, the rest sit exactly on top of it */
+  treeArt.style.color = TREE_HUES[0];
+  const layers = TREE_HUES.map((colour, index) => {
+    if (index === 0) return treeArt;
+    const layer = document.createElement('pre');
+    layer.className = 'xmas-tree__art';
+    layer.style.color = colour;
+    layer.setAttribute('aria-hidden', 'true');
+    tree.append(layer);
+    return layer;
+  });
+
+  const codes = new Uint8Array(TREE_HUES.length * CELLS);
 
   let cloud = null;      /* x, y, z interleaved */
   let ink = null;        /* one ramp index per point */
+  let grain = null;      /* one colour per point */
   let points = 0;
   let fetching = false;
   let frame = 0;
@@ -144,18 +173,27 @@
       if (near <= depth[cell]) continue;
       depth[cell] = near;
       shade[cell] = ink[i];
+      hue[cell] = grain[i];
     }
 
-    const lines = [];
-    for (let row = 0; row < TREE_ROWS; row += 1) {
-      let line = '';
-      for (let col = 0; col < TREE_COLS; col += 1) {
-        const value = shade[row * TREE_COLS + col];
-        line += value ? TREE_INK[value] : ' ';
-      }
-      lines.push(line.replace(/\s+$/, ''));
+    codes.fill(32);
+    for (let cell = 0; cell < CELLS; cell += 1) {
+      const level = shade[cell];
+      if (!level) continue;
+      codes[hue[cell] * CELLS + cell] = glyph[level];
     }
-    treeArt.textContent = lines.join('\n');
+
+    /* a layer is a pre of the whole grid, blank except where its own colour
+       won, so the browser lays out the same characters every frame */
+    for (let layer = 0; layer < layers.length; layer += 1) {
+      const from = layer * CELLS;
+      let text = '';
+      for (let row = 0; row < TREE_ROWS; row += 1) {
+        const start = from + row * TREE_COLS;
+        text += String.fromCharCode.apply(null, codes.subarray(start, start + TREE_COLS)) + '\n';
+      }
+      layers[layer].textContent = text;
+    }
   };
 
   /* the script this came from aims at 30 frames a second, and repainting a
@@ -183,16 +221,17 @@
       fetching = true;
       /* the ?v= is here because the file is cached hard: a new drawing
          would otherwise arrive months after the points that ask for it */
-      fetch(asset('xmas-tree.bin?v=2'))
+      fetch(asset('xmas-tree.bin?v=3'))
         .then((response) => (response.ok ? response.arrayBuffer() : null))
         .then((buffer) => {
           if (!buffer) {
             tree.remove();
             return;
           }
-          points = Math.floor(buffer.byteLength / 7);
+          points = Math.floor(buffer.byteLength / 8);
           cloud = new Int16Array(buffer, 0, points * 3);
           ink = new Uint8Array(buffer, points * 6, points);
+          grain = new Uint8Array(buffer, points * 7, points);
           /* the first frame is drawn here rather than on the next animation
              frame: a background tab never gets one, and the tree would be
              missing until you came back to it */

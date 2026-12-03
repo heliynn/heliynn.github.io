@@ -106,36 +106,44 @@ html[data-theme="xmas"] .pill__play:hover:not(:disabled) {
   background: rgba(255, 255, 255, .1);
 }
 
-/* the tree stands in the middle of the page, behind everything: it is a text
-   drawing, so it is sized in characters and never in pixels */
+/* The tree stands in the middle of the page, behind everything. It is a text
+   drawing in several colours, so it is one pre a colour stacked on the same
+   grid: the box is given its size in its own characters and line heights,
+   because every layer has to land on the same cell. */
 .xmas-tree {
   position: fixed;
   left: 50%;
   bottom: 0;
   z-index: 0;
+  width: 127ch;
+  height: 102em;
+  /* a monospace stack of its own, and not --mono alone: the home page has no
+     mono declared, and the display face sheared the character grid */
+  font-family: var(--mono, ui-monospace), SFMono-Regular, Menlo, Consolas, monospace;
+  /* 100 lines and 127 characters, so it is sized against both edges: whichever
+     runs out first sets the size, and the star is never cut off */
+  font-size: clamp(2px, min(.62vh, .82vw), 7px);
+  line-height: 1.02;
   transform: translateX(-50%);
   pointer-events: none;
   opacity: 0;
   transition: opacity .5s var(--ease, ease);
 }
 
-html[data-theme="xmas"] .xmas-tree { opacity: .4; }
+html[data-theme="xmas"] .xmas-tree { opacity: .5; }
 
 body:has(.pill) .xmas-tree { bottom: 96px; }
 
 .xmas-tree__art {
+  position: absolute;
+  top: 0;
+  left: 0;
   margin: 0;
-  color: #a8d5ae;
-  /* a monospace stack of its own, and not --mono alone: the drawing is a
-     grid of characters, and the home page has no mono declared, so it was
-     falling back to the display face and shearing the tree out of shape */
-  font-family: var(--mono, ui-monospace), SFMono-Regular, Menlo, Consolas, monospace;
-  /* 100 lines and about 99 characters, so it is sized against both edges:
-     whichever runs out first sets the size, and the star is never cut off */
-  font-size: clamp(3px, min(.66vh, .95vw), 9px);
-  line-height: 1.02;
+  font: inherit;
+  line-height: inherit;
   white-space: pre;
 }
+
 
 /* the hat sits on the mascot's head. theme.js gives it a left, top and width
    from the mascot's box, so it stays put while the cat is dragged around */
