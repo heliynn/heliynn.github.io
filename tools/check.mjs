@@ -121,26 +121,18 @@ if (base) {
     }
   }
 
-  for (const name of ['robots.txt', 'sitemap.xml', 'assets/music-spectrum.json']) {
+  for (const name of ['robots.txt', 'sitemap.xml']) {
     const response = await get(`${base}/${name}`).catch(() => null);
     if (!response || !response.ok) fail(`${base}/${name}: ${response ? response.status : 'unreachable'}`);
   }
 }
 
 /* ---------- report ---------- */
-const size = (path) => {
-  try { return statSync(path).size; } catch (error) { return 0; }
-};
-const heavy = ['assets/music.mp3', 'assets/music-spectrum.json']
-  .filter((path) => existsSync(path))
-  .map((path) => `${path} ${(size(path) / 1024).toFixed(0)} KB`);
-
 if (problems.length) {
   console.log(`${problems.length} problem${problems.length === 1 ? '' : 's'}:`);
   for (const problem of problems) console.log('  · ' + problem);
 } else {
   const scope = base ? `local and ${base}` : 'local';
   console.log(`checked ${pages.length} pages, ${scripts.length} scripts, ${sheets.length} stylesheets (${scope})`);
-  if (heavy.length) console.log('heaviest: ' + heavy.join(', '));
 }
 process.exit(Math.min(problems.length, 99));

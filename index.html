@@ -13,8 +13,8 @@
   <meta name="twitter:title" content="servyy's haven" />
   <meta name="twitter:description" content="Small tools and dump pages I made, left here for whoever wants them." />
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=9" />
-  <link rel="stylesheet" href="theme.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="theme.css?v=14" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
@@ -38,174 +38,6 @@
     <p class="noscript">I'm heliynn. I use AI to make small tools and websites. Plain files: <a href="content.js">content</a>, <a href="offsets.json">offsets</a>.</p>
   </noscript>
 
-  <div class="pill" role="region" aria-label="Music player: Longview by Green Day">
-    <audio id="pillAudio" src="assets/music.mp3" data-title="Longview" data-artist="Green Day" preload="none" loop></audio>
-    <button class="pill__play" id="pillPlay" type="button" aria-label="Play" aria-pressed="false" title="Play (space)"><span class="pill__glyph" aria-hidden="true">▶</span></button>
-    <button class="pill__mute" id="pillMute" type="button" aria-label="Mute" aria-pressed="false" title="Mute (m)">
-      <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-        <path class="pill__mute-body" d="M3.5 6h2.2L9 3.6v8.8L5.7 10H3.5z" />
-        <path class="pill__mute-wave" d="M11.2 5.6a3.4 3.4 0 0 1 0 4.8" />
-        <path class="pill__mute-slash" d="M3 13 13 3" />
-      </svg>
-    </button>
-
-    <label class="pill__vol">
-      <input class="pill__vol-range" id="pillVol" type="range" min="0" max="100" step="1" value="50" aria-label="Volume" />
-    </label>
-
-    <div class="pill__viz" id="pillViz" role="slider" tabindex="0" aria-label="Seek in the track" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <canvas class="pill__falls" id="pillFalls" aria-hidden="true"></canvas>
-
-    <div class="pill__track">
-      <span class="pill__title" id="pillTitle">Longview</span>
-      <span class="pill__sub" id="pillSub">press play</span>
-      <span class="sr-only" role="status" id="pillSay"></span>
-    </div>
-
-  </div>
-
   <!-- server list -->
   <div class="modal" id="serverModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serverModalTitle">
     <div class="modal__overlay" id="modalOverlay"></div>
@@ -222,6 +54,6 @@
   <script src="theme.js?v=23"></script>
   <script src="backdrop.js?v=10"></script>
   <script src="content.js?v=21"></script>
-  <script src="script.js?v=40"></script>
+  <script src="script.js?v=41"></script>
 </body>
 </html>
