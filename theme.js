@@ -207,7 +207,7 @@
     if (!clock || now - clock >= 30) {
       const step = clock ? Math.min(.05, (now - clock) / 1000) : .016;
       clock = now;
-      angle = (angle + step * .5) % (Math.PI * 2);
+      angle = (angle + step * .22) % (Math.PI * 2);
       paintTree();
     }
     frame = requestAnimationFrame(spin);
