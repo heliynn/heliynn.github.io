@@ -181,7 +181,9 @@
     if (!cloud) {
       if (fetching) return;
       fetching = true;
-      fetch(asset('xmas-tree.bin'))
+      /* the ?v= is here because the file is cached hard: a new drawing
+         would otherwise arrive months after the points that ask for it */
+      fetch(asset('xmas-tree.bin?v=2'))
         .then((response) => (response.ok ? response.arrayBuffer() : null))
         .then((buffer) => {
           if (!buffer) {
