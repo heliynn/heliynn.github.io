@@ -31,7 +31,9 @@
         "fflags": "fflags.json",
         "fflags.txt": "fflags.txt",
         "fflags.cs": "fflags.cs",
-        "fflags.hpp": "fflags.hpp"
+        "fflags.hpp": "fflags.hpp",
+        "types": "Types.json",
+        "struct": "Struct.hpp"
       },
       "pages": {
         "offsets": "offsets.html",
