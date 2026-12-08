@@ -9,8 +9,8 @@
 /*  Dumped by       : servyy <3                                 
 /*  Roblox Version  : version-70bb79661b974de9
 /*  Dumper Version  : 2.5.1
-/*  Dumped At       : 19:29 08/12/2026 (GMT)
-/*  Total Offsets   : 1979
+/*  Dumped At       : 21:25 08/12/2026 (GMT)
+/*  Total Offsets   : 1982
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -1492,6 +1492,9 @@ namespace Offsets {
          public const long CallInfoTop = 0x18;
          public const long StateBase = 0x20;
          public const long StateTop = 0x38;
+         public const long TString_Data = 0x18;
+         public const long TString_Hash = 0x10;
+         public const long TString_Length = 0x14;
          public const long TValueSize = 0x10;
          public const long TValue_Size = 0x10;
          public const long TValue_Tag = 0xc;
@@ -2093,8 +2096,8 @@ namespace Offsets {
 
     public static class RenderJob {
          public const long FakeDataModel = 0x38;
-         public const long FrameDt = 0x200;
-         public const long FrameDtAlt = 0x1f8;
+         public const long FrameDt = 0xc0;
+         public const long FrameDtAlt = 0xb8;
          public const long RealDataModel = 0x1f0;
          public const long RenderView = 0x1e0;
     }

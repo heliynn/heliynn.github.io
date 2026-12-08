@@ -1,8 +1,8 @@
 {
     "Roblox Version": "version-70bb79661b974de9",
     "Dumper Version": "2.5.1",
-    "Dumped At": "19:29 08/12/2026",
-    "Total Offsets": 1979,
+    "Dumped At": "21:25 08/12/2026",
+    "Total Offsets": 1982,
     "Proved Zeros": [
         "ContentId.Name",
         "FileMeshData.Vertices",
@@ -1307,6 +1307,9 @@
             "CallInfoTop": 24,
             "StateBase": 32,
             "StateTop": 56,
+            "TString_Data": 24,
+            "TString_Hash": 16,
+            "TString_Length": 20,
             "TValueSize": 16,
             "TValue_Size": 16,
             "TValue_Tag": 12,
@@ -1838,8 +1841,8 @@
         },
         "RenderJob": {
             "FakeDataModel": 56,
-            "FrameDt": 512,
-            "FrameDtAlt": 504,
+            "FrameDt": 192,
+            "FrameDtAlt": 184,
             "RealDataModel": 496,
             "RenderView": 480
         },

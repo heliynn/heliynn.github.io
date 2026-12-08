@@ -1483,6 +1483,9 @@ namespace Offsets {
          inline constexpr uintptr_t CallInfoTop = 0x18;
          inline constexpr uintptr_t StateBase = 0x20;
          inline constexpr uintptr_t StateTop = 0x38;
+         inline constexpr uintptr_t TString_Data = 0x18;
+         inline constexpr uintptr_t TString_Hash = 0x10;
+         inline constexpr uintptr_t TString_Length = 0x14;
          inline constexpr uintptr_t TValueSize = 0x10;
          inline constexpr uintptr_t TValue_Size = 0x10;
          inline constexpr uintptr_t TValue_Tag = 0xc;
@@ -2084,8 +2087,8 @@ namespace Offsets {
 
     namespace RenderJob {
          inline constexpr uintptr_t FakeDataModel = 0x38;
-         inline constexpr uintptr_t FrameDt = 0x200;
-         inline constexpr uintptr_t FrameDtAlt = 0x1f8;
+         inline constexpr uintptr_t FrameDt = 0xc0;
+         inline constexpr uintptr_t FrameDtAlt = 0xb8;
          inline constexpr uintptr_t RealDataModel = 0x1f0;
          inline constexpr uintptr_t RenderView = 0x1e0;
     }

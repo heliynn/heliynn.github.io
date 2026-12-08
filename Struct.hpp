@@ -10,8 +10,8 @@
 /*  Dumped by       : servyy <3                                 
 /*  Roblox Version  : version-70bb79661b974de9
 /*  Dumper Version  : 2.5.1
-/*  Dumped At       : 19:29 08/12/2026 (GMT)
-/*  Total Offsets   : 1979
+/*  Dumped At       : 21:25 08/12/2026 (GMT)
+/*  Total Offsets   : 1982
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -2304,12 +2304,15 @@ namespace Structs {
         int TValue_TagString; // 0x5
         int TValue_TagTable; // 0x6
         uintptr_t TValue_Tag; // 0xc
+        uintptr_t TString_Hash; // 0x10
         uintptr_t TValueSize; // 0x10
         uintptr_t TValue_Size; // 0x10
+        uintptr_t TString_Length; // 0x14
         uintptr_t CallInfoTop; // 0x18
+        uintptr_t TString_Data; // 0x18
         uintptr_t StateBase; // 0x20
         uintptr_t StateTop; // 0x38
-        char pad_0[0x1f646fc];
+        char pad_0[0x1f646e4];
         uintptr_t lua_checkstack; // 0x1f64740
         char pad_1[0x1ce568];
         uintptr_t collectgarbage_wrap; // 0x2132cb0
@@ -3242,13 +3245,14 @@ namespace Structs {
     struct RenderJob {
         char pad_0[0x38];
         uintptr_t FakeDataModel; // 0x38
-        char pad_1[0x1a0];
+        char pad_1[0x78];
+        double FrameDtAlt; // 0xb8
+        double FrameDt; // 0xc0
+        char pad_2[0x118];
         uintptr_t RenderView; // 0x1e0
-        char pad_2[0x8];
+        char pad_3[0x8];
         uintptr_t RealDataModel; // 0x1f0
-        double FrameDtAlt; // 0x1f8
-        double FrameDt; // 0x200
-    }; // sizeof = 208
+    }; // sizeof = 1f8
 
     struct RenderView {
         uintptr_t LightingValid; // 0x0
