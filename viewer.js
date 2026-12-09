@@ -16,7 +16,7 @@
   const search = $('#search');
   const lede = $('#lede');
 
-  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [] };
+  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], rows: [], cards: [], emptyNode: null };
 
   /* A compact dump has no *Rva rows at all; a full one carries them, and this
      switch decides whether they are part of the page. */
@@ -177,21 +177,20 @@
     return [];
   };
 
-  const hasQuery = (text) => {
+  /* A row keeps its own lower-case text once, so filtering is a comparison
+     instead of a new DOM. The whole Cat::Name is checked first, which is what
+     makes typing the dotted path work. */
+  const rowMatches = (row) => {
     if (!state.forms.length) return true;
-    const hay = text.toLowerCase().replace(/::/g, '.');
-    return state.forms.some((form) => hay.includes(form));
+    if (state.numbers.length) {
+      return state.forms.some((form) => row.hay.includes(form))
+        || state.numbers.some((number) => row.val.startsWith(number));
+    }
+    return state.forms.some((form) => row.hay.includes(form) || row.val.includes(form));
   };
 
-  const valueMatches = (value) => {
-    const hay = value.toLowerCase();
-    if (state.numbers.length) return state.numbers.some((number) => hay.startsWith(number));
-    return hasQuery(value);
-  };
-
-  /* the whole Cat::Name is checked first, so typing the dotted path works */
-  const matches = (category, entry) => hasQuery(category.name + '::' + entry.name)
-    || valueMatches(entry.value);
+  const lineMatches = (row) => !state.forms.length
+    || state.forms.some((form) => row.hay.includes(form));
 
   const rowNode = (entry) => {
     const row = el('div', 'row');
@@ -232,32 +231,31 @@
 
   const container = () => (kind === 'text' ? code : list);
 
-  const wanted = () => {
-    const items = [];
-
-    if (kind === 'text') {
-      for (const line of state.lines) {
-        if (!hasQuery(line.text)) continue;
-        items.push({ kind: 'line', line });
-      }
-      return items;
+  const showSkeleton = () => {
+    const box = container();
+    if (!box) return;
+    const wrap = el('div', 'skeleton');
+    wrap.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 12; i++) {
+      const bar = el('span', 'skeleton__row');
+      bar.style.width = (42 + ((i * 19) % 50)) + '%';
+      wrap.append(bar);
     }
-
-    for (const category of state.categories) {
-      const entries = category.entries.filter((entry) => matches(category, entry));
-      if (!entries.length) continue;
-      items.push({ kind: 'head', category, count: entries.length });
-      for (const entry of entries) items.push({ kind: 'row', entry });
-    }
-    return items;
+    box.replaceChildren(wrap);
   };
 
-  const cardNode = (category, count) => {
+  /* one frame for the skeleton to paint, another for the browser to be ready
+     for the work: a build that starts at once would show nothing at all */
+  const painted = () => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+
+  const cardNode = (category) => {
     const card = el('section', 'cat');
     const head = el('div', 'cat__head');
-    head.append(el('span', 'cat__name', category.name), el('span', 'cat__n', String(count)));
+    const count = el('span', 'cat__n', String(category.entries.length));
+    head.append(el('span', 'cat__name', category.name), count);
     const rows = el('div', 'rows');
     card.append(head, rows);
+    card.countNode = count;
     card.rows = rows;
     return card;
   };
@@ -277,36 +275,78 @@
     status.textContent = count.toLocaleString() + (count === 1 ? ' match' : ' matches');
   };
 
-  const render = () => {
-    if (kind === 'text' && !code) return;
-
-    container().replaceChildren();
-    const everything = wanted();
-    const rows = everything.filter((entry) => entry.kind !== 'head').length;
-
-    if (rows || state.forms.length) sayMatches(rows);
-
-    if (!everything.length) {
-      container().append(el('p', 'empty', 'Nothing matches that search.'));
-      return;
-    }
+  /* the page is built once; a filter only flips the hidden flag on rows that
+     change, so typing costs a comparison per row instead of a new DOM */
+  const build = () => {
+    state.rows = [];
+    state.cards = [];
 
     /* Every line and row goes in at once, off the page in a fragment while it
        is built. The browser's own find has to see the whole dump, not just the
-       part that was scrolled to, and this still builds in a moment. */
+       part that was scrolled to. */
     const out = document.createDocumentFragment();
-    let card = null;
-    for (const item of everything) {
-      if (item.kind === 'line') {
-        out.append(lineNode(item.line));
-      } else if (item.kind === 'head') {
-        card = cardNode(item.category, item.count);
+    if (kind === 'text') {
+      for (const line of state.lines) {
+        const node = lineNode(line);
+        state.rows.push({ node, hay: line.text.toLowerCase().replace(/::/g, '.') });
+        out.append(node);
+      }
+    } else {
+      for (const category of state.categories) {
+        const card = cardNode(category);
+        const record = { node: card, count: card.countNode, shown: category.entries.length };
+        state.cards.push(record);
         out.append(card);
-      } else if (card) {
-        card.rows.append(rowNode(item.entry));
+        for (const entry of category.entries) {
+          const node = rowNode(entry);
+          state.rows.push({
+            node,
+            card: record,
+            hay: (category.name + '::' + entry.name).toLowerCase().replace(/::/g, '.'),
+            val: entry.value.toLowerCase()
+          });
+          card.rows.append(node);
+        }
       }
     }
+    /* the skeleton stays on screen through the build above, so the long part
+       is spent looking at something instead of a blank page */
+    container().replaceChildren();
     container().append(out);
+
+    state.emptyNode = el('p', 'empty', 'Nothing matches that search.');
+    state.emptyNode.hidden = true;
+    container().append(state.emptyNode);
+  };
+
+  const filter = () => {
+    const check = kind === 'text' ? lineMatches : rowMatches;
+    let shown = 0;
+    for (const card of state.cards) card.shown = 0;
+
+    for (const row of state.rows) {
+      const ok = check(row);
+      if (ok) {
+        shown++;
+        if (row.card) row.card.shown++;
+      }
+      if (row.node.hidden === ok) row.node.hidden = !ok;
+    }
+
+    for (const card of state.cards) {
+      const hide = card.shown === 0;
+      if (card.node.hidden === !hide) card.node.hidden = hide;
+      if (card.count.textContent !== String(card.shown)) card.count.textContent = String(card.shown);
+    }
+
+    if (state.emptyNode) state.emptyNode.hidden = !(state.forms.length && shown === 0);
+    sayMatches(shown);
+  };
+
+  const render = () => {
+    if (kind === 'text' && !code) return;
+    build();
+    filter();
   };
 
   const addRvaToggle = () => {
@@ -370,6 +410,7 @@
   };
 
   const load = async () => {
+    showSkeleton();
     let response = null;
     let used = '';
     for (const candidate of sources) {
@@ -382,6 +423,7 @@
     }
 
     if (!response) {
+      container().replaceChildren();
       status.textContent = 'No dump found yet. Drop ' + (sources[0] || label) + ' next to this page.';
       if (search) search.disabled = true;
       setDownloads('');
@@ -405,6 +447,7 @@
           : used + ' · ' + state.lines.length + ' lines';
         meta.title = meta.textContent;
       }
+      await painted();
       render();
       return;
     }
@@ -412,6 +455,7 @@
     const data = await response.json();
     loadedData = data;
     loadedFrom = used;
+    await painted();
     applyData(data);
   };
 
@@ -424,7 +468,7 @@
       typing = setTimeout(() => {
         state.forms = queryForms(search.value);
         state.numbers = queryNumbers(search.value);
-        render();
+        filter();
       }, 120);
     });
 
@@ -438,7 +482,7 @@
         state.forms = [];
         state.numbers = [];
         clearTimeout(typing);
-        render();
+        filter();
         search.blur();
       }
     });
