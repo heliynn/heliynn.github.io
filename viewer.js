@@ -199,10 +199,20 @@
     const value = el('button', 'row__val', entry.value);
     value.type = 'button';
     value.title = 'Copy ' + entry.value;
+    value.dataset.copy = entry.value;
     value.setAttribute('aria-label', 'Copy ' + entry.name + ' value');
 
-    value.addEventListener('click', async () => {
-      await copy(entry.value);
+    row.append(name, value);
+    return row;
+  };
+
+  /* One listener for every value button: a flag dump is tens of thousands of
+     rows, and a handler on each one was most of what made the page heavy. */
+  if (list) {
+    list.addEventListener('click', async (event) => {
+      const value = event.target.closest('.row__val');
+      if (!value || !list.contains(value)) return;
+      await copy(value.dataset.copy || '');
       const previous = value.textContent;
       value.textContent = 'copied';
       value.classList.add('is-copied');
@@ -211,10 +221,7 @@
         value.classList.remove('is-copied');
       }, 900);
     });
-
-    row.append(name, value);
-    return row;
-  };
+  }
 
   const lineNode = (line) => {
     const row = el('div', 'code__line');
@@ -222,16 +229,6 @@
     row.append(el('code', null, line.text));
     return row;
   };
-
-  /* flag dumps run to tens of thousands of rows: they go in CHUNK at a time,
-     and the page stops at MAX_ROWS rather than turning 32,000 entries into
-     32,000 nodes, which is what makes the browser stop responding */
-  const MAX_ROWS = 4000;
-  const CHUNK = 120;
-  let queue = [];      /* what is left to put on the page */
-  let cursor = 0;
-  let openCard = null; /* the category card the next rows belong to */
-  let sentinel = null;
 
   const container = () => (kind === 'text' ? code : list);
 
@@ -255,73 +252,14 @@
     return items;
   };
 
-  let pump = 0;
-
-  const stopWatching = () => {
-    clearTimeout(pump);
-    pump = 0;
-    if (sentinel) {
-      sentinel.remove();
-      sentinel = null;
-    }
-  };
-
-  /* a scroll check rather than IntersectionObserver: it cannot silently stop firing */
-  const nudge = () => {
-    if (!sentinel) return;
-    if (sentinel.getBoundingClientRect().top > innerHeight + 600) return;
-    flush(CHUNK);
-  };
-
-  /* A phone can end a flick with the loader on screen and fire no more scroll
-     events, and the one event that would have loaded the next batch can land
-     inside the throttle window. So while a loader exists it also checks on a
-     timer of its own: one rect read twice a second, stopped as soon as the
-     queue is empty. */
-  const poll = () => {
-    pump = 0;
-    if (!sentinel) return;
-    nudge();
-    if (sentinel && !pump) pump = setTimeout(poll, 500);
-  };
-
-  const watch = () => {
-    sentinel = el('div', 'more', 'loading more…');
-    container().append(sentinel);
-    if (!pump) pump = setTimeout(poll, 500);
-  };
-
-  let checked = 0;
-  addEventListener('scroll', () => {
-    const now = Date.now();
-    if (now - checked < 120) return; /* one check per few frames is plenty */
-    checked = now;
-    nudge();
-  }, { passive: true });
-
-  const place = (item) => {
-    if (item.kind === 'head') {
-      openCard = el('section', 'cat');
-      const head = el('div', 'cat__head');
-      head.append(el('span', 'cat__name', item.category.name), el('span', 'cat__n', String(item.count)));
-      const rows = el('div', 'rows');
-      openCard.append(head, rows);
-      openCard.rows = rows;
-      list.append(openCard);
-      return;
-    }
-    if (item.kind === 'row') {
-      if (openCard) openCard.rows.append(rowNode(item.entry));
-      return;
-    }
-    code.append(lineNode(item.line));
-  };
-
-  const flush = (limit) => {
-    stopWatching();
-    const until = Math.min(queue.length, cursor + limit);
-    for (; cursor < until; cursor++) place(queue[cursor]);
-    if (cursor < queue.length) watch();
+  const cardNode = (category, count) => {
+    const card = el('section', 'cat');
+    const head = el('div', 'cat__head');
+    head.append(el('span', 'cat__name', category.name), el('span', 'cat__n', String(count)));
+    const rows = el('div', 'rows');
+    card.append(head, rows);
+    card.rows = rows;
+    return card;
   };
 
   /* what the search found, announced politely rather than drawn. The count is
@@ -342,30 +280,33 @@
   const render = () => {
     if (kind === 'text' && !code) return;
 
-    stopWatching();
     container().replaceChildren();
-    openCard = null;
     const everything = wanted();
     const rows = everything.filter((entry) => entry.kind !== 'head').length;
-    const trimmed = rows > MAX_ROWS;
-    queue = trimmed ? everything.slice(0, MAX_ROWS) : everything;
-    cursor = 0;
 
     if (rows || state.forms.length) sayMatches(rows);
 
-    if (!queue.length) {
+    if (!everything.length) {
       container().append(el('p', 'empty', 'Nothing matches that search.'));
       return;
     }
 
-    /* small dumps in whole, big ones by the screenful */
-    flush(queue.length <= 1500 ? Infinity : CHUNK * 2);
-
-    if (trimmed) {
-      container().append(el('p', 'more',
-        'Showing the first ' + MAX_ROWS.toLocaleString() + ' of ' + rows.toLocaleString()
-        + '. Search to narrow it down.'));
+    /* Every line and row goes in at once, off the page in a fragment while it
+       is built. The browser's own find has to see the whole dump, not just the
+       part that was scrolled to, and this still builds in a moment. */
+    const out = document.createDocumentFragment();
+    let card = null;
+    for (const item of everything) {
+      if (item.kind === 'line') {
+        out.append(lineNode(item.line));
+      } else if (item.kind === 'head') {
+        card = cardNode(item.category, item.count);
+        out.append(card);
+      } else if (card) {
+        card.rows.append(rowNode(item.entry));
+      }
     }
+    container().append(out);
   };
 
   const addRvaToggle = () => {
