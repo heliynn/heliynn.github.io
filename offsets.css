@@ -628,6 +628,20 @@ button.btn {
 .hub__raw a { color: var(--ink-soft); text-decoration: none; }
 .hub__raw a:hover { color: #fff; text-decoration: underline; }
 
+/* a guide step reads like a hub row but is not a link, so it gets no hover */
+.hub__row--static,
+.hub__row--static:hover { background-color: transparent; }
+.hub__row--static:hover .hub__name,
+.hub__row--static:hover .hub__what { color: var(--ink-soft); }
+
+.hub__note code,
+.hub__raw code,
+.hub__what code {
+  font-family: var(--mono);
+  font-size: .94em;
+  color: var(--ink);
+}
+
 /* the history: one row per build, newest first. The order is the information,
    so there is no "latest" panel and no cards: the eye reads down the versions
    until it finds the one it wants */

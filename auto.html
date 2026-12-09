@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>auto update · heliynn</title>
+  <meta name="description" content="How to put a parked build on your GitHub Pages site and let a scheduled job publish it when Roblox ships that version." />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="auto update · heliynn" />
+  <meta property="og:description" content="How to put a parked build on your GitHub Pages site and let a scheduled job publish it when Roblox ships that version." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="auto update · heliynn" />
+  <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
+  <link rel="stylesheet" href="offsets.css?v=10" />
+  <link rel="stylesheet" href="theme.css?v=14" />
+</head>
+<body data-kind="index" data-title="auto">
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="top">
+      <a class="back" href="index.html">← servyy</a>
+      <nav class="top__tools" aria-label="Tools">
+        <a href="dumps.html">dumps</a>
+        <a href="diff.html">diff</a>
+        <a href="versions.html">versions</a>
+        <a href="auto.html" aria-current="page">auto</a>
+      </nav>
+      <div class="top__right">
+        <nav class="top__links" aria-label="Dumps">
+          <a href="offsets.html">offsets</a>
+          <a href="fflags.html">fflags</a>
+          <a href="types.html">types</a>
+          <a href="struct.html">struct</a>
+        </nav>
+        <span class="top__meta" id="meta">auto update</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page hub">
+    <section class="head">
+      <h1>auto update</h1>
+      <p class="lede">Park a build. When Roblox ships that version, your site can publish it on its own. The whole thing is one GitHub Action (a job GitHub runs on a schedule). Here is how to set it up.</p>
+      <p class="hub__stamp">
+        <span class="hub__stamp-key">checks</span>
+        <span class="hub__stamp-val">every 5 minutes</span>
+        <span class="hub__stamp-key">runs on</span>
+        <span class="hub__stamp-val">GitHub</span>
+      </p>
+    </section>
+
+    <section class="hub__group" aria-labelledby="how">
+      <h2 class="hub__title" id="how">how it works</h2>
+      <p class="hub__note">The action asks Roblox for the live Windows client version. If a parked build has that exact version, it checks the build, copies the files into the site, and pushes. If no parked build matches, it checks the site's history. A known archived build goes back live; an unknown version changes nothing. GitHub Pages serves the new files after the push.</p>
+    </section>
+
+    <section class="hub__group" aria-labelledby="setup">
+      <h2 class="hub__title" id="setup">setting it up</h2>
+      <p class="hub__note">You need a GitHub Pages repo and a folder for the builds that are waiting. The job runs from the repo, so it needs permission to push.</p>
+      <ul class="hub__list">
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">01 copy the job</span>
+            <span class="hub__what">Take the workflow from this site's repo. It checks every five minutes and can also run by hand. Keep <code>contents: write</code>; without it the job cannot push.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">02 copy the script</span>
+            <span class="hub__what">Take the promote script and its row check. It is tied to this site's files, so change the paths, the site URL in the deploy wait, the file list, the manifest and dumps page, the version page template, the row list, and the deploy check. When there is nothing to promote, the job must exit clean.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">03 park a build</span>
+            <span class="hub__what">Put a finished build in the waiting folder. The folder name is the exact version. Inside, keep a <code>run_summary.json</code> with <code>status: complete</code> and <code>clientVersion</code>, and one folder named with the same version, holding the build files. Leave it there; the next run takes it when that version goes live.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">04 test it</span>
+            <span class="hub__what">Run the job by hand while the live version already matches the site. It should finish with no change. Then park a real build and wait. If the site does not move, read the run log. The job does not guess.</span>
+          </div>
+        </li>
+      </ul>
+      <p class="hub__sample"><span class="hub__sample-name">predumps/</span><span class="hub__sample-hex">&lt;version&gt;</span><span class="hub__sample-eq">/</span><br><span class="hub__sample-eq">&nbsp;&nbsp;run_summary.json</span><br><span class="hub__sample-eq">&nbsp;&nbsp;</span><span class="hub__sample-hex">&lt;version&gt;</span><span class="hub__sample-eq">/</span></p>
+    </section>
+
+    <section class="hub__group" aria-labelledby="rules">
+      <h2 class="hub__title" id="rules">the rules</h2>
+      <ul class="hub__list">
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">complete only</span>
+            <span class="hub__what">The promote script refuses a missing or empty file. The row check also needs its required rows and a <code>Dumped At</code> stamp in the offsets file.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">public until live</span>
+            <span class="hub__what">The parked build is in your repo. If the repo is public, the build is public too, before it goes live.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">fail safe</span>
+            <span class="hub__what">A failed check stops the job before the push. The live site stays as it was.</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <p class="hub__raw">The reference files are in this site's repo: <a href="https://github.com/heliynn/heliynn.github.io/blob/main/.github/workflows/promote.yml">the workflow</a>, <a href="https://github.com/heliynn/heliynn.github.io/blob/main/tools/promote.py">the promote script</a>, and <a href="https://github.com/heliynn/heliynn.github.io/blob/main/tools/required_gate.py">the row check</a>. The live version comes from <a href="https://clientsettings.roblox.com/v2/client-version/WindowsPlayer">Roblox's public WindowsPlayer endpoint</a>. Change the parts in step 02 before the first run.</p>
+  </main>
+
+  <script src="theme.js?v=23"></script>
+  <script src="backdrop.js?v=10"></script>
+</body>
+</html>
