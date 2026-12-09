@@ -581,6 +581,23 @@ button.btn {
 .hub__sample-eq { color: var(--muted); }
 .hub__sample-hex { color: var(--accent); }
 
+/* the same mono shape as a sample, but tall enough for a code sketch */
+.hub__code {
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink);
+  white-space: pre;
+  overflow-x: auto;
+  tab-size: 2;
+}
+
+.hub__code code { font: inherit; color: inherit; }
+
 .hub__list {
   margin: 24px 0 0;
   padding: 0;

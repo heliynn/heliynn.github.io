@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>auto update · heliynn</title>
-  <meta name="description" content="How to put a parked build on your GitHub Pages site and let a scheduled job publish it when Roblox ships that version." />
+  <meta name="description" content="How to make your external follow this site: one small manifest, the live version, and the offsets files." />
   <meta name="theme-color" content="#0a0a0c" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="auto update · heliynn" />
-  <meta property="og:description" content="How to put a parked build on your GitHub Pages site and let a scheduled job publish it when Roblox ships that version." />
+  <meta property="og:description" content="How to make your external follow this site: one small manifest, the live version, and the offsets files." />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="auto update · heliynn" />
   <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
@@ -42,50 +42,212 @@
   <main class="page hub">
     <section class="head">
       <h1>auto update</h1>
-      <p class="lede">Park a build. When Roblox ships that version, your site can publish it on its own. The whole thing is one GitHub Action (a job GitHub runs on a schedule). Here is how to set it up.</p>
+      <p class="lede">Your external can follow this site instead of Roblox. I run the check here and publish the live build. You read one small manifest, compare the version, and download only when it changes.</p>
       <p class="hub__stamp">
         <span class="hub__stamp-key">checks</span>
         <span class="hub__stamp-val">every 5 minutes</span>
-        <span class="hub__stamp-key">runs on</span>
-        <span class="hub__stamp-val">GitHub</span>
+        <span class="hub__stamp-key">you read</span>
+        <span class="hub__stamp-val">one manifest</span>
       </p>
     </section>
 
     <section class="hub__group" aria-labelledby="how">
       <h2 class="hub__title" id="how">how it works</h2>
-      <p class="hub__note">The action asks Roblox for the live Windows client version. If a parked build has that exact version, it checks the build, copies the files into the site, and pushes. If no parked build matches, it checks the site's history. A known archived build goes back live; an unknown version changes nothing. GitHub Pages serves the new files after the push.</p>
+      <p class="hub__note">This site checks the public Roblox version every five minutes. When a build is parked for that version, the site promotes it and the live files change. The small manifest at <code>assets/dumps/manifest.json</code> says which version is live. Your external reads that file and the rest is local.</p>
     </section>
 
-    <section class="hub__group" aria-labelledby="setup">
-      <h2 class="hub__title" id="setup">setting it up</h2>
-      <p class="hub__note">You need a GitHub Pages repo and a folder for the builds that are waiting. The job runs from the repo, so it needs permission to push.</p>
+    <section class="hub__group" aria-labelledby="check">
+      <h2 class="hub__title" id="check">the check</h2>
       <ul class="hub__list">
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">01 copy the job</span>
-            <span class="hub__what">Take the workflow from this site's repo. It checks every five minutes and can also run by hand. Keep <code>contents: write</code>; without it the job cannot push.</span>
+            <span class="hub__name">01 read</span>
+            <span class="hub__what">GET <code>/assets/dumps/manifest.json</code> at <code>heliynn.github.io</code>. It is small; read <code>live.version</code> and <code>live.files</code>.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">02 copy the script</span>
-            <span class="hub__what">Take the promote script and its row check. It is tied to this site's files, so change the paths, the site URL in the deploy wait, the file list, the manifest and dumps page, the version page template, the row list, and the deploy check. When there is nothing to promote, the job must exit clean.</span>
+            <span class="hub__name">02 compare</span>
+            <span class="hub__what">Keep the version next to your files. If it matches, stop and use the cache.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">03 park a build</span>
-            <span class="hub__what">Put a finished build in the waiting folder. The folder name is the exact version. Inside, keep a <code>run_summary.json</code> with <code>status: complete</code> and <code>clientVersion</code>, and one folder named with the same version, holding the build files. Leave it there; the next run takes it when that version goes live.</span>
+            <span class="hub__name">03 download</span>
+            <span class="hub__what">On a change, GET <code>/offsets.json</code>. Save it and the new version. For the other files, use the names in <code>live.files</code>.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">04 test it</span>
-            <span class="hub__what">Run the job by hand while the live version already matches the site. It should finish with no change. Then park a real build and wait. If the site does not move, read the run log. The job does not guess.</span>
+            <span class="hub__name">04 load</span>
+            <span class="hub__what">Parse <code>Offsets</code>. The numbers are decimal. If a request fails, keep the last good cache.</span>
           </div>
         </li>
       </ul>
-      <p class="hub__sample"><span class="hub__sample-name">predumps/</span><span class="hub__sample-hex">&lt;version&gt;</span><span class="hub__sample-eq">/</span><br><span class="hub__sample-eq">&nbsp;&nbsp;run_summary.json</span><br><span class="hub__sample-eq">&nbsp;&nbsp;</span><span class="hub__sample-hex">&lt;version&gt;</span><span class="hub__sample-eq">/</span></p>
+      <p class="hub__sample"><span class="hub__sample-name">GET</span> <span class="hub__sample-hex">https://heliynn.github.io/assets/dumps/manifest.json</span></p>
+    </section>
+
+    <section class="hub__group" aria-labelledby="files">
+      <h2 class="hub__title" id="files">the files</h2>
+      <p class="hub__note">The live root keeps the current build. These are the exact names; most externals need the offsets JSON.</p>
+      <ul class="hub__list">
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">offsets.json</span>
+            <span class="hub__what">Decimal offsets. This is what most externals load.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">offsets files</span>
+            <span class="hub__what"><code>offsets.hpp</code>, <code>Offsets.cs</code>, <code>Offsets.txt</code>: the same table in other forms.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">FFlags files</span>
+            <span class="hub__what"><code>FFlags.json</code>, <code>FFlags.hpp</code>, <code>FFlags.cs</code>, <code>FFlags.txt</code>: the flags.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">types + struct</span>
+            <span class="hub__what"><code>Types.json</code> and <code>Struct.hpp</code>: field types and the struct layout.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">version-&lt;id&gt;/</span>
+            <span class="hub__what">A frozen copy. It uses the lowercase names: <code>offsets.json</code>, <code>offsets.hpp</code>, <code>offsets.cs</code>, <code>offsets.txt</code>, <code>fflags.json</code>, <code>fflags.hpp</code>, <code>fflags.cs</code>, <code>fflags.txt</code>, <code>Types.json</code>, <code>Struct.hpp</code>.</span>
+          </div>
+        </li>
+      </ul>
+      <p class="hub__note">The live root is <code>https://heliynn.github.io/&lt;file&gt;</code>. The version folder is <code>https://heliynn.github.io/version-&lt;id&gt;/&lt;file&gt;</code>.</p>
+    </section>
+
+    <section class="hub__group" aria-labelledby="cpp">
+      <h2 class="hub__title" id="cpp">c++ (winhttp)</h2>
+      <p class="hub__note">A complete little client. It uses WinHTTP and <code>nlohmann/json</code>; the try/catch keeps the last good cache.</p>
+      <pre class="hub__code"><code>#include &lt;windows.h&gt;
+#include &lt;winhttp.h&gt;
+#include &lt;filesystem&gt;
+#include &lt;fstream&gt;
+#include &lt;stdexcept&gt;
+#include &lt;string&gt;
+#include &lt;nlohmann/json.hpp&gt;
+
+#pragma comment(lib, "winhttp.lib")
+
+namespace fs = std::filesystem;
+using json = nlohmann::json;
+static constexpr wchar_t kHost[] = L"heliynn.github.io";
+
+std::string HttpGet(const wchar_t* path) {
+    HINTERNET session = WinHttpOpen(L"heliynn-auto-update/1.0",
+        WINHTTP_ACCESS_TYPE_DEFAULT_PROXY,
+        WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
+    if (!session) throw std::runtime_error("WinHttpOpen failed");
+
+    HINTERNET connect = WinHttpConnect(session, kHost, INTERNET_DEFAULT_HTTPS_PORT, 0);
+    if (!connect) {
+        WinHttpCloseHandle(session);
+        throw std::runtime_error("WinHttpConnect failed");
+    }
+
+    HINTERNET request = WinHttpOpenRequest(connect, L"GET", path, nullptr,
+        WINHTTP_NO_REFERER, WINHTTP_DEFAULT_ACCEPT_TYPES, WINHTTP_FLAG_SECURE);
+    if (!request) {
+        WinHttpCloseHandle(connect);
+        WinHttpCloseHandle(session);
+        throw std::runtime_error("WinHttpOpenRequest failed");
+    }
+
+    BOOL ok = WinHttpSendRequest(request, WINHTTP_NO_ADDITIONAL_HEADERS, 0,
+        WINHTTP_NO_REQUEST_DATA, 0, 0, 0);
+    ok = ok && WinHttpReceiveResponse(request, nullptr);
+    if (!ok) {
+        WinHttpCloseHandle(request);
+        WinHttpCloseHandle(connect);
+        WinHttpCloseHandle(session);
+        throw std::runtime_error("request failed");
+    }
+
+    DWORD status = 0, size = sizeof(status);
+    WinHttpQueryHeaders(request,
+        WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER,
+        WINHTTP_HEADER_NAME_BY_INDEX, &status, &size, WINHTTP_NO_HEADER_INDEX);
+    if (status != 200) {
+        WinHttpCloseHandle(request);
+        WinHttpCloseHandle(connect);
+        WinHttpCloseHandle(session);
+        throw std::runtime_error("HTTP status was not 200");
+    }
+
+    std::string body;
+    DWORD available = 0;
+    while (WinHttpQueryDataAvailable(request, &available) && available) {
+        std::string chunk(available, '\0');
+        DWORD read = 0;
+        if (!WinHttpReadData(request, chunk.data(), available, &read)) break;
+        body.append(chunk, 0, read);
+    }
+
+    WinHttpCloseHandle(request);
+    WinHttpCloseHandle(connect);
+    WinHttpCloseHandle(session);
+    while (!body.empty() && (body.back() == '\n' || body.back() == '\r')) body.pop_back();
+    return body;
+}
+
+struct OffsetCache {
+    fs::path versionFile = "offsets.version";
+    fs::path offsetsFile = "offsets.json";
+
+    std::string ReadVersion() const {
+        std::ifstream f(versionFile);
+        if (!f) return {};
+        std::string v;
+        std::getline(f, v);
+        return v;
+    }
+
+    void WriteVersion(const std::string& v) const {
+        std::ofstream f(versionFile, std::ios::trunc);
+        f &lt;&lt; v;
+    }
+
+    void WriteOffsets(const std::string& body) const {
+        std::ofstream f(offsetsFile, std::ios::trunc | std::ios::binary);
+        f &lt;&lt; body;
+    }
+
+    json Load() const {
+        std::ifstream f(offsetsFile);
+        if (!f) throw std::runtime_error("offsets.json missing");
+        return json::parse(f);
+    }
+};
+
+json EnsureLatestOffsets() {
+    OffsetCache cache;
+    auto manifest = json::parse(HttpGet(L"/assets/dumps/manifest.json"));
+    std::string live = manifest["live"]["version"];
+    if (live != cache.ReadVersion() || !fs::exists(cache.offsetsFile)) {
+        cache.WriteOffsets(HttpGet(L"/offsets.json"));
+        cache.WriteVersion(live);
+    }
+    return cache.Load();
+}
+
+int main() {
+    try {
+        json data = EnsureLatestOffsets();
+        const auto& offsets = data["Offsets"];
+        (void)offsets;
+    } catch (const std::exception&) {
+        // load your cached offsets.json and keep going
+    }
+}</code></pre>
     </section>
 
     <section class="hub__group" aria-labelledby="rules">
@@ -93,26 +255,32 @@
       <ul class="hub__list">
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">complete only</span>
-            <span class="hub__what">The promote script refuses a missing or empty file. The row check also needs its required rows and a <code>Dumped At</code> stamp in the offsets file.</span>
+            <span class="hub__name">one check</span>
+            <span class="hub__what">Check on startup. If you poll, do not go faster than every five minutes.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">public until live</span>
-            <span class="hub__what">The parked build is in your repo. If the repo is public, the build is public too, before it goes live.</span>
+            <span class="hub__name">keep the cache</span>
+            <span class="hub__what">A failed download must not delete the last good files. Load the cache.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
-            <span class="hub__name">fail safe</span>
-            <span class="hub__what">A failed check stops the job before the push. The live site stays as it was.</span>
+            <span class="hub__name">https only</span>
+            <span class="hub__what">The site is HTTPS only. The files are public; no key.</span>
+          </div>
+        </li>
+        <li>
+          <div class="hub__row hub__row--static">
+            <span class="hub__name">pin if needed</span>
+            <span class="hub__what">A version folder freezes a build. The live files always follow the newest.</span>
           </div>
         </li>
       </ul>
     </section>
 
-    <p class="hub__raw">The reference files are in this site's repo: <a href="https://github.com/heliynn/heliynn.github.io/blob/main/.github/workflows/promote.yml">the workflow</a>, <a href="https://github.com/heliynn/heliynn.github.io/blob/main/tools/promote.py">the promote script</a>, and <a href="https://github.com/heliynn/heliynn.github.io/blob/main/tools/required_gate.py">the row check</a>. The live version comes from <a href="https://clientsettings.roblox.com/v2/client-version/WindowsPlayer">Roblox's public WindowsPlayer endpoint</a>. Change the parts in step 02 before the first run.</p>
+    <p class="hub__raw">The live manifest is <a href="https://heliynn.github.io/assets/dumps/manifest.json">assets/dumps/manifest.json</a>, and the offsets are <a href="https://heliynn.github.io/offsets.json">offsets.json</a>. The pinned copies are under <code>version-&lt;id&gt;/</code>. The files here are the build the site has.</p>
   </main>
 
   <script src="theme.js?v=23"></script>
