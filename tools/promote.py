@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Promote the staged predump whose hash is the live Roblox client version.
 
-A predump is a complete run directory stored under predumps/<version>/:
-run.log, run_summary.json, and the version-<version>/ artifact directory.
+A predump is stored under predumps/<version>/: a small run_summary.json and
+the version-<version>/ artifact directory.
 The 5-minute scheduled job runs this script from the site repo root.
 
 The script copies the artifacts to the same places publish_site.sh uses, adds
@@ -12,6 +12,9 @@ commits, and pushes.  It removes the predump after a successful promotion.
 It refuses a predump that is not complete, does not match the live hash, fails
 the required-row gate, or has a bad artifact.  In every refusal the live site
 stays as it was.
+
+The copy, version-page, manifest and dumps-page rules mirror publish_site.sh;
+keep the two in sync when a published file or page changes.
 
   python tools/promote.py                    normal scheduled run
   python tools/promote.py --live-version X   test against a chosen hash
@@ -59,6 +62,21 @@ ARTIFACTS = {
     "Struct.hpp": "Struct.hpp",
 }
 
+# An archived site version directory keeps the lower-case offsets/fflags names
+# that publish_site.sh writes.  The run and predump use the PascalCase names.
+ARCHIVE_SOURCE = {
+    "Offsets.json": "offsets.json",
+    "Offsets.hpp": "offsets.hpp",
+    "Offsets.txt": "offsets.txt",
+    "Offsets.cs": "offsets.cs",
+    "FFlags.json": "fflags.json",
+    "FFlags.hpp": "fflags.hpp",
+    "FFlags.txt": "fflags.txt",
+    "FFlags.cs": "fflags.cs",
+    "Struct.hpp": "Struct.hpp",
+    "Types.json": "Types.json",
+}
+
 MIN_BYTES = {
     "offsets.json": 5000, "FFlags.json": 100000, "Types.json": 5000,
     "Offsets.hpp": 5000, "FFlags.hpp": 100000, "Struct.hpp": 5000,
@@ -68,23 +86,8 @@ MIN_BYTES = {
 MIN_ENTRIES = {"offsets.json": 100, "FFlags.json": 500, "Types.json": 100}
 
 
-def alert(message):
-    url = os.environ.get("ALERT_WEBHOOK", "").strip()
-    if not url:
-        return
-    try:
-        data = json.dumps({"content": message}).encode("utf-8")
-        request = urllib.request.Request(url, data=data,
-                                         headers={"Content-Type": "application/json"})
-        urllib.request.urlopen(request, timeout=10).close()
-    except Exception as error:  # an alert must never stop the job
-        print("alert failed: %s" % error, file=sys.stderr)
-
-
-def die(message, notify=True):
+def die(message):
     print("refusing: %s" % message, file=sys.stderr)
-    if notify:
-        alert("Auto-update stopped: %s" % message)
     raise SystemExit(1)
 
 
@@ -129,10 +132,10 @@ def run_gate(offsets_path):
         die("the predump does not pass the required-row gate")
 
 
-def check_artifacts(version_dir):
+def check_artifacts(version_dir, archive=False):
     problems = []
     for source, _target in PAIRS:
-        path = os.path.join(version_dir, source)
+        path = os.path.join(version_dir, ARCHIVE_SOURCE[source] if archive else source)
         if not os.path.isfile(path):
             problems.append("%s is missing" % source)
             continue
@@ -217,7 +220,9 @@ def validate_predump(live):
 
 
 def promote(live, predump, version_dir, manifest, args):
-    with open(os.path.join(version_dir, "Offsets.json"), encoding="utf-8") as handle:
+    """predump is None when an archived version-<live> directory is re-lived."""
+    header_name = "Offsets.json" if predump else ARCHIVE_SOURCE["Offsets.json"]
+    with open(os.path.join(version_dir, header_name), encoding="utf-8") as handle:
         header = json.load(handle)
     dumped = header.get("Dumped At", "")
     dumper = header.get("Dumper Version", "")
@@ -225,7 +230,8 @@ def promote(live, predump, version_dir, manifest, args):
     # Root files, the same names publish_site.sh uses.
     targets = []
     for source, target in PAIRS:
-        shutil.copyfile(os.path.join(version_dir, source), target)
+        source_name = source if predump else ARCHIVE_SOURCE[source]
+        shutil.copyfile(os.path.join(version_dir, source_name), target)
         targets.append(target)
 
     # The version directory takes its page shape from the newest existing build.
@@ -256,8 +262,12 @@ def promote(live, predump, version_dir, manifest, args):
                 handle.write(page)
             pages += 1
     for target, source in ARTIFACTS.items():
-        shutil.copyfile(os.path.join(version_dir, source),
-                        os.path.join(target_dir, target))
+        source_name = source if predump else target
+        source_path = os.path.join(version_dir, source_name)
+        target_path = os.path.join(target_dir, target)
+        # An archived build is already in its version directory.
+        if os.path.abspath(source_path) != os.path.abspath(target_path):
+            shutil.copyfile(source_path, target_path)
     for dead in ("types.html", "struct.html"):
         dead_path = os.path.join(target_dir, dead)
         if os.path.exists(dead_path):
@@ -275,9 +285,13 @@ def promote(live, predump, version_dir, manifest, args):
         "version": live, "dumper": dumper, "dumped": dumped,
         "path": "./", "files": live_files,
     }
+    previous = [entry for entry in manifest.get("builds", [])
+                if entry.get("version") == live]
     builds = [entry for entry in manifest.get("builds", [])
               if entry.get("version") != live]
-    if builds:
+    if previous:
+        entry = json.loads(json.dumps(previous[0]))
+    elif builds:
         entry = json.loads(json.dumps(builds[0]))
     else:
         entry = {
@@ -327,12 +341,26 @@ def promote(live, predump, version_dir, manifest, args):
             handle.write(text)
         print("dumps.html stamp: %d value(s) set" % count)
 
-    shutil.rmtree(predump)
-    print("removed %s after promotion" % predump)
+    if predump:
+        shutil.rmtree(predump)
+        print("removed %s after promotion" % predump)
 
-    subprocess.run(
-        ["git", "add", "--"] + targets + [live, "assets/dumps/manifest.json", predump],
-        check=True)
+    # A bad link or stale asset must not reach the live site.  The deployed
+    # check runs after the push; this one runs before the commit.
+    local_check = os.path.join("tools", "check.mjs")
+    if os.path.isfile(local_check) and shutil.which("node"):
+        checked = subprocess.run(["node", local_check], text=True, capture_output=True)
+        if checked.stdout.strip():
+            print(checked.stdout.strip())
+        if checked.returncode:
+            if checked.stderr.strip():
+                print(checked.stderr.strip(), file=sys.stderr)
+            die("the local site check failed; nothing was pushed")
+
+    staged = list(targets) + [live, "assets/dumps/manifest.json"]
+    if predump:
+        staged.append(predump)
+    subprocess.run(["git", "add", "--"] + staged, check=True)
     if os.path.exists(stamp_path):
         subprocess.run(["git", "add", "--", stamp_path], check=True)
     status = subprocess.run(["git", "diff", "--cached", "--quiet"])
@@ -385,18 +413,22 @@ def main():
         print("site is already on %s; nothing to do" % live)
         set_output("changed", "false")
         return 0
-    known = {entry.get("version") for entry in manifest.get("builds", [])}
-    if live in known:
-        print("site already has a build for %s; not changing the live entry" % live)
-        set_output("changed", "false")
-        return 0
+    known = {entry.get("version") for entry in manifest.get("builds", [])
+             if entry.get("version")}
 
     found = validate_predump(live)
     if found is None:
-        print("live is %s, but no predump is staged; nothing to do" % live)
-        alert("New Roblox version %s is live, but no predump is staged." % live)
-        set_output("changed", "false")
-        return 0
+        # A Roblox rollback can point LIVE at a build the site already keeps.
+        # Re-live that archived build instead of leaving the site on a newer one.
+        if live in known and os.path.isdir(live):
+            run_gate(os.path.join(live, ARCHIVE_SOURCE["Offsets.json"]))
+            check_artifacts(live, archive=True)
+            print("no predump; re-living the archived build %s" % live)
+            found = (None, live)
+        else:
+            print("live is %s, but no predump is staged; nothing to do" % live)
+            set_output("changed", "false")
+            return 0
     if args.dry_run:
         print("dry run: would promote %s" % live)
         set_output("changed", "false")
