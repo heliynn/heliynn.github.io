@@ -1,0 +1,50 @@
+name: promote predump
+
+# Checks the live Roblox version every 5 minutes.  When it matches a predump
+# staged under predumps/, it promotes that dump to the live site.  A manual run
+# does the same check immediately.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  push:
+    paths:
+      - 'predumps/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promote-predump
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Promote the dump that matches the live client
+        id: promote
+        env:
+          ALERT_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: python tools/promote.py
+
+      - name: Wait for the deployed site
+        if: steps.promote.outputs.changed == 'true'
+        run: |
+          for attempt in $(seq 1 20); do
+            if node tools/check.mjs --base https://heliynn.github.io; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "site did not serve the new files in time" >&2
+          exit 1
