@@ -103,7 +103,8 @@ const stamps = {
   '%%THEME_CSS%%': pick(/theme\.css\?v=(\d+)/),
   '%%THEME_JS%%': pick(/theme\.js\?v=(\d+)/),
   '%%BACKDROP_JS%%': pick(/backdrop\.js\?v=(\d+)/),
-  '%%VIEWER_JS%%': pick(/viewer\.js\?v=(\d+)/)
+  '%%VIEWER_JS%%': pick(/viewer\.js\?v=(\d+)/),
+  '%%SEARCH_JS%%': pick(/search\.js\?v=(\d+)/)
 };
 
 /* ---------- the pages ---------- */

@@ -12,7 +12,7 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="auto update · heliynn" />
   <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=11" />
+  <link rel="stylesheet" href="offsets.css?v=14" />
   <link rel="stylesheet" href="theme.css?v=14" />
 </head>
 <body data-kind="index" data-title="auto">
@@ -27,15 +27,14 @@
         <a href="versions.html">versions</a>
         <a href="auto.html" aria-current="page">auto</a>
       </nav>
-      <div class="top__right">
-        <nav class="top__links" aria-label="Dumps">
-          <a href="offsets.html">offsets</a>
-          <a href="fflags.html">fflags</a>
-          <a href="types.html">types</a>
-          <a href="struct.html">struct</a>
-        </nav>
-        <span class="top__meta" id="meta">auto update</span>
+      <div class="find" role="search">
+        <span class="find__mark" aria-hidden="true">⌕</span>
+        <input class="find__field" id="search" type="search" placeholder="search every dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <button class="find__scope" type="button" aria-pressed="false" hidden>all dumps</button>
+        <kbd class="find__key">/</kbd>
+        <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
+      <span class="top__meta" id="meta">auto update</span>
     </div>
   </header>
 
@@ -282,6 +281,7 @@ int main() {
 
     <p class="hub__raw">The live manifest is <a href="https://heliynn.github.io/assets/dumps/manifest.json">assets/dumps/manifest.json</a>, and the offsets are <a href="https://heliynn.github.io/offsets.json">offsets.json</a>. The pinned copies are under <code>version-&lt;id&gt;/</code>. The files here are the build the site has.</p>
   </main>
+  <script src="search.js?v=3"></script>
 
   <script src="theme.js?v=23"></script>
   <script src="backdrop.js?v=10"></script>

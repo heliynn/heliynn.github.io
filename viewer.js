@@ -463,6 +463,8 @@
 
   if (search) {
     search.addEventListener('input', () => {
+      /* all dumps means the bar is showing its own list, so the page stays put */
+      if (search.dataset.scope === 'all') return;
       /* a big dump filters slowly: wait for a pause, not every key */
       clearTimeout(typing);
       typing = setTimeout(() => {
@@ -470,6 +472,22 @@
         state.numbers = queryNumbers(search.value);
         filter();
       }, 120);
+    });
+
+    /* the bar switches between this dump and all dumps: show the page whole
+       when it goes global, and put the query back on the rows when it returns */
+    document.addEventListener('findscope', (event) => {
+      clearTimeout(typing);
+      if (event.detail === 'all') {
+        state.forms = [];
+        state.numbers = [];
+        filter();
+        return;
+      }
+      const query = search.value;
+      state.forms = queryForms(query);
+      state.numbers = queryNumbers(query);
+      filter();
     });
 
     document.addEventListener('keydown', (event) => {
@@ -500,6 +518,15 @@
         copyAll.classList.remove('is-copied');
       }, 900);
     });
+  }
+
+  /* a search result opens the page with ?q=, so the row is already filtered
+     when the page arrives */
+  const fromUrl = new URLSearchParams(location.search).get('q');
+  if (fromUrl && search) {
+    search.value = fromUrl;
+    state.forms = queryForms(fromUrl);
+    state.numbers = queryNumbers(fromUrl);
   }
 
   load();

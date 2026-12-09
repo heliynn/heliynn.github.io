@@ -24,14 +24,20 @@
         <a href="%%BASE%%dumps.html">dumps</a>
         <a href="%%BASE%%diff.html">diff</a>
         <a href="%%BASE%%versions.html">versions</a>
+        <a href="%%BASE%%auto.html">auto</a>
       </nav>
-      <div class="top__right">
-        <nav class="top__links" aria-label="Dumps">%%NAV%%</nav>
-        <span class="top__meta" id="meta">loading…</span>
+      <div class="find" role="search">
+        <span class="find__mark" aria-hidden="true">⌕</span>
+        <input class="find__field" id="search" type="search" placeholder="search this dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <button class="find__scope" type="button" aria-pressed="false">this dump</button>
+        <kbd class="find__key">/</kbd>
+        <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
+      <span class="top__meta" id="meta">loading…</span>
     </div>
     <div class="toolbar">
-      <input class="search__field" id="search" type="search" placeholder="search lines…" autocomplete="off" spellcheck="false" aria-label="Search %%DATA_TITLE%%" />
+      <nav class="toolbar__sets" aria-label="Dumps">%%NAV%%</nav>
+      <a class="toolbar__build" href="%%BASE%%versions.html">builds <span aria-hidden="true">▾</span></a>
     </div>
   </header>
 
@@ -54,6 +60,7 @@
 
   <script src="%%BASE%%theme.js?v=%%THEME_JS%%"></script>
   <script src="%%BASE%%backdrop.js?v=%%BACKDROP_JS%%"></script>
+  <script src="%%BASE%%search.js?v=%%SEARCH_JS%%"></script>
   <script src="%%BASE%%viewer.js?v=%%VIEWER_JS%%"></script>
 </body>
 </html>

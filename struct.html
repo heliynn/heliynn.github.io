@@ -12,7 +12,7 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Struct.hpp · heliynn" />
   <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=11" />
+  <link rel="stylesheet" href="offsets.css?v=14" />
   <link rel="stylesheet" href="theme.css?v=14" />
 </head>
 <body data-kind="text" data-source="Struct.hpp" data-title="Struct.hpp">
@@ -27,18 +27,23 @@
         <a href="versions.html">versions</a>
         <a href="auto.html">auto</a>
       </nav>
-      <div class="top__right">
-        <nav class="top__links" aria-label="Dumps">
-          <a href="offsets.html">offsets</a>
-          <a href="fflags.html">fflags</a>
-          <a href="types.html">types</a>
-          <a href="struct.html" aria-current="page">struct</a>
-        </nav>
-        <span class="top__meta" id="meta">loading…</span>
+      <div class="find" role="search">
+        <span class="find__mark" aria-hidden="true">⌕</span>
+        <input class="find__field" id="search" type="search" placeholder="search this dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <button class="find__scope" type="button" aria-pressed="false">this dump</button>
+        <kbd class="find__key">/</kbd>
+        <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
+      <span class="top__meta" id="meta">loading…</span>
     </div>
     <div class="toolbar">
-      <input class="search__field" id="search" type="search" placeholder="search lines…" autocomplete="off" spellcheck="false" aria-label="Search Struct.hpp" />
+      <nav class="toolbar__sets" aria-label="Dumps">
+        <a href="offsets.html">offsets</a>
+        <a href="fflags.html">fflags</a>
+        <a href="types.html">types</a>
+        <a href="struct.html" aria-current="page">struct</a>
+      </nav>
+      <a class="toolbar__build" href="versions.html">builds <span aria-hidden="true">▾</span></a>
     </div>
   </header>
 
@@ -59,9 +64,10 @@
       <p class="status">This page needs JavaScript. Download <a href="Struct.hpp">Struct.hpp</a> instead.</p>
     </noscript>
   </main>
+  <script src="search.js?v=3"></script>
 
   <script src="theme.js?v=23"></script>
   <script src="backdrop.js?v=10"></script>
-  <script src="viewer.js?v=17"></script>
+  <script src="viewer.js?v=18"></script>
 </body>
 </html>

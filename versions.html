@@ -11,7 +11,7 @@
   <meta property="og:description" content="Every build kept here, newest first, in all four formats." />
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=11" />
+  <link rel="stylesheet" href="offsets.css?v=14" />
   <link rel="stylesheet" href="theme.css?v=14" />
 </head>
 <body data-kind="index" data-title="versions">
@@ -26,15 +26,14 @@
         <a href="versions.html" aria-current="page">versions</a>
         <a href="auto.html">auto</a>
       </nav>
-      <div class="top__right">
-        <nav class="top__links" aria-label="Dumps">
-          <a href="offsets.html">offsets</a>
-          <a href="fflags.html">fflags</a>
-          <a href="types.html">types</a>
-          <a href="struct.html">struct</a>
-        </nav>
-        <span class="top__meta" id="meta">loading…</span>
+      <div class="find" role="search">
+        <span class="find__mark" aria-hidden="true">⌕</span>
+        <input class="find__field" id="search" type="search" placeholder="search every dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <button class="find__scope" type="button" aria-pressed="false" hidden>all dumps</button>
+        <kbd class="find__key">/</kbd>
+        <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
+      <span class="top__meta" id="meta">loading…</span>
     </div>
   </header>
 
@@ -52,6 +51,7 @@
       <p class="status">This list needs JavaScript. The newest files are on <a href="dumps.html">dumps</a>.</p>
     </noscript>
   </main>
+  <script src="search.js?v=3"></script>
 
   <script src="theme.js?v=23"></script>
   <script src="backdrop.js?v=10"></script>
