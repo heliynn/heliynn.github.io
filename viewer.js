@@ -255,7 +255,11 @@
     return items;
   };
 
+  let pump = 0;
+
   const stopWatching = () => {
+    clearTimeout(pump);
+    pump = 0;
     if (sentinel) {
       sentinel.remove();
       sentinel = null;
@@ -267,13 +271,24 @@
     if (!sentinel) return;
     if (sentinel.getBoundingClientRect().top > innerHeight + 600) return;
     flush(CHUNK);
-    setTimeout(nudge, 0);
+  };
+
+  /* A phone can end a flick with the loader on screen and fire no more scroll
+     events, and the one event that would have loaded the next batch can land
+     inside the throttle window. So while a loader exists it also checks on a
+     timer of its own: one rect read twice a second, stopped as soon as the
+     queue is empty. */
+  const poll = () => {
+    pump = 0;
+    if (!sentinel) return;
+    nudge();
+    if (sentinel && !pump) pump = setTimeout(poll, 500);
   };
 
   const watch = () => {
     sentinel = el('div', 'more', 'loading more…');
     container().append(sentinel);
-    setTimeout(nudge, 0);
+    if (!pump) pump = setTimeout(poll, 500);
   };
 
   let checked = 0;
