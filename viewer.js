@@ -368,7 +368,7 @@
      them: the page answers at once, and the dump fills in as you watch. Every
      row still ends up in the page, so the browser's own find still sees the
      whole dump. */
-  const SLICE = 32;
+  const SLICE = 36;
   let building = 0;
   const pause = () => new Promise((done) => setTimeout(done, 0));
 
