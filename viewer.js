@@ -16,7 +16,7 @@
   const search = $('#search');
   const lede = $('#lede');
 
-  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], rows: [], cards: [], shown: 0, emptyNode: null };
+  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], cards: [], code: null, shown: 0, emptyNode: null };
 
   /* A compact dump has no *Rva rows at all; a full one carries them, and this
      switch decides whether they are part of the page. */
@@ -362,133 +362,295 @@
     status.textContent = count.toLocaleString() + (count === 1 ? ' match' : ' matches');
   };
 
-  /* A flag dump is 34,000 rows and about 100,000 elements. Built all at once
-     that is one task of a few seconds, and the page cannot answer a click or a
-     key until it ends. The rows go in groups now, with a real pause between
-     them: the page answers at once, and the dump fills in as you watch. Every
-     row still ends up in the page, so the browser's own find still sees the
-     whole dump. */
-  const SLICE = 36;
-  let building = 0;
-  const pause = () => new Promise((done) => setTimeout(done, 0));
+  /* ---- one window of rows -----------------------------------------------
+     All 34,000 rows in the page is about 100,000 elements, and the browser
+     spends seconds placing them. Only the rows near the screen are in the page
+     now: the data stays whole in memory, and a gap above and below holds the
+     height of the rows that are not drawn, so the scrollbar still says how
+     long the dump is and a jump link still lands on the right line. The
+     browser's own find can only see what is in the page, so Ctrl+F is sent to
+     the search box, which looks through all of it. */
+  const OVER = 400; /* rows drawn past the edge, so a flick shows no hole */
 
-  const build = async () => {
+  const gapNode = (height) => {
+    const node = el('span', 'gap');
+    node.style.height = Math.round(height) + 'px';
+    return node;
+  };
+
+  /* the grid fills a line at a time across its columns, so a window has to
+     start and end on a column edge or the rows would shift sideways */
+  const columnsOf = (box) => {
+    const columns = getComputedStyle(box).gridTemplateColumns;
+    if (!columns || columns === 'none') return 1;
+    return columns.trim().split(/\s+/).length || 1;
+  };
+
+  const paint = (record, force) => {
+    const box = record.box;
+    const list = record.list;
+    if (!box || !box.getClientRects().length) return;
+
+    /* the column count is a style read, so it is kept until the width changes */
+    if (!record.columns_) record.columns_ = record.columns();
+    const columns = record.columns_;
+    if (!record.height && list.length) {
+      /* Eight real lines, measured together and thrown away. One row on its own
+         rounds to a whole pixel, and that fraction grows into thousands of
+         pixels over a dump this long */
+      const lines = Math.min(8, Math.ceil(list.length / columns));
+      const count = Math.min(lines * columns, list.length);
+      const probe = document.createDocumentFragment();
+      const nodes = [];
+      for (let i = 0; i < count; i++) {
+        const node = record.make(list[i]);
+        nodes.push(node);
+        probe.append(node);
+      }
+      box.replaceChildren();
+      box.append(probe);
+      const top = nodes[0].getBoundingClientRect().top;
+      const bottom = nodes[nodes.length - 1].getBoundingClientRect().bottom;
+      record.height = (bottom - top) / Math.ceil(count / columns);
+      box.replaceChildren();
+    }
+    const height = record.height;
+    if (!height) return;
+
+    /* The window is worked out from how many lines the list holds, not from
+       how tall the box is right now: on the first paint the box holds one row
+       and no gaps yet, and a window read off that would be one row tall. */
+    const total = Math.ceil(list.length / columns) * height;
+    const rect = box.getBoundingClientRect();
+    const from = Math.max(0, -rect.top - OVER);
+    const to = Math.max(0, Math.min(total, innerHeight - rect.top + OVER));
+    let first = Math.floor(from / height) * columns;
+    let last = Math.ceil(to / height) * columns;
+    if (last <= first) last = first + columns;
+    if (first > list.length) first = Math.max(0, list.length - columns);
+    /* the end of a window lands on a column edge too, or the last line would
+       be counted twice: once as rows and once as gap, and the page would grow
+       by a line every time the window moved */
+    last = Math.min(list.length, Math.ceil(last / columns) * columns);
+
+    /* the top or the end of the list is on screen: nothing above or below it
+       can be hidden, so the window goes all the way there */
+    if (rect.top >= 0) first = 0;
+    if (rect.top + total <= innerHeight) last = list.length;
+    if (!force && first === record.first && last === record.last) return;
+
+    record.first = first;
+    record.last = last;
+    record.rendered.clear();
+
+    const out = document.createDocumentFragment();
+    const above = (first / columns) * height;
+    const below = Math.ceil((list.length - last) / columns) * height;
+    if (above > 0) out.append(gapNode(above));
+    const now = performance.now();
+    for (let index = first; index < last; index++) {
+      const node = record.make(list[index]);
+      /* the row a link asked for keeps its mark even when the window moves */
+      if (mark && mark.record === record && mark.index === index && now < mark.until) {
+        node.classList.add('is-target');
+      }
+      record.rendered.set(index, node);
+      out.append(node);
+    }
+    if (below > 0) out.append(gapNode(below));
+    box.replaceChildren(out);
+  };
+
+  const repaint = (force) => {
+    if (kind === 'text') {
+      if (state.code) paint(state.code, force);
+      return;
+    }
+    for (const card of state.cards) paint(card, force);
+  };
+
+  /* A scroll asks for one frame, not one task per event, and then asks once
+     more when it stops: the last window is measured after the page has stopped
+     growing, so the bottom of a dump is really the bottom */
+  let scrolling = 0;
+  let settling = 0;
+  addEventListener('scroll', () => {
+    clearTimeout(settling);
+    settling = setTimeout(() => repaint(true), 150);
+    if (scrolling) return;
+    scrolling = requestAnimationFrame(() => {
+      scrolling = 0;
+      repaint(false);
+    });
+  }, { passive: true });
+
+  /* a new width means a new column count and a new row height */
+  addEventListener('resize', () => {
+    if (kind === 'text') {
+      if (state.code) {
+        state.code.height = 0;
+        state.code.columns_ = 1;
+        paint(state.code, true);
+      }
+      return;
+    }
+    for (const card of state.cards) {
+      card.height = 0;
+      card.columns_ = 0;
+      paint(card, true);
+    }
+  });
+
+  const cardRecord = (category) => {
+    const node = cardNode(category);
+    const entries = category.entries.map((entry) => {
+      const key = category.name + '::' + entry.name;
+      return {
+        key,
+        name: entry.name,
+        value: entry.value,
+        hay: key.toLowerCase().replace(/::/g, '.'),
+        val: entry.value.toLowerCase()
+      };
+    });
+    return {
+      name: category.name,
+      node,
+      count: node.countNode,
+      rowsEl: node.rows,
+      box: node.rows,
+      entries,
+      list: entries,
+      first: -1,
+      last: -1,
+      height: 0,
+      rendered: new Map(),
+      columns_: 0,
+      columns: () => columnsOf(node.rows),
+      make: (entry) => {
+        const row = rowNode(entry);
+        row.key = entry.key;
+        return row;
+      }
+    };
+  };
+
+  /* the line under the list that says a search found nothing */
+  const emptyLine = (box) => {
+    let node = document.getElementById('emptyLine');
+    if (!node) {
+      node = el('p', 'empty', 'Nothing matches that search.');
+      node.id = 'emptyLine';
+      node.hidden = true;
+      box.insertAdjacentElement('afterend', node);
+    }
+    node.hidden = true;
+    state.emptyNode = node;
+  };
+
+  const setup = () => {
     const box = container();
     if (!box) return;
-    const token = ++building;
-
-    state.rows = [];
     state.cards = [];
+    state.code = null;
 
-    let source;
     if (kind === 'text') {
-      /* the code box is one list, so lines go straight into it */
       box.replaceChildren();
-      source = (function* lines() {
-        for (const line of state.lines) yield line;
-      })();
-    } else {
-      /* cards first, empty, so a page that is filling in still shows the shape
-         of what it holds. Their rows follow a group at a time */
-      const cards = [];
-      for (const category of state.categories) {
-        const card = cardNode(category);
-        cards.push(card);
-        state.cards.push({ name: category.name, node: card, count: card.countNode, shown: category.entries.length });
-      }
-      box.replaceChildren(...cards);
-      fillJump();
-      source = (function* rows() {
-        for (const [index, category] of state.categories.entries()) {
-          const record = state.cards[index];
-          for (const entry of category.entries) yield [record, category.name, entry];
-        }
-      })();
+      emptyLine(box);
+      state.code = {
+        box,
+        list: state.lines,
+        first: -1,
+        last: -1,
+        height: 0,
+        rendered: new Map(),
+        columns_: 1,
+        columns: () => 1,
+        make: (line) => lineNode(line)
+      };
+      return;
     }
 
-    let done = false;
-    while (!done) {
-      /* a second build (the RVA switch) makes the first one stop here */
-      if (token !== building) return;
-      const until = performance.now() + SLICE;
-      do {
-        const step = source.next();
-        if (step.done) { done = true; break; }
-        if (kind === 'text') {
-          const line = step.value;
-          const node = lineNode(line);
-          state.rows.push({ node, text: line.text, hay: line.text.toLowerCase().replace(/::/g, '.') });
-          box.append(node);
-        } else {
-          const [record, category, entry] = step.value;
-          const node = rowNode(entry);
-          const key = category + '::' + entry.name;
-          node.key = key;
-          state.rows.push({
-            node,
-            card: record,
-            key,
-            hay: key.toLowerCase().replace(/::/g, '.'),
-            val: entry.value.toLowerCase()
-          });
-          record.node.rows.append(node);
-        }
-      } while (performance.now() < until);
-
-      /* a search already typed shows its matches while the rest arrives */
-      if (state.forms.length || state.numbers.length) filter();
-      if (!done) await pause();
+    const cards = [];
+    for (const category of state.categories) {
+      const record = cardRecord(category);
+      cards.push(record.node);
+      state.cards.push(record);
     }
-
-    if (token !== building) return;
-    state.emptyNode = el('p', 'empty', 'Nothing matches that search.');
-    state.emptyNode.hidden = true;
-    box.append(state.emptyNode);
+    box.replaceChildren(...cards);
+    emptyLine(box);
+    fillJump();
   };
 
   const filter = () => {
-    const check = kind === 'text' ? lineMatches : rowMatches;
+    const query = state.forms.length || state.numbers.length;
     let shown = 0;
-    for (const card of state.cards) card.shown = 0;
 
-    for (const row of state.rows) {
-      const ok = check(row);
-      if (ok) {
-        shown++;
-        if (row.card) row.card.shown++;
+    if (kind === 'text') {
+      const record = state.code;
+      if (record) {
+        record.list = query ? state.lines.filter(lineMatches) : state.lines;
+        shown = record.list.length;
+        record.first = -1;
+        paint(record, true);
       }
-      if (row.node.hidden === ok) row.node.hidden = !ok;
+    } else {
+      for (const card of state.cards) {
+        card.list = query ? card.entries.filter(rowMatches) : card.entries;
+        shown += card.list.length;
+        if (card.count.textContent !== String(card.list.length)) {
+          card.count.textContent = String(card.list.length);
+        }
+        card.node.hidden = card.list.length === 0;
+        card.first = -1;
+        paint(card, true);
+      }
     }
 
-    for (const card of state.cards) {
-      const hide = card.shown === 0;
-      if (card.node.hidden === !hide) card.node.hidden = hide;
-      if (card.count.textContent !== String(card.shown)) card.count.textContent = String(card.shown);
-    }
-
-    if (state.emptyNode) state.emptyNode.hidden = !(state.forms.length && shown === 0);
+    if (state.emptyNode) state.emptyNode.hidden = !(query && shown === 0);
     state.shown = shown;
     sayMatches(shown);
     setCopyLabel();
   };
 
-  /* a link to one row lands here: the row is found after the build and the
-     eye is put on it */
-  let landing = 0;
-  const reveal = () => {
-    const want = decodeURIComponent(location.hash.slice(1) || '').trim().toLowerCase();
-    if (!want) return;
-    const target = state.rows.find((row) => row.key && row.key.toLowerCase() === want);
-    if (!target) return;
-    target.node.scrollIntoView({ block: 'center' });
-    target.node.classList.add('is-target');
-    clearTimeout(landing);
-    landing = setTimeout(() => target.node.classList.remove('is-target'), 2400);
+  /* the mark on the row a link asked for: it is put back on every repaint
+     until its time is up, because a new window is new nodes */
+  let mark = null;
+  const highlight = (record, index) => {
+    mark = { record, index, until: performance.now() + 2400 };
+    setTimeout(() => {
+      if (!mark || mark.record !== record || mark.index !== index) return;
+      mark = null;
+      const node = record.rendered.get(index);
+      if (node) node.classList.remove('is-target');
+    }, 2400);
   };
 
-  const render = async () => {
+  /* a link to one row lands here: the row may not be drawn, so the page is
+     scrolled to where it sits and then asked for that window */
+  const reveal = () => {
+    const want = decodeURIComponent(location.hash.slice(1) || '').trim().toLowerCase();
+    if (!want || kind !== 'json') return;
+    for (const card of state.cards) {
+      const index = card.list.findIndex((entry) => entry.key.toLowerCase() === want);
+      if (index < 0) continue;
+      const columns = card.columns();
+      const height = card.height;
+      if (!height) {
+        card.node.scrollIntoView({ block: 'start' });
+        return;
+      }
+      const top = card.rowsEl.getBoundingClientRect().top + scrollY + Math.floor(index / columns) * height;
+      highlight(card, index);
+      scrollTo({ top: Math.max(0, top - innerHeight / 3) });
+      paint(card, true);
+      return;
+    }
+  };
+
+  const render = () => {
     if (kind === 'text' && !code) return;
-    await build();
+    setup();
     filter();
     reveal();
   };
@@ -581,7 +743,11 @@
 
     if (kind === 'text') {
       const raw = await response.text();
-      state.lines = raw.split(/\r?\n/).map((text, i) => ({ number: i + 1, text }));
+      state.lines = raw.split(/\r?\n/).map((text, i) => ({
+        number: i + 1,
+        text,
+        hay: text.toLowerCase().replace(/::/g, '.')
+      }));
       state.total = state.lines.length;
       if (meta) {
         /* an archived page states the build it was dumped from; a live page has
@@ -595,7 +761,7 @@
         meta.title = meta.textContent;
       }
       await painted();
-      await render();
+      render();
       return;
     }
 
@@ -638,6 +804,17 @@
     });
 
     document.addEventListener('keydown', (event) => {
+      /* Only the rows near the screen are in the page, so the browser's own
+         find would miss the rest of the dump. The key goes to the box that
+         reads all of it, and the scope goes back to this dump. */
+      if ((event.ctrlKey || event.metaKey) && !event.altKey && event.key.toLowerCase() === 'f') {
+        event.preventDefault();
+        const scope = document.querySelector('.find__scope');
+        if (search.dataset.scope === 'all' && scope) scope.click();
+        search.focus();
+        search.select();
+        return;
+      }
       if (event.key === '/' && document.activeElement !== search) {
         event.preventDefault();
         search.focus();
@@ -669,7 +846,8 @@
 
   if (copyAllButton) {
     copyAllButton.addEventListener('click', async () => {
-      const lines = state.rows.filter((row) => !row.node.hidden).map((row) => row.text);
+      /* what the search left on screen is the list the window draws from */
+      const lines = (state.code ? state.code.list : []).map((line) => line.text);
       await copy(lines.join('\n'));
       copyAllButton.textContent = 'copied';
       copyAllButton.classList.add('is-copied');

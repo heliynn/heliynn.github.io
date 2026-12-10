@@ -557,6 +557,19 @@ button.btn {
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 }
 
+/* the height of the rows that are not in the page, so the scrollbar and the
+   jump links still match the whole dump */
+.gap {
+  display: block;
+  grid-column: 1 / -1;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* the list is rebuilt as it scrolls, and an anchor would fight that */
+.rows,
+.code { overflow-anchor: none; }
+
 .row {
   display: flex;
   align-items: baseline;
