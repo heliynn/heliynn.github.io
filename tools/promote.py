@@ -86,6 +86,18 @@ MIN_BYTES = {
 MIN_ENTRIES = {"offsets.json": 100, "FFlags.json": 500, "Types.json": 100}
 
 
+def strip_requested_tail(path):
+    """Drop the requested-keys report from a published header; 0x0 there reads as an offset."""
+    with open(path, encoding="utf-8") as handle:
+        text = handle.read()
+    if "// ---- Requested keys not proved on this run" not in text:
+        return
+    text = re.sub(r"\n// ---- Requested keys not proved on this run[\s\S]*\Z", "\n", text).rstrip() + "\n"
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        handle.write(text)
+    print("header: dropped the unproved requested-keys tail from %s" % path)
+
+
 def die(message):
     print("refusing: %s" % message, file=sys.stderr)
     raise SystemExit(1)
@@ -268,6 +280,10 @@ def promote(live, predump, version_dir, manifest, args):
         # An archived build is already in its version directory.
         if os.path.abspath(source_path) != os.path.abspath(target_path):
             shutil.copyfile(source_path, target_path)
+    # An older or hand-staged predump can still carry the requested-keys tail.  It is a
+    # report, not a table; a 0x0 there reads as an offset, so strip both public copies.
+    for header in ("offsets.hpp", os.path.join(target_dir, "offsets.hpp")):
+        strip_requested_tail(header)
     for dead in ("types.html", "struct.html"):
         dead_path = os.path.join(target_dir, dead)
         if os.path.exists(dead_path):
