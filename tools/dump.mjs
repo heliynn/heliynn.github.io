@@ -133,6 +133,7 @@ const nav = (family) => ['offsets', 'fflags', 'types', 'struct']
    search result, not from a click through the site */
 const chips = (family, format, hasPage) => {
   const parts = [
+    '<a class="btn" href="' + family + '.html"' + (format === 'table' ? ' aria-current="page"' : '') + '>html</a>',
     '<a class="btn" href="' + family + '-json.html"' + (format === 'json' ? ' aria-current="page"' : '') + '>json</a>',
     '<a class="btn" href="' + family + '-hpp.html"' + (format === 'hpp' ? ' aria-current="page"' : '') + '>hpp</a>',
     '<a class="btn" href="' + family + '-cs.html"' + (format === 'cs' ? ' aria-current="page"' : '') + '>cs</a>',

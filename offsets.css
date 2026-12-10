@@ -366,6 +366,8 @@ a { color: inherit; }
 .top__tools a[aria-current="page"] { color: var(--red-soft); }
 
 .top__meta {
+  /* the build stamp sits on the right edge, after the search */
+  margin-left: auto;
   color: var(--muted);
   font-family: var(--mono);
   font-size: 11px;
