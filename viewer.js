@@ -16,7 +16,7 @@
   const search = $('#search');
   const lede = $('#lede');
 
-  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], rows: [], cards: [], emptyNode: null };
+  const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], rows: [], cards: [], shown: 0, emptyNode: null };
 
   /* A compact dump has no *Rva rows at all; a full one carries them, and this
      switch decides whether they are part of the page. */
@@ -156,6 +156,35 @@
     try { document.execCommand('copy'); } finally { field.remove(); }
   };
 
+  /* the status line carries one short message at a time. A search fills it
+     with the match count; copying a link uses it for a second, then the
+     match line comes back unchanged */
+  let saying = 0;
+  const restoreStatus = () => {
+    if (state.forms.length || state.numbers.length) {
+      sayMatches(state.shown);
+      return;
+    }
+    if (!status) return;
+    delete status.dataset.matches;
+    status.textContent = '';
+  };
+  const say = (text) => {
+    if (!status) return;
+    clearTimeout(saying);
+    status.textContent = text;
+    saying = setTimeout(restoreStatus, 1500);
+  };
+
+  /* A row can be linked. The name carries the key, so a link to one offset
+     reopens the page on that row. The key is a property on the node and not
+     an attribute: a flag dump has 34,000 rows, and 34,000 more attributes are
+     a cost that buys nothing */
+  const copyLink = async (key) => {
+    await copy(location.origin + location.pathname + '#' + encodeURIComponent(key));
+    say('link copied');
+  };
+
   /* A name or a path is matched loosely, with . or :: between the class and
      the field. A number is not: every value on a dump page starts with 0x, so
      a loose match on "0x0" also found 0x1 and 0x8E3F2 and returned the whole
@@ -210,15 +239,27 @@
   if (list) {
     list.addEventListener('click', async (event) => {
       const value = event.target.closest('.row__val');
-      if (!value || !list.contains(value)) return;
-      await copy(value.dataset.copy || '');
-      const previous = value.textContent;
-      value.textContent = 'copied';
-      value.classList.add('is-copied');
-      setTimeout(() => {
-        value.textContent = previous;
-        value.classList.remove('is-copied');
-      }, 900);
+      if (value && list.contains(value)) {
+        await copy(value.dataset.copy || '');
+        const previous = value.textContent;
+        value.textContent = 'copied';
+        value.classList.add('is-copied');
+        setTimeout(() => {
+          value.textContent = previous;
+          value.classList.remove('is-copied');
+        }, 900);
+        return;
+      }
+
+      /* the name is the other half of a row: it copies a link to this one row,
+         which is how a value gets pasted into a chat and still opens here.
+         Someone dragging over the name to select it is not asking for that */
+      const name = event.target.closest('.row__name');
+      if (!name || !list.contains(name)) return;
+      const picked = window.getSelection();
+      if (picked && !picked.isCollapsed) return;
+      const row = name.parentElement;
+      if (row && row.key) await copyLink(row.key);
     });
   }
 
@@ -230,6 +271,52 @@
   };
 
   const container = () => (kind === 'text' ? code : list);
+
+  /* A dump page is one long scroll. The jump chips name the categories it
+     holds, so a phone can reach one without dragging through 34,000 rows. */
+  let jumpNav = null;
+  const jumpList = () => {
+    if (kind !== 'json' || !list || !list.parentNode) return null;
+    if (jumpNav && jumpNav.isConnected) return jumpNav;
+    jumpNav = el('nav', 'jump');
+    jumpNav.id = 'jump';
+    jumpNav.setAttribute('aria-label', 'Jump to a category');
+    list.parentNode.insertBefore(jumpNav, list);
+    return jumpNav;
+  };
+
+  const fillJump = () => {
+    const nav = jumpList();
+    if (!nav) return;
+    nav.replaceChildren();
+    /* One card is not worth a list of one, and the offsets page has hundreds
+       of small classes: a wall of chips there costs more than the scroll it
+       saves, so the list stays for the few really long pages */
+    if (state.cards.length < 2 || state.cards.length > 12) {
+      nav.hidden = true;
+      return;
+    }
+    for (const record of state.cards) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = record.name;
+      button.addEventListener('click', () => {
+        /* a filtered page has hidden cards, so the jump clears the search
+           first rather than going nowhere */
+        if (search && search.value) {
+          search.value = '';
+          state.forms = [];
+          state.numbers = [];
+          /* the bar may be showing its all-dumps list: tell it the box emptied */
+          search.dispatchEvent(new Event('input'));
+          filter();
+        }
+        record.node.scrollIntoView({ block: 'start' });
+      });
+      nav.append(button);
+    }
+    nav.hidden = false;
+  };
 
   const showSkeleton = () => {
     const box = container();
@@ -275,48 +362,88 @@
     status.textContent = count.toLocaleString() + (count === 1 ? ' match' : ' matches');
   };
 
-  /* the page is built once; a filter only flips the hidden flag on rows that
-     change, so typing costs a comparison per row instead of a new DOM */
-  const build = () => {
+  /* A flag dump is 34,000 rows and about 100,000 elements. Built all at once
+     that is one task of a few seconds, and the page cannot answer a click or a
+     key until it ends. The rows go in groups now, with a real pause between
+     them: the page answers at once, and the dump fills in as you watch. Every
+     row still ends up in the page, so the browser's own find still sees the
+     whole dump. */
+  const SLICE = 32;
+  let building = 0;
+  const pause = () => new Promise((done) => setTimeout(done, 0));
+
+  const build = async () => {
+    const box = container();
+    if (!box) return;
+    const token = ++building;
+
     state.rows = [];
     state.cards = [];
 
-    /* Every line and row goes in at once, off the page in a fragment while it
-       is built. The browser's own find has to see the whole dump, not just the
-       part that was scrolled to. */
-    const out = document.createDocumentFragment();
+    let source;
     if (kind === 'text') {
-      for (const line of state.lines) {
-        const node = lineNode(line);
-        state.rows.push({ node, hay: line.text.toLowerCase().replace(/::/g, '.') });
-        out.append(node);
-      }
+      /* the code box is one list, so lines go straight into it */
+      box.replaceChildren();
+      source = (function* lines() {
+        for (const line of state.lines) yield line;
+      })();
     } else {
+      /* cards first, empty, so a page that is filling in still shows the shape
+         of what it holds. Their rows follow a group at a time */
+      const cards = [];
       for (const category of state.categories) {
         const card = cardNode(category);
-        const record = { node: card, count: card.countNode, shown: category.entries.length };
-        state.cards.push(record);
-        out.append(card);
-        for (const entry of category.entries) {
+        cards.push(card);
+        state.cards.push({ name: category.name, node: card, count: card.countNode, shown: category.entries.length });
+      }
+      box.replaceChildren(...cards);
+      fillJump();
+      source = (function* rows() {
+        for (const [index, category] of state.categories.entries()) {
+          const record = state.cards[index];
+          for (const entry of category.entries) yield [record, category.name, entry];
+        }
+      })();
+    }
+
+    let done = false;
+    while (!done) {
+      /* a second build (the RVA switch) makes the first one stop here */
+      if (token !== building) return;
+      const until = performance.now() + SLICE;
+      do {
+        const step = source.next();
+        if (step.done) { done = true; break; }
+        if (kind === 'text') {
+          const line = step.value;
+          const node = lineNode(line);
+          state.rows.push({ node, text: line.text, hay: line.text.toLowerCase().replace(/::/g, '.') });
+          box.append(node);
+        } else {
+          const [record, category, entry] = step.value;
           const node = rowNode(entry);
+          const key = category + '::' + entry.name;
+          node.key = key;
           state.rows.push({
             node,
             card: record,
-            hay: (category.name + '::' + entry.name).toLowerCase().replace(/::/g, '.'),
+            key,
+            hay: key.toLowerCase().replace(/::/g, '.'),
             val: entry.value.toLowerCase()
           });
-          card.rows.append(node);
+          record.node.rows.append(node);
         }
-      }
-    }
-    /* the skeleton stays on screen through the build above, so the long part
-       is spent looking at something instead of a blank page */
-    container().replaceChildren();
-    container().append(out);
+      } while (performance.now() < until);
 
+      /* a search already typed shows its matches while the rest arrives */
+      if (state.forms.length || state.numbers.length) filter();
+      if (!done) await pause();
+    }
+
+    if (token !== building) return;
     state.emptyNode = el('p', 'empty', 'Nothing matches that search.');
     state.emptyNode.hidden = true;
-    container().append(state.emptyNode);
+    box.append(state.emptyNode);
   };
 
   const filter = () => {
@@ -340,13 +467,30 @@
     }
 
     if (state.emptyNode) state.emptyNode.hidden = !(state.forms.length && shown === 0);
+    state.shown = shown;
     sayMatches(shown);
+    setCopyLabel();
   };
 
-  const render = () => {
+  /* a link to one row lands here: the row is found after the build and the
+     eye is put on it */
+  let landing = 0;
+  const reveal = () => {
+    const want = decodeURIComponent(location.hash.slice(1) || '').trim().toLowerCase();
+    if (!want) return;
+    const target = state.rows.find((row) => row.key && row.key.toLowerCase() === want);
+    if (!target) return;
+    target.node.scrollIntoView({ block: 'center' });
+    target.node.classList.add('is-target');
+    clearTimeout(landing);
+    landing = setTimeout(() => target.node.classList.remove('is-target'), 2400);
+  };
+
+  const render = async () => {
     if (kind === 'text' && !code) return;
-    build();
+    await build();
     filter();
+    reveal();
   };
 
   const addRvaToggle = () => {
@@ -406,7 +550,7 @@
     updateCounter(data, parsed.total);
 
     if (!state.categories.length) status.textContent = loadedFrom + ' is present but has no entries yet.';
-    render();
+    void render();
   };
 
   const load = async () => {
@@ -414,7 +558,10 @@
     let response = null;
     let used = '';
     for (const candidate of sources) {
-      const attempt = await fetch(candidate + '?v=' + Date.now(), { cache: 'no-store' }).catch(() => null);
+      /* the site sends a ten minute cache and an ETag, so a plain fetch lets
+         the browser keep the dump. The timestamp and no-store that were here
+         made every visit download the file again */
+      const attempt = await fetch(candidate).catch(() => null);
       if (attempt && attempt.ok) {
         response = attempt;
         used = candidate;
@@ -448,7 +595,7 @@
         meta.title = meta.textContent;
       }
       await painted();
-      render();
+      await render();
       return;
     }
 
@@ -506,16 +653,29 @@
     });
   }
 
-  const copyAll = $('#copyAll');
-  if (copyAll) {
-    copyAll.addEventListener('click', async () => {
-      await copy(state.lines.map((line) => line.text).join('\n'));
-      const previous = copyAll.textContent;
-      copyAll.textContent = 'copied';
-      copyAll.classList.add('is-copied');
+  /* copy all means all of it. While a search is narrowing the page, the
+     button says how many rows it will take and copies only those, which is
+     what someone who just searched wanted */
+  const copyAllButton = $('#copyAll');
+  const queried = () => state.forms.length || state.numbers.length;
+  const copyLabel = () => (queried()
+    ? 'copy ' + state.shown.toLocaleString() + (state.shown === 1 ? ' match' : ' matches')
+    : 'copy all');
+  const setCopyLabel = () => {
+    if (copyAllButton && !copyAllButton.classList.contains('is-copied')) {
+      copyAllButton.textContent = copyLabel();
+    }
+  };
+
+  if (copyAllButton) {
+    copyAllButton.addEventListener('click', async () => {
+      const lines = state.rows.filter((row) => !row.node.hidden).map((row) => row.text);
+      await copy(lines.join('\n'));
+      copyAllButton.textContent = 'copied';
+      copyAllButton.classList.add('is-copied');
       setTimeout(() => {
-        copyAll.textContent = previous;
-        copyAll.classList.remove('is-copied');
+        copyAllButton.classList.remove('is-copied');
+        setCopyLabel();
       }, 900);
     });
   }
@@ -528,6 +688,10 @@
     state.forms = queryForms(fromUrl);
     state.numbers = queryNumbers(fromUrl);
   }
+
+  /* a link pasted into the same tab does not reload the page, so it gets the
+     same landing as a fresh one */
+  addEventListener('hashchange', reveal);
 
   load();
 })();

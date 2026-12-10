@@ -492,6 +492,13 @@ button.btn {
     justify-content: flex-start;
     margin-top: 16px;
   }
+  /* one line that slides, rather than a stack of chips above the data */
+  .jump {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .jump button { flex: none; }
 }
 
 @media (max-width: 640px) {
@@ -618,6 +625,43 @@ button.btn {
   color: var(--accent);
   background: rgba(168, 240, 189, .08);
 }
+
+/* the row a shared link points at, so the eye lands on it */
+.row.is-target {
+  background: rgba(255, 106, 90, .12);
+  box-shadow: inset 2px 0 0 var(--red-soft);
+}
+
+/* the categories as chips above the list: a flag dump is a very long page,
+   and this is how a phone reaches the part it wants */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.jump[hidden] { display: none; }
+
+.jump button {
+  max-width: 100%;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(9, 9, 11, .8);
+  color: var(--muted);
+  font: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color .12s, border-color .12s;
+}
+
+.jump button:hover,
+.jump button:focus-visible { color: #fff; border-color: var(--red-line); }
 
 /* formatted dumps */
 
