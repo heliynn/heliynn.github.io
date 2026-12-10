@@ -9,8 +9,8 @@
 /*  Dumped by       : servyy <3                                 
 /*  Roblox Version  : version-70bb79661b974de9
 /*  Dumper Version  : 2.5.1
-/*  Dumped At       : 21:25 08/12/2026 (GMT)
-/*  Total Offsets   : 33974
+/*  Dumped At       : 23:18 10/12/2026 (GMT)
+/*  Total Offsets   : 34080
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -15567,6 +15567,7 @@ namespace FFlagOffsets {
          public const long AXCategoryPillPadding = 0x1;
          public const long AXCategoryPillPositionAnimation = 0x0;
          public const long AXCategoryPillScrollToStart = 0x1;
+         public const long AXCategoryTabFullRowTapArea = 0x1;
          public const long AXCategoryUnifiedLogging = 0x1;
          public const long AXCharacterManagerResumeFromLastUpdate = 0x1;
          public const long AXCharacterToAvatarStrings = 0x1;
@@ -15945,6 +15946,7 @@ namespace FFlagOffsets {
          public const long AXHydrateAssetFromBundleItems = 0x1;
          public const long AXIaBDiscountPriceLine = 0x1;
          public const long AXIaBEnableShopContext = 0x1;
+         public const long AXIaBPlusExclusiveUpsell = 0x1;
          public const long AXIaBSinglePurchaseUnifiedEvents = 0x1;
          public const long AXIecLookModerationStatus = 0x1;
          public const long AXIgnoreNaNBodyColorSliderValue = 0x1;
@@ -15956,7 +15958,9 @@ namespace FFlagOffsets {
          public const long AXIncreaseBodyBundleZoomToMatchLooksEnabledForAll = 0x1;
          public const long AXIncreaseDefaultPeekViewHeight = 0x1;
          public const long AXInferCategorySelection = 0x1;
+         public const long AXInspectAndBuyAvatarBackground = 0x1;
          public const long AXInspectAndBuyMakeupSupport = 0x1;
+         public const long AXInspectAndBuySpawnEffects = 0x1;
          public const long AXIntervalPerformanceTrackerFPSStandardDeviation = 0x1;
          public const long AXIntervalPerformanceTrackerScrollFrameCounters = 0x1;
          public const long AXIntervalPerformanceTrackerScrollFrameTime = 0x1;
@@ -15976,6 +15980,7 @@ namespace FFlagOffsets {
          public const long AXItemDetailsScrollingEnabledCallback = 0x1;
          public const long AXItemDetailsSduiActions = 0x1;
          public const long AXItemDetailsSduiBodyActions4 = 0x1;
+         public const long AXItemDetailsSduiDockedTitleCoversFade = 0x1;
          public const long AXItemDetailsSduiFavorite = 0x1;
          public const long AXItemDetailsSduiFillView = 0x1;
          public const long AXItemDetailsSduiImpressionsAndExposure = 0x1;
@@ -16118,6 +16123,7 @@ namespace FFlagOffsets {
          public const long AXMigrateWearTimePopoverToFocusNavigation = 0x1;
          public const long AXMinMaxPriceNumbersOnly = 0x1;
          public const long AXMomentsLookTryOnCloseAfterPurchase = 0x1;
+         public const long AXMomentsLookTryOnCloseAfterPurchaseDelay = 0x1;
          public const long AXMomentsLookTryOnDelayAutoSave = 0x1;
          public const long AXMomentsLookTryOnOpaqueCloseButton = 0x1;
          public const long AXMoreBulkPurchaseCounters = 0x1;
@@ -16156,10 +16162,12 @@ namespace FFlagOffsets {
          public const long AXPayloadExperimentReductionPortraitMode = 0x1;
          public const long AXPeekViewContentShouldNotBeSelectable = 0x1;
          public const long AXPendingLookModerationStatus = 0x1;
+         public const long AXPersonalizedRecommendationsMenu = 0x1;
          public const long AXPhotoboothMomentsBugFixes = 0x1;
          public const long AXPhotoboothMomentsButtonUnderRobuxBalance = 0x1;
          public const long AXPhotoboothMomentsCurrentAvatarTile2 = 0x1;
          public const long AXPhotoboothMomentsFetchMissingDetails = 0x1;
+         public const long AXPhotoboothMomentsHidePlusBackgroundsWhenUnsubscribed = 0x1;
          public const long AXPhotoboothMomentsLogging2 = 0x1;
          public const long AXPhotoboothMomentsLookAccessoryAdjustments = 0x1;
          public const long AXPhotoboothMomentsPage13 = 0x1;
@@ -16235,6 +16243,7 @@ namespace FFlagOffsets {
          public const long AXRevertCategoryReducerChange = 0x1;
          public const long AXRevertEquippedAssetsAfterLayeringTryOnMakeup = 0x1;
          public const long AXRevertFetchOutfitInfo = 0x1;
+         public const long AXRobuxBalanceAndPhotoboothButtonOverMedia = 0x1;
          public const long AXRootRFYMigration = 0x1;
          public const long AXRootSlotBasedEditorFlag5 = 0x0;
          public const long AXRootSlotBasedEditorFlag8 = 0x1;
@@ -16268,6 +16277,7 @@ namespace FFlagOffsets {
          public const long AXSduiPageVariantRequestId = 0x1;
          public const long AXSduiProcessCatalogDeepLink = 0x1;
          public const long AXSduiPublishRequestIdWithResponse = 0x1;
+         public const long AXSduiRecommendedTabSwitchRefresh = 0x1;
          public const long AXSduiSeeAllClickLogging = 0x1;
          public const long AXSduiSeeAllPageRequestId = 0x1;
          public const long AXSduiSortLegacyBottomPadding = 0x1;
@@ -16299,6 +16309,7 @@ namespace FFlagOffsets {
          public const long AXSkipLegacyCatalogFetchWhenSduiServed = 0x1;
          public const long AXSkipTapDetection = 0x1;
          public const long AXSkipTryOnHoistForLooks = 0x1;
+         public const long AXSkyboxFromBackgroundAsset = 0x1;
          public const long AXSlotAvatarThumbnailPromptFix = 0x1;
          public const long AXSlotBasedEditorCategoryTooltip2 = 0x1;
          public const long AXSlotBasedEditorPrimaryEntryPoint2 = 0x1;
@@ -16313,9 +16324,13 @@ namespace FFlagOffsets {
          public const long AXSpawnEffectAnalytics = 0x1;
          public const long AXSpawnEffectPageContext = 0x1;
          public const long AXSpawnEffectPlayInMs = 0x1;
+         public const long AXSpawnEffectPlayOnEquip2 = 0x1;
          public const long AXSpawnEffectPreview3 = 0x1;
          public const long AXSpawnEffectReplacedByOutfit = 0x1;
          public const long AXSpawnEffectSaveRoundTrip = 0x1;
+         public const long AXSpawnEffectSheetSubtitle = 0x1;
+         public const long AXSpawnEffectTilesForSubscribers = 0x1;
+         public const long AXSpawnEffects2 = 0x1;
          public const long AXSponsoredItemsWidgetUnifiedLogging = 0x1;
          public const long AXStatEnableCustomEventStreamTable = 0x1;
          public const long AXStrictCheckForPrefetchMarketplace = 0x1;
@@ -16483,6 +16498,7 @@ namespace FFlagOffsets {
          public const long AccountSelectorUseProfileFrameThumbnail = 0x1;
          public const long AccountService = 0x1;
          public const long AccountSettingsUpsellHideTabBar = 0x1;
+         public const long AccountSwitchErrorSignIn = 0x1;
          public const long AccountSwitchFlushStatusOnSwitch = 0x1;
          public const long AccountSwitcherDesktopAuthDialogs = 0x1;
          public const long AccountSwitcherFocusNavigation = 0x1;
@@ -16875,6 +16891,7 @@ namespace FFlagOffsets {
          public const long AggregateReplicatorProcessPacketsTimes = 0x1;
          public const long AgreementItemsOrderFixEnabled = 0x1;
          public const long AimComputeInertiaData = 0x1;
+         public const long AimKnownAssetCacheInFlightDedupe = 0x1;
          public const long AimKnownAssetCacheVersioning = 0x1;
          public const long AimRefactorUploadSingleRunFunction = 0x1;
          public const long AimUncheckAllErroredNodesByDefault = 0x1;
@@ -17280,6 +17297,7 @@ namespace FFlagOffsets {
          public const long AppChatAdjustDeclineToUseRemovedConversation1 = 0x1;
          public const long AppChatAdjustWidthForNewFacePile = 0x1;
          public const long AppChatAlignAvatarToMessageGroupBottom = 0x1;
+         public const long AppChatAlignCustomConversationListRowChevron = 0x1;
          public const long AppChatAlwaysDisplayUserCardsInChatDetails = 0x1;
          public const long AppChatAnalyticsPlaySessionId = 0x1;
          public const long AppChatAnalyticsUseTelemetryService = 0x1;
@@ -17789,6 +17807,7 @@ namespace FFlagOffsets {
          public const long AssistantBridgeScriptDiff = 0x1;
          public const long AssistantCapsRestrictDataStore2 = 0x0;
          public const long AssistantCapturePluginGuiFocusPanel = 0x1;
+         public const long AssistantCapturePluginGuiTool = 0x1;
          public const long AssistantChatFollowBottomThreshold = 0x1;
          public const long AssistantConfirmButtonUpdate = 0x1;
          public const long AssistantCopyButton = 0x1;
@@ -17808,6 +17827,7 @@ namespace FFlagOffsets {
          public const long AssistantImageGenSeed = 0x1;
          public const long AssistantImageGenUseOpenApiClient = 0x1;
          public const long AssistantImageSelectionForGen3D = 0x1;
+         public const long AssistantListPluginGuisTool = 0x1;
          public const long AssistantLuaMaterialGenerator2 = 0x1;
          public const long AssistantMCPProxyAuthRejectedWarn = 0x1;
          public const long AssistantMarkdownColorFix = 0x1;
@@ -17828,6 +17848,7 @@ namespace FFlagOffsets {
          public const long AssistantRegisterWidgetsThroughTools = 0x1;
          public const long AssistantRemoveWaitForPendingSavesOnDestroy = 0x1;
          public const long AssistantReplaceJobRunWithAsyncArg = 0x1;
+         public const long AssistantScreenCaptureSubagentPluginGuis = 0x1;
          public const long AssistantSegmentationBridge = 0x1;
          public const long AssistantSegmentationPanelScroll = 0x1;
          public const long AssistantSegmentationPromptModeSelector = 0x1;
@@ -17852,6 +17873,7 @@ namespace FFlagOffsets {
          public const long AssistantUseNewDMNetworking = 0x1;
          public const long AssistantUseNewMeshGenTool = 0x1;
          public const long AssistantUseNewOpenAPIClients2 = 0x0;
+         public const long AssistantUserInputPluginGuiTarget = 0x1;
          public const long AssistantVersionMismatchWarning = 0x1;
          public const long AssistantVirtualInputEnabled = 0x1;
          public const long AssistantWrapCaption = 0x1;
@@ -18117,6 +18139,7 @@ namespace FFlagOffsets {
          public const long AvatarPreviewerLookComposerRelease = 0x1;
          public const long AvatarPreviewerMakeupDescription = 0x1;
          public const long AvatarPreviewerMakeupSharedLimit = 0x1;
+         public const long AvatarPreviewerMarketplaceClothingSlotLimit = 0x1;
          public const long AvatarPreviewerPaddingFix = 0x1;
          public const long AvatarPreviewerProcessRigidOnly2 = 0x1;
          public const long AvatarPreviewerProgressIXP = 0x0;
@@ -18181,6 +18204,7 @@ namespace FFlagOffsets {
          public const long AvatarThumbnailBackground2 = 0x1;
          public const long AvatarThumbnailBackgroundNilGuard = 0x1;
          public const long AvatarThumbnailCustomCameraPresets = 0x1;
+         public const long AvatarToolsSharedInputBlockerTextColor = 0x1;
          public const long AvatarUseBatchedRaycasts2 = 0x1;
          public const long AvatarUseRuntimeSyncPrims5 = 0x1;
          public const long AvatarsAttachmentsUseFindAncestorFindDescendant = 0x1;
@@ -18341,7 +18365,9 @@ namespace FFlagOffsets {
          public const long BugfixCLI184305 = 0x1;
          public const long BuildAdUpsell4 = 0x1;
          public const long BuildAddSearchIconAndMoveSearchbar = 0x1;
+         public const long BuildAdsDataDelayDisclaimer = 0x1;
          public const long BuildAdsFundedNotCreatedError = 0x1;
+         public const long BuildAdsUiPolish = 0x1;
          public const long BuildAgentAdCampaignCard4 = 0x1;
          public const long BuildAgentRollback = 0x1;
          public const long BuildAnalyticsCreatorHubWindowFix = 0x1;
@@ -18353,6 +18379,7 @@ namespace FFlagOffsets {
          public const long BuildBackButtonChevron = 0x1;
          public const long BuildChatIXPExposure = 0x1;
          public const long BuildCheckGamePermissions = 0x1;
+         public const long BuildComingSoon = 0x1;
          public const long BuildDesktopReadiness = 0x1;
          public const long BuildExperienceActionOutcomeTelemetry = 0x1;
          public const long BuildExperienceAdsAndRobuxTelemetry = 0x1;
@@ -18476,6 +18503,7 @@ namespace FFlagOffsets {
          public const long BuildHrdInBuildJoints = 0x1;
          public const long BuildInitialCacheFix = 0x1;
          public const long BuildLocalization = 0x1;
+         public const long BuildNewUserWithDotOnBuildTab = 0x1;
          public const long BuildNoPublishOnRevert = 0x1;
          public const long BuildPlaytestReservedServerId = 0x1;
          public const long BuildPostPublishShareDismissible = 0x1;
@@ -18937,6 +18965,7 @@ namespace FFlagOffsets {
          public const long CapturesEnableDownloadForU13 = 0x1;
          public const long CapturesFetchUseSharedUtility = 0x1;
          public const long CapturesFoundationProviderFixEnabled = 0x1;
+         public const long CapturesGalleryAboveSideSheet = 0x1;
          public const long CapturesGalleryDontShowSize = 0x0;
          public const long CapturesGalleryMemoryInformationVisualOverflowFix = 0x1;
          public const long CapturesInExpLazyMomentsEligibility = 0x1;
@@ -19194,6 +19223,7 @@ namespace FFlagOffsets {
          public const long ClipsDescendantsSupportsRotationThreePhaseRolloutProperty = 0x1;
          public const long CloseAllScriptsVerbConversion = 0x1;
          public const long CloseBadgeSheetOnAbuseReport2 = 0x1;
+         public const long ClosePeoplePageWhenNoRoomBesideSideSheet = 0x1;
          public const long CloseReadOnlyMappedFileAfterOpen = 0x1;
          public const long CloseShopOnTrialRedemption = 0x1;
          public const long CloseupDefaultMood = 0x1;
@@ -19669,7 +19699,6 @@ namespace FFlagOffsets {
          public const long DebugDecompRenderingSAFix = 0x1;
          public const long DebugDisableSpeechToTextVAD = 0x0;
          public const long DebugDrawEngineContext = 0x1;
-         public const long DebugDynamicRCCMemoryLimitsIgnoreContainerLimit = 0x1;
          public const long DebugEnableInstanceUniqueIdCollisionDetection = 0x1;
          public const long DebugEnablePopLatencyOverlayForAdmins = 0x1;
          public const long DebugExceptionContextUtil = 0x1;
@@ -19720,6 +19749,7 @@ namespace FFlagOffsets {
          public const long DeferInputsOnlyUnderPlayer = 0x1;
          public const long DeferOTAPostHomePageInteractive = 0x1;
          public const long DeferPartDeletionFromRenderThread = 0x1;
+         public const long DeferPeoplePageContentsBesideSideSheet = 0x1;
          public const long DeferPlayerInfoRequests = 0x1;
          public const long DeferProgrammaticChange = 0x1;
          public const long DeferPromptRemoval = 0x0;
@@ -20199,7 +20229,7 @@ namespace FFlagOffsets {
          public const long EconomyUtilsExecuteCallbacksAsyncBugFix = 0x1;
          public const long EditDisplayNameModalUseOldToast = 0x1;
          public const long EditProfileAddOnEditField = 0x1;
-         public const long EditProfileAlignBioTranslationKeys = 0x1;
+         public const long EditProfileAlignBioTranslationKeys = 0x0;
          public const long EditProfileDisplayNameUseUnder17Description = 0x1;
          public const long EditProfileFixFocusNavigationV2 = 0x1;
          public const long EditProfileFramesEnabled2 = 0x1;
@@ -20449,6 +20479,7 @@ namespace FFlagOffsets {
          public const long EnableAttributionContextOrganicWriteV1 = 0x1;
          public const long EnableAttributionContextRealtimeWriteV1 = 0x1;
          public const long EnableAttributionContextSkipReasonCountersV1 = 0x1;
+         public const long EnableAudioActivityMonitorMenu = 0x1;
          public const long EnableAudioFocusManagement2 = 0x1;
          public const long EnableAudioGate = 0x1;
          public const long EnableAudioRenderingOnThumbnailer = 0x1;
@@ -20490,6 +20521,7 @@ namespace FFlagOffsets {
          public const long EnableBackupCodeInput3 = 0x1;
          public const long EnableBankersRoundingOnResale = 0x1;
          public const long EnableBasePlayerGuiClassUsageTelemetry = 0x1;
+         public const long EnableBaselineProfileVerification = 0x1;
          public const long EnableBetterHapticsResultHandling = 0x1;
          public const long EnableBetterLaserModeDetection = 0x1;
          public const long EnableBetterPrintLogOnSendError = 0x1;
@@ -20853,6 +20885,7 @@ namespace FFlagOffsets {
          public const long EnableExperienceGenericChallengeRenderingConnection2 = 0x1;
          public const long EnableExperienceGenericChallengeRenderingOnLoadingScript = 0x0;
          public const long EnableExperienceInviteCard = 0x1;
+         public const long EnableExperienceInviteCardJoinAnalytics = 0x1;
          public const long EnableExperienceInviteOptions = 0x1;
          public const long EnableExperienceMenuSessionTracking = 0x1;
          public const long EnableExperienceNotificationOptInPrompt = 0x1;
@@ -21561,6 +21594,8 @@ namespace FFlagOffsets {
          public const long EnableRestrictedAssetSaleLocationInspectAndBuy = 0x1;
          public const long EnableRestrictedAssetSaleLocationPurchasePrompt = 0x1;
          public const long EnableRestyleTopBar = 0x1;
+         public const long EnableResumeExecutionForCallIos = 0x1;
+         public const long EnableResumeRealtimeAfterStartupIos = 0x1;
          public const long EnableRetryDialogTelemetry = 0x1;
          public const long EnableRetryForLinkingProtocolFetch = 0x1;
          public const long EnableRetryOnPrefetch401 = 0x1;
@@ -22191,6 +22226,8 @@ namespace FFlagOffsets {
          public const long ExpChatShowBubblesOnMeshParts = 0x1;
          public const long ExpChatShowGlobalChatTooltip = 0x1;
          public const long ExpChatShowPresetTooltipToNonAgeChecked2 = 0x1;
+         public const long ExpChatStickyTabs5 = 0x1;
+         public const long ExpChatStickyTabsLogExposure = 0x1;
          public const long ExpChatSupportHiddenMessagesInWindowV2 = 0x1;
          public const long ExpChatSuppressGlobalSummaryTabUnread = 0x1;
          public const long ExpChatSuppressWelcomeMessageTabUnread = 0x1;
@@ -22253,6 +22290,7 @@ namespace FFlagOffsets {
          public const long ExperienceBannerImageAllowCustomDimensions = 0x1;
          public const long ExperienceBannerImageDefaultFallback = 0x1;
          public const long ExperienceDetailsTextUseTokens = 0x1;
+         public const long ExperienceInviteJoinConfirmation = 0x1;
          public const long ExperienceInviteNotification = 0x1;
          public const long ExperienceJoinRegexInCode2 = 0x1;
          public const long ExperienceLaunchExtraTelemetry = 0x1;
@@ -22939,6 +22977,7 @@ namespace FFlagOffsets {
          public const long FixLayeredClothingThumbnailZoom = 0x1;
          public const long FixLcRbxStorageCrash = 0x1;
          public const long FixLeaderboardCleanup = 0x1;
+         public const long FixLeaderboardFocusError = 0x1;
          public const long FixLeaderboardStatSortTypeMismatch = 0x1;
          public const long FixLikelySpeakingBubbles = 0x1;
          public const long FixLimitedBundleResale = 0x1;
@@ -23380,6 +23419,7 @@ namespace FFlagOffsets {
          public const long FlyoutHideFriendsHeader = 0x1;
          public const long FlyoutKeepSwitchAccountBottomButton = 0x1;
          public const long FlyoutLogOutUseConsoleDisconnect = 0x1;
+         public const long FlyoutRemoveLegacyMoreGridItemClick = 0x1;
          public const long FlyoutRemoveMomentsForArgoEnabled = 0x1;
          public const long FlyoutResolveItemContextOnActivation = 0x1;
          public const long FlyoutScaleMenuWidth = 0x1;
@@ -23388,6 +23428,7 @@ namespace FFlagOffsets {
          public const long FlyoutSidePanelUseProfileFrameThumbnail = 0x1;
          public const long FlyoutSidePanelUseSharedProfileCard = 0x1;
          public const long FlyoutTermsPrivacyFooter = 0x1;
+         public const long FlyoutUseFoundationPrimaryNavItem = 0x1;
          public const long FlyoutUseOpenHook = 0x1;
          public const long FlyweightPerfectForwarding = 0x1;
          public const long FlyweightTrackId = 0x1;
@@ -23506,6 +23547,7 @@ namespace FFlagOffsets {
          public const long FoundationBottomSheetImproveSpring = 0x0;
          public const long FoundationBottomSheetImproveSpring2 = 0x1;
          public const long FoundationBottomSheetInnerScrollingSync = 0x1;
+         public const long FoundationBottomSheetInternalBackdrop = 0x1;
          public const long FoundationBottomSheetKeepsSnapPoint = 0x1;
          public const long FoundationBottomSheetOnSnapPointChanged = 0x1;
          public const long FoundationBottomSheetOverlayShadow = 0x1;
@@ -23516,6 +23558,7 @@ namespace FFlagOffsets {
          public const long FoundationButtonLoadingHideTextWithIcon = 0x1;
          public const long FoundationButtonWidthAutoSize = 0x1;
          public const long FoundationCenterSheetHeightFix = 0x1;
+         public const long FoundationCenterSheetInternalBackdrop = 0x1;
          public const long FoundationCenterSheetOverlayShadow = 0x0;
          public const long FoundationCenterSheetUseStableContainer = 0x1;
          public const long FoundationCheckCoreGuiAccessCursorProvider = 0x1;
@@ -23550,6 +23593,7 @@ namespace FFlagOffsets {
          public const long FoundationDialogFixResponsiveSize = 0x1;
          public const long FoundationDialogHeroImageOnlyFix = 0x1;
          public const long FoundationDialogHeroMediaGradientFix = 0x1;
+         public const long FoundationDialogInternalBackdrop = 0x1;
          public const long FoundationDialogOverlayShadow = 0x0;
          public const long FoundationDialogOversizedBackdrop = 0x1;
          public const long FoundationDialogRootZIndex2 = 0x1;
@@ -23698,8 +23742,10 @@ namespace FFlagOffsets {
          public const long FoundationPopoverPluginDepthPool = 0x1;
          public const long FoundationPopoverPluginOverlayMeasurement = 0x1;
          public const long FoundationPopoverPluginOverlayMeasurement2 = 0x1;
+         public const long FoundationPopoverPluginPoolReclaim = 0x1;
          public const long FoundationPopoverPluginPrewarmDepthPool = 0x1;
          public const long FoundationPopoverPluginSecurityGate = 0x1;
+         public const long FoundationPopoverPluginSettleRenders = 0x1;
          public const long FoundationPopoverPluginSupport = 0x1;
          public const long FoundationPopoverPluginUriAnchor = 0x1;
          public const long FoundationPopoverPluginVirtualAnchor = 0x1;
@@ -23742,6 +23788,8 @@ namespace FFlagOffsets {
          public const long FoundationSheetSideSheetTopBarFix = 0x0;
          public const long FoundationShowErrorAboutFoundationProvider = 0x1;
          public const long FoundationSideSheetFixNewWidth = 0x1;
+         public const long FoundationSideSheetInternalBackdrop = 0x1;
+         public const long FoundationSideSheetInternalDrawer = 0x1;
          public const long FoundationSideSheetNewWidthCalculation = 0x1;
          public const long FoundationSkeletonCommonShimmerToken = 0x1;
          public const long FoundationSkeletonNewReducedTransparencyPulse = 0x1;
@@ -23987,7 +24035,9 @@ namespace FFlagOffsets {
          public const long GcJobTunableAddNewSolverCategory = 0x1;
          public const long GcOnlyRegionFix = 0x1;
          public const long GearThumbnailsFastForwardParticles = 0x1;
+         public const long Gen3dSceneGenSurface = 0x1;
          public const long Gen3dSegmentationSelector = 0x1;
+         public const long Gen3dTextureGenAssetIdUpload = 0x1;
          public const long Gen3dTextureGenPersistPreferences = 0x1;
          public const long Gen3dTextureGenReapplyMeshInPlace = 0x1;
          public const long GenerateLinkWithChannel = 0x1;
@@ -24943,8 +24993,11 @@ namespace FFlagOffsets {
          public const long LayerCollectorGetGuiObjectsAtPosition = 0x1;
          public const long LayeredClothingCacheHarmonyControl = 0x1;
          public const long LayeredClothingDeformationMapsBetaFeature = 0x1;
+         public const long LayeredClothingEditorBlockUncagedClothing = 0x1;
+         public const long LayeredClothingEditorPreviewAfterGenerate = 0x1;
          public const long LayeredClothingEditorRespectAutoSkin = 0x1;
          public const long LayeredClothingEditorSelectionRejectionReasons = 0x1;
+         public const long LayeredClothingEditorSyncToolbarButtonState = 0x1;
          public const long LayeredClothingRbxStorageRefactor = 0x1;
          public const long LayoutNodeChildVisibilityConsiderRotation2 = 0x0;
          public const long LayoutNodeChildVisibilityConsiderRotation3 = 0x1;
@@ -25165,6 +25218,7 @@ namespace FFlagOffsets {
          public const long LuaAppAdjustOverflowMenuVisual = 0x1;
          public const long LuaAppAgeRecommendationsMinimumAge2 = 0x1;
          public const long LuaAppAllowNilHookDepsCleanup = 0x1;
+         public const long LuaAppAllowNoCtaGameOneByTwoTiles = 0x1;
          public const long LuaAppAllowNoIgrsImage = 0x1;
          public const long LuaAppAmazonSocialLinkEdp = 0x1;
          public const long LuaAppAmpWizardSendAnalyticsSessionId = 0x1;
@@ -25314,6 +25368,7 @@ namespace FFlagOffsets {
          public const long LuaAppDiscoveryMomentVideoTelemetry = 0x1;
          public const long LuaAppDismissUnlockUpsell = 0x1;
          public const long LuaAppDisplayStoreSpatialSupport = 0x1;
+         public const long LuaAppDropUnsupportedTwoByOneAdLinks = 0x1;
          public const long LuaAppDropdownMenuFixSelectionOrder = 0x1;
          public const long LuaAppEDPEnableUnifiedForSecondaryPlayButton = 0x1;
          public const long LuaAppEdpAudioManufacturerDeny = 0x1;
@@ -25378,6 +25433,7 @@ namespace FFlagOffsets {
          public const long LuaAppEnableEnhancedVideoExperienceGroupIdCheck = 0x1;
          public const long LuaAppEnableEnhancedVideoScripts3 = 0x1;
          public const long LuaAppEnableFeatureTileAdPlayer = 0x1;
+         public const long LuaAppEnableFlexibleFeatureTileVariants = 0x1;
          public const long LuaAppEnableGameGridTable2 = 0x1;
          public const long LuaAppEnableGamePassFreeTrials8 = 0x1;
          public const long LuaAppEnableHeroUnitV2 = 0x1;
@@ -25389,6 +25445,7 @@ namespace FFlagOffsets {
          public const long LuaAppEnableLumberyakLogBound = 0x1;
          public const long LuaAppEnableNativeRobuxProducts = 0x1;
          public const long LuaAppEnableNotificationsEDPTooltip = 0x1;
+         public const long LuaAppEnableNxMRoduxApportioning = 0x1;
          public const long LuaAppEnableObservedErrorSignalCounter = 0x1;
          public const long LuaAppEnableOneByTwoTileFunnelTelemetry = 0x1;
          public const long LuaAppEnableOneByTwoTileFunnelTelemetrySdui = 0x1;
@@ -25576,6 +25633,7 @@ namespace FFlagOffsets {
          public const long LuaAppHomeMomentVideoPrecedence = 0x1;
          public const long LuaAppHomePageFirstImageLoadObserver2 = 0x1;
          public const long LuaAppHomePageLoadTracker = 0x1;
+         public const long LuaAppHomePagePLTDualLog = 0x1;
          public const long LuaAppHomePageSharedEffects = 0x1;
          public const long LuaAppHomeReduceRenders = 0x1;
          public const long LuaAppHomeTouchAutoplay = 0x1;
@@ -25606,6 +25664,7 @@ namespace FFlagOffsets {
          public const long LuaAppInviteListStyleFixes = 0x1;
          public const long LuaAppIsEnhancedVideoUniverse = 0x0;
          public const long LuaAppItemEventsTelemetryServiceShadowTraffic = 0x1;
+         public const long LuaAppItemImpressionsInteractionUuid = 0x1;
          public const long LuaAppJoinEventShortcutEdp2 = 0x1;
          public const long LuaAppKeepTileBadgesDuringVideo = 0x1;
          public const long LuaAppLayoutParamsInContext = 0x0;
@@ -25770,6 +25829,7 @@ namespace FFlagOffsets {
          public const long LuaAppSduiExperienceDetailsComponents2 = 0x1;
          public const long LuaAppSduiFixImpressionTiming = 0x1;
          public const long LuaAppSduiFixSeeAll = 0x1;
+         public const long LuaAppSduiGameDwellDeferSend = 0x1;
          public const long LuaAppSduiGameSortDropDown2 = 0x1;
          public const long LuaAppSduiGameTileFeedback4 = 0x1;
          public const long LuaAppSduiGameTileFooterTrailingComponent = 0x1;
@@ -25820,6 +25880,7 @@ namespace FFlagOffsets {
          public const long LuaAppSearchPeopleUnifiedSchemaFields = 0x1;
          public const long LuaAppSearchPersonalizedRecommendationsEntryPoint = 0x1;
          public const long LuaAppSearchPillCarouselNavToTopResults = 0x1;
+         public const long LuaAppSearchPillPersonalizedRecommendationsEntryPoint = 0x1;
          public const long LuaAppSearchPlaceholderGrid = 0x1;
          public const long LuaAppSearchStandardizeAssetCategorization = 0x1;
          public const long LuaAppSendSingleGameItemGameImpressions = 0x1;
@@ -26704,6 +26765,7 @@ namespace FFlagOffsets {
          public const long MetalVsyncPreferMaximumRefreshRate = 0x1;
          public const long MetalVsyncStats = 0x1;
          public const long MetalVsyncStatsTelemetry = 0x1;
+         public const long MetricKitExitReason = 0x1;
          public const long MetricsHistogramUpdatesCountAndSum = 0x1;
          public const long MiCollectOnCallingThread = 0x1;
          public const long MicConnectingToast = 0x1;
@@ -26840,7 +26902,9 @@ namespace FFlagOffsets {
          public const long MomentsAnalyticsSchemaIdentity = 0x1;
          public const long MomentsAutoplayAmpPolicy3 = 0x1;
          public const long MomentsAvatarActionBarOutfitThumbnail = 0x1;
+         public const long MomentsAvatarLookPublishErrors = 0x1;
          public const long MomentsAvatarLookTryOn = 0x1;
+         public const long MomentsAvatarPostEmoteName = 0x1;
          public const long MomentsAvatarSceneStage = 0x1;
          public const long MomentsAvatarUnthrottleFramerate = 0x1;
          public const long MomentsBlockIneligibleShareLink = 0x1;
@@ -26862,8 +26926,10 @@ namespace FFlagOffsets {
          public const long MomentsCommentsScrollToPostedComment = 0x1;
          public const long MomentsCommentsSheetFocusNavigation = 0x1;
          public const long MomentsContentStatsTelemetry = 0x1;
+         public const long MomentsContextualMenuFocusNavigation = 0x1;
          public const long MomentsCopyShareLinkWhenShareSheetUnavailable = 0x1;
          public const long MomentsCreateAvatarPosts = 0x1;
+         public const long MomentsCreateMomentOutcomeEvents = 0x1;
          public const long MomentsCreationAccurateDirtyTracking = 0x1;
          public const long MomentsCreationAllowAPMMusic = 0x1;
          public const long MomentsCreationAudioSearchV2SortType = 0x1;
@@ -26873,6 +26939,7 @@ namespace FFlagOffsets {
          public const long MomentsCreationCompactPanelSquareCorners = 0x1;
          public const long MomentsCreationEntryOutcome = 0x1;
          public const long MomentsCreationFeatureGate = 0x1;
+         public const long MomentsCreationGalleryExitAnalytics = 0x1;
          public const long MomentsCreationGalleryPreviewSwapFix = 0x1;
          public const long MomentsCreationMusicChipRemoveButton = 0x1;
          public const long MomentsCreationMusicEditorRedesign = 0x1;
@@ -26888,11 +26955,13 @@ namespace FFlagOffsets {
          public const long MomentsCreationStartAudioOnLoad = 0x1;
          public const long MomentsCreationTextOverlayResolutionScale = 0x1;
          public const long MomentsCreatorAttributionIxpEnabled = 0x1;
+         public const long MomentsCreatorFollow = 0x1;
          public const long MomentsCreatorVerifiedBadge = 0x1;
          public const long MomentsDarkAppNavBar = 0x0;
          public const long MomentsDebounceReactions = 0x1;
          public const long MomentsDeepLinkFeedItemId = 0x1;
          public const long MomentsDeepLinkImmersiveNav = 0x1;
+         public const long MomentsDeleteCommentDisableRetry = 0x1;
          public const long MomentsDeleteSnackbar = 0x1;
          public const long MomentsDescriptionKeyboardAvoidance = 0x1;
          public const long MomentsDescriptionKeyboardAvoidanceFix = 0x1;
@@ -26931,6 +27000,7 @@ namespace FFlagOffsets {
          public const long MomentsFixUnavailableDeeplink = 0x1;
          public const long MomentsFlushDwellBeforeNavigation = 0x1;
          public const long MomentsFlyoutCreateButton = 0x1;
+         public const long MomentsFollowingFeed = 0x1;
          public const long MomentsFtuxEducationScreenRefresh = 0x1;
          public const long MomentsFtuxTooltipCreateCopy = 0x1;
          public const long MomentsGalleryCaptureOverlayUpdate = 0x1;
@@ -27032,6 +27102,7 @@ namespace FFlagOffsets {
          public const long MomentsTextOverlayTopNav = 0x1;
          public const long MomentsTextOverlayV2RedesignPhase1 = 0x1;
          public const long MomentsTileSkeletonPoster = 0x1;
+         public const long MomentsToastOverlayAboveSheets = 0x1;
          public const long MomentsUpdateReactionIllustrationQuality = 0x1;
          public const long MomentsUpdateReactionTrayOrder = 0x1;
          public const long MomentsUploadOutcomeTelemetry = 0x1;
@@ -27323,6 +27394,7 @@ namespace FFlagOffsets {
          public const long OCNewTelem2 = 0x1;
          public const long OCUseDualHistory = 0x1;
          public const long OTABackupTimerEnabled2 = 0x1;
+         public const long ObjExportBetaFeature = 0x1;
          public const long ObjExportMakeupFix = 0x1;
          public const long ObjExportSkipDeformerScratchBuffer = 0x1;
          public const long ObjExportSkipIncompleteWrapTextureTransfer = 0x1;
@@ -27609,6 +27681,7 @@ namespace FFlagOffsets {
          public const long PaymentsProtocoliOSVNGOnly2 = 0x1;
          public const long PeekViewDeprecateFitChildren = 0x1;
          public const long PeekViewFixBriefHeightLayoutRace = 0x1;
+         public const long PeekViewFixFullHeightLayoutRace = 0x1;
          public const long PeekViewUpdateOnBriefViewHeightChange = 0x1;
          public const long PeerMonotonicClockNoThrowWhenUninitialized = 0x1;
          public const long PeerMonotonicURE = 0x0;
@@ -27616,6 +27689,7 @@ namespace FFlagOffsets {
          public const long PeopleCardsEnableVirtualizedGrid = 0x1;
          public const long PeopleListContextualMenuFixFocusNavigation = 0x1;
          public const long PeopleListFixMemoryLeak = 0x1;
+         public const long PeoplePageAvatarBackground = 0x0;
          public const long PeoplePageCardMenuUseVisibleProperty = 0x1;
          public const long PeoplePageDismissCardMenuOnScrollOutOfView = 0x1;
          public const long PeoplePageDismissVolumePopoverOnScrollOutOfView = 0x1;
@@ -27982,7 +28056,9 @@ namespace FFlagOffsets {
          public const long ProductInfoCacheHitRateAnalyticsEnabled = 0x1;
          public const long ProductPurchaseDecisionAutoApproveEnabled = 0x1;
          public const long ProfileAboutDetailsUseSheet = 0x1;
+         public const long ProfileBlockingModalAboveSplitPane = 0x1;
          public const long ProfileCTAHydratePresenceFromMetadata_v2 = 0x1;
+         public const long ProfileCompletionReplaceOnFetch = 0x1;
          public const long ProfileCompletionResolveLatestSduiEntry = 0x1;
          public const long ProfileCompletionUsePlatformSurfaceKey = 0x1;
          public const long ProfileContextualMenuDisableFix = 0x1;
@@ -28105,6 +28181,7 @@ namespace FFlagOffsets {
          public const long ProfilePlatformStandardSecondaryButtonStylingEnabled = 0x1;
          public const long ProfilePlatformStoreOrganicEventIndex = 0x1;
          public const long ProfilePlatformStoresLimitOnFrontend = 0x1;
+         public const long ProfilePlatformTradeActionLabel = 0x1;
          public const long ProfilePlatformTrustedConnectionsMVP = 0x1;
          public const long ProfilePlatformUnfriendPrimaryActionEnabled = 0x1;
          public const long ProfilePlatformUpdateCommunityStoreHeaderNavigation = 0x1;
@@ -28145,6 +28222,7 @@ namespace FFlagOffsets {
          public const long PromptsHandlerFetchOncePerSession = 0x1;
          public const long PromptsImpressionUsesTitle = 0x1;
          public const long PromptsModalSkipTelemetry = 0x1;
+         public const long PromptsVideoSheetSupport = 0x1;
          public const long PropValueVecToSmallVec2 = 0x1;
          public const long PropertiesChangeHexLabel = 0x1;
          public const long PropertiesMixStylingAndPackageDefaultsCorrectly = 0x1;
@@ -28187,6 +28265,8 @@ namespace FFlagOffsets {
          public const long PurchasePromptUnifiedEventsUseOfferAdjustedPrice = 0x1;
          public const long PurchasePromptUseAppLocales = 0x1;
          public const long PurchasePromptUseCentralizedTranslations = 0x1;
+         public const long PurchasePromptVLOPAppUpsellSettingsEntryPoint = 0x1;
+         public const long PurchasePromptVLOPUpsellSettingsEntryPoint = 0x1;
          public const long PushFrameTimeToHarmony = 0x1;
          public const long PushNotificationsUpsellHomePromptsExperiment = 0x1;
          public const long PushNotificationsUpsellPassClientAttributesToPrompts = 0x1;
@@ -28262,6 +28342,7 @@ namespace FFlagOffsets {
          public const long RCCMonitoringIncludeRegionInSessionInfo = 0x1;
          public const long RCCPrewarmMultiplexingFix = 0x1;
          public const long RCCProcessContextIncludeJobIdentity = 0x1;
+         public const long RCCReadPlaceContentInPlace = 0x1;
          public const long RCCReportInitialization = 0x1;
          public const long RCCScriptsValidateEmoteAnimation = 0x1;
          public const long RCCSendStartupTelemetry = 0x1;
@@ -28572,6 +28653,7 @@ namespace FFlagOffsets {
          public const long RccApplyFilteredVariablesWithDataCenterId = 0x1;
          public const long RccCrashAnnotationsUpdate2 = 0x1;
          public const long RccDumpMemMapOnProfilingCheckpoints = 0x0;
+         public const long RccEnforceSinglePlaceUniversePerProcess = 0x1;
          public const long RccJobMapAtomicPlayerCount = 0x1;
          public const long RccJobMapReduceJobSyncScope = 0x1;
          public const long RccLoadSoundLengthTelemetryEnabled = 0x1;
@@ -28741,6 +28823,7 @@ namespace FFlagOffsets {
          public const long RefetchBothOfferKeysAfterPurchase = 0x1;
          public const long RefetchRobuxWidgetAfterPurchase = 0x1;
          public const long RefetchShopWidgetsAfterPassPurchase = 0x1;
+         public const long RefetchTrialsAfterGamePassPurchase = 0x1;
          public const long ReflectBufferAsBuffer = 0x1;
          public const long ReflectionServiceAddClassSerialized = 0x1;
          public const long ReflectionServiceAddGetEventsOfClass = 0x1;
@@ -28884,6 +28967,7 @@ namespace FFlagOffsets {
          public const long RemoveInputListenerDeviceTimestamps = 0x1;
          public const long RemoveInstanceStreamForModelMeshVertexDecal = 0x1;
          public const long RemoveKeystoreIxpLogic = 0x1;
+         public const long RemoveLeaveGameToHomePage = 0x1;
          public const long RemoveLeaveShortcutFromLeaveConfirm = 0x1;
          public const long RemoveLegacyCallProtocoliOS = 0x1;
          public const long RemoveLegacyChatConsoleCheck = 0x1;
@@ -29418,6 +29502,9 @@ namespace FFlagOffsets {
          public const long RibbonIndicatorBugFix = 0x1;
          public const long RibbonMigrateUseDialog = 0x1;
          public const long RibbonRemoveLayeredButton = 0x1;
+         public const long RibbonSystemMenuHeightFix = 0x1;
+         public const long RibbonSystemMenuMaxHeight = 0x1;
+         public const long RibbonSystemMenuStableCallbacks = 0x1;
          public const long RibbonToggleHoverStateFix = 0x1;
          public const long RichTextStrokeSizingMode = 0x1;
          public const long RigGeneratorMannequinAvatar = 0x1;
@@ -29776,6 +29863,7 @@ namespace FFlagOffsets {
          public const long SduiCollectionCarouselOverrides = 0x1;
          public const long SduiCollectionCarouselPlaceholderItem = 0x1;
          public const long SduiCollectionGridMaxNumRows = 0x1;
+         public const long SduiCollectionGridPlaceholder = 0x1;
          public const long SduiCollectionGridRevealRows = 0x1;
          public const long SduiCollectionSlotsLayout = 0x1;
          public const long SduiComponentFiltering = 0x1;
@@ -29846,6 +29934,8 @@ namespace FFlagOffsets {
          public const long SduiFormatArgFormatters3 = 0x1;
          public const long SduiFormatStringPercentSafeGsub = 0x1;
          public const long SduiForwardAnalyticsDataToGameClick = 0x1;
+         public const long SduiFoundationRating = 0x1;
+         public const long SduiFoundationStatusIndicator = 0x1;
          public const long SduiFreshInputDataSignalOnRebuild = 0x1;
          public const long SduiFriendsOwnedChip = 0x1;
          public const long SduiGameIconSupport = 0x1;
@@ -29908,7 +29998,9 @@ namespace FFlagOffsets {
          public const long SduiOpenSearchResultsTabAction = 0x1;
          public const long SduiOptionSelectorAnchorTag = 0x1;
          public const long SduiOptionSelectorCollection = 0x1;
+         public const long SduiOptionSelectorFeed = 0x1;
          public const long SduiOptionSelectorHeaderComponent = 0x1;
+         public const long SduiOptionSelectorSkipSelectedRefresh = 0x1;
          public const long SduiOptionalUniverseHydration = 0x1;
          public const long SduiOrderedTemplateDataSupport = 0x1;
          public const long SduiOverflowMenuComponent = 0x1;
@@ -30167,6 +30259,7 @@ namespace FFlagOffsets {
          public const long ServerStreamingPerfStatsPlayerCount = 0x1;
          public const long ServerTimeItem = 0x0;
          public const long ServerTriggeredModalsAccepts2xxImpressionResponses = 0x1;
+         public const long ServerVersionIncludesArchitecture = 0x1;
          public const long SessionAppEventsHandlerRuntimeMutex2 = 0x1;
          public const long SessionCheckOnLandingPage2 = 0x1;
          public const long SessionEventL2Migration2 = 0x1;
@@ -30241,6 +30334,7 @@ namespace FFlagOffsets {
          public const long SettingsHubRemoveTouchEnabled = 0x1;
          public const long SettingsPageScaleTextSize = 0x1;
          public const long SettingsSelectorStepOnPressOnly = 0x1;
+         public const long SettingsSnapshotUIScale = 0x1;
          public const long ShadowMapCacheScrollProfilerTokens = 0x1;
          public const long ShadowMapTextureUvOffset = 0x1;
          public const long ShadowSpotDecreaseDirectionalTolerance = 0x1;
@@ -30818,7 +30912,8 @@ namespace FFlagOffsets {
          public const long SlimConvertLegacyContentIds = 0x1;
          public const long SlimDataUsePropertySet = 0x1;
          public const long SlimDebugAllowNonIMGUI = 0x1;
-         public const long SlimDebugTintBetaFeature = 0x1;
+         public const long SlimDebugTintBetaFeature = 0x0;
+         public const long SlimDebugTintEnabled = 0x1;
          public const long SlimDebugTintZone = 0x1;
          public const long SlimDecalInheritPartMaterial = 0x1;
          public const long SlimDecalTextureUVHack = 0x1;
@@ -30952,6 +31047,7 @@ namespace FFlagOffsets {
          public const long SocialBlockingModalFocusNavSupport = 0x1;
          public const long SocialCarouselAddFriendsActionType = 0x1;
          public const long SocialCarouselAddMissingSourceToProfilePlatform = 0x1;
+         public const long SocialCarouselBuildPresence2 = 0x1;
          public const long SocialCarouselEnableNewFriendRequestsBadgeForAll = 0x1;
          public const long SocialCarouselEnableTilesSeenCollection2 = 0x1;
          public const long SocialCarouselEnableUserSeenEvents = 0x0;
@@ -31070,6 +31166,7 @@ namespace FFlagOffsets {
          public const long SplitPaneEducationalTourPreloadVideos = 0x1;
          public const long SplitPaneEducationalTourSkipOnDeepLink = 0x1;
          public const long SplitPaneEducationalTourTelemetry = 0x1;
+         public const long SplitPaneEnableStackVisibilityRules = 0x1;
          public const long SplitPaneFullBleedEditProfile = 0x1;
          public const long SplitPaneHostChromeYieldsInExpanded = 0x1;
          public const long SplitPaneIneligibleStackFallback = 0x1;
@@ -31233,6 +31330,7 @@ namespace FFlagOffsets {
          public const long StudioActionsMultiplePayloads = 0x1;
          public const long StudioAddAllowedLegacyLockUsageFromFString = 0x1;
          public const long StudioAddDmIdInDataModelInfo = 0x1;
+         public const long StudioAddImageDialogTgaFilter = 0x1;
          public const long StudioAddInternalDebugWidgetToSystemMenu = 0x1;
          public const long StudioAddStandaloneNameToContextInfo = 0x1;
          public const long StudioAdditionalPluginToggleActions2 = 0x1;
@@ -31263,6 +31361,7 @@ namespace FFlagOffsets {
          public const long StudioClosePublishHoldApi = 0x1;
          public const long StudioCloseTestInstanceOnNonSuccessOpen2 = 0x1;
          public const long StudioConsolidateServerJoinConfig = 0x1;
+         public const long StudioContextSetterFallbackContextNoModules = 0x1;
          public const long StudioControlsEmulatorReconnectDeviceSignalOnReopen = 0x1;
          public const long StudioControlsEmulatorWaitForDeviceEmulator = 0x1;
          public const long StudioCrashOnScriptWithoutParent = 0x1;
@@ -31369,13 +31468,14 @@ namespace FFlagOffsets {
          public const long StudioLaunchTeamTestFromEdge = 0x1;
          public const long StudioListPluginGuisVisibleOnly = 0x1;
          public const long StudioLocalFileDeserializeAssetContentMap = 0x1;
-         public const long StudioLocalPlaceArchiveWrite = 0x1;
+         public const long StudioLocalPlaceArchiveWrite = 0x0;
          public const long StudioLoginPageQuickSignInCodeCopiable = 0x1;
          public const long StudioLuauFixPerformanceStats = 0x1;
          public const long StudioLuauNonStrictByDefault = 0x0;
          public const long StudioLuauUseTelemetryV2 = 0x1;
          public const long StudioMCPCaptureHook = 0x1;
          public const long StudioMCPProxyTokenEnforce = 0x1;
+         public const long StudioMacSystemMenuShortcutOverride = 0x1;
          public const long StudioMeshStreamingExtendedLod = 0x1;
          public const long StudioMeshStreamingGreyOutRenderFidelity = 0x1;
          public const long StudioMessageDispatcherWithExplicitStopSource = 0x1;
@@ -31458,6 +31558,7 @@ namespace FFlagOffsets {
          public const long StudioScreenshotCaptureDockPanels = 0x1;
          public const long StudioScreenshotHotkeyDeferToScriptEditor = 0x1;
          public const long StudioScriptDocShouldHaveParent = 0x1;
+         public const long StudioScriptEditorLocalizePrefixesAndSuffixes = 0x1;
          public const long StudioScriptModificationTracking1 = 0x1;
          public const long StudioSelectAllForwardKeyPress = 0x1;
          public const long StudioSelectionIdSkip255 = 0x1;
@@ -31788,7 +31889,7 @@ namespace FFlagOffsets {
          public const long TTITrackerDropEventsOnAppHide = 0x1;
          public const long TTITrackerDropEventsOnJoinAttempt = 0x1;
          public const long TTITrackerMemoryTracking3 = 0x1;
-         public const long TTOnboardingSheet2 = 0x1;
+         public const long TTOnboardingSheet2 = 0x0;
          public const long TTranscoderBluesteinExactChirpPhase = 0x1;
          public const long TTranscoderCleanup = 0x1;
          public const long TTranscoderImprovements = 0x1;
@@ -31824,6 +31925,7 @@ namespace FFlagOffsets {
          public const long TeamCreateMeansTeamCreateAndIReallyMeanIt = 0x1;
          public const long TeamCreatePlaceUploadEventRCCDeprecate = 0x1;
          public const long TeamCreateWorkspaceInstanceAccess = 0x1;
+         public const long TeamTestDebuggerGateServerAndReplication2 = 0x1;
          public const long TeamTestDebuggerGateServerScripts = 0x0;
          public const long TeamTestSendTraceIdOnStart = 0x1;
          public const long TelemV2MigrateRCCFailedExecuteScriptRequest = 0x1;
@@ -32483,6 +32585,7 @@ namespace FFlagOffsets {
          public const long UIBloxUseNewZindex = 0x1;
          public const long UIBloxUseProvidedRefForButton = 0x1;
          public const long UIBloxUseTokensToColorThemedAssets = 0x1;
+         public const long UIBlurBetaFeature = 0x1;
          public const long UIBoundsTracking2 = 0x0;
          public const long UIDisableOldVSPaths = 0x1;
          public const long UIDontPixelRoundRotatedRects = 0x1;
@@ -32538,7 +32641,7 @@ namespace FFlagOffsets {
          public const long UIPageLayoutSupportStyling2 = 0x1;
          public const long UIPageLayoutVirtualCursor = 0x1;
          public const long UIParamStore = 0x1;
-         public const long UIParticlesBetaFeature = 0x1;
+         public const long UIParticlesBetaFeature = 0x0;
          public const long UIScalePropertyOverrideIsInfluences = 0x1;
          public const long UIScaleSliderImprovements = 0x1;
          public const long UIShadow = 0x1;
@@ -33076,6 +33179,7 @@ namespace FFlagOffsets {
          public const long UserListSurfacePresenceWins = 0x1;
          public const long UserListTightHeaderSpacing = 0x1;
          public const long UserListUseActionAddTranslation = 0x1;
+         public const long UserListUseSheet2 = 0x1;
          public const long UserListUsernameFallbackConfig = 0x1;
          public const long UserListViewCtaAnalytics = 0x1;
          public const long UserMakeThumbstickDynamic = 0x0;
@@ -33849,6 +33953,7 @@ namespace FFlagOffsets {
          public const long WhitelistFollowingsAndBadgesEndpoints = 0x1;
          public const long WhitelistThumbnailsAPI = 0x1;
          public const long WhitelistUserModerationAPI = 0x1;
+         public const long WidgetDataSingleThumbnailCompletion = 0x1;
          public const long Win32BacktraceWindowsLaunchType = 0x1;
          public const long Win32CursorLockWhenAppStartsBackground = 0x1;
          public const long Win32EarlyInitWebProtocol = 0x1;
@@ -33977,6 +34082,7 @@ namespace FFlagOffsets {
          public const long XboxLastKnownStateTrackSuspended = 0x1;
          public const long XboxMultiplayerHandlersHoldWeakSelf = 0x1;
          public const long XboxNoLongerReturnToLuaAppIfJoinFails = 0x1;
+         public const long XboxNonBlockingJoinFailureHandlers = 0x1;
          public const long XboxPollMouseButtonsOnTick = 0x1;
          public const long XboxPrefetchEnabled = 0x1;
          public const long XboxPrimaryNavABIXPEnabled = 0x1;
