@@ -160,8 +160,7 @@
     const meta = document.getElementById('meta');
     const pages = document.querySelectorAll('a.hub__row').length;
 
-    /* build, how many pages, and when it was taken: the same three slots the
-       dump pages fill */
+    /* build, page count and dump time: the slots the dump pages fill */
     const stamp = (build) => {
       meta.textContent = build
         ? [build.version, pages + ' pages', 'dumped ' + build.dumped].join(' · ')
@@ -170,8 +169,7 @@
     };
     stamp(null);
 
-    /* the stamp comes from the manifest, which is the one place a build is
-       described. Older builds have their own page now, so nothing is listed here */
+    /* The stamp comes from the manifest. Older builds have their own page. */
     fetch('assets/dumps/manifest.json')
       .then((response) => (response.ok ? response.json() : null))
       .then((manifest) => {

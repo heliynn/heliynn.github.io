@@ -1,7 +1,5 @@
-/* One search that follows the bar. On a dump page it starts as that page's
-   filter; switch it to "all dumps" and it looks through both live sets, then
-   opens the page that holds the hit. On every other page it is always all
-   dumps. */
+/* One search that follows the bar: it filters the dump you are on, or looks
+   through both live sets and opens the page that holds the hit. */
 (() => {
   const here = document.currentScript && document.currentScript.src;
   if (!here) return;
@@ -21,8 +19,7 @@
     return String(value);
   };
 
-  /* the same walk the dump pages do: one object of categories, each category
-     a flat map of field to value. Nested lists are not things you search. */
+  /* The same walk as the dump pages: categories, each a map of field to value. */
   const collect = (set, raw) => {
     for (const [category, group] of Object.entries(raw || {})) {
       if (!group || typeof group !== 'object' || Array.isArray(group)) continue;

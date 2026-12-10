@@ -59,7 +59,7 @@ const read = (path) => readFileSync(path, 'utf8');
 const esc = (text) => String(text == null ? '' : text)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-/* ---------- what the dumper wrote ---------- */
+/* what the dumper wrote */
 
 const written = new Map(); /* "offsets.json" -> path in <folder> */
 for (const name of readdirSync(source)) {
@@ -91,7 +91,7 @@ if (existsSync(folder) && !flags.has('--force')) {
   process.exit(1);
 }
 
-/* ---------- the page numbers come from the pages themselves ---------- */
+/* page numbers come from the pages themselves */
 
 const rootPage = read('offsets.html');
 const pick = (pattern) => {
@@ -107,7 +107,7 @@ const stamps = {
   '%%SEARCH_JS%%': pick(/search\.js\?v=(\d+)/)
 };
 
-/* ---------- the pages ---------- */
+/* the pages */
 
 const tableTemplate = read('tools/version/table.html');
 const textTemplate = read('tools/version/text.html');
@@ -184,7 +184,7 @@ const textPage = (family, format) => fill(textTemplate, {
   '%%STAMP%%': stampLine(family)
 });
 
-/* ---------- write the folder ---------- */
+/* write the folder */
 
 mkdirSync(folder, { recursive: true });
 
@@ -212,7 +212,7 @@ for (const family of FAMILIES) {
   }
 }
 
-/* ---------- the manifest ---------- */
+/* the manifest */
 
 const manifestPath = 'assets/dumps/manifest.json';
 let manifest = { live: null, builds: [] };

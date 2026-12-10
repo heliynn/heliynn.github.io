@@ -1,10 +1,5 @@
-/* Halftone backdrop, drawn in one fragment shader.
-   A noise field is sampled at each dot centre on a tilted grid; the dot radius
-   is the field value, so dots swell, meet and merge into solid red while dark
-   areas fall away to black. The field is domain-warped and scrolls with time,
-   so shapes stretch and flow instead of sliding back and forth.
-   Doing it per pixel keeps the edges round and the size ramp continuous, and
-   costs the CPU nothing per frame. */
+/* Halftone backdrop in one fragment shader: a noise field sets the radius of
+   each dot on a tilted grid, so dots swell and merge into solid red. */
 (() => {
   const host = document.querySelector('.backdrop');
   if (!host) return;
@@ -116,10 +111,8 @@
       float v = smoothstep(0.13, 0.98, field(centre, uTime));
       float vs = smoothstep(0.42, 0.95, snowField(centre, uTime));
 
-      /* a late, steep curve on purpose: dots stay small across most of the
-         ramp and only meet right at the top, so the run from black through
-         dots to solid red takes up space instead of snapping. Flakes keep
-         that shape but stop well short of touching */
+      /* A steep curve: dots stay small across most of the ramp and only meet
+         at the top. Flakes keep the shape but stop short of touching. */
       float radius = mix(
         0.055 + pow(v, 2.0) * 0.82,
         0.030 + pow(vs, 2.8) * 0.34,
@@ -204,9 +197,8 @@
 
   const frozen = typeof window.HALFTONE_TIME === 'number' ? window.HALFTONE_TIME : null;
 
-  /* the clock counts visible time only and is kept in sessionStorage, so
-     coming back to the tab (or reloading it) carries on from the same spot
-     instead of snapping the pattern back to where it started */
+  /* The clock counts visible time and lives in sessionStorage, so a reload or a
+     return to the tab carries on from the same spot. */
   const CLOCK_KEY = 'servyy:halftone-clock';
 
   const readClock = () => {

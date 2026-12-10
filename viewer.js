@@ -1,6 +1,5 @@
-/* Renders one dumper output.
-   data-kind="json"|"text", data-source="FFlags.json" (comma separated, first that exists wins),
-   data-title="fflags". */
+/* Renders one dumper output. data-kind is json or text, data-source is a
+   comma separated list, data-title names it. */
 (() => {
   const body = document.body;
   const kind = body.dataset.kind || 'json';
@@ -37,7 +36,7 @@
   const format = (value) => {
     if (typeof value === 'number' && Number.isFinite(value)) return '0x' + value.toString(16).toUpperCase();
     if (typeof value === 'boolean') return String(value);
-    if (value == null) return '—';
+    if (value == null) return 'none';
     return String(value);
   };
 
@@ -176,28 +175,23 @@
     saying = setTimeout(restoreStatus, 1500);
   };
 
-  /* A row can be linked. The name carries the key, so a link to one offset
-     reopens the page on that row. The key is a property on the node and not
-     an attribute: a flag dump has 34,000 rows, and 34,000 more attributes are
-     a cost that buys nothing */
+  /* A link to a row is the page URL plus #Cat::Name. The key sits on the node,
+     not in an attribute, because 34,000 rows need none of those. */
   const copyLink = async (key) => {
     await copy(location.origin + location.pathname + '#' + encodeURIComponent(key));
     say('link copied');
   };
 
-  /* A name or a path is matched loosely, with . or :: between the class and
-     the field. A number is not: every value on a dump page starts with 0x, so
-     a loose match on "0x0" also found 0x1 and 0x8E3F2 and returned the whole
-     page, which reads as a search that does nothing. */
+  /* Names match loosely, with . or :: between class and field. Values do not:
+     a loose 0x0 also finds 0x1 and 0x8E3F2, which looks like no search at all. */
   const queryForms = (raw) => {
     const q = raw.trim().toLowerCase();
     if (!q) return [];
     return [q.replace(/::/g, '.')];
   };
 
-  /* A number is matched where the value starts: 0x0 finds 0x0, and 0x80ec
-     finds 0x80EC238. Digits that are not hex are the value in decimal, which
-     is how 135184952 (copied out of a tool) finds 0x80EC238. */
+  /* A value matches where it starts, and plain digits are read as decimal: a
+     135184952 pasted from a tool finds 0x80EC238. */
   const queryNumbers = (raw) => {
     const q = raw.trim().toLowerCase().replace(/^0x/, '');
     if (!q) return [];
@@ -206,9 +200,8 @@
     return [];
   };
 
-  /* A row keeps its own lower-case text once, so filtering is a comparison
-     instead of a new DOM. The whole Cat::Name is checked first, which is what
-     makes typing the dotted path work. */
+  /* Rows keep their lower-case text once, so filtering compares strings and
+     builds no DOM. The whole Cat::Name is checked, which makes the path work. */
   const rowMatches = (row) => {
     if (!state.forms.length) return true;
     if (state.numbers.length) {
@@ -251,9 +244,7 @@
         return;
       }
 
-      /* the name is the other half of a row: it copies a link to this one row,
-         which is how a value gets pasted into a chat and still opens here.
-         Someone dragging over the name to select it is not asking for that */
+      /* A name copies a link to its row. Selecting text is not asking for one. */
       const name = event.target.closest('.row__name');
       if (!name || !list.contains(name)) return;
       const picked = window.getSelection();
@@ -289,9 +280,8 @@
     const nav = jumpList();
     if (!nav) return;
     nav.replaceChildren();
-    /* One card is not worth a list of one, and the offsets page has hundreds
-       of small classes: a wall of chips there costs more than the scroll it
-       saves, so the list stays for the few really long pages */
+    /* Walls of chips do not help on a page with hundreds of small classes, so
+       the list stays for the few really long pages. */
     if (state.cards.length < 2 || state.cards.length > 12) {
       nav.hidden = true;
       return;
@@ -362,19 +352,13 @@
     status.textContent = count.toLocaleString() + (count === 1 ? ' match' : ' matches');
   };
 
-  /* ---- one window of rows -----------------------------------------------
-     All 34,000 rows in the page is about 100,000 elements, and the browser
-     spends seconds placing them. Only the rows near the screen are in the page
-     now: the data stays whole in memory, and a gap above and below holds the
-     height of the rows that are not drawn, so the scrollbar still says how
-     long the dump is and a jump link still lands on the right line. The
-     browser's own find can only see what is in the page, so Ctrl+F is sent to
-     the search box, which looks through all of it. */
+  /* One window of rows. All 34,000 rows is 100,000 elements and seconds of
+     layout, so only the rows near the screen are drawn and gaps hold the rest
+     of the height. Ctrl+F goes to the search box, which reads all of it. */
   const OVER = 400; /* rows drawn past the edge, so a flick shows no hole */
 
-  /* Every card of a dump has the same width and the same row style, so one
-     card is enough to learn how tall a line is. The offsets page holds 317
-     cards, and measuring each of them was a second of layout work. */
+  /* One card teaches the line height to the rest: the offsets page has 317 of
+     them, and measuring each was a second of layout. */
   const geometry = { columns: 0, height: 0 };
 
   const gapNode = (height) => {
@@ -391,28 +375,23 @@
     return columns.trim().split(/\s+/).length || 1;
   };
 
-  /* Everything a card needs before it draws: where it sits on the page, how
-     many columns it has, and how tall a line is. All of it is a read from the
-     page, so every card is read first and drawn second. The old order drew a
-     card and then read the next one, which made the browser lay the page out
-     once per card: 393 layouts on the offsets page. */
+  /* Where a card sits, its columns and its line height: all read before any
+     card draws. Reading after each draw was one layout per card, 393 of them. */
   const plan = (record, force) => {
     const box = record.box;
     const list = record.list;
     if (!box || !box.getClientRects().length) return null;
 
-    /* Every card of a dump is the same width, so the column count is read once
-       and kept until the width changes. Reading the used column list of 393
-       cards was 393 style reads on every pass. */
+    /* Same width for every card, so the column count is read once and kept
+       until the width changes. 393 cards were 393 style reads per pass. */
     if (!record.columns_) record.columns_ = geometry.columns || (geometry.columns = record.columns());
     const columns = record.columns_;
     if (!record.height && list.length) {
       if (geometry.height && geometry.columns === columns) {
         record.height = geometry.height;
       } else {
-        /* Eight real lines, measured together and thrown away. One row on its own
-           rounds to a whole pixel, and that fraction grows into thousands of
-           pixels over a dump this long */
+        /* Eight lines measure to a fraction of a pixel. One row rounds, and the
+           error grows into thousands of pixels over a dump this long */
         const lines = Math.min(8, Math.ceil(list.length / columns));
         const count = Math.min(lines * columns, list.length);
         const probe = document.createDocumentFragment();
@@ -435,9 +414,8 @@
     const height = record.height;
     if (!height) return null;
 
-    /* The window is worked out from how many lines the list holds, not from
-       how tall the box is right now: on the first paint the box holds one row
-       and no gaps yet, and a window read off that would be one row tall. */
+    /* The window comes from the line count, not the box height: on the first
+       paint the box holds one row, so a window read off it is one row tall. */
     const total = Math.ceil(list.length / columns) * height;
     const rect = box.getBoundingClientRect();
     const from = Math.max(0, -rect.top - OVER);
@@ -445,25 +423,19 @@
     let first = Math.floor(from / height) * columns;
     let last = Math.ceil(to / height) * columns;
     if (last <= first) last = first + columns;
-    /* the gap above the window is measured in whole lines, so the first row
-       has to be the first row of a line: a card whose last line is short (7
-       rows in 3 columns) would otherwise put a row and two thirds of a line
-       above the window, and the page would lose height every time it moved */
+    /* The gap above is whole lines, so the first row starts a line: a short
+       last line (7 rows in 3 columns) would otherwise lose height on each move. */
     const lastLine = Math.floor((list.length - 1) / columns) * columns;
     if (first > lastLine) first = Math.max(0, lastLine);
-    /* the end of a window lands on a column edge too, or the last line would
-       be counted twice: once as rows and once as gap, and the page would grow
-       by a line every time the window moved */
+    /* The end lands on a column edge too, or the last line counts twice. */
     last = Math.min(list.length, Math.ceil(last / columns) * columns);
 
-    /* the top or the end of the list is on screen: nothing above or below it
-       can be hidden, so the window goes all the way there */
+    /* The top or the end is on screen: the window goes all the way there. */
     if (rect.top >= 0) first = 0;
     if (rect.top + total <= innerHeight) last = list.length;
 
-    /* A card that is fully off the screen draws no rows at all. One gap of its
-       whole height holds the page and costs one node instead of a line; the
-       offsets page has 393 cards and most of them are never near the screen */
+    /* A card off the screen draws no rows: one gap holds its height. The offsets
+       page has 393 cards and most are never near the screen. */
     let empty = false;
     if (rect.top > innerHeight + OVER) { first = 0; last = 0; empty = true; }
     else if (rect.top + total < -OVER) { first = list.length; last = list.length; empty = true; }
@@ -516,9 +488,8 @@
     for (const one of next) draw(one);
   };
 
-  /* A scroll asks for one frame, not one task per event, and then asks once
-     more when it stops: the last window is measured after the page has stopped
-     growing, so the bottom of a dump is really the bottom */
+  /* One frame per scroll, then one more 150 ms after it stops, so the bottom of
+     the dump is measured once the page has stopped growing. */
   let scrolling = 0;
   let settling = 0;
   addEventListener('scroll', () => {
@@ -706,9 +677,8 @@
     setup();
     filter();
     reveal();
-    /* the first pass read every card while the page was still short, so a card
-       far below the screen looked close to it. One more pass, after the page
-       has its real height, keeps the rows that are really near it */
+    /* The first pass read every card while the page was short, so cards far
+       below looked close. One more pass keeps the rows that are really near. */
     repaint(false);
   };
 
@@ -861,9 +831,8 @@
     });
 
     document.addEventListener('keydown', (event) => {
-      /* Only the rows near the screen are in the page, so the browser's own
-         find would miss the rest of the dump. The key goes to the box that
-         reads all of it, and the scope goes back to this dump. */
+      /* The browser's find sees only drawn rows, so the key goes to the box
+         that reads all of them, with the scope back on this dump. */
       if ((event.ctrlKey || event.metaKey) && !event.altKey && event.key.toLowerCase() === 'f') {
         event.preventDefault();
         const scope = document.querySelector('.find__scope');
@@ -887,9 +856,7 @@
     });
   }
 
-  /* copy all means all of it. While a search is narrowing the page, the
-     button says how many rows it will take and copies only those, which is
-     what someone who just searched wanted */
+  /* copy all copies what the search left on screen, and says how much that is. */
   const copyAllButton = $('#copyAll');
   const queried = () => state.forms.length || state.numbers.length;
   const copyLabel = () => (queried()

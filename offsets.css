@@ -760,9 +760,7 @@ button.btn {
   font-size: .78rem;
 }
 
-/* ---- dumps hub -------------------------------------------------------
-   An index of the dumps: one column, hairlines, mono names, and one real
-   line of data under each group so the page shows what it is an index of. */
+/* The dumps hub: one column, hairlines, and one real line of data per group. */
 
 /* a solid surface, not glass: the halftone stays outside it */
 .hub {
@@ -975,9 +973,7 @@ button.btn {
   .hub__row { transition: none; }
 }
 
-/* ---- diff ------------------------------------------------------------
-   Two dumps in, the changes out. Same sheet as the hub: hairlines, mono
-   names, and the only colour is the value a name moved to. */
+/* Two dumps in, the changes out. The only colour is the value a name moved to. */
 
 .diff__sides {
   display: grid;

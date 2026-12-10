@@ -24,9 +24,8 @@
 
   const join = (prefix, name) => (prefix ? prefix + '::' + name : name);
 
-  /* The dump wraps everything in sections (“Offsets”, “FFlagOffsets”, “Types”).
-     The .txt and .hpp it writes do not repeat those section names, so the diff
-     does not either: both sides end up keyed Cat::Name. */
+  /* The dump wraps things in sections, and the .txt and .hpp do not repeat
+     them, so both sides end up keyed Cat::Name. */
   const parseJson = (text) => {
     const map = new Map();
     const root = JSON.parse(text);
@@ -47,9 +46,8 @@
     return map;
   };
 
-  /* headers and classes: the outermost namespace is the dump itself and is
-     dropped, the block inside it becomes the key prefix. Struct fields carry
-     their offset in a trailing comment instead of an initializer. */
+  /* The outer namespace is the dump itself and is dropped; the block inside it
+     becomes the key prefix. Struct fields carry their offset in a comment. */
   const parseCode = (text) => {
     const map = new Map();
     let scope = '';
@@ -330,9 +328,8 @@
     filterTimer = setTimeout(render, 120);
   });
 
-  /* the builds the site holds: the live files plus anything archived next to
-     them. A build that is not listed here cannot be picked, which is the point
-     of keeping the manifest in one place. */
+  /* The live files plus the archived builds. Only builds in the manifest can be
+     picked, which is the point of keeping it in one place. */
   const fillBuilds = async () => {
     let manifest = null;
     try {

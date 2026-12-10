@@ -35,7 +35,7 @@ const pages = files.filter((name) => name.endsWith('.html'))
 const scripts = files.filter((name) => name.endsWith('.js'));
 const sheets = files.filter((name) => name.endsWith('.css'));
 
-/* ---------- javascript parses ---------- */
+/* scripts parse */
 for (const name of scripts) {
   try {
     execFileSync(process.execPath, ['--check', name], { stdio: 'pipe' });
@@ -44,9 +44,7 @@ for (const name of scripts) {
   }
 }
 
-/* ---------- stylesheets are balanced ----------
-   A rule dropped inside another block still looks fine in an editor and kills
-   everything after it, which is exactly what happened once already. */
+/* stylesheets balance: a rule dropped inside a block kills everything after it */
 for (const name of sheets) {
   const text = readFileSync(name, 'utf8');
   let depth = 0;
@@ -59,7 +57,7 @@ for (const name of sheets) {
   if (broke || depth !== 0) fail(`${name}: braces do not balance (ends at depth ${depth})`);
 }
 
-/* ---------- every local link and asset exists ---------- */
+/* every local link and asset exists */
 const localPath = (page, ref) => {
   const clean = ref.split('#')[0].split('?')[0];
   if (!clean || clean.startsWith('http') || clean.startsWith('//') || clean.startsWith('mailto:')) return null;
@@ -87,7 +85,7 @@ for (const page of pages) {
   }
 }
 
-/* ---------- the live site is what the repo says ---------- */
+/* the live site is what the repo says */
 const stripCr = (text) => text.replace(/\r/g, '');
 const get = async (url) => {
   const response = await fetch(url, { redirect: 'follow' });
@@ -127,7 +125,7 @@ if (base) {
   }
 }
 
-/* ---------- report ---------- */
+/* report */
 if (problems.length) {
   console.log(`${problems.length} problem${problems.length === 1 ? '' : 's'}:`);
   for (const problem of problems) console.log('  · ' + problem);

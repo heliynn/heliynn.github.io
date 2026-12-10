@@ -1,26 +1,15 @@
-/* Seasonal switch.
-
-   Sets html[data-theme="xmas"] from localStorage, ?theme=xmas, the button or
-   the t key, and tells the rest of the page with a "themechange" event.
-
-   Two things are added to the page here: a tree behind everything, and a hat
-   on the mascot, which has to follow the cat because the cat can be dragged
-   anywhere. Both disappear with this file. */
+/* Seasonal switch: html[data-theme="xmas"] from storage, ?theme=xmas, the
+   button or the t key. Adds a tree, a hat on the mascot and winter corners. */
 (() => {
   const KEY = 'site-theme';
   const root = document.documentElement;
 
-  /* where a hat sits on each mascot, as fractions of the picture as drawn:
-     the first cat sits upright and fills most of its frame, the second is
-     asleep in a wizard hat with its head small and low in the corner, so one
-     set of numbers cannot fit both. The tilt goes with the head, not the hat */
+  /* Where a hat sits on each mascot, as fractions of the picture. The two cats
+     sit differently, so the numbers differ. Tilt follows the head. */
   const HAT_SPOTS = {
-    /* measured off the picture. The upright cat: ears at x .17 and .68, crown
-       running .27-.60 at y .16-.19, eyes at y .30-.34, so its trim lands at
-       .24 over a head centred on .43 */
+    /* Measured off the picture: ears .17/.68, eyes .30-.34, trim at .24. */
     'chomusuke-1': { left: .28, top: -.11, width: .45, tilt: -9 },
-    /* The sleeping cat: head spans x .245-.46 with its crown at y .445 and the
-       shut eyes at y .645, so its trim lands at .47, centred on .35 */
+    /* The sleeping cat: head .245-.46, shut eyes at .645, trim at .47. */
     'chomusuke-2': { left: .25, top: .22, width: .25, tilt: -8 }
   };
   const HAT_FALLBACK = { left: .28, top: -.11, width: .45, tilt: -9 };
@@ -31,30 +20,21 @@
     + '<circle cx="52" cy="6" r="7.5" fill="#efe9dd" />'
     + '</svg>';
 
-  /* this script is the only thing that knows where the season's pictures
-     live, so resolve them against its own URL: the 404 page is served from
-     whatever address was asked for, where a relative path would not hold */
+  /* Resolved against this script's URL: the 404 page answers on any address. */
   const here = document.currentScript ? document.currentScript.src : location.href;
   const asset = (name) => new URL('assets/' + name, here).href;
 
-  /* The tree is the point cloud the python drawing builds, written out once
-     into assets/xmas-tree.bin and spun here with the same rotation, tilt and
-     perspective that script uses. It is asked for the first time the season
-     is turned on, so a visit in July never fetches it, and a fetch that fails
-     leaves the page without a tree rather than an empty box in the middle. */
+  /* The point cloud tools/xmas-tree.py builds, written to assets/xmas-tree.bin
+     and spun here. It is fetched only when the season is on. */
   const TREE = '<pre class="xmas-tree__art"></pre>';
 
-  /* The front page and the 404 are one notice each; a tree behind them is
-     clutter, and neither asks for the drawing at all. Every other page has a
-     kind on its body, so that attribute is the whole test. */
+  /* Only dump pages carry a body kind, so the front page and the 404 get no tree. */
   const TREE_PAGE = document.body.hasAttribute('data-kind');
 
   const SNOWFLAKE = '<img src="' + asset('snowflake.webp') + '" alt="" width="63" height="64"'
     + ' decoding="async" />';
 
-  /* the winter pictures that take over the two edge corners in the season. They
-     are only ever pointed at from inside the season, so a visit in July never
-     asks for one */
+  /* Winter pictures for the edge corners, only pointed at inside the season. */
   const WINTER_ART = [1, 2, 3, 4, 5, 6, 7, 8]
     .map((n) => asset('christmas-megumin-' + n + '.webp?v=2'));
 
@@ -95,14 +75,9 @@
   document.body.append(hat, button);
   if (TREE_PAGE) document.body.append(tree);
 
-  /* ---- the tree --------------------------------------------------------
-     Every point is x, y, z as a 16-bit fixed number, a byte of ink and a byte
-     of colour, in that order: eight bytes a point, about 30,000 of them.
-     Rotating that many points a frame is cheaper than sorting them, so each
-     cell simply keeps whichever point is nearest the camera. The colour is a
-     layer of its own, each left blank wherever a point of another colour won
-     the cell, so the snow, the needles, the presents and the star keep the
-     colours they have in the drawing. */
+  /* Each point is x, y, z as 16-bit fixed numbers, then an ink byte and a
+     colour byte. Rotating 30,000 points is cheaper than sorting them, so a
+     cell keeps the point nearest the camera. Each colour is its own layer. */
   const TREE_COLS = 127;
   const TREE_ROWS = 100;
   const TREE_SIDE = 805;                    /* the square the python drew in */
@@ -127,8 +102,7 @@
   const glyph = new Uint8Array(TREE_INK.length);
   for (let i = 0; i < TREE_INK.length; i += 1) glyph[i] = TREE_INK.charCodeAt(i);
 
-  /* one pre a colour, all on the same grid: the first one is in the flow and
-     gives the tree its size, the rest sit exactly on top of it */
+  /* One pre per colour on the same grid: the first sets the size, the rest stack. */
   treeArt.style.color = TREE_HUES[0];
   const layers = TREE_HUES.map((colour, index) => {
     if (index === 0) return treeArt;
@@ -238,9 +212,7 @@
           cloud = new Int16Array(buffer, 0, points * 3);
           ink = new Uint8Array(buffer, points * 6, points);
           grain = new Uint8Array(buffer, points * 7, points);
-          /* the first frame is drawn here rather than on the next animation
-             frame: a background tab never gets one, and the tree would be
-             missing until you came back to it */
+          /* Drawn here, not on the next frame: a background tab never gets one. */
           paintTree();
           startTree();
         })
@@ -301,9 +273,7 @@
     chasing = performance.now() < chaseUntil ? requestAnimationFrame(chase) : 0;
   };
 
-  /* the lean is a CSS transition, so the cat keeps moving for a moment after
-     the last style write: follow it for as long as that can last, or the hat
-     arrives early and drifts back into place when the cat settles */
+  /* The lean is a transition, so follow the cat for 420 ms after the last write. */
   const follow = () => {
     if (!root.dataset.theme) return;
     chaseUntil = performance.now() + 420;
@@ -317,10 +287,8 @@
     follow();
   };
 
-  /* The winter picture each corner was given, kept for the whole visit. The
-     observer below fires on every change to the body, and choosing again on
-     each of those made the corners shuffle while the page was still building
-     itself. A toggle is the only thing that re-picks. */
+  /* The picture each corner got, kept for the visit: the body observer fires
+     often, and re-picking on every change made the corners shuffle. */
   const winterPick = new WeakMap();
 
   const art = (repick) => {

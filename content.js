@@ -22,10 +22,7 @@ window.SITE = {
     label: "join the servers"
   },
 
-  /* The Discord servers shown in the popup.
-     `invite` is the part after https://discord.gg/
-     `role` is shown under the server name.
-     `image` is the server icon. */
+  /* The popup list: `invite` is the part after discord.gg/, `image` the icon. */
   servers: [
     {
       name: "servyy's archive",
