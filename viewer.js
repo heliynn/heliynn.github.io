@@ -372,6 +372,11 @@
      the search box, which looks through all of it. */
   const OVER = 400; /* rows drawn past the edge, so a flick shows no hole */
 
+  /* Every card of a dump has the same width and the same row style, so one
+     card is enough to learn how tall a line is. The offsets page holds 317
+     cards, and measuring each of them was a second of layout work. */
+  const geometry = { columns: 0, height: 0 };
+
   const gapNode = (height) => {
     const node = el('span', 'gap');
     node.style.height = Math.round(height) + 'px';
@@ -386,36 +391,49 @@
     return columns.trim().split(/\s+/).length || 1;
   };
 
-  const paint = (record, force) => {
+  /* Everything a card needs before it draws: where it sits on the page, how
+     many columns it has, and how tall a line is. All of it is a read from the
+     page, so every card is read first and drawn second. The old order drew a
+     card and then read the next one, which made the browser lay the page out
+     once per card: 393 layouts on the offsets page. */
+  const plan = (record, force) => {
     const box = record.box;
     const list = record.list;
-    if (!box || !box.getClientRects().length) return;
+    if (!box || !box.getClientRects().length) return null;
 
-    /* the column count is a style read, so it is kept until the width changes */
-    if (!record.columns_) record.columns_ = record.columns();
+    /* Every card of a dump is the same width, so the column count is read once
+       and kept until the width changes. Reading the used column list of 393
+       cards was 393 style reads on every pass. */
+    if (!record.columns_) record.columns_ = geometry.columns || (geometry.columns = record.columns());
     const columns = record.columns_;
     if (!record.height && list.length) {
-      /* Eight real lines, measured together and thrown away. One row on its own
-         rounds to a whole pixel, and that fraction grows into thousands of
-         pixels over a dump this long */
-      const lines = Math.min(8, Math.ceil(list.length / columns));
-      const count = Math.min(lines * columns, list.length);
-      const probe = document.createDocumentFragment();
-      const nodes = [];
-      for (let i = 0; i < count; i++) {
-        const node = record.make(list[i]);
-        nodes.push(node);
-        probe.append(node);
+      if (geometry.height && geometry.columns === columns) {
+        record.height = geometry.height;
+      } else {
+        /* Eight real lines, measured together and thrown away. One row on its own
+           rounds to a whole pixel, and that fraction grows into thousands of
+           pixels over a dump this long */
+        const lines = Math.min(8, Math.ceil(list.length / columns));
+        const count = Math.min(lines * columns, list.length);
+        const probe = document.createDocumentFragment();
+        const nodes = [];
+        for (let i = 0; i < count; i++) {
+          const node = record.make(list[i]);
+          nodes.push(node);
+          probe.append(node);
+        }
+        box.replaceChildren();
+        box.append(probe);
+        const top = nodes[0].getBoundingClientRect().top;
+        const bottom = nodes[nodes.length - 1].getBoundingClientRect().bottom;
+        record.height = (bottom - top) / Math.ceil(count / columns);
+        box.replaceChildren();
+        geometry.height = record.height;
+        geometry.columns = columns;
       }
-      box.replaceChildren();
-      box.append(probe);
-      const top = nodes[0].getBoundingClientRect().top;
-      const bottom = nodes[nodes.length - 1].getBoundingClientRect().bottom;
-      record.height = (bottom - top) / Math.ceil(count / columns);
-      box.replaceChildren();
     }
     const height = record.height;
-    if (!height) return;
+    if (!height) return null;
 
     /* The window is worked out from how many lines the list holds, not from
        how tall the box is right now: on the first paint the box holds one row
@@ -427,7 +445,12 @@
     let first = Math.floor(from / height) * columns;
     let last = Math.ceil(to / height) * columns;
     if (last <= first) last = first + columns;
-    if (first > list.length) first = Math.max(0, list.length - columns);
+    /* the gap above the window is measured in whole lines, so the first row
+       has to be the first row of a line: a card whose last line is short (7
+       rows in 3 columns) would otherwise put a row and two thirds of a line
+       above the window, and the page would lose height every time it moved */
+    const lastLine = Math.floor((list.length - 1) / columns) * columns;
+    if (first > lastLine) first = Math.max(0, lastLine);
     /* the end of a window lands on a column edge too, or the last line would
        be counted twice: once as rows and once as gap, and the page would grow
        by a line every time the window moved */
@@ -437,8 +460,12 @@
        can be hidden, so the window goes all the way there */
     if (rect.top >= 0) first = 0;
     if (rect.top + total <= innerHeight) last = list.length;
-    if (!force && first === record.first && last === record.last) return;
+    if (!force && first === record.first && last === record.last) return null;
 
+    return { record, box, list, first, last, columns, height };
+  };
+
+  const draw = ({ record, box, list, first, last, columns, height }) => {
     record.first = first;
     record.last = last;
     record.rendered.clear();
@@ -461,12 +488,19 @@
     box.replaceChildren(out);
   };
 
+  const paint = (record, force) => {
+    const next = plan(record, force);
+    if (next) draw(next);
+  };
+
   const repaint = (force) => {
-    if (kind === 'text') {
-      if (state.code) paint(state.code, force);
-      return;
+    const records = kind === 'text' ? (state.code ? [state.code] : []) : state.cards;
+    const next = [];
+    for (const record of records) {
+      const one = plan(record, force);
+      if (one) next.push(one);
     }
-    for (const card of state.cards) paint(card, force);
+    for (const one of next) draw(one);
   };
 
   /* A scroll asks for one frame, not one task per event, and then asks once
@@ -486,6 +520,8 @@
 
   /* a new width means a new column count and a new row height */
   addEventListener('resize', () => {
+    geometry.height = 0;
+    geometry.columns = 0;
     if (kind === 'text') {
       if (state.code) {
         state.code.height = 0;
@@ -497,8 +533,8 @@
     for (const card of state.cards) {
       card.height = 0;
       card.columns_ = 0;
-      paint(card, true);
     }
+    repaint(true);
   });
 
   const cardRecord = (category) => {
@@ -553,6 +589,10 @@
     if (!box) return;
     state.cards = [];
     state.code = null;
+    /* the rows are new, so the height learned from the last set is dropped and
+       learned again from the first card that is drawn */
+    geometry.height = 0;
+    geometry.columns = 0;
 
     if (kind === 'text') {
       box.replaceChildren();
@@ -592,7 +632,6 @@
         record.list = query ? state.lines.filter(lineMatches) : state.lines;
         shown = record.list.length;
         record.first = -1;
-        paint(record, true);
       }
     } else {
       for (const card of state.cards) {
@@ -603,9 +642,10 @@
         }
         card.node.hidden = card.list.length === 0;
         card.first = -1;
-        paint(card, true);
       }
     }
+    /* one pass for the whole page, after every list and count is set */
+    repaint(true);
 
     if (state.emptyNode) state.emptyNode.hidden = !(query && shown === 0);
     state.shown = shown;
@@ -653,6 +693,10 @@
     setup();
     filter();
     reveal();
+    /* the first pass read every card while the page was still short, so a card
+       far below the screen looked close to it. One more pass, after the page
+       has its real height, keeps the rows that are really near it */
+    repaint(false);
   };
 
   const addRvaToggle = () => {
