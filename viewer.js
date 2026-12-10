@@ -460,15 +460,28 @@
        can be hidden, so the window goes all the way there */
     if (rect.top >= 0) first = 0;
     if (rect.top + total <= innerHeight) last = list.length;
+
+    /* A card that is fully off the screen draws no rows at all. One gap of its
+       whole height holds the page and costs one node instead of a line; the
+       offsets page has 393 cards and most of them are never near the screen */
+    let empty = false;
+    if (rect.top > innerHeight + OVER) { first = 0; last = 0; empty = true; }
+    else if (rect.top + total < -OVER) { first = list.length; last = list.length; empty = true; }
+
     if (!force && first === record.first && last === record.last) return null;
 
-    return { record, box, list, first, last, columns, height };
+    return { record, box, list, first, last, columns, height, total, empty };
   };
 
-  const draw = ({ record, box, list, first, last, columns, height }) => {
+  const draw = ({ record, box, list, first, last, columns, height, total, empty }) => {
     record.first = first;
     record.last = last;
     record.rendered.clear();
+
+    if (empty) {
+      box.replaceChildren(gapNode(total));
+      return;
+    }
 
     const out = document.createDocumentFragment();
     const above = (first / columns) * height;
