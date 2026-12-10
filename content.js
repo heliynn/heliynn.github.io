@@ -13,7 +13,7 @@ window.SITE = {
   notes: [
     { label: "discord", value: "@servfur", href: "https://discord.gg/JZVQbpxSga" },
     { label: "github", value: "@heliynn", href: "https://github.com/heliynn" },
-    { label: "dumps", value: "every page", href: "dumps.html" },
+    { label: "docs", value: "every page", href: "dumps.html" },
     { label: "offsets", value: "dashboard", href: "offsets.html" }
   ],
 
