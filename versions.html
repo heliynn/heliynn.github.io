@@ -176,7 +176,7 @@
           show(rows);
         })
         .catch(() => {
-          status.textContent = 'couldn't load the list. newest files are still on dumps.';
+          status.textContent = "couldn't load the list. newest files are still on dumps.";
           status.append(' ');
           const fallback = document.createElement('a');
           fallback.href = 'dumps.html';
