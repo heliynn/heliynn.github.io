@@ -733,12 +733,12 @@
 
     if (info.version) {
       document.title = label + ' · ' + info.version;
-      if (lede) lede.textContent = 'Live values from ' + info.version + ', by heliynn <3';
+      if (lede) lede.textContent = (isOffsets ? 'offsets' : 'fast flags') + ' from ' + info.version + ', by heliynn <3.';
     }
 
     updateCounter(data, parsed.total);
 
-    if (!state.categories.length) status.textContent = loadedFrom + ' is present but has no entries yet.';
+    if (!state.categories.length) status.textContent = loadedFrom + ' is here, but empty.';
     void render();
   };
 
@@ -760,7 +760,7 @@
 
     if (!response) {
       container().replaceChildren();
-      status.textContent = 'No dump found yet. Drop ' + (sources[0] || label) + ' next to this page.';
+      status.textContent = 'no dump yet. drop ' + (sources[0] || label) + ' next to this page.';
       if (search) search.disabled = true;
       setDownloads('');
       return;

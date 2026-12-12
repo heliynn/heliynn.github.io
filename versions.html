@@ -42,15 +42,15 @@
   <main class="page hub">
     <section class="head">
       <h1>versions</h1>
-      <p class="lede">every dump i still have, newest first. each one keeps all its formats, so an old value is still here.</p>
+      <p class="lede">every build i kept, newest first. each one has all its formats.</p>
     </section>
 
-    <p class="status" id="status" role="status" aria-live="polite">reading the build list…</p>
+    <p class="status" id="status" role="status" aria-live="polite">reading builds…</p>
 
     <ol class="versions" id="builds"></ol>
 
     <noscript>
-      <p class="status">This list needs JavaScript. The newest files are on <a href="dumps.html">dumps</a>.</p>
+      <p class="status">this list needs javascript. newest files are on <a href="dumps.html">dumps</a>.</p>
     </noscript>
   </main>
   <script src="search.js?v=4"></script>
@@ -169,14 +169,14 @@
           for (const build of older) rows.push(row(build, false));
 
           if (!rows.length) {
-            status.textContent = 'Nothing is archived yet. The files at the top level are the only build.';
+            status.textContent = 'no old builds yet. the top-level files are all there is.';
             meta.textContent = 'no builds';
             return;
           }
           show(rows);
         })
         .catch(() => {
-          status.textContent = 'The build list did not load. The newest files are still on dumps.';
+          status.textContent = 'couldn't load the list. newest files are still on dumps.';
           status.append(' ');
           const fallback = document.createElement('a');
           fallback.href = 'dumps.html';

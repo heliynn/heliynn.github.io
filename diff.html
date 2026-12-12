@@ -38,22 +38,22 @@
   <main class="page hub diff">
     <section class="head">
       <h1>diff</h1>
-      <p class="lede">drop an old dump and a new one. it shows what moved, what's new and what's gone. nothing leaves your browser.</p>
+      <p class="lede">drop two dumps. see what moved, what's new and what's gone. nothing leaves your browser.</p>
     </section>
 
     <section class="diff__sides" aria-label="The two dumps">
       <div class="diff__side" id="sideA">
         <div class="diff__side-head">
           <span class="diff__tag">a</span>
-          <span class="diff__file" id="fileA">nothing loaded</span>
+          <span class="diff__file" id="fileA">no file</span>
         </div>
         <div class="diff__actions">
           <label class="diff__pick">
-            choose a file
+            pick a file
             <input class="diff__input" type="file" id="pickA" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
           </label>
           <select class="diff__from" id="fromA" aria-label="Load a dump from this site">
-            <option value="">load from this site…</option>
+            <option value="">load from here…</option>
           </select>
         </div>
       </div>
@@ -61,15 +61,15 @@
       <div class="diff__side" id="sideB">
         <div class="diff__side-head">
           <span class="diff__tag">b</span>
-          <span class="diff__file" id="fileB">nothing loaded</span>
+          <span class="diff__file" id="fileB">no file</span>
         </div>
         <div class="diff__actions">
           <label class="diff__pick">
-            choose a file
+            pick a file
             <input class="diff__input" type="file" id="pickB" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
           </label>
           <select class="diff__from" id="fromB" aria-label="Load a dump from this site">
-            <option value="">load from this site…</option>
+            <option value="">load from here…</option>
           </select>
         </div>
       </div>
@@ -77,20 +77,20 @@
 
     <section class="diff__out" id="out" aria-label="Differences" hidden>
       <p class="diff__summary" id="summary" role="status" aria-live="polite"></p>
-      <input class="diff__filter" id="filter" type="search" placeholder="filter the changes…" autocomplete="off" spellcheck="false" aria-label="Filter the changes" />
-      <button class="btn diff__copy" id="copyDiff" type="button">copy the changes</button>
+      <input class="diff__filter" id="filter" type="search" placeholder="filter changes…" autocomplete="off" spellcheck="false" aria-label="Filter the changes" />
+      <button class="btn diff__copy" id="copyDiff" type="button">copy changes</button>
       <div id="changes"></div>
       <p class="diff__empty" id="empty" hidden></p>
     </section>
 
     <noscript>
-      <p class="diff__empty">This page needs JavaScript, since the diff happens in the browser.</p>
+      <p class="diff__empty">this needs javascript. the diff runs in your browser.</p>
     </noscript>
   </main>
   <script src="search.js?v=4"></script>
 
   <script src="theme.js?v=24"></script>
   <script src="backdrop.js?v=11"></script>
-  <script src="diff.js?v=5"></script>
+  <script src="diff.js?v=6"></script>
 </body>
 </html>
