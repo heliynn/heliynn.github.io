@@ -854,12 +854,13 @@ button.btn {
 .hub__sample-eq { color: var(--muted); }
 .hub__sample-hex { color: var(--accent); }
 
-/* the same mono shape as a sample, but tall enough for a code sketch */
+/* a real code block, so it reads as code and not as body text */
 .hub__code {
   margin: 16px 0 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(9, 9, 11, .78);
   font-family: var(--mono);
   font-size: 12px;
   line-height: 1.6;
@@ -927,9 +928,15 @@ button.btn {
 .hub__note code,
 .hub__raw code,
 .hub__what code {
+  padding: 1px 4px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--raised);
   font-family: var(--mono);
   font-size: .94em;
   color: var(--ink);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 /* the history: one row per build, newest first. The order is the information,
