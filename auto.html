@@ -46,7 +46,7 @@
       <p class="lede">point your external at this site. read one manifest, compare the version, download only when it changes.</p>
       <p class="hub__stamp">
         <span class="hub__stamp-key">checks</span>
-        <span class="hub__stamp-val">every 5 minutes</span>
+        <span class="hub__stamp-val">about every 5 min</span>
         <span class="hub__stamp-key">you read</span>
         <span class="hub__stamp-val">one manifest</span>
       </p>
@@ -54,7 +54,8 @@
 
     <section class="hub__group" aria-labelledby="how">
       <h2 class="hub__title" id="how">how it works</h2>
-      <p class="hub__note">the site checks roblox's public version every 5 minutes. when a build is ready, the site makes it live. <code>assets/dumps/manifest.json</code> says which version is live. your external reads that. the rest is local.</p>
+      <p class="hub__note">github runs a check about every 5 minutes. when a build is ready, the site makes it live. <code>assets/dumps/manifest.json</code> says which version is live. your external reads that. the rest is local.</p>
+      <p class="hub__note">github can delay a scheduled check. do not expect a new build the second it appears. the files also sit behind a ten-minute cache, so use the query strings below.</p>
     </section>
 
     <section class="hub__group" aria-labelledby="check">
@@ -63,7 +64,7 @@
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">01 read</span>
-            <span class="hub__what">get <code>/assets/dumps/manifest.json</code>. it's small. read <code>live.version</code> and <code>live.files</code>.</span>
+            <span class="hub__what">get <code>/assets/dumps/manifest.json?t=&lt;now&gt;</code>. the timestamp skips the ten-minute cache. read <code>live.version</code> and <code>live.files</code>.</span>
           </div>
         </li>
         <li>
@@ -75,7 +76,7 @@
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">03 download</span>
-            <span class="hub__what">if it changed, get <code>/offsets.json</code>. save it and the new version. other files use the names in <code>live.files</code>.</span>
+            <span class="hub__what">if it changed, get <code>/offsets.json?v=&lt;version&gt;</code>. the version keeps the old cached file out. save it and the new version. other files use the names in <code>live.files</code>.</span>
           </div>
         </li>
         <li>
@@ -231,10 +232,14 @@ struct OffsetCache {
 
 json EnsureLatestOffsets() {
     OffsetCache cache;
-    auto manifest = json::parse(HttpGet(L"/assets/dumps/manifest.json"));
+    // The site caches for ten minutes.  A unique query gets the new manifest.
+    std::wstring manifestPath = L"/assets/dumps/manifest.json?t=" + std::to_wstring(GetTickCount64());
+    auto manifest = json::parse(HttpGet(manifestPath.c_str()));
     std::string live = manifest["live"]["version"];
     if (live != cache.ReadVersion() || !fs::exists(cache.offsetsFile)) {
-        cache.WriteOffsets(HttpGet(L"/offsets.json"));
+        // The version in the URL keeps a stale offsets.json out of the cache.
+        std::wstring offsetsPath = L"/offsets.json?v=" + std::wstring(live.begin(), live.end());
+        cache.WriteOffsets(HttpGet(offsetsPath.c_str()));
         cache.WriteVersion(live);
     }
     return cache.Load();

@@ -8,6 +8,10 @@ on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
+  # a staged dump should go live at once, not wait for the next GitHub tick
+  push:
+    paths:
+      - 'predumps/**'
 
 permissions:
   contents: write
