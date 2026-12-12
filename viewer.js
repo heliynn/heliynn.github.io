@@ -733,7 +733,8 @@
 
     if (info.version) {
       document.title = label + ' · ' + info.version;
-      if (lede) lede.textContent = (isOffsets ? 'offsets' : 'fast flags') + ' from ' + info.version + ', by heliynn <3.';
+      const ledeName = { offsets: 'offsets', fflags: 'fast flags', types: 'types' }[label];
+      if (lede && ledeName) lede.textContent = ledeName + ' from ' + info.version + ', by heliynn <3.';
     }
 
     updateCounter(data, parsed.total);
