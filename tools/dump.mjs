@@ -115,11 +115,14 @@ const textTemplate = read('tools/version/text.html');
 const fill = (template, tokens) => template.replace(/%%[A-Z0-9_]+%%/g, (name) => (name in tokens ? tokens[name] : name));
 
 const LEDE = {
-  json: 'The whole dump as json, every field as the dumper wrote it.',
-  txt: 'Plain text dump straight from the dumper.',
-  cs: 'C# class straight from the dumper.',
-  hpp: 'C++ header straight from the dumper.'
+  json: 'raw json. every field the dumper wrote.',
+  txt: 'plain text. one name and one value per line.',
+  cs: 'c# class. same offsets, ready to paste.',
+  hpp: 'c++ header. paste it in and go.'
 };
+
+const FORMAT_DESC = { json: 'raw json', txt: 'plain text', cs: 'a c# class', hpp: 'a c++ header' };
+const FAMILY_NAME = { offsets: 'offsets', fflags: 'fast flags' };
 
 const nav = (family) => ['offsets', 'fflags', 'types', 'struct']
   .map((name) => {
@@ -151,15 +154,13 @@ const stampLine = (family) => '    <p class="status">'
   + ' · <a href="../' + family + '.html">newest build</a>'
   + ' · <a href="../versions.html">all builds</a></p>';
 
-const upper = (word) => word.charAt(0).toUpperCase() + word.slice(1);
-
 const tablePage = (family) => fill(tableTemplate, {
   ...stamps,
   '%%BASE%%': '../',
   '%%TITLE%%': esc(family + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', kept for looking up old values.'),
+  '%%DESC%%': esc(FAMILY_NAME[family] + ' from build ' + versionLabel + ', an old build i kept.'),
   '%%H1%%': family,
-  '%%LEDE%%': 'Live values from ' + esc(versionLabel) + ', by heliynn <3',
+  '%%LEDE%%': 'values from ' + esc(versionLabel) + ', by heliynn <3.',
   '%%SOURCE%%': family + '.json',
   '%%DATA_TITLE%%': family,
   '%%SEARCH%%': 'search category or name…',
@@ -172,7 +173,7 @@ const textPage = (family, format) => fill(textTemplate, {
   ...stamps,
   '%%BASE%%': '../',
   '%%TITLE%%': esc(family + '.' + format + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', as ' + format + '.'),
+  '%%DESC%%': esc(FAMILY_NAME[family] + ' from build ' + versionLabel + ', as ' + FORMAT_DESC[format] + '.'),
   '%%H1%%': family + '.' + format,
   '%%LEDE%%': LEDE[format],
   '%%SOURCE%%': family + '.' + format,
