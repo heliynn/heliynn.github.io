@@ -133,6 +133,19 @@ body {
   font-size: 12px;
 }
 
+/* the way back and the tools share the left side, so the search can take the
+   centre column on a wide screen instead of sitting after the tools */
+.top__left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.top__left .top__tools { margin-left: 0; }
+
 /* one search, in the same place on every page */
 .find {
   position: relative;
@@ -476,8 +489,26 @@ button.btn {
   pointer-events: none;
 }
 
+@media (min-width: 1280px) {
+  .top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 620px) minmax(0, 1fr);
+  }
+  .find {
+    width: 100%;
+    max-width: 620px;
+    justify-self: center;
+  }
+  .top__meta {
+    width: 100%;
+    margin-left: 0;
+    justify-self: end;
+  }
+}
+
 @media (max-width: 760px) {
   .top { gap: 8px 12px; }
+  .top__left { flex-basis: 100%; }
   .top__tools { margin-left: 0; }
   .top__meta { display: none; }
   .find { order: 4; flex-basis: 100%; max-width: none; }
