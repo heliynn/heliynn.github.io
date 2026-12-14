@@ -1,0 +1,4719 @@
+{
+  "Roblox Version": "version-219ebb0408944973",
+  "Dumper Version": "2.5.1",
+  "Dumped At": "00:00 15/12/2026",
+  "Total Offsets": 3599,
+  "Proved Zeros": [
+    "ChunkEntry.X",
+    "ContentId.Name",
+    "FileMeshData.Vertices",
+    "Instance.Creator_create",
+    "Instance.Name",
+    "LRUNode.Next",
+    "LuaState.Tt",
+    "Luau.TValue_Value",
+    "MeshData.VertexStart",
+    "Reflection.TableEmpty",
+    "Reflection.TableStart",
+    "TechniqueArray.BeginOffset",
+    "TerrainGrid.NodeNext",
+    "TriangleMeshData.CompoundShape",
+    "Variant.Type",
+    "lua_State.Tt"
+  ],
+  "Offsets": {
+    "Accessory": {
+      "BaseClassRva": 144172064,
+      "Creator": 163348640,
+      "TypeDescriptorRva": 144172192,
+      "VTableRva": 123504536
+    },
+    "AccessoryDescription": {
+      "AssetId": 168,
+      "BaseClassRva": 142033784,
+      "Creator": 163502352,
+      "IsLayered": 224,
+      "Puffiness": 220,
+      "TypeDescriptorRva": 143796200,
+      "VTableRva": 123042344
+    },
+    "Accoutrement": {
+      "AttachmentPoint": 160,
+      "BackendAccoutrementState": 208,
+      "BaseClassRva": 142033784,
+      "Creator": 163348048,
+      "TypeDescriptorRva": 144172064,
+      "VTableRva": 123505360
+    },
+    "AchievementService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163501760,
+      "TypeDescriptorRva": 144219608,
+      "VTableRva": 123728752
+    },
+    "AdPlacement": {
+      "BaseClassRva": 142033784,
+      "Creator": 163507328,
+      "PlacementId": 280,
+      "TypeDescriptorRva": 143545152,
+      "VTableRva": 122772536,
+      "Visible": 292
+    },
+    "AdService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163506144,
+      "TypeDescriptorRva": 143544544,
+      "VTableRva": 122770408
+    },
+    "AirController": {
+      "BalanceSpeed": 216,
+      "BaseClassRva": 142554760,
+      "Creator": 163036768,
+      "LinearImpulse": 200,
+      "MaintainAngularMomentum": 232,
+      "MaintainLinearMomentum": 233,
+      "MoveMaxForce": 220,
+      "TurnMaxTorque": 224,
+      "TurnSpeedFactor": 228,
+      "TypeDescriptorRva": 142571112,
+      "VTableRva": 122141384
+    },
+    "AlignOrientation": {
+      "BaseClassRva": 142553520,
+      "CFrame": 344,
+      "Creator": 163036176,
+      "MaxAngularVelocity": 396,
+      "MaxTorque": 400,
+      "PrimaryAxisOnly": 412,
+      "ReactionTorqueEnabled": 413,
+      "Responsiveness": 408,
+      "RigidityEnabled": 414,
+      "TypeDescriptorRva": 142570856,
+      "VTableRva": 122139344
+    },
+    "AlignPosition": {
+      "BaseClassRva": 142553520,
+      "Creator": 163035584,
+      "MaxAxesForce": 344,
+      "MaxForce": 376,
+      "MaxVelocity": 380,
+      "ReactionForceEnabled": 393,
+      "Responsiveness": 388,
+      "TypeDescriptorRva": 142570736,
+      "VTableRva": 122137592
+    },
+    "Alloc": {
+      "DefaultArena": 163796128,
+      "Free": 82972064,
+      "Malloc": 7677200
+    },
+    "AnalyticsService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163346864,
+      "TypeDescriptorRva": 144287056,
+      "VTableRva": 123845120
+    },
+    "AngularVelocity": {
+      "AngularVelocity": 344,
+      "BaseClassRva": 142553520,
+      "Creator": 163034992,
+      "ReactionTorqueEnabled": 364,
+      "TypeDescriptorRva": 142570456,
+      "VTableRva": 122134712
+    },
+    "Animation": {
+      "BaseClassRva": 142033784,
+      "Creator": 162919168,
+      "TypeDescriptorRva": 143775792,
+      "VTableRva": 122967504
+    },
+    "AnimationClip": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142198296,
+      "VTableRva": 121676704
+    },
+    "AnimationClipProvider": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143777048,
+      "VTableRva": 122970408
+    },
+    "AnimationConstraint": {
+      "AngularStrength": 348,
+      "BaseClassRva": 142553520,
+      "Creator": 163501088,
+      "LinearDamping": 352,
+      "MaxForce": 360,
+      "MaxTorque": 364,
+      "TypeDescriptorRva": 142666808,
+      "VTableRva": 122203696
+    },
+    "AnimationPlayer": {
+      "AutoPlay": 320,
+      "BaseClassRva": 142033784,
+      "Creator": 163631552,
+      "Enabled": 321,
+      "IsActive": 322,
+      "TimePosition": 304,
+      "TypeDescriptorRva": 143837088,
+      "VTableRva": 123083368
+    },
+    "AnimationTrack": {
+      "Animation": 160,
+      "Animator": 248,
+      "IsPlaying": 2664,
+      "Looped": 0,
+      "Speed": 188,
+      "TimePosition": 192
+    },
+    "Animator": {
+      "ActiveAnimations": 2368,
+      "AnimTrackMetadata0": 908,
+      "AnimTrackMetadata1": 912,
+      "AnimTrackMetadata10": 916,
+      "AnimTrackMetadata11": 920,
+      "AnimTrackMetadata12": 924,
+      "AnimTrackMetadata13": 928,
+      "AnimTrackMetadata14": 932,
+      "AnimTrackMetadata15": 936,
+      "AnimTrackMetadata2": 940,
+      "AnimTrackMetadata3": 944,
+      "AnimTrackMetadata4": 948,
+      "AnimTrackMetadata5": 952,
+      "AnimTrackMetadata6": 956,
+      "AnimTrackMetadata7": 960,
+      "AnimTrackMetadata8": 964,
+      "AnimTrackMetadata9": 968,
+      "AnimTrackPlayState0": 216,
+      "AnimTrackPlayState1": 232,
+      "AnimTrackPlayState10": 248,
+      "AnimTrackPlayState11": 264,
+      "AnimTrackPlayState12": 280,
+      "AnimTrackPlayState13": 296,
+      "AnimTrackPlayState14": 312,
+      "AnimTrackPlayState15": 328,
+      "AnimTrackPlayState2": 344,
+      "AnimTrackPlayState3": 360,
+      "AnimTrackPlayState4": 376,
+      "AnimTrackPlayState5": 392,
+      "AnimTrackPlayState6": 408,
+      "AnimTrackPlayState7": 424,
+      "AnimTrackPlayState8": 440,
+      "AnimTrackPlayState9": 456,
+      "AnimTrackWeight0": 472,
+      "AnimTrackWeight1": 488,
+      "AnimTrackWeight10": 504,
+      "AnimTrackWeight11": 520,
+      "AnimTrackWeight12": 536,
+      "AnimTrackWeight13": 552,
+      "AnimTrackWeight14": 568,
+      "AnimTrackWeight15": 584,
+      "AnimTrackWeight2": 600,
+      "AnimTrackWeight3": 616,
+      "AnimTrackWeight4": 632,
+      "AnimTrackWeight5": 648,
+      "AnimTrackWeight6": 664,
+      "AnimTrackWeight7": 680,
+      "AnimTrackWeight8": 696,
+      "AnimTrackWeight9": 712,
+      "AnimationId0": 728,
+      "AnimationId1": 736,
+      "AnimationId10": 744,
+      "AnimationId11": 752,
+      "AnimationId12": 760,
+      "AnimationId13": 768,
+      "AnimationId14": 776,
+      "AnimationId15": 784,
+      "AnimationId2": 792,
+      "AnimationId3": 800,
+      "AnimationId4": 808,
+      "AnimationId5": 816,
+      "AnimationId6": 824,
+      "AnimationId7": 832,
+      "AnimationId8": 840,
+      "AnimationId9": 848,
+      "BaseClassRva": 142033784,
+      "Creator": 162915360,
+      "PreferLodEnabled": 972,
+      "RootMotion": 856,
+      "RootMotionWeight": 904,
+      "TypeDescriptorRva": 143773120,
+      "VTableRva": 122961216
+    },
+    "AppLifecycleObserverService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163499312,
+      "TypeDescriptorRva": 144446728,
+      "VTableRva": 124233208
+    },
+    "AppStorageService": {
+      "BaseClassRva": 144326264,
+      "TypeDescriptorRva": 144333864,
+      "VTableRva": 124039736
+    },
+    "AppUpdateService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163256688,
+      "TypeDescriptorRva": 144217168,
+      "VTableRva": 123714264
+    },
+    "ArcHandles": {
+      "BaseClassRva": 144206960,
+      "Creator": 163256096,
+      "MouseButton1UpConnectionCount": 272,
+      "MouseDragConnectionCount": 276,
+      "MouseEnterConnectionCount": 280,
+      "MouseLeaveConnectionCount": 284,
+      "TypeDescriptorRva": 144216992,
+      "VTableRva": 123712688
+    },
+    "AssetService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144237000,
+      "VTableRva": 123756240
+    },
+    "Atmosphere": {
+      "BaseClassRva": 142033784,
+      "Color": 160,
+      "Creator": 163255504,
+      "Decay": 172,
+      "Density": 184,
+      "Glare": 188,
+      "Haze": 192,
+      "Offset": 196,
+      "StartDistance": 200,
+      "TypeDescriptorRva": 144216160,
+      "VTableRva": 123711152
+    },
+    "Attachment": {
+      "Axis": 160,
+      "BaseClassRva": 142033784,
+      "Creator": 163033808,
+      "Position": 172,
+      "TypeDescriptorRva": 142570272,
+      "VTableRva": 122132072
+    },
+    "AudioAnalyzer": {
+      "BaseClassRva": 142033784,
+      "Creator": 163389520,
+      "TypeDescriptorRva": 144385072,
+      "VTableRva": 124158024
+    },
+    "AudioChorus": {
+      "BaseClassRva": 142033784,
+      "Bypass": 300,
+      "Creator": 163387744,
+      "Mix": 292,
+      "Rate": 296,
+      "TypeDescriptorRva": 144383792,
+      "VTableRva": 124153280
+    },
+    "AudioCompressor": {
+      "BaseClassRva": 142033784,
+      "Bypass": 308,
+      "Creator": 163387152,
+      "MakeupGain": 292,
+      "Ratio": 296,
+      "Threshold": 304,
+      "TypeDescriptorRva": 144383632,
+      "VTableRva": 124151200
+    },
+    "AudioDeviceInput": {
+      "Active": 352,
+      "BaseClassRva": 142033784,
+      "Creator": 163386480,
+      "Muted": 356,
+      "MutedByLocalUser": 357,
+      "NoiseSuppression": 358,
+      "TypeDescriptorRva": 144383088,
+      "VTableRva": 124148024,
+      "Volume": 348
+    },
+    "AudioDeviceOutput": {
+      "BaseClassRva": 142033784,
+      "Creator": 163385808,
+      "TypeDescriptorRva": 144381456,
+      "VTableRva": 124146960
+    },
+    "AudioDistortion": {
+      "BaseClassRva": 142033784,
+      "Creator": 163385216,
+      "TypeDescriptorRva": 144380912,
+      "VTableRva": 124145408
+    },
+    "AudioEcho": {
+      "BaseClassRva": 142033784,
+      "Bypass": 308,
+      "Creator": 163384624,
+      "DryLevel": 292,
+      "Feedback": 296,
+      "TypeDescriptorRva": 144380760,
+      "VTableRva": 124143888,
+      "WetLevel": 304
+    },
+    "AudioEmitter": {
+      "AcousticSimulationEnabled": 360,
+      "AudioInteractionGroup": 312,
+      "BaseClassRva": 142033784,
+      "Creator": 163383920,
+      "TypeDescriptorRva": 144380096,
+      "VTableRva": 124140200
+    },
+    "AudioEqualizer": {
+      "BaseClassRva": 142033784,
+      "Bypass": 308,
+      "Creator": 163383328,
+      "HighGain": 296,
+      "MidGain": 304,
+      "MidRange": 288,
+      "TypeDescriptorRva": 144378936,
+      "VTableRva": 124139392
+    },
+    "AudioFader": {
+      "BaseClassRva": 142033784,
+      "Creator": 163382736,
+      "TypeDescriptorRva": 144378408,
+      "VTableRva": 124137792
+    },
+    "AudioFilter": {
+      "BaseClassRva": 142033784,
+      "Bypass": 304,
+      "Creator": 163382144,
+      "Frequency": 292,
+      "Gain": 296,
+      "TypeDescriptorRva": 144378072,
+      "VTableRva": 124136216
+    },
+    "AudioFlanger": {
+      "BaseClassRva": 142033784,
+      "Bypass": 300,
+      "Creator": 163381552,
+      "Mix": 292,
+      "Rate": 296,
+      "TypeDescriptorRva": 144377728,
+      "VTableRva": 124134544
+    },
+    "AudioFocusService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164458192,
+      "TypeDescriptorRva": 144743040,
+      "VTableRva": 124484696
+    },
+    "AudioGate": {
+      "Attack": 296,
+      "BaseClassRva": 142033784,
+      "Bypass": 304,
+      "Creator": 163380960,
+      "Threshold": 288,
+      "TypeDescriptorRva": 144377384,
+      "VTableRva": 124132872
+    },
+    "AudioLimiter": {
+      "BaseClassRva": 142033784,
+      "Creator": 163380368,
+      "Release": 292,
+      "TypeDescriptorRva": 144376928,
+      "VTableRva": 124130848
+    },
+    "AudioListener": {
+      "AudioInteractionGroup": 312,
+      "BaseClassRva": 142033784,
+      "Creator": 163379648,
+      "TypeDescriptorRva": 144376576,
+      "VTableRva": 124129560
+    },
+    "AudioPitchShifter": {
+      "BaseClassRva": 142033784,
+      "Creator": 163379056,
+      "TypeDescriptorRva": 144375408,
+      "VTableRva": 124127120
+    },
+    "AudioPlayer": {
+      "Asset": 312,
+      "AutoPlay": 345,
+      "BaseClassRva": 142033784,
+      "Creator": 163378432,
+      "LoopRegion": 320,
+      "TypeDescriptorRva": 144374864,
+      "VTableRva": 124125344,
+      "Volume": 340
+    },
+    "AudioRecorder": {
+      "BaseClassRva": 142033784,
+      "Creator": 163377840,
+      "TypeDescriptorRva": 144374096,
+      "VTableRva": 124122760
+    },
+    "AudioReverb": {
+      "BaseClassRva": 142033784,
+      "Creator": 163377248,
+      "DecayTime": 292,
+      "Density": 296,
+      "DryLevel": 304,
+      "EarlyDelayTime": 308,
+      "HighCutFrequency": 312,
+      "LateDelayTime": 316,
+      "LowShelfFrequency": 320,
+      "LowShelfGain": 324,
+      "ReferenceFrequency": 328,
+      "TypeDescriptorRva": 144373944,
+      "VTableRva": 124121312,
+      "WetLevel": 332
+    },
+    "AudioSpeechToText": {
+      "BaseClassRva": 142033784,
+      "Creator": 163376656,
+      "TypeDescriptorRva": 144372352,
+      "VTableRva": 124119056
+    },
+    "AudioStreamReader": {
+      "BaseClassRva": 142033784,
+      "Creator": 163376064,
+      "SampleRate": 288,
+      "TypeDescriptorRva": 144371184,
+      "VTableRva": 124117312
+    },
+    "AudioStreamWriter": {
+      "BaseClassRva": 142033784,
+      "Creator": 163375472,
+      "SampleRate": 288,
+      "TypeDescriptorRva": 144370936,
+      "VTableRva": 124114896
+    },
+    "AudioTextToSpeech": {
+      "AutoLocalize": 376,
+      "BaseClassRva": 142033784,
+      "Creator": 163374880,
+      "TypeDescriptorRva": 144370320,
+      "VTableRva": 124114000
+    },
+    "AudioTremolo": {
+      "BaseClassRva": 142033784,
+      "Creator": 163374288,
+      "Duty": 292,
+      "Frequency": 296,
+      "Skew": 304,
+      "Square": 308,
+      "TypeDescriptorRva": 144369976,
+      "VTableRva": 124112320
+    },
+    "AudioWindSynthesizer": {
+      "BaseClassRva": 142033784,
+      "Creator": 163373616,
+      "Enabled": 308,
+      "TypeDescriptorRva": 144369416,
+      "VTableRva": 124110728,
+      "Volume": 304
+    },
+    "AvatarAbilityRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163463504,
+      "EnableClimbing": 156,
+      "EnableHolding": 160,
+      "TypeDescriptorRva": 143795680,
+      "VTableRva": 123039392
+    },
+    "AvatarAccessoryRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163462912,
+      "CustomBackAccessoryEnabled": 304,
+      "CustomBackAccessoryId": 160,
+      "CustomFaceAccessoryId": 168,
+      "CustomFrontAccessoryId": 176,
+      "CustomHairAccessoryId": 184,
+      "CustomHeadAccessoryId": 192,
+      "CustomNeckAccessoryId": 200,
+      "CustomShoulderAccessoryId": 208,
+      "CustomWaistAccessoryId": 216,
+      "EnableEmissives": 312,
+      "TypeDescriptorRva": 143795576,
+      "VTableRva": 123038160
+    },
+    "AvatarAnimationRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163462320,
+      "CustomClimbAnimationId": 168,
+      "CustomFallAnimationId": 176,
+      "CustomIdleAlt1AnimationId": 184,
+      "CustomIdleAlt2AnimationId": 192,
+      "CustomIdleAnimationId": 200,
+      "CustomJumpAnimationId": 208,
+      "CustomRunAnimationId": 216,
+      "CustomSwimAnimationId": 224,
+      "CustomSwimIdleAnimationId": 232,
+      "CustomWalkAnimationId": 240,
+      "Dance2EmoteOverride": 248,
+      "Dance3EmoteOverride": 256,
+      "DanceEmoteOverride": 264,
+      "LaughEmoteOverride": 304,
+      "PointEmoteOverride": 320,
+      "TypeDescriptorRva": 143795432,
+      "VTableRva": 123037544,
+      "WaveEmoteOverride": 360
+    },
+    "AvatarBodyRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163461728,
+      "CustomEyebrowEnabled": 356,
+      "CustomEyebrowId": 160,
+      "CustomEyelashEnabled": 357,
+      "CustomEyelashId": 168,
+      "CustomFaceEnabled": 358,
+      "CustomFaceId": 176,
+      "CustomHeadEnabled": 359,
+      "CustomHeadId": 184,
+      "CustomLeftArmEnabled": 360,
+      "CustomLeftArmId": 192,
+      "CustomLeftLegId": 200,
+      "CustomMoodEnabled": 362,
+      "CustomMoodId": 208,
+      "CustomRightArmEnabled": 363,
+      "CustomRightArmId": 216,
+      "CustomRightLegEnabled": 364,
+      "CustomRightLegId": 224,
+      "CustomTorsoEnabled": 365,
+      "CustomTorsoId": 232,
+      "KeepPlayerHead": 366,
+      "TypeDescriptorRva": 143795192,
+      "VTableRva": 123035696
+    },
+    "AvatarChatService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163461136,
+      "TypeDescriptorRva": 143794832,
+      "VTableRva": 123035080
+    },
+    "AvatarClothingRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163460544,
+      "CustomClassicPantsAccessoryEnabled": 364,
+      "CustomClassicPantsAccessoryId": 176,
+      "CustomClassicShirtsAccessoryEnabled": 365,
+      "CustomClassicShirtsAccessoryId": 184,
+      "CustomClassicTShirtsAccessoryEnabled": 366,
+      "CustomClassicTShirtsAccessoryId": 192,
+      "CustomDressSkirtAccessoryEnabled": 367,
+      "CustomDressSkirtAccessoryId": 200,
+      "CustomJacketAccessoryEnabled": 368,
+      "CustomJacketAccessoryId": 208,
+      "CustomLeftShoesAccessoryEnabled": 369,
+      "CustomLeftShoesAccessoryId": 216,
+      "CustomPantsAccessoryEnabled": 370,
+      "CustomPantsAccessoryId": 224,
+      "CustomRightShoesAccessoryEnabled": 371,
+      "CustomRightShoesAccessoryId": 232,
+      "CustomShirtAccessoryEnabled": 372,
+      "CustomShirtAccessoryId": 240,
+      "CustomShortsAccessoryEnabled": 373,
+      "CustomShortsAccessoryId": 248,
+      "CustomSweaterAccessoryEnabled": 374,
+      "CustomSweaterAccessoryId": 256,
+      "CustomTShirtAccessoryEnabled": 375,
+      "CustomTShirtAccessoryId": 264,
+      "LimitBounds": 344,
+      "TypeDescriptorRva": 143794632,
+      "VTableRva": 123033424
+    },
+    "AvatarCollisionRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163459952,
+      "SingleColliderSize": 164,
+      "TypeDescriptorRva": 143794344,
+      "VTableRva": 123031576
+    },
+    "AvatarCreationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163252464,
+      "TypeDescriptorRva": 143784928,
+      "VTableRva": 122984000
+    },
+    "AvatarEditorService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163459264,
+      "TypeDescriptorRva": 143785512,
+      "VTableRva": 122987064
+    },
+    "AvatarEffectDescription": {
+      "BaseClassRva": 142033784,
+      "Creator": 163251872,
+      "TypeDescriptorRva": 144215832,
+      "VTableRva": 123708256
+    },
+    "AvatarRules": {
+      "BaseClassRva": 142033784,
+      "Creator": 163458672,
+      "TypeDescriptorRva": 143794256,
+      "VTableRva": 123030960
+    },
+    "AvatarSettings": {
+      "BaseClassRva": 142231320,
+      "Creator": 163458080,
+      "RulesSchemaVersion": 200,
+      "TypeDescriptorRva": 143794120,
+      "VTableRva": 123029712
+    },
+    "Backpack": {
+      "BaseClassRva": 142033784,
+      "Creator": 163250080,
+      "TypeDescriptorRva": 144314520,
+      "VTableRva": 123983728
+    },
+    "BackpackItem": {
+      "BaseClassRva": 142550368,
+      "TypeDescriptorRva": 143164384,
+      "VTableRva": 122519704
+    },
+    "BadgeService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163249488,
+      "TypeDescriptorRva": 144215512,
+      "VTableRva": 123704424
+    },
+    "BallSocketConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 163033216,
+      "Radius": 348,
+      "Restitution": 352,
+      "TwistUpperAngle": 360,
+      "TypeDescriptorRva": 142569384,
+      "UpperAngle": 364,
+      "VTableRva": 122129136
+    },
+    "BasePart": {
+      "BaseClassRva": 142034464,
+      "CastShadow": 288,
+      "ClusterNode": 384,
+      "Color3": 284,
+      "Locked": 289,
+      "Massless": 290,
+      "Primitive": 376,
+      "Reflectance": 244,
+      "Shape": 448,
+      "Transparency": 280,
+      "TypeDescriptorRva": 142552728,
+      "VTableRva": 122126944
+    },
+    "BasePlayerGui": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144018168,
+      "VTableRva": 123307920
+    },
+    "BaseRemoteEvent": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144247920,
+      "VTableRva": 123787152
+    },
+    "BaseScript": {
+      "BaseClassRva": 143853768,
+      "TypeDescriptorRva": 143853984,
+      "VTableRva": 123097904
+    },
+    "BaseWrap": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 143781272,
+      "VTableRva": 122977144
+    },
+    "Beam": {
+      "Attachment0": 328,
+      "Attachment1": 344,
+      "BaseClassRva": 142033784,
+      "Brightness": 360,
+      "Color": 224,
+      "Creator": 163247024,
+      "CurveSize0": 364,
+      "CurveSize1": 368,
+      "Enabled": 412,
+      "FaceCamera": 413,
+      "LightEmission": 372,
+      "LightInfluence": 376,
+      "Segments": 384,
+      "Texture": 296,
+      "TextureLength": 388,
+      "TextureSpeed": 396,
+      "Transparency": 160,
+      "TypeDescriptorRva": 144314408,
+      "VTableRva": 123982464,
+      "Width0": 400,
+      "Width1": 404,
+      "ZOffset": 408
+    },
+    "BillboardGui": {
+      "Active": 1420,
+      "Adornee": 1296,
+      "AlwaysOnTop": 1421,
+      "BaseClassRva": 143545952,
+      "Brightness": 1392,
+      "Creator": 162967152,
+      "CurrentDistance": 1396,
+      "DistanceLowerLimit": 1400,
+      "DistanceStep": 1404,
+      "DistanceUpperLimit": 1408,
+      "ExtentsOffset": 1336,
+      "ExtentsOffsetWorldSpace": 1348,
+      "LightInfluence": 1412,
+      "MaxDistance": 1416,
+      "SizeOffset": 1384,
+      "StudsOffset": 1360,
+      "StudsOffsetWorldSpace": 1372,
+      "TypeDescriptorRva": 144022856,
+      "VTableRva": 123358568
+    },
+    "BindableEvent": {
+      "BaseClassRva": 142033784,
+      "Creator": 163246432,
+      "TypeDescriptorRva": 144215328,
+      "VTableRva": 123700712
+    },
+    "BindableFunction": {
+      "BaseClassRva": 142033784,
+      "Creator": 163245840,
+      "TypeDescriptorRva": 144215056,
+      "VTableRva": 123701328
+    },
+    "BloomEffect": {
+      "BaseClassRva": 144172696,
+      "Creator": 163048432,
+      "Enabled": 152,
+      "Intensity": 160,
+      "Size": 164,
+      "Threshold": 168,
+      "TypeDescriptorRva": 144173536,
+      "VTableRva": 123515096
+    },
+    "BlurEffect": {
+      "BaseClassRva": 144172696,
+      "Creator": 163047840,
+      "Enabled": 152,
+      "Size": 160,
+      "TypeDescriptorRva": 144173368,
+      "VTableRva": 123513864
+    },
+    "BodyAngularVelocity": {
+      "AngularVelocity": 624,
+      "BaseClassRva": 142061736,
+      "Creator": 163031856,
+      "P": 648,
+      "TypeDescriptorRva": 144309520,
+      "VTableRva": 123945144
+    },
+    "BodyColors": {
+      "BaseClassRva": 143790656,
+      "Creator": 163456288,
+      "HeadColor": 168,
+      "HeadColor3": 172,
+      "TypeDescriptorRva": 143790616,
+      "VTableRva": 123010720
+    },
+    "BodyForce": {
+      "BaseClassRva": 142061736,
+      "Creator": 163031264,
+      "Force": 624,
+      "TypeDescriptorRva": 144309656,
+      "VTableRva": 123946240
+    },
+    "BodyGyro": {
+      "BaseClassRva": 142061736,
+      "Creator": 163030672,
+      "D": 684,
+      "P": 688,
+      "TypeDescriptorRva": 144309816,
+      "VTableRva": 123942328
+    },
+    "BodyMover": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142061736,
+      "VTableRva": 123940640
+    },
+    "BodyPartDescription": {
+      "AssetId": 200,
+      "BaseClassRva": 142033784,
+      "Creator": 163455616,
+      "TypeDescriptorRva": 143793936,
+      "VTableRva": 123027608
+    },
+    "BodyPosition": {
+      "BaseClassRva": 142061736,
+      "Creator": 163029488,
+      "D": 648,
+      "MaxForce": 624,
+      "P": 652,
+      "TypeDescriptorRva": 144309936,
+      "VTableRva": 123943424
+    },
+    "BodyThrust": {
+      "BaseClassRva": 142061736,
+      "Creator": 163028896,
+      "Location": 628,
+      "TypeDescriptorRva": 144310064,
+      "VTableRva": 123933184
+    },
+    "BodyVelocity": {
+      "BaseClassRva": 142061736,
+      "Creator": 163028304,
+      "TypeDescriptorRva": 144310240,
+      "VTableRva": 123944384,
+      "Velocity": 320
+    },
+    "BoolValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163357424,
+      "TypeDescriptorRva": 144335472,
+      "VTableRva": 124055128,
+      "Value": 160
+    },
+    "BoundFuncDescriptor": {
+      "Function": 176,
+      "Name": 8
+    },
+    "BoxHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163245248,
+      "Size": 408,
+      "TypeDescriptorRva": 144174064,
+      "VTableRva": 123524848
+    },
+    "BrickColorValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163356832,
+      "TypeDescriptorRva": 144335336,
+      "VTableRva": 124053864,
+      "Value": 160
+    },
+    "BrowserService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144163480,
+      "VTableRva": 123467440
+    },
+    "BubbleChatConfiguration": {
+      "BaseClassRva": 143339936,
+      "BubblesSpacing": 256,
+      "Creator": 163455024,
+      "Enabled": 276,
+      "MaxBubbles": 260,
+      "MaxDistance": 264,
+      "MinimizeDistance": 268,
+      "TailVisible": 277,
+      "TextSize": 208,
+      "TypeDescriptorRva": 144454632,
+      "VTableRva": 124259208,
+      "VerticalStudsOffset": 272
+    },
+    "BubbleChatMessageProperties": {
+      "BaseClassRva": 144453464,
+      "Creator": 163454432,
+      "TailVisible": 296,
+      "TextSize": 264,
+      "TypeDescriptorRva": 144453960,
+      "VTableRva": 124253624
+    },
+    "ByteCode": {
+      "Pointer": 24,
+      "Size": 40
+    },
+    "CSGDictionaryService": {
+      "BaseClassRva": 144243280,
+      "Creator": 163055552,
+      "TypeDescriptorRva": 144292192,
+      "VTableRva": 123856472
+    },
+    "CacheableContentProvider": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143558984,
+      "VTableRva": 122807528
+    },
+    "CachedItem": {
+      "FileMeshData": 40
+    },
+    "Camera": {
+      "BaseClassRva": 142034464,
+      "CFrame": 192,
+      "CameraSubject": 176,
+      "CameraType": 288,
+      "Creator": 163243968,
+      "FieldOfView": 296,
+      "Focus": 240,
+      "HeadScale": 304,
+      "ImagePlaneDepth": 724,
+      "Position": 228,
+      "Rotation": 192,
+      "TypeDescriptorRva": 144180416,
+      "VTableRva": 123766064,
+      "Viewport": 644,
+      "ViewportInt16": 644,
+      "ViewportSize": 708
+    },
+    "CanvasGroup": {
+      "BaseClassRva": 144009440,
+      "Creator": 162966560,
+      "ResolutionScale": 1648,
+      "TypeDescriptorRva": 144022720,
+      "VTableRva": 123354384
+    },
+    "CaptureService": {
+      "BaseClassRva": 142231320,
+      "Creator": 162965904,
+      "TypeDescriptorRva": 144022176,
+      "VTableRva": 123353384
+    },
+    "ChangeHistoryService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163241600,
+      "TypeDescriptorRva": 144166304,
+      "VTableRva": 123481520
+    },
+    "ChannelTabsConfiguration": {
+      "BackgroundColor3": 192,
+      "BackgroundTransparency": 160,
+      "BaseClassRva": 143339936,
+      "Creator": 163452656,
+      "TextSize": 176,
+      "TypeDescriptorRva": 144454464,
+      "VTableRva": 124258592
+    },
+    "CharacterMesh": {
+      "BaseClassRva": 143786232,
+      "BaseTextureId": 176,
+      "BodyPart": 304,
+      "Creator": 163451472,
+      "MeshId": 224,
+      "OverlayTextureId": 272,
+      "TypeDescriptorRva": 143786280,
+      "VTableRva": 122988992
+    },
+    "Chat": {
+      "BaseClassRva": 142231320,
+      "Creator": 163241008,
+      "TypeDescriptorRva": 144164168,
+      "VTableRva": 123471424
+    },
+    "ChatInputBarConfiguration": {
+      "AbsolutePosition": 272,
+      "AutocompleteEnabled": 292,
+      "BaseClassRva": 143339936,
+      "Creator": 163450720,
+      "Enabled": 293,
+      "TextSize": 208,
+      "TypeDescriptorRva": 144454288,
+      "VTableRva": 124259920
+    },
+    "ChatWindowConfiguration": {
+      "BackgroundColor3": 192,
+      "BackgroundTransparency": 160,
+      "BaseClassRva": 143339936,
+      "Creator": 163450128,
+      "TextSize": 176,
+      "TypeDescriptorRva": 144454120,
+      "VTableRva": 124257976,
+      "WidthScale": 260
+    },
+    "ChorusSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163372432,
+      "Mix": 228,
+      "Rate": 232,
+      "TypeDescriptorRva": 144366792,
+      "VTableRva": 124094016
+    },
+    "ChunkEntry": {
+      "Shape": 16,
+      "State": 12,
+      "X": 0,
+      "Y": 4,
+      "Z": 8
+    },
+    "ChunkMeshShape": {
+      "Indices": 56,
+      "TriangleCount": 64,
+      "VertexCount": 48,
+      "Vertices": 32
+    },
+    "ClassDescriptor": {
+      "FunctionDescriptors": 208,
+      "Name": 8,
+      "PropertyCount": 72,
+      "PropertyStride": 16,
+      "PropertyTable": 64
+    },
+    "ClickDetector": {
+      "BaseClassRva": 142033784,
+      "Creator": 163064272,
+      "MaxActivationDistance": 208,
+      "MouseIcon": 176,
+      "TypeDescriptorRva": 144300632,
+      "VTableRva": 123886448
+    },
+    "ClientReplicator": {
+      "BaseClassRva": 144400104,
+      "TypeDescriptorRva": 144402584,
+      "VTableRva": 124182192
+    },
+    "ClimbController": {
+      "BalanceMaxTorque": 204,
+      "BalanceSpeed": 208,
+      "BaseClassRva": 142554760,
+      "Creator": 163027120,
+      "TypeDescriptorRva": 142568696,
+      "VTableRva": 122123056
+    },
+    "Closure": {
+      "isC": 5
+    },
+    "Clothing": {
+      "BaseClassRva": 143786232,
+      "Color3": 264,
+      "Template": 232,
+      "TypeDescriptorRva": 143790048,
+      "VTableRva": 123011400
+    },
+    "CloudClientService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164099248,
+      "RobloxRealityFilterEnabled": 186,
+      "SessionTimeLimit": 176,
+      "TypeDescriptorRva": 144448912,
+      "VTableRva": 124234880
+    },
+    "CloudLocalizationTable": {
+      "BaseClassRva": 143679736,
+      "TypeDescriptorRva": 143683856,
+      "VTableRva": 122864208
+    },
+    "Clouds": {
+      "BaseClassRva": 142033784,
+      "Cover": 164,
+      "Creator": 163240416,
+      "Density": 168,
+      "Enabled": 172,
+      "TypeDescriptorRva": 144314248,
+      "VTableRva": 123981848
+    },
+    "CollectionService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144169192,
+      "VTableRva": 123486296
+    },
+    "Color3Value": {
+      "BaseClassRva": 142828304,
+      "Creator": 163355648,
+      "TypeDescriptorRva": 144335072,
+      "VTableRva": 124051368,
+      "Value": 160
+    },
+    "ColorCorrectionEffect": {
+      "BaseClassRva": 144172696,
+      "Brightness": 220,
+      "ColorLutIntensity": 224,
+      "Contrast": 127,
+      "Creator": 163047248,
+      "Enabled": 152,
+      "Saturation": 232,
+      "TintColor": 208,
+      "TypeDescriptorRva": 144173264,
+      "VTableRva": 123512016
+    },
+    "ColorGradingEffect": {
+      "BaseClassRva": 144172696,
+      "Creator": 163046656,
+      "Enabled": 152,
+      "TonemapperPreset": 160,
+      "TypeDescriptorRva": 144173064,
+      "VTableRva": 123511400
+    },
+    "CommerceService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163522576,
+      "TypeDescriptorRva": 143645088,
+      "VTableRva": 122838360
+    },
+    "CompressorSoundEffect": {
+      "Attack": 240,
+      "BaseClassRva": 144367200,
+      "Creator": 163371760,
+      "GainMakeup": 244,
+      "Ratio": 248,
+      "Release": 252,
+      "Threshold": 256,
+      "TypeDescriptorRva": 144366944,
+      "VTableRva": 124090912
+    },
+    "ConeHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163239216,
+      "Radius": 404,
+      "TypeDescriptorRva": 144174448,
+      "VTableRva": 123525696
+    },
+    "Content": {
+      "AssetId": 0,
+      "SourceType": 0
+    },
+    "ContentId": {
+      "Name": 0,
+      "Scope": 32
+    },
+    "ContentProvider": {
+      "BaseClassRva": 142231320,
+      "Preload": 19200528,
+      "TypeDescriptorRva": 143581408,
+      "VTableRva": 122805872
+    },
+    "ContextActionService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144340216,
+      "VTableRva": 124066792
+    },
+    "Controller": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144169592,
+      "VTableRva": 123491472
+    },
+    "ControllerBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142554760,
+      "VTableRva": 121995992
+    },
+    "ControllerManager": {
+      "BaseClassRva": 142568448,
+      "BaseMoveSpeed": 540,
+      "BaseTurnSpeed": 544,
+      "Creator": 163025024,
+      "FacingDirection": 504,
+      "TypeDescriptorRva": 142568552,
+      "UpDirection": 528,
+      "VTableRva": 122120024
+    },
+    "ControllerPartSensor": {
+      "BaseClassRva": 142567360,
+      "Creator": 163024352,
+      "TypeDescriptorRva": 142567872,
+      "VTableRva": 122118496
+    },
+    "ControllerSensor": {
+      "BaseClassRva": 142556344,
+      "TypeDescriptorRva": 142567360,
+      "VTableRva": 122116544
+    },
+    "ControllerService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144170024,
+      "VTableRva": 123490856
+    },
+    "CookiesService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144211712,
+      "VTableRva": 123693632
+    },
+    "CoreGui": {
+      "BaseClassRva": 144018168,
+      "TypeDescriptorRva": 144017880,
+      "VTableRva": 123308632
+    },
+    "CorePackages": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144251888,
+      "VTableRva": 123806952
+    },
+    "CoreScript": {
+      "BaseClassRva": 143853984,
+      "TypeDescriptorRva": 143869104,
+      "VTableRva": 123128360
+    },
+    "Coroutine": {
+      "Create": 39070304,
+      "Finally": 39077680,
+      "IsYieldable": 39072528,
+      "Running": 39072416,
+      "Status": 39065344,
+      "Wrap": 39071696,
+      "Yield": 39072320
+    },
+    "CreatorStoreService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163538752,
+      "TypeDescriptorRva": 143719440,
+      "VTableRva": 122891504
+    },
+    "CustomEvent": {
+      "BaseClassRva": 142033784,
+      "Creator": 163232896,
+      "TypeDescriptorRva": 144251768,
+      "VTableRva": 123805688
+    },
+    "CylinderHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163231632,
+      "DoubleSided": 420,
+      "Height": 404,
+      "Radius": 412,
+      "TypeDescriptorRva": 144174496,
+      "VTableRva": 123527584
+    },
+    "CylindricalConstraint": {
+      "AngularResponsiveness": 444,
+      "AngularRestitution": 448,
+      "AngularVelocity": 456,
+      "BaseClassRva": 142556016,
+      "Creator": 163022576,
+      "InclinationAngle": 460,
+      "LowerAngle": 464,
+      "MotorMaxAngularAcceleration": 468,
+      "MotorMaxTorque": 472,
+      "RotationAxisVisible": 489,
+      "ServoMaxTorque": 476,
+      "TargetAngle": 480,
+      "TypeDescriptorRva": 142567160,
+      "UpperAngle": 484,
+      "VTableRva": 122114880
+    },
+    "DataModel": {
+      "BaseClassRva": 144341232,
+      "CreatorId": 408,
+      "GameId": 416,
+      "GameLoaded": 1648,
+      "JobId": 264,
+      "PlaceId": 424,
+      "PlaceVersion": 452,
+      "PrimitiveCount": 1040,
+      "ScriptContext": 1088,
+      "ServerIP": 1488,
+      "ToRenderView1": 480,
+      "ToRenderView2": 8,
+      "ToRenderView3": 40,
+      "TypeDescriptorRva": 142047280,
+      "VTableRva": 124069008,
+      "Workspace": 360
+    },
+    "DataModelMesh": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142628408,
+      "VTableRva": 123866144
+    },
+    "Debris": {
+      "BaseClassRva": 142231320,
+      "MaxItems": 176,
+      "TypeDescriptorRva": 144169472,
+      "VTableRva": 123487592
+    },
+    "Decal": {
+      "BaseClassRva": 142566712,
+      "Color3": 284,
+      "Creator": 163229152,
+      "EmissiveMaskContent": 200,
+      "MetalnessMapContent": 296,
+      "TexturePackContent": 488,
+      "TypeDescriptorRva": 144311632,
+      "VTableRva": 123958064,
+      "ZIndex": 636
+    },
+    "DeferredAssetManagerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164222768,
+      "JoiningPlaceId": 176,
+      "JoiningUniverseId": 184,
+      "PregameLoadingScreenOnly": 192,
+      "TypeDescriptorRva": 144497016,
+      "VTableRva": 124298744
+    },
+    "DepthOfFieldEffect": {
+      "BaseClassRva": 144172696,
+      "Creator": 163046064,
+      "Enabled": 152,
+      "FarIntensity": 160,
+      "FocusDistance": 164,
+      "InFocusRadius": 168,
+      "NearIntensity": 172,
+      "TypeDescriptorRva": 144172872,
+      "VTableRva": 123510168
+    },
+    "Descriptor": {
+      "Invoke": 176,
+      "Name": 8,
+      "Owner": 48,
+      "SelfAdjust": 184
+    },
+    "DeviceD3D11": {
+      "Context": 416,
+      "ContextObj": 496,
+      "ContextPtr": 416,
+      "DevicePtr": 408,
+      "SwapChainPtr": 128,
+      "VTableRva": 123414864
+    },
+    "Dialog": {
+      "BaseClassRva": 142033784,
+      "Creator": 163226752,
+      "GoodbyeChoiceActive": 248,
+      "TypeDescriptorRva": 144210696,
+      "VTableRva": 123688128
+    },
+    "DialogChoice": {
+      "BaseClassRva": 142033784,
+      "Creator": 163227376,
+      "TypeDescriptorRva": 144210896,
+      "VTableRva": 123689376
+    },
+    "DistortionSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163370576,
+      "TypeDescriptorRva": 144366456,
+      "VTableRva": 124095032
+    },
+    "DoubleConstrainedValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163355056,
+      "MaxValue": 160,
+      "TypeDescriptorRva": 144334928,
+      "VTableRva": 124050136
+    },
+    "DragDetector": {
+      "ActivatedCursorIcon": 392,
+      "ApplyAtCenterOfMass": 664,
+      "BaseClassRva": 144300632,
+      "Creator": 163225472,
+      "CursorIcon": 176,
+      "MaxActivationDistance": 208,
+      "MaxDragAngle": 624,
+      "MaxDragTranslation": 564,
+      "MaxForce": 628,
+      "MaxTorque": 632,
+      "MinDragAngle": 636,
+      "MinDragTranslation": 576,
+      "ReferenceInstance": 440,
+      "Responsiveness": 648,
+      "TypeDescriptorRva": 144392496,
+      "VTableRva": 124170312
+    },
+    "EchoSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163369984,
+      "DryLevel": 228,
+      "Feedback": 232,
+      "TypeDescriptorRva": 144366632,
+      "VTableRva": 124097296
+    },
+    "EditableService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163224288,
+      "TypeDescriptorRva": 144170736,
+      "VTableRva": 123494824
+    },
+    "EqualizerSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163369392,
+      "LowGain": 228,
+      "MidGain": 232,
+      "TypeDescriptorRva": 144366128,
+      "VTableRva": 124091808
+    },
+    "EventIngestService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163515856,
+      "TypeDescriptorRva": 143569296,
+      "VTableRva": 122800656
+    },
+    "ExperienceAuthService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163223104,
+      "TypeDescriptorRva": 143095160,
+      "VTableRva": 122473584
+    },
+    "ExperienceNotificationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163221920,
+      "TypeDescriptorRva": 143092272,
+      "VTableRva": 122469128
+    },
+    "ExperienceService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164011520,
+      "TypeDescriptorRva": 144357008,
+      "VTableRva": 124081872
+    },
+    "ExperienceStateCaptureService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163039504,
+      "HiddenSelectionEnabled": 173,
+      "TypeDescriptorRva": 142586864,
+      "VTableRva": 122150544
+    },
+    "FFlagList": {
+      "Head": 8,
+      "NodeName": 16,
+      "NodeValue": 48,
+      "Pointer": 145767256,
+      "ValueOffset": 32
+    },
+    "FaceAnimatorService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163442880,
+      "TypeDescriptorRva": 143793440,
+      "VTableRva": 123023832
+    },
+    "FaceControls": {
+      "BaseClassRva": 142033784,
+      "ChinRaiser": 200,
+      "ChinRaiserUpperLip": 204,
+      "Corrugator": 208,
+      "Creator": 163442288,
+      "EyesLookDown": 212,
+      "EyesLookLeft": 216,
+      "EyesLookRight": 220,
+      "EyesLookUp": 224,
+      "InternalOverrideFACSData": 160,
+      "LeftBrowLowerer": 248,
+      "LeftDimpler": 260,
+      "LeftEyeClosed": 264,
+      "LeftEyeUpperLidRaiser": 268,
+      "LeftInnerBrowRaiser": 272,
+      "LeftLipCornerDown": 276,
+      "LeftLipCornerPuller": 280,
+      "LeftLipStretcher": 284,
+      "LeftLowerLipDepressor": 288,
+      "LipsTogether": 308,
+      "MouthLeft": 316,
+      "MouthRight": 320,
+      "Pucker": 324,
+      "RightBrowLowerer": 328,
+      "RightCheekPuff": 332,
+      "RightCheekRaiser": 336,
+      "RightDimpler": 340,
+      "RightEyeClosed": 344,
+      "RightEyeUpperLidRaiser": 348,
+      "RightLipCornerDown": 356,
+      "RightNoseWrinkler": 372,
+      "TongueDown": 384,
+      "TongueUp": 392,
+      "TypeDescriptorRva": 143792888,
+      "VTableRva": 123021272
+    },
+    "FaceInstance": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142566712,
+      "VTableRva": 122111312
+    },
+    "FacialAgeEstimationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163441696,
+      "TypeDescriptorRva": 144218560,
+      "VTableRva": 123722432
+    },
+    "FakeDataModel": {
+      "Pointer": 164183800,
+      "RealDataModel": 504
+    },
+    "FastCluster": {
+      "BindingSubobject": 144,
+      "EntityBeginVote": 72,
+      "EntityEndVote": 80,
+      "VTableRva": 123827784,
+      "VTableRvaSub": 123827464
+    },
+    "FastClusterBinding": {
+      "Owner": 96
+    },
+    "FastClusterEntity": {
+      "AlphaByte": 20,
+      "BBoxMaxX": 164,
+      "BBoxMaxY": 168,
+      "BBoxMaxZ": 172,
+      "BBoxMinX": 152,
+      "BBoxMinY": 156,
+      "BBoxMinZ": 160,
+      "ContextPtr": 8,
+      "DecalMaterialPtr": 72,
+      "EntityVTableVote": 123831728,
+      "MaterialControlBlock": 40,
+      "MaterialPtr": 32,
+      "MeshVTableRva": 123831800,
+      "PrimitiveIndexArrayPtr": 128,
+      "PrimitivePtr": 8,
+      "RenderQueueId": 16,
+      "Stride": 960,
+      "TechniqueArrayPtr": 112,
+      "VTableRva": 123831728,
+      "VertexBuffer": 80
+    },
+    "FastClusterMeshGenerator": {
+      "VTableRva": 123831800
+    },
+    "FeatureMatchingTable": {
+      "BaseClassRva": 142033784,
+      "Creator": 162901264,
+      "Data": 192,
+      "TypeDescriptorRva": 143769504,
+      "VTableRva": 122949536
+    },
+    "FeatureRestrictionManager": {
+      "BaseClassRva": 142231320,
+      "Creator": 163221328,
+      "TypeDescriptorRva": 144209448,
+      "VTableRva": 123682280
+    },
+    "FileMesh": {
+      "BaseClassRva": 142628408,
+      "Creator": 163053168,
+      "MeshContent": 208,
+      "TextureContent": 256,
+      "TypeDescriptorRva": 144293256,
+      "VTableRva": 123864856
+    },
+    "FileMeshData": {
+      "AABBMax": 396,
+      "AABBMin": 384,
+      "Faces": 48,
+      "FacesEnd": 56,
+      "Vertices": 0,
+      "VerticesEnd": 8
+    },
+    "Fire": {
+      "BaseClassRva": 142033784,
+      "Color": 160,
+      "Creator": 163220736,
+      "Enabled": 200,
+      "Heat": 192,
+      "LocalTransparencyModifier": 184,
+      "Size": 196,
+      "TimeScale": 188,
+      "TypeDescriptorRva": 144314144,
+      "VTableRva": 123979960
+    },
+    "FlangeSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163368800,
+      "Mix": 228,
+      "Rate": 232,
+      "TypeDescriptorRva": 144366296,
+      "VTableRva": 124096640
+    },
+    "FloorWire": {
+      "BaseClassRva": 144021536,
+      "Creator": 163218272,
+      "TextureSize": 296,
+      "TypeDescriptorRva": 144313688,
+      "VTableRva": 123973488,
+      "Velocity": 312
+    },
+    "FlyweightService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163217680,
+      "TypeDescriptorRva": 144243280,
+      "VTableRva": 123775496
+    },
+    "Folder": {
+      "BaseClassRva": 142033784,
+      "Creator": 163217088,
+      "TypeDescriptorRva": 144163664,
+      "VTableRva": 123469448
+    },
+    "ForceField": {
+      "BaseClassRva": 142033784,
+      "Creator": 163017584,
+      "TypeDescriptorRva": 142565680,
+      "VTableRva": 122102528
+    },
+    "FormFactorPart": {
+      "BaseClassRva": 142552728,
+      "TypeDescriptorRva": 142555520,
+      "VTableRva": 122063120
+    },
+    "Frame": {
+      "BaseClassRva": 144009440,
+      "Creator": 162964624,
+      "TypeDescriptorRva": 144021744,
+      "VTableRva": 123348440
+    },
+    "FriendService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163214720,
+      "TypeDescriptorRva": 144177016,
+      "VTableRva": 123533536
+    },
+    "FunctionDescriptor": {
+      "Function": 176
+    },
+    "FunctionalTest": {
+      "AllowSleep": 192,
+      "BaseClassRva": 142033784,
+      "Creator": 163214128,
+      "HasMigratedSettingsToTestService": 193,
+      "TypeDescriptorRva": 143078024,
+      "VTableRva": 122457264
+    },
+    "Functions": {
+      "Attachment_SetCFrame": 10933424,
+      "BasePart_SetMassless": 10848208,
+      "BasePart_SetSize": 10852784,
+      "BasePart_SetTransparency": 10846672,
+      "BaseScript_SetEnabled": 17175904,
+      "CharacterMesh_SetBaseTextureId": 17127200,
+      "CharacterMesh_SetBodyPart": 17127632,
+      "CharacterMesh_SetMeshId": 17125984,
+      "CharacterMesh_SetOverlayTextureId": 17124768,
+      "Clone": 22290384,
+      "DataModelMesh_SetOffset": 12466704,
+      "DataModelMesh_SetScale": 12467024,
+      "Destroy": 22290416,
+      "FileMesh_SetMeshContent": 12406784,
+      "FileMesh_SetMeshId": 12406512,
+      "FileMesh_SetTextureContent": 12408016,
+      "FileMesh_SetTextureId": 12407744,
+      "Fire_SetColor": 14963088,
+      "Fire_SetEnabled": 14965296,
+      "Fire_SetHeat": 14963408,
+      "Fire_SetSize": 14963824,
+      "GlobalCollectGarbage": 35266912,
+      "GlobalDelay": 35269168,
+      "GlobalElapsedTime": 35270992,
+      "GlobalGetFenv": 35285056,
+      "GlobalLoadstring": 35271120,
+      "GlobalPluginManager": 35272864,
+      "GlobalPrint": 35274176,
+      "GlobalPrintIdentity": 35274208,
+      "GlobalRequire": 35274464,
+      "GlobalSetFenv": 35285376,
+      "GlobalSettings": 35275952,
+      "GlobalSpawn": 35277200,
+      "GlobalStats": 35278992,
+      "GlobalTick": 35280384,
+      "GlobalTime": 35280512,
+      "GlobalUserSettings": 35281104,
+      "GlobalVersion": 35282240,
+      "GlobalWait": 35282480,
+      "GlobalWarn": 35282944,
+      "Instance_SetName": 53798688,
+      "Instance_SetParent": 53802864,
+      "MeshPart_SetMeshContent": 10682416,
+      "MeshPart_SetMeshId": 10682144,
+      "MeshPart_SetTextureContent": 10683808,
+      "MeshPart_SetTextureID": 10683536,
+      "Pants_SetPantsTemplate": 16796480,
+      "Print": 38868544,
+      "PrintIdentity": 35274208,
+      "ScriptContextResume": 34512848,
+      "Script_SetSource": 16635840,
+      "Shapecast": 11018128,
+      "Shirt_SetShirtTemplate": 16621680,
+      "WeldConstraint_SetPart0": 10397664,
+      "WeldConstraint_SetPart1": 10399136
+    },
+    "GamePassService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163521984,
+      "TypeDescriptorRva": 143644896,
+      "VTableRva": 122836824
+    },
+    "GamepadService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163063072,
+      "GamepadCursorEnabled": 176,
+      "TypeDescriptorRva": 144298872,
+      "VTableRva": 123877352
+    },
+    "GenerationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163439328,
+      "TypeDescriptorRva": 144449536,
+      "VTableRva": 124238184
+    },
+    "GenericChallengeService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163212352,
+      "TypeDescriptorRva": 144207992,
+      "VTableRva": 123672368
+    },
+    "GeometryD3D11": {
+      "VTableRva": 123416880
+    },
+    "GetHit": {
+      "FallbackOriginalGetterRva": 12559920,
+      "GetImplPtrRva": 145779384,
+      "GetImplPtrRva2": 145782216
+    },
+    "Glue": {
+      "BaseClassRva": 142564312,
+      "Creator": 163016384,
+      "F0": 376,
+      "TypeDescriptorRva": 142564768,
+      "VTableRva": 122095752
+    },
+    "GroundController": {
+      "AccelerationTime": 204,
+      "BalanceMaxTorque": 208,
+      "BaseClassRva": 142554760,
+      "Creator": 163015792,
+      "DecelerationTime": 216,
+      "Friction": 220,
+      "FrictionWeight": 224,
+      "GroundOffset": 228,
+      "StandForce": 232,
+      "StandSpeed": 236,
+      "TurnSpeedFactor": 240,
+      "TypeDescriptorRva": 142565504,
+      "VTableRva": 122101232
+    },
+    "GroupService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163209936,
+      "TypeDescriptorRva": 144207688,
+      "VTableRva": 123670520
+    },
+    "GuiBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142367848,
+      "VTableRva": 123322760
+    },
+    "GuiBase2D": {
+      "AbsolutePosition": 244,
+      "AbsoluteRotation": 208,
+      "AbsoluteSize": 252
+    },
+    "GuiBase2d": {
+      "BaseClassRva": 142367848,
+      "TypeDescriptorRva": 143545832,
+      "VTableRva": 123241984
+    },
+    "GuiBase3d": {
+      "BaseClassRva": 142367848,
+      "TypeDescriptorRva": 144021536,
+      "VTableRva": 123346128
+    },
+    "GuiButton": {
+      "BaseClassRva": 144009440,
+      "TypeDescriptorRva": 144017008,
+      "VTableRva": 123341888
+    },
+    "GuiLabel": {
+      "BaseClassRva": 144009440,
+      "TypeDescriptorRva": 144009904,
+      "VTableRva": 123264416
+    },
+    "GuiObject": {
+      "Active": 832,
+      "AnchorPoint": 752,
+      "AutomaticSize": 760,
+      "BackgroundColor3": 728,
+      "BackgroundTransparency": 764,
+      "BaseClassRva": 143545832,
+      "BorderColor3": 740,
+      "BorderMode": 768,
+      "BorderSizePixel": 772,
+      "ClipsDescendants": 833,
+      "GuiState": 784,
+      "Image": 1648,
+      "ImageRectOffset": 1988,
+      "Interactable": 835,
+      "LayoutOrder": 788,
+      "Position": 680,
+      "RichText": 2000,
+      "Rotation": 208,
+      "ScreenGui_Enabled": 608,
+      "Selectable": 836,
+      "SelectionOrder": 816,
+      "Size": 712,
+      "SizeConstraint": 824,
+      "Text": 2616,
+      "TextColor3": 2792,
+      "TypeDescriptorRva": 144009440,
+      "VTableRva": 123263032,
+      "Visible": 837,
+      "ZIndex": 828
+    },
+    "GuiService": {
+      "BaseClassRva": 142231320,
+      "CoreUISafeAreaInsetBottomRight": 256,
+      "GuiNavigationEnabled": 308,
+      "MenuIsOpen": 309,
+      "ScreenContextRawScreenScale": 300,
+      "ScreenContextTopbarInset": 224,
+      "TypeDescriptorRva": 144006968,
+      "VTableRva": 123240144,
+      "ViewportSizeInMM": 288
+    },
+    "GuidRegistryService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144218296,
+      "VTableRva": 123720528
+    },
+    "HSRDataContentProvider": {
+      "BaseClassRva": 143558984,
+      "TypeDescriptorRva": 143791880,
+      "VTableRva": 123016568
+    },
+    "HandleAdornment": {
+      "BaseClassRva": 144173976,
+      "CFrame": 256,
+      "TypeDescriptorRva": 144173928,
+      "VTableRva": 123524096
+    },
+    "Handles": {
+      "BaseClassRva": 144206960,
+      "Creator": 163208080,
+      "MouseButton1UpConnectionCount": 272,
+      "MouseDragConnectionCount": 276,
+      "MouseEnterConnectionCount": 280,
+      "MouseLeaveConnectionCount": 284,
+      "TypeDescriptorRva": 144207136,
+      "VTableRva": 123669000
+    },
+    "HandlesBase": {
+      "BaseClassRva": 144184696,
+      "TypeDescriptorRva": 144206960,
+      "VTableRva": 123745536
+    },
+    "HapticEffect": {
+      "BaseClassRva": 142033784,
+      "Creator": 163045472,
+      "Looped": 212,
+      "Position": 192,
+      "Radius": 204,
+      "TypeDescriptorRva": 144299976,
+      "VTableRva": 123881336
+    },
+    "HapticService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163207488,
+      "TypeDescriptorRva": 144301152,
+      "VTableRva": 123890536
+    },
+    "HeapProfilerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163438128,
+      "TypeDescriptorRva": 143868320,
+      "VTableRva": 123121784
+    },
+    "HeatmapService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163205120,
+      "TypeDescriptorRva": 144286104,
+      "VTableRva": 123842296
+    },
+    "HiddenSurfaceRemovalAsset": {
+      "BaseClassRva": 142033784,
+      "Creator": 163437536,
+      "TypeDescriptorRva": 143423368,
+      "VTableRva": 122689024
+    },
+    "Highlight": {
+      "Adornee": 160,
+      "BaseClassRva": 142033784,
+      "Creator": 163203856,
+      "DepthMode": 200,
+      "Enabled": 220,
+      "FillColor": 176,
+      "FillTransparency": 204,
+      "LineThickness": 208,
+      "OutlineColor": 188,
+      "OutlineTransparency": 212,
+      "TypeDescriptorRva": 144312000,
+      "VTableRva": 123961744
+    },
+    "HingeConstraint": {
+      "AngularResponsiveness": 348,
+      "AngularSpeed": 352,
+      "BaseClassRva": 142553520,
+      "Creator": 163015200,
+      "LowerAngle": 360,
+      "MotorMaxAcceleration": 364,
+      "MotorMaxTorque": 368,
+      "Radius": 372,
+      "Restitution": 376,
+      "ServoMaxTorque": 380,
+      "SoftlockServoUponReachingTarget": 393,
+      "TargetAngle": 384,
+      "TypeDescriptorRva": 142565352,
+      "UpperAngle": 388,
+      "VTableRva": 122099352
+    },
+    "HopperBin": {
+      "BaseClassRva": 143164384,
+      "Creator": 163202672,
+      "TypeDescriptorRva": 144310592,
+      "VTableRva": 123948920
+    },
+    "HttpRbxApiService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163201472,
+      "TypeDescriptorRva": 144303296,
+      "VTableRva": 123901936
+    },
+    "HttpService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163200288,
+      "TypeDescriptorRva": 144302928,
+      "VTableRva": 123898656
+    },
+    "Humanoid": {
+      "AutoJumpEnabled": 460,
+      "AutoRotate": 461,
+      "BaseClassRva": 142033784,
+      "BodyPartsCollidableOnDeath": 463,
+      "BreakJointsOnDeath": 464,
+      "CameraMaxDistance": 356,
+      "CameraOffset": 272,
+      "Creator": 163435664,
+      "DisplayDistanceType": 372,
+      "DisplayName": 160,
+      "EvaluateStateMachine": 465,
+      "FinishedState": 466,
+      "FloorMaterial": 376,
+      "Health": 388,
+      "HealthDisplayDistance": 380,
+      "HealthDisplayType": 384,
+      "HipHeight": 392,
+      "HumanoidRootPart": 1120,
+      "HumanoidState": 2216,
+      "HumanoidStateID": 32,
+      "InternalAvatarRulesRootPartSize": 284,
+      "InternalAvatarRulesRootPartSizeScalesWithBody": 467,
+      "InternalBodyScale": 296,
+      "InternalOriginalHipHeight": 404,
+      "IsWalking": 2622,
+      "Jump": 468,
+      "JumpHeight": 408,
+      "JumpPower": 412,
+      "MaxHealth": 416,
+      "MaxSlopeAngle": 420,
+      "MoveDirection": 308,
+      "MoveToPart": 256,
+      "MoveToPoint": 344,
+      "NameDisplayDistance": 424,
+      "NameOcclusion": 428,
+      "PlatformStand": 469,
+      "PlatformStatePointer": 2216,
+      "RequiresNeck": 470,
+      "RigType": 440,
+      "SeatPart": 240,
+      "Sit": 471,
+      "Strafe": 472,
+      "TargetPoint": 320,
+      "TypeDescriptorRva": 143779664,
+      "UseJumpPower": 473,
+      "VTableRva": 122973296,
+      "WalkDirection": 332,
+      "WalkTimer": 1000,
+      "WalkToPoint": 344,
+      "Walkspeed": 456,
+      "WalkspeedCheck": 924
+    },
+    "HumanoidController": {
+      "BaseClassRva": 144169592,
+      "Creator": 163199696,
+      "TypeDescriptorRva": 144169632,
+      "VTableRva": 123490224
+    },
+    "HumanoidDescription": {
+      "BaseClassRva": 142033784,
+      "BodyTypeScale": 288,
+      "ClimbAnimation": 192,
+      "Creator": 163436336,
+      "Face": 200,
+      "FallAnimation": 208,
+      "GraphicTShirt": 216,
+      "IdleAnimation": 224,
+      "JumpAnimation": 232,
+      "MoodAnimation": 240,
+      "Pants": 248,
+      "ProportionScale": 308,
+      "RunAnimation": 256,
+      "Shirt": 264,
+      "SwimAnimation": 272,
+      "TypeDescriptorRva": 143781672,
+      "VTableRva": 122978928,
+      "WalkAnimation": 280
+    },
+    "HumanoidRigDescription": {
+      "BaseClassRva": 142033784,
+      "ChestRangeMax": 1640,
+      "ChestRangeMin": 1652,
+      "ChestSize": 2168,
+      "ChestTposeAdjustment": 536,
+      "Creator": 162898064,
+      "HeadBaseRangeMax": 1664,
+      "HeadBaseRangeMin": 1676,
+      "HeadBaseSize": 2172,
+      "HeadBaseTposeAdjustment": 584,
+      "LeftAnkleRangeMax": 1688,
+      "LeftAnkleRangeMin": 1700,
+      "LeftAnkleSize": 2176,
+      "LeftAnkleTposeAdjustment": 632,
+      "LeftClavicleRangeMax": 1712,
+      "LeftClavicleRangeMin": 1724,
+      "LeftClavicleSize": 2180,
+      "LeftClavicleTposeAdjustment": 680,
+      "LeftElbowRangeMax": 1736,
+      "LeftElbowRangeMin": 1748,
+      "LeftElbowSize": 2184,
+      "LeftElbowTposeAdjustment": 728,
+      "LeftHipRangeMax": 1760,
+      "LeftHipRangeMin": 1772,
+      "LeftHipSize": 2188,
+      "LeftHipTposeAdjustment": 776,
+      "LeftKneeRangeMax": 1784,
+      "LeftKneeRangeMin": 1796,
+      "LeftKneeSize": 2192,
+      "LeftKneeTposeAdjustment": 824,
+      "LeftShoulderRangeMax": 1808,
+      "LeftShoulderRangeMin": 1820,
+      "LeftShoulderSize": 2196,
+      "LeftShoulderTposeAdjustment": 872,
+      "LeftToeBaseRangeMax": 1832,
+      "LeftToeBaseRangeMin": 1844,
+      "LeftToeBaseSize": 2200,
+      "LeftToeBaseTposeAdjustment": 920,
+      "LeftWristRangeMax": 1856,
+      "LeftWristRangeMin": 1868,
+      "LeftWristSize": 2204,
+      "LeftWristTposeAdjustment": 968,
+      "NeckRangeMax": 1880,
+      "NeckRangeMin": 1892,
+      "NeckSize": 2208,
+      "NeckTposeAdjustment": 1016,
+      "OriginOffset": 1064,
+      "RightAnkleRangeMax": 1904,
+      "RightAnkleRangeMin": 1916,
+      "RightAnkleSize": 2212,
+      "RightAnkleTposeAdjustment": 1112,
+      "RightClavicleRangeMax": 1928,
+      "RightClavicleRangeMin": 1940,
+      "RightClavicleSize": 2216,
+      "RightClavicleTposeAdjustment": 1160,
+      "RightElbowRangeMax": 1952,
+      "RightElbowRangeMin": 1964,
+      "RightElbowSize": 2220,
+      "RightElbowTposeAdjustment": 1208,
+      "RightHipRangeMax": 1976,
+      "RightHipRangeMin": 1988,
+      "RightHipSize": 2224,
+      "RightHipTposeAdjustment": 1256,
+      "RightKneeRangeMax": 2000,
+      "RightKneeRangeMin": 2012,
+      "RightKneeSize": 2228,
+      "RightKneeTposeAdjustment": 1304,
+      "RightShoulderRangeMax": 2024,
+      "RightShoulderRangeMin": 2036,
+      "RightShoulderSize": 2232,
+      "RightShoulderTposeAdjustment": 1352,
+      "RightToeBaseRangeMax": 2048,
+      "RightToeBaseRangeMin": 2060,
+      "RightToeBaseSize": 2236,
+      "RightToeBaseTposeAdjustment": 1400,
+      "RightWristRangeMax": 2072,
+      "RightWristRangeMin": 2084,
+      "RightWristSize": 2240,
+      "RightWristTposeAdjustment": 1448,
+      "RootRangeMax": 2096,
+      "RootRangeMin": 2108,
+      "RootSize": 2244,
+      "RootTposeAdjustment": 1496,
+      "SpineRangeMax": 2120,
+      "SpineRangeMin": 2132,
+      "SpineSize": 2248,
+      "SpineTposeAdjustment": 1544,
+      "TypeDescriptorRva": 143768176,
+      "VTableRva": 122944856,
+      "WaistRangeMax": 2144,
+      "WaistRangeMin": 2156,
+      "WaistSize": 2252,
+      "WaistTposeAdjustment": 1592
+    },
+    "IKControl": {
+      "BaseClassRva": 142033784,
+      "Creator": 162897392,
+      "Enabled": 336,
+      "EndEffectorOffset": 224,
+      "Offset": 272,
+      "Priority": 320,
+      "SmoothTime": 324,
+      "TypeDescriptorRva": 143768008,
+      "VTableRva": 122943360,
+      "Weight": 332
+    },
+    "IXPService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163191840,
+      "TypeDescriptorRva": 144203224,
+      "VTableRva": 123656064
+    },
+    "ImageButton": {
+      "BaseClassRva": 144017008,
+      "ContentImageSize": 2716,
+      "Creator": 162958880,
+      "ImageRectOffset": 2724,
+      "ImageRectSize": 2732,
+      "SliceScale": 2752,
+      "TypeDescriptorRva": 144020776,
+      "VTableRva": 123340120
+    },
+    "ImageHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163199104,
+      "TypeDescriptorRva": 144174880,
+      "VTableRva": 123522208
+    },
+    "ImageLabel": {
+      "BaseClassRva": 144009904,
+      "ContentImageSize": 1980,
+      "Creator": 162958288,
+      "Image": 1648,
+      "ImageRectOffset": 1988,
+      "ImageRectSize": 1996,
+      "ImageTransparency": 2004,
+      "SliceCenter": 1936,
+      "SliceScale": 2016,
+      "TileSize": 1952,
+      "TypeDescriptorRva": 144020536,
+      "VTableRva": 123334104
+    },
+    "InputAction": {
+      "BaseClassRva": 142033784,
+      "Creator": 163062400,
+      "Enabled": 244,
+      "TypeDescriptorRva": 144340528,
+      "VTableRva": 124068096
+    },
+    "InputBinding": {
+      "BaseClassRva": 142033784,
+      "ClampMagnitudeToOne": 360,
+      "Creator": 163061728,
+      "Deadzone": 284,
+      "PointerIndex": 320,
+      "PressedThreshold": 324,
+      "ReleasedThresholdStorage": 332,
+      "ResponseCurve": 336,
+      "Scale": 344,
+      "TypeDescriptorRva": 142651712,
+      "VTableRva": 122187416,
+      "Vector2Scale": 292,
+      "Vector3Scale": 272
+    },
+    "InputContext": {
+      "BaseClassRva": 142033784,
+      "Creator": 163061136,
+      "Priority": 160,
+      "TypeDescriptorRva": 142647288,
+      "VTableRva": 122182176
+    },
+    "InsertService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163196736,
+      "TypeDescriptorRva": 144251304,
+      "VTableRva": 123803192
+    },
+    "Instance": {
+      "BaseClassRva": 142157088,
+      "ChildrenEnd": 8,
+      "ChildrenStart": 112,
+      "ClassBase": 440,
+      "ClassByName": 22444976,
+      "ClassDescriptor": 24,
+      "ClassName": 8,
+      "Clone": 22290384,
+      "CloneSlot": 0,
+      "CreatorFromClass": 63719456,
+      "Creator_create": 0,
+      "Creator_isCreatable": 16,
+      "Ctrl": 16,
+      "FindFirstAncestorWhichIsA": 22291232,
+      "FindFirstChild": 22290560,
+      "FindFirstChildOfClass": 31420144,
+      "FindFirstChildWhichIsA": 22290464,
+      "Flags": 148,
+      "FromExisting": 34355696,
+      "GetAttribute": 31462704,
+      "GetChildren": 12267264,
+      "Name": 0,
+      "NameContainer": 104,
+      "New": 34352240,
+      "Parent": 96,
+      "SetAttribute": 31456752,
+      "SetParent": 31429872,
+      "Tags": 0,
+      "This": 8,
+      "TypeDescriptorRva": 142033784,
+      "VTableRva": 123080568
+    },
+    "IntConstrainedValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163354464,
+      "MaxValue": 160,
+      "MinValue": 168,
+      "TypeDescriptorRva": 144334776,
+      "VTableRva": 124048864,
+      "value": 176
+    },
+    "IntValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163353872,
+      "TypeDescriptorRva": 144334640,
+      "VTableRva": 124047592,
+      "Value": 160
+    },
+    "JointInstance": {
+      "BaseClassRva": 142033784,
+      "Part0": 256,
+      "Part1": 272,
+      "TypeDescriptorRva": 142564312,
+      "VTableRva": 122092128
+    },
+    "JointsService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 142562752,
+      "VTableRva": 122075768
+    },
+    "KeyboardService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144300432,
+      "VTableRva": 123885112
+    },
+    "Keyframe": {
+      "BaseClassRva": 142033784,
+      "Creator": 162896208,
+      "TypeDescriptorRva": 143767064,
+      "VTableRva": 122940128
+    },
+    "KeyframeSequence": {
+      "BaseClassRva": 142198296,
+      "Creator": 162895616,
+      "TypeDescriptorRva": 143766248,
+      "VTableRva": 122939296
+    },
+    "KeyframeSequenceProvider": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143764608,
+      "VTableRva": 122937592
+    },
+    "LRUHolder": {
+      "MemEnforcedLRUCache": 32
+    },
+    "LRUNode": {
+      "AssetID": 16,
+      "CachedItem": 56,
+      "Next": 0
+    },
+    "Light": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144312432,
+      "VTableRva": 123966232
+    },
+    "Lighting": {
+      "Ambient": 184,
+      "BaseClassRva": 142231320,
+      "Brightness": 260,
+      "ClockTime": 176,
+      "ColorShift_Bottom": 196,
+      "ColorShift_Top": 208,
+      "Creator": 163191168,
+      "EnvironmentDiffuseScale": 264,
+      "EnvironmentSpecularScale": 268,
+      "ExposureCompensation": 272,
+      "FogColor": 220,
+      "FogEnd": 280,
+      "FogStart": 284,
+      "GeographicLatitude": 288,
+      "GlobalShadows": 308,
+      "GradientBottom": 384,
+      "GradientTop": 320,
+      "LightColor": 332,
+      "LightDirection": 344,
+      "MoonPosition": 372,
+      "OutdoorAmbient": 232,
+      "Outlines": 309,
+      "ShadowSoftness": 300,
+      "Sky": 440,
+      "Source": 356,
+      "SunPosition": 360,
+      "TypeDescriptorRva": 144166072,
+      "VTableRva": 123479400
+    },
+    "LightingParameters": {
+      "GeographicLatitude": 288,
+      "LightColor": 332,
+      "LightDirection": 344,
+      "SkyAmbient": 320,
+      "Source": 356,
+      "TrueMoonPosition": 372,
+      "TrueSunPosition": 360
+    },
+    "LineForce": {
+      "BaseClassRva": 142553520,
+      "Creator": 163012144,
+      "MaxForce": 348,
+      "ReactionForceEnabled": 354,
+      "TypeDescriptorRva": 142562472,
+      "VTableRva": 122073256
+    },
+    "LineHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163189984,
+      "Thickness": 404,
+      "TypeDescriptorRva": 144174928,
+      "VTableRva": 123521360
+    },
+    "LinkingService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164440912,
+      "TypeDescriptorRva": 144539072,
+      "VTableRva": 124334648
+    },
+    "LocalScript": {
+      "BaseClassRva": 143855664,
+      "ByteCode": 376,
+      "Creator": 163433296,
+      "GUID": 184,
+      "Hash": 392,
+      "TypeDescriptorRva": 143867984,
+      "VTableRva": 123120240
+    },
+    "LocalStorageService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144326264,
+      "VTableRva": 124027600
+    },
+    "LocalizationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163525952,
+      "IsImageCaptureEnabled": 288,
+      "LocaleManifest": 880,
+      "ShouldUseCloudTable": 289,
+      "TypeDescriptorRva": 143683568,
+      "VTableRva": 122861984
+    },
+    "LocalizationTable": {
+      "BaseClassRva": 142033784,
+      "Creator": 163525280,
+      "SourceLocaleId": 160,
+      "TypeDescriptorRva": 143679736,
+      "VTableRva": 122858720
+    },
+    "LodDataService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163188640,
+      "TypeDescriptorRva": 144202568,
+      "VTableRva": 123653528
+    },
+    "LogService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163186848,
+      "TypeDescriptorRva": 144250960,
+      "VTableRva": 123800320
+    },
+    "LuaB": {
+      "LuaBAssert": 38889344,
+      "LuaBError": 38869648,
+      "LuaBGcinfo": 38881120,
+      "LuaBGetFenv": 38876576,
+      "LuaBGetMetatable": 38873552,
+      "LuaBNewProxy": 38892416,
+      "LuaBNext": 38886624,
+      "LuaBPrint": 38868544,
+      "LuaBRawEqual": 38877328,
+      "LuaBRawGet": 38877600,
+      "LuaBRawLen": 38880960,
+      "LuaBRawSet": 38879008,
+      "LuaBSelect": 38889520,
+      "LuaBSetFenv": 38876768,
+      "LuaBSetMetatable": 38873952,
+      "LuaBTonumber": 38868736,
+      "LuaBTostring": 38892320,
+      "LuaBType": 38881152,
+      "LuaBTypeof": 38883888
+    },
+    "LuaCoroutine": {
+      "Create": 39070304,
+      "Finally": 39077680,
+      "IsYieldable": 39072528,
+      "Running": 39072416,
+      "Status": 39065344,
+      "Wrap": 39071696,
+      "Yield": 39072320
+    },
+    "LuaSourceContainer": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 143853768,
+      "VTableRva": 123099952
+    },
+    "LuaState": {
+      "Base": 48,
+      "Ci": 112,
+      "Global": 32,
+      "Stack": 56,
+      "Top": 24,
+      "Tt": 0
+    },
+    "Luau": {
+      "ClosureIsC": 5,
+      "GlobalMainThread": 488,
+      "StateBase": 48,
+      "StateCI": 112,
+      "StateGlobal": 32,
+      "StateTop": 24,
+      "TString_Data": 24,
+      "TString_Hash": 16,
+      "TString_Length": 20,
+      "TValueSize": 16,
+      "TValue_Size": 16,
+      "TValue_Tag": 8,
+      "TValue_TagNumber": 3,
+      "TValue_TagString": 5,
+      "TValue_TagTable": 6,
+      "TValue_Value": 0,
+      "collectgarbage_wrap": 35266912,
+      "loadstring": 35271120,
+      "luaB_assert": 38889344,
+      "luaB_error": 38869648,
+      "luaB_gcinfo": 38881120,
+      "luaB_getfenv": 38876576,
+      "luaB_getmetatable": 38873552,
+      "luaB_newproxy": 38892416,
+      "luaB_next": 38886624,
+      "luaB_print": 38868544,
+      "luaB_rawequal": 38877328,
+      "luaB_rawget": 38877600,
+      "luaB_rawlen": 38880960,
+      "luaB_rawset": 38879008,
+      "luaB_select": 38889520,
+      "luaB_setfenv": 38876768,
+      "luaB_setmetatable": 38873952,
+      "luaB_tonumber": 38868736,
+      "luaB_tostring": 38892320,
+      "luaB_type": 38881152,
+      "luaB_typeof": 38883888,
+      "lua_checkstack": 33357216,
+      "print_wrap": 35274176,
+      "require": 35274464
+    },
+    "LuauGlobal": {
+      "mainthread": 488,
+      "page_next_all": 8
+    },
+    "LuauObject": {
+      "page_block": 36,
+      "page_data": 64,
+      "page_size": 32,
+      "string_data": 24,
+      "string_len": 20
+    },
+    "MakeupDescription": {
+      "AssetId": 168,
+      "BaseClassRva": 142033784,
+      "Creator": 163431440,
+      "Order": 180,
+      "TypeDescriptorRva": 143791552,
+      "VTableRva": 123014104
+    },
+    "MarketplaceService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163521392,
+      "TypeDescriptorRva": 143641608,
+      "VTableRva": 122832720
+    },
+    "MaterialColors": {
+      "Asphalt": 48,
+      "Basalt": 39,
+      "Brick": 15,
+      "Cobblestone": 51,
+      "Concrete": 12,
+      "CrackedLava": 45,
+      "Glacier": 27,
+      "Grass": 6,
+      "Ground": 42,
+      "Ice": 54,
+      "LeafyGrass": 57,
+      "Limestone": 63,
+      "Mud": 36,
+      "Pavement": 66,
+      "Rock": 24,
+      "Salt": 60,
+      "Sand": 18,
+      "Sandstone": 33,
+      "Slate": 9,
+      "Snow": 30,
+      "WoodPlanks": 21
+    },
+    "MaterialLayer": {
+      "ColorData": 36,
+      "FillModeByte": 17,
+      "Flags2": 32,
+      "MatFlags": 24,
+      "Param": 28,
+      "Stride": 136
+    },
+    "MaterialService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163185664,
+      "TypeDescriptorRva": 144171936,
+      "VTableRva": 123502136
+    },
+    "MaterialVariant": {
+      "BaseClassRva": 142033784,
+      "ColorMapContent": 160,
+      "Creator": 163185072,
+      "EmissiveMaskContent": 208,
+      "TypeDescriptorRva": 144178856,
+      "VTableRva": 123544376,
+      "Value": 0
+    },
+    "MemEnforcedLRUCache": {
+      "Head": 8
+    },
+    "MemStorageConnection": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144329920,
+      "VTableRva": 124025600
+    },
+    "MemStorageService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163080624,
+      "TypeDescriptorRva": 144329728,
+      "VTableRva": 124026216
+    },
+    "MeshContentProvider": {
+      "AssetID": 16,
+      "BaseClassRva": 143558984,
+      "Cache": 192,
+      "LRUCache": 32,
+      "LRUHolder": 192,
+      "Load": 0,
+      "MeshData": 64,
+      "Preload": 0,
+      "Request": 0,
+      "ToMeshData": 64,
+      "TypeDescriptorRva": 143563904,
+      "VTableRva": 122791208
+    },
+    "MeshData": {
+      "FaceEnd": 56,
+      "FaceStart": 48,
+      "VertexEnd": 8,
+      "VertexStart": 0
+    },
+    "MeshPart": {
+      "BaseClassRva": 142553984,
+      "Creator": 163009776,
+      "DoubleSided": 892,
+      "JointOffset": 872,
+      "MeshContent": 768,
+      "MeshId": 784,
+      "MeshSize": 520,
+      "RenderFidelity": 884,
+      "Texture": 832,
+      "TextureContent": 816,
+      "TypeDescriptorRva": 142562280,
+      "VTableRva": 122069944,
+      "VertexCount": 888
+    },
+    "MessageBusService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163530128,
+      "TypeDescriptorRva": 143693872,
+      "VTableRva": 122874200
+    },
+    "MicroProfilerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163430848,
+      "TypeDescriptorRva": 144451120,
+      "VTableRva": 124244144
+    },
+    "Misc": {
+      "Adornee": 216,
+      "AnimationId": 168,
+      "PrintIdentity": 35274208,
+      "StringLength": 16,
+      "Value": 160
+    },
+    "Model": {
+      "BaseClassRva": 142034464,
+      "Creator": 163008944,
+      "ModelMeshData": 224,
+      "ModelMeshSize": 304,
+      "PrimaryPart": 600,
+      "Scale": 324,
+      "ScaleFactor": 324,
+      "SlimHash": 232,
+      "SlimNormalizationData": 240,
+      "TypeDescriptorRva": 142550368,
+      "VTableRva": 123771456,
+      "WorldPivotData": 248
+    },
+    "ModerationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163179104,
+      "TypeDescriptorRva": 144198192,
+      "VTableRva": 123638944
+    },
+    "ModuleScript": {
+      "BaseClassRva": 143853768,
+      "ByteCode": 288,
+      "Creator": 163430256,
+      "GUID": 184,
+      "Hash": 840,
+      "IsCoreScript": 149,
+      "LinkedSource": 256,
+      "Source": 280,
+      "TypeDescriptorRva": 143866712,
+      "VTableRva": 123115664
+    },
+    "Motor": {
+      "BaseClassRva": 142564312,
+      "Creator": 163007168,
+      "TypeDescriptorRva": 142563392,
+      "VTableRva": 122089568
+    },
+    "Motor6D": {
+      "BaseClassRva": 142563392,
+      "Creator": 163008352,
+      "EnableSkinning": 408,
+      "TypeDescriptorRva": 142563032,
+      "VTableRva": 122091048
+    },
+    "MouseHit": {
+      "GetImplHit": 145779384,
+      "GetImplHitLegacy": 145782216,
+      "Getter": 12559920
+    },
+    "MouseService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163058576,
+      "InputObject": 232,
+      "InputObject2": 248,
+      "MousePosition": 188,
+      "Sensitivity": 532,
+      "SensitivityPointer": 0,
+      "TypeDescriptorRva": 144299192,
+      "VTableRva": 123880672
+    },
+    "NetworkClient": {
+      "BaseClassRva": 144408352,
+      "Creator": 164030320,
+      "TypeDescriptorRva": 144408216,
+      "VTableRva": 124192784
+    },
+    "NoCollisionConstraint": {
+      "BaseClassRva": 142033784,
+      "Creator": 163006496,
+      "Enabled": 192,
+      "TypeDescriptorRva": 142561992,
+      "VTableRva": 122065448
+    },
+    "NonReplicatedCSGDictionaryService": {
+      "BaseClassRva": 144243280,
+      "Creator": 163050208,
+      "TypeDescriptorRva": 144292296,
+      "VTableRva": 123857768
+    },
+    "NotificationService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 142060760,
+      "VTableRva": 123637088
+    },
+    "NumberPose": {
+      "BaseClassRva": 142166728,
+      "Creator": 162893824,
+      "TypeDescriptorRva": 142168568,
+      "VTableRva": 121656232,
+      "Value": 184
+    },
+    "NumberValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163353280,
+      "TypeDescriptorRva": 144334512,
+      "VTableRva": 124046344,
+      "Value": 160
+    },
+    "Object": {
+      "BaseClassRva": 142157032,
+      "TypeDescriptorRva": 142157088,
+      "VTableRva": 123077720
+    },
+    "ObjectValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163352608,
+      "TypeDescriptorRva": 144334256,
+      "VTableRva": 124042584,
+      "Value": 168
+    },
+    "PVAdornment": {
+      "BaseClassRva": 144021536,
+      "TypeDescriptorRva": 144173976,
+      "VTableRva": 123732672
+    },
+    "PVInstance": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142034464,
+      "VTableRva": 122064728
+    },
+    "Packages": {
+      "BaseClassRva": 142231320,
+      "Creator": 163427200,
+      "IsDehydrated": 176,
+      "TypeDescriptorRva": 144217896,
+      "VTableRva": 123717856
+    },
+    "Pants": {
+      "BaseClassRva": 143790048,
+      "Creator": 163426608,
+      "TypeDescriptorRva": 143789920,
+      "VTableRva": 123008424
+    },
+    "Part": {
+      "BaseClassRva": 142555520,
+      "Creator": 163004720,
+      "TypeDescriptorRva": 142555568,
+      "VTableRva": 122060400
+    },
+    "PartAdornment": {
+      "BaseClassRva": 144021536,
+      "TypeDescriptorRva": 144184696,
+      "VTableRva": 123731864
+    },
+    "PartOperation": {
+      "BaseClassRva": 142553984,
+      "ChildData": 816,
+      "ChildData2": 912,
+      "ComponentIndex": 936,
+      "Creator": 163005312,
+      "DCDPropertyData": 848,
+      "MeshData": 872,
+      "MeshData2": 928,
+      "OffCentered": 956,
+      "SmoothingAngle": 948,
+      "TypeDescriptorRva": 142561536,
+      "UsePartColor": 957,
+      "VTableRva": 122054680
+    },
+    "PartOperationAsset": {
+      "BaseClassRva": 142033784,
+      "Creator": 163005904,
+      "TypeDescriptorRva": 142489864,
+      "VTableRva": 121908184
+    },
+    "ParticleEmitter": {
+      "Acceleration": 1256,
+      "BaseClassRva": 142033784,
+      "Brightness": 1348,
+      "Creator": 163173664,
+      "Drag": 1352,
+      "Lifetime": 1292,
+      "LightEmission": 1376,
+      "LightInfluence": 1380,
+      "Rate": 1392,
+      "RotSpeed": 1300,
+      "Rotation": 1308,
+      "Speed": 1316,
+      "SpreadAngle": 1324,
+      "Texture": 1176,
+      "TimeScale": 1412,
+      "TypeDescriptorRva": 144164296,
+      "VTableRva": 123472720,
+      "VelocityInheritance": 1416,
+      "ZOffset": 1420
+    },
+    "ParticleEmitter2D": {
+      "Acceleration": 1288,
+      "BaseClassRva": 142033784,
+      "Blend": 1384,
+      "Brightness": 1388,
+      "Creator": 162955840,
+      "DetailEnabled": 1440,
+      "DetailRotSpeed": 1296,
+      "DetailRotation": 1304,
+      "Drag": 1392,
+      "EmissionAngle": 1396,
+      "EmissionOffset": 1312,
+      "EmissionSpread": 1320,
+      "Enabled": 1441,
+      "FlipbookBlendFrames": 1442,
+      "FlipbookFramerate": 1328,
+      "FlipbookSizeX": 1412,
+      "FlipbookSizeY": 1416,
+      "FlipbookStartRandom": 1443,
+      "Lifetime": 1336,
+      "LightInfluence": 1420,
+      "LockedToParent": 1444,
+      "Rate": 1424,
+      "RotSpeed": 1344,
+      "Rotation": 1352,
+      "Speed": 1360,
+      "SpreadAngle": 1428,
+      "TimeScale": 1432,
+      "TypeDescriptorRva": 144019592,
+      "VTableRva": 123323568,
+      "WarpEnabled": 1445,
+      "WarpRotSpeed": 1368,
+      "WarpRotation": 1376,
+      "ZIndex": 1436
+    },
+    "Path2D": {
+      "BaseClassRva": 142367848,
+      "Creator": 162955232,
+      "SelectedControlPoint": 212,
+      "Thickness": 216,
+      "Transparency": 220,
+      "TypeDescriptorRva": 142367808,
+      "VTableRva": 121819544
+    },
+    "PathfindingLink": {
+      "BaseClassRva": 142033784,
+      "Creator": 162926064,
+      "IsBidirectional": 224,
+      "Label": 160,
+      "TypeDescriptorRva": 142033912,
+      "VTableRva": 121711872
+    },
+    "PathfindingModifier": {
+      "BaseClassRva": 142033784,
+      "Creator": 162925472,
+      "Label": 160,
+      "PassThrough": 192,
+      "TypeDescriptorRva": 142234136,
+      "VTableRva": 121706528
+    },
+    "PathfindingService": {
+      "BaseClassRva": 142231320,
+      "Creator": 162924848,
+      "TypeDescriptorRva": 142236136,
+      "VTableRva": 121710512
+    },
+    "PermissionsService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144194248,
+      "VTableRva": 123630320
+    },
+    "PhysicsActivitySensor": {
+      "Active": 592,
+      "BaseClassRva": 142556344,
+      "Creator": 163004128,
+      "TypeDescriptorRva": 142559416,
+      "VTableRva": 122037000
+    },
+    "PhysicsService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 142483216,
+      "VTableRva": 121900920
+    },
+    "PitchShiftSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163368208,
+      "TypeDescriptorRva": 144367528,
+      "VTableRva": 124095688
+    },
+    "PlaceSettings": {
+      "BaseClassRva": 142231320,
+      "Creator": 163426016,
+      "TypeDescriptorRva": 144217816,
+      "VTableRva": 123717224
+    },
+    "PlatformCloudStorageService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164303040,
+      "TypeDescriptorRva": 144517192,
+      "VTableRva": 124320176
+    },
+    "PlatformFriendsService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164303632,
+      "TypeDescriptorRva": 144518656,
+      "VTableRva": 124321680
+    },
+    "PlatformLibraries": {
+      "BaseClassRva": 142231320,
+      "Creator": 163171280,
+      "TypeDescriptorRva": 144193872,
+      "VTableRva": 123628424
+    },
+    "Player": {
+      "AccountAge": 916,
+      "AppearanceDidLoad": 1020,
+      "AutoJumpEnabled": 1021,
+      "BaseClassRva": 142033784,
+      "CameraFieldOfView": 924,
+      "CameraFrustumRequested": 1022,
+      "CameraMaxZoomDistance": 928,
+      "CameraMinZoomDistance": 932,
+      "CameraMode": 936,
+      "CameraViewportSize": 908,
+      "CanLoadCharacterAppearance": 1023,
+      "Character": 728,
+      "CharacterAppearanceId": 824,
+      "ChararacterRegionId": 896,
+      "CloudEditCameraCoordinateFrame": 848,
+      "CloudEditPlayerActive": 1024,
+      "Creator": 163067680,
+      "DataComplexityLimit": 944,
+      "DataReady": 1025,
+      "DevEnableMouseLock": 1026,
+      "DisplayName": 288,
+      "FollowUserId": 832,
+      "GameplayPaused": 1027,
+      "HasRobloxSubscription": 1028,
+      "HasVerifiedBadge": 1029,
+      "HealthDisplayDistance": 976,
+      "InputLatency": 980,
+      "InternalCharacterAppearanceLoaded": 1030,
+      "InternalSpawnEffectPlayed": 1031,
+      "LocalPlayer": 280,
+      "LocaleId": 1936,
+      "MaxZoomDistance": 928,
+      "MaximumSimulationRadius": 984,
+      "MinZoomDistance": 932,
+      "ModelInstance": 720,
+      "Mouse": 5008,
+      "NameDisplayDistance": 992,
+      "NeedRegionalFallback": 1032,
+      "Neutral": 1033,
+      "RawJoinData": 416,
+      "SimulationRadius": 1000,
+      "Team": 784,
+      "TeamColor": 1004,
+      "Teleported": 1034,
+      "TeleportedIn": 1035,
+      "TypeDescriptorRva": 144321920,
+      "User": 160,
+      "UserId": 184,
+      "VREnabled": 1037,
+      "VTableRva": 123997608,
+      "VoiceChatVolume": 1016
+    },
+    "PlayerConfigurer": {
+      "Pointer": 162880768
+    },
+    "PlayerEmulatorService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163524688,
+      "TypeDescriptorRva": 143674680,
+      "VTableRva": 122855064
+    },
+    "PlayerGui": {
+      "BaseClassRva": 144018168,
+      "Creator": 162953968,
+      "TypeDescriptorRva": 144018376,
+      "VTableRva": 123307288
+    },
+    "PlayerHydrationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163074576,
+      "TypeDescriptorRva": 144285888,
+      "VTableRva": 123840256
+    },
+    "PlayerMouse": {
+      "Icon": 176,
+      "Workspace": 312
+    },
+    "PlayerScripts": {
+      "BaseClassRva": 142033784,
+      "Creator": 163067088,
+      "TypeDescriptorRva": 144322928,
+      "VTableRva": 124002056
+    },
+    "Players": {
+      "BaseClassRva": 142231320,
+      "LocalPlayer": 280,
+      "TypeDescriptorRva": 144321528,
+      "VTableRva": 123996256
+    },
+    "PointLight": {
+      "BaseClassRva": 144312432,
+      "Creator": 163170080,
+      "TypeDescriptorRva": 144312528,
+      "VTableRva": 123966880
+    },
+    "PointsService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163169488,
+      "TypeDescriptorRva": 144193688,
+      "VTableRva": 123627136
+    },
+    "PolicyService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163524096,
+      "TypeDescriptorRva": 143673112,
+      "VTableRva": 122853584
+    },
+    "Pose": {
+      "BaseClassRva": 142166728,
+      "CFrame": 184,
+      "Creator": 162892624,
+      "TypeDescriptorRva": 142166608,
+      "VTableRva": 121652256
+    },
+    "PoseBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142166728,
+      "VTableRva": 121652872
+    },
+    "Primitive": {
+      "AssemblyAngularVelocity": 236,
+      "AssemblyLinearVelocity": 224,
+      "Geometry": 528,
+      "Material": 598,
+      "MaterialType": 598,
+      "Orientation": 176,
+      "Owner": 544,
+      "Position": 212,
+      "Rotation": 176,
+      "Size": 452,
+      "Validate": 6
+    },
+    "PrimitiveFlags": {
+      "Anchored": 2,
+      "CanCollide": 8,
+      "CanQuery": 32,
+      "CanTouch": 16
+    },
+    "ProceduralBehaviorSchedulerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163168896,
+      "TypeDescriptorRva": 144193480,
+      "VTableRva": 123625144
+    },
+    "ProceduralModel": {
+      "BaseClassRva": 142550368,
+      "Creator": 163168224,
+      "Dirty": 892,
+      "TypeDescriptorRva": 144192984,
+      "VTableRva": 123623936
+    },
+    "PropertyDescriptor": {
+      "Accessor": 184,
+      "Getter": 8,
+      "Name": 8,
+      "Owner": 48,
+      "Setter": 16
+    },
+    "ProximityPrompt": {
+      "ActionText": 152,
+      "BaseClassRva": 142033784,
+      "Creator": 163166960,
+      "Enabled": 318,
+      "GamepadKeyCode": 292,
+      "HoldDuration": 296,
+      "InputHoldBegin": 62247248,
+      "InputHoldEnd": 62247472,
+      "KeyCode": 300,
+      "MaxActivationDistance": 304,
+      "MaxIndicatorDistance": 308,
+      "ObjectText": 216,
+      "RequiresLineOfSight": 319,
+      "TypeDescriptorRva": 144192504,
+      "VTableRva": 123620904
+    },
+    "ProximityPromptService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163166368,
+      "Enabled": 208,
+      "MaxIndicatorsVisible": 200,
+      "MaxPromptsVisible": 204,
+      "TypeDescriptorRva": 144192288,
+      "VTableRva": 123619632
+    },
+    "PyramidHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163164512,
+      "Sides": 408,
+      "Size": 412,
+      "TypeDescriptorRva": 144175280,
+      "VTableRva": 123526648
+    },
+    "RBXtransport": {
+      "AppRTTI": 130957216,
+      "ClientDestructor": 73319680,
+      "ClientRtti": 131637968,
+      "ClientVTable": 123835064
+    },
+    "RakNet": {
+      "Connect": 52608256,
+      "ConvertItemEnumToString": 81468560,
+      "DeallocatePacket": 52758128,
+      "Receive": 52625248,
+      "Send": 52623680,
+      "Shutdown": 52608656,
+      "Startup": 52597808,
+      "VTableRva": 123406992
+    },
+    "Raycast": {
+      "BoundDescName": 8,
+      "RaycastBoundDesc": 145561264,
+      "RaycastBoundFn": 176,
+      "RaycastBoundFnRva": 11011952,
+      "RaycastDescriptorRva": 145561264,
+      "SphereCast": 11013472
+    },
+    "RbxAnalyticsService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163511680,
+      "TypeDescriptorRva": 143562432,
+      "VTableRva": 122788184
+    },
+    "RecommendationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164024064,
+      "TypeDescriptorRva": 144424848,
+      "VTableRva": 124216216
+    },
+    "Reflection": {
+      "BoundFn": 176,
+      "ClassBase": 440,
+      "ClassDescCreatable": 452,
+      "CreatorTable": 163597144,
+      "DescName": 8,
+      "DescOwner": 48,
+      "EntryValue": 8,
+      "FuncAdjust": 184,
+      "TableEmpty": 0,
+      "TableEnd": 8,
+      "TableStart": 0,
+      "TableStride": 16,
+      "TupleCtrlVtable": 121838904
+    },
+    "RegionNode": {
+      "Key": 16,
+      "SlotStride": 16,
+      "Slots": 104
+    },
+    "RegionSlot": {
+      "Entry": 8
+    },
+    "RemoteEvent": {
+      "BaseClassRva": 144247920,
+      "Creator": 163161536,
+      "FireServer": 66992944,
+      "InstanceArgumentMeta0": 163597392,
+      "InstanceArgumentMeta1": 162744072,
+      "OnClientEvent": 66989088,
+      "OnServerEvent": 66989008,
+      "TypeDescriptorRva": 144250248,
+      "VTableRva": 123797680
+    },
+    "RemoteFunction": {
+      "BaseClassRva": 142033784,
+      "Creator": 163160944,
+      "InvokeServer": 67482320,
+      "OnClientInvoke": 67484192,
+      "TypeDescriptorRva": 144250200,
+      "VTableRva": 123796448
+    },
+    "RemoteSpy": {
+      "RemoteEventVTableRva": 123797680
+    },
+    "RenderJob": {
+      "FakeDataModel": 56,
+      "FrameDt": 192,
+      "FrameDtAlt": 184,
+      "RealDataModel": 496,
+      "RenderView": 480
+    },
+    "RenderView": {
+      "DeviceD3D11": 16,
+      "LightingValid": 0,
+      "RenderValid": 0,
+      "SkyValid": 653,
+      "SkyboxValid": 653,
+      "VisualEngine": 32
+    },
+    "RenderingTest": {
+      "BaseClassRva": 142033784,
+      "Creator": 163160352,
+      "Description": 160,
+      "PerfTest": 292,
+      "ShouldSkip": 293,
+      "Ticket": 192,
+      "TypeDescriptorRva": 142060224,
+      "VTableRva": 123618152
+    },
+    "ReplicatedFirst": {
+      "BaseClassRva": 142231320,
+      "Creator": 163159760,
+      "TypeDescriptorRva": 144191856,
+      "VTableRva": 123616648
+    },
+    "ReplicatedStorage": {
+      "BaseClassRva": 142231320,
+      "Creator": 163079408,
+      "TypeDescriptorRva": 144327264,
+      "VTableRva": 124017552
+    },
+    "ReverbSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163367616,
+      "Density": 228,
+      "Diffusion": 232,
+      "TypeDescriptorRva": 144367704,
+      "VTableRva": 124093360,
+      "WetLevel": 240
+    },
+    "RigidConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162999360,
+      "TypeDescriptorRva": 142557352,
+      "VTableRva": 122025776
+    },
+    "RobloxReplicatedStorage": {
+      "BaseClassRva": 142231320,
+      "Creator": 163078816,
+      "TypeDescriptorRva": 144327064,
+      "VTableRva": 124016224
+    },
+    "RobloxServerStorage": {
+      "BaseClassRva": 142231320,
+      "Creator": 163078224,
+      "TypeDescriptorRva": 144326848,
+      "VTableRva": 124014912
+    },
+    "RobloxString": {
+      "Size": 16,
+      "SsoCapacity": 15
+    },
+    "RocketPropulsion": {
+      "Active": 696,
+      "BaseClassRva": 142061736,
+      "CartoonFactor": 664,
+      "Creator": 162998688,
+      "MaxSpeed": 668,
+      "MaxThrust": 672,
+      "TargetRadius": 676,
+      "ThrustD": 680,
+      "ThrustP": 684,
+      "TurnD": 688,
+      "TypeDescriptorRva": 144310368,
+      "VTableRva": 123941400
+    },
+    "RodConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162998096,
+      "LimitAngle0": 348,
+      "LimitAngle1": 352,
+      "LimitsEnabled": 360,
+      "TypeDescriptorRva": 142557056,
+      "VTableRva": 122023576
+    },
+    "RopeConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162997504,
+      "Restitution": 348,
+      "Thickness": 352,
+      "TypeDescriptorRva": 142556776,
+      "VTableRva": 122021624,
+      "WinchResponsiveness": 360,
+      "WinchSpeed": 364,
+      "WinchTarget": 368
+    },
+    "RtMessagingService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163414944,
+      "TypeDescriptorRva": 143790816,
+      "VTableRva": 123013352
+    },
+    "RunService": {
+      "BaseClassRva": 142231320,
+      "HeartbeatFPS": 200,
+      "HeartbeatTask": 216,
+      "TypeDescriptorRva": 144243008,
+      "VTableRva": 123774064
+    },
+    "RunningAverageItemDouble": {
+      "BaseClassRva": 142903848,
+      "TypeDescriptorRva": 144186136,
+      "VTableRva": 123582448
+    },
+    "RunningAverageItemInt": {
+      "BaseClassRva": 142903848,
+      "TypeDescriptorRva": 144185336,
+      "VTableRva": 123581808
+    },
+    "RuntimeContentService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163154928,
+      "TypeDescriptorRva": 144246896,
+      "VTableRva": 123779216
+    },
+    "RuntimeScriptService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143364376,
+      "VTableRva": 122654440
+    },
+    "SafetyService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163413744,
+      "TypeDescriptorRva": 143877536,
+      "VTableRva": 123138944
+    },
+    "ScreenGui": {
+      "BaseClassRva": 143545952,
+      "ClipToDeviceSafeArea": 1300,
+      "Creator": 162952784,
+      "DisplayOrder": 1288,
+      "IgnoresTitleBarReservation": 1301,
+      "OnTopOfCoreBlur": 1302,
+      "ScreenInsets": 1296,
+      "TypeDescriptorRva": 144019128,
+      "VTableRva": 123317800,
+      "ZIndexBehavior": 604
+    },
+    "ScreenshotHud": {
+      "BaseClassRva": 142033784,
+      "CloseButtonPosition": 216,
+      "TypeDescriptorRva": 144190448,
+      "VTableRva": 123610216
+    },
+    "Script": {
+      "BaseClassRva": 143853984,
+      "ByteCode": 376,
+      "Creator": 163410704,
+      "GUID": 184,
+      "Hash": 392,
+      "Source": 368,
+      "TypeDescriptorRva": 143855664,
+      "VTableRva": 123105784
+    },
+    "ScriptContext": {
+      "BaseClassRva": 142231320,
+      "Creator": 163413152,
+      "RequireBypass": 0,
+      "Resume": 34512848,
+      "TypeDescriptorRva": 143854024,
+      "VTable": 123101592,
+      "VTableRva": 123101592
+    },
+    "ScriptProfilerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163411296,
+      "TypeDescriptorRva": 143855888,
+      "VTableRva": 123107192
+    },
+    "ScriptRegistrationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163410112,
+      "TypeDescriptorRva": 143855608,
+      "VTableRva": 123103560
+    },
+    "ScriptService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143349136,
+      "VTableRva": 122645552
+    },
+    "ScrollingFrame": {
+      "BaseClassRva": 144009440,
+      "CanvasPosition": 1852,
+      "Creator": 162952192,
+      "ScrollRate": 1900,
+      "SmoothScroll": 1917,
+      "TypeDescriptorRva": 144018744,
+      "VTableRva": 123311696
+    },
+    "Seat": {
+      "BaseClassRva": 142555568,
+      "Creator": 162995056,
+      "Occupant": 512,
+      "TypeDescriptorRva": 142556600,
+      "VTableRva": 122018768
+    },
+    "Selection": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 142060040,
+      "VTableRva": 123484592
+    },
+    "SelectionBox": {
+      "BaseClassRva": 144190400,
+      "Creator": 163151952,
+      "StudioSelectionBox": 260,
+      "SurfaceColor3": 240,
+      "SurfaceTransparency": 256,
+      "TypeDescriptorRva": 144190232,
+      "VTableRva": 123608752
+    },
+    "SelectionLasso": {
+      "BaseClassRva": 144021536,
+      "TypeDescriptorRva": 144189960,
+      "VTableRva": 123606192
+    },
+    "SelectionPointLasso": {
+      "BaseClassRva": 144189960,
+      "Creator": 163150016,
+      "Point": 248,
+      "TypeDescriptorRva": 144189760,
+      "VTableRva": 123603624
+    },
+    "SelectionSphere": {
+      "BaseClassRva": 144173976,
+      "Creator": 163148736,
+      "SurfaceColor3": 240,
+      "TypeDescriptorRva": 144189520,
+      "VTableRva": 123601112
+    },
+    "SensorBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142556344,
+      "VTableRva": 122014136
+    },
+    "ServiceProvider": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142048952,
+      "VTableRva": 123424024
+    },
+    "SessionService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163038288,
+      "TypeDescriptorRva": 142575024,
+      "VTableRva": 122143304
+    },
+    "SharedTableRegistry": {
+      "BaseClassRva": 142231320,
+      "Creator": 163408272,
+      "TypeDescriptorRva": 143855296,
+      "VTableRva": 123102888
+    },
+    "Shirt": {
+      "BaseClassRva": 143790048,
+      "Creator": 163407088,
+      "TypeDescriptorRva": 143790088,
+      "VTableRva": 123009792
+    },
+    "ShirtGraphic": {
+      "BaseClassRva": 143790656,
+      "Creator": 163407680,
+      "TypeDescriptorRva": 143790488,
+      "VTableRva": 123012064
+    },
+    "Signals": {
+      "Disconnect": 33390688,
+      "FireMouseClick": 248,
+      "FireMouseHoverEnter": 264,
+      "FireMouseHoverLeave": 272,
+      "FireRightMouseClick": 256,
+      "IsLegalSendEvent": 74657248
+    },
+    "SkateboardController": {
+      "BaseClassRva": 144169592,
+      "Creator": 163145776,
+      "Throttle": 260,
+      "TypeDescriptorRva": 144311360,
+      "VTableRva": 123956704
+    },
+    "SkateboardPlatform": {
+      "BaseClassRva": 142555568,
+      "Creator": 162993712,
+      "Steer": 532,
+      "Throttle": 536,
+      "TypeDescriptorRva": 142556080,
+      "VTableRva": 122011464
+    },
+    "Skin": {
+      "BaseClassRva": 143790656,
+      "Creator": 163406496,
+      "SkinColor": 168,
+      "TypeDescriptorRva": 143790416,
+      "VTableRva": 123009120
+    },
+    "Sky": {
+      "BaseClassRva": 142033784,
+      "CelestialBodiesShown": 568,
+      "Creator": 163145184,
+      "DrawAdv": 70277290,
+      "DrawCubeCallB": 70240313,
+      "DrawSkyEnv": 70275024,
+      "MoonAngularSize": 556,
+      "MoonTextureId": 176,
+      "SkyboxBk": 224,
+      "SkyboxDn": 272,
+      "SkyboxFt": 320,
+      "SkyboxLf": 368,
+      "SkyboxOrientation": 544,
+      "SkyboxRt": 416,
+      "SkyboxUp": 464,
+      "StarCount": 560,
+      "SunAngularSize": 564,
+      "SunTextureId": 512,
+      "TypeDescriptorRva": 144312984,
+      "VTableRva": 123972664
+    },
+    "SlimAnimationReplicationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163143920,
+      "TypeDescriptorRva": 144188096,
+      "VTableRva": 123593376
+    },
+    "SlimContentProvider": {
+      "BaseClassRva": 143558984,
+      "Creator": 163509904,
+      "TypeDescriptorRva": 143559200,
+      "VTableRva": 122783928
+    },
+    "SlimReplicationService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163142736,
+      "TypeDescriptorRva": 144187592,
+      "VTableRva": 123590856
+    },
+    "Smoke": {
+      "BaseClassRva": 142033784,
+      "Color": 160,
+      "Creator": 163141552,
+      "Enabled": 192,
+      "Opacity": 180,
+      "RiseVelocity": 184,
+      "Size": 188,
+      "TimeScale": 176,
+      "TypeDescriptorRva": 144312872,
+      "VTableRva": 123970800
+    },
+    "SmoothClusterGeometry": {
+      "GridOld": 72,
+      "RegionCount": 184,
+      "Regions": 176
+    },
+    "Snap": {
+      "BaseClassRva": 142564312,
+      "Creator": 162992512,
+      "TypeDescriptorRva": 142564240,
+      "VTableRva": 122093592
+    },
+    "SocialService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163140368,
+      "TypeDescriptorRva": 144249816,
+      "VTableRva": 123792664
+    },
+    "SolidModelContentProvider": {
+      "BaseClassRva": 143558984,
+      "TypeDescriptorRva": 144170416,
+      "VTableRva": 123494120
+    },
+    "Sound": {
+      "AcousticSimulationEnabled": 276,
+      "BaseClassRva": 142033784,
+      "Creator": 163365744,
+      "IsPlaying": 280,
+      "LoopRegion": 232,
+      "Looped": 277,
+      "MaxDistance": 256,
+      "MinDistance": 260,
+      "PlayOnRemove": 278,
+      "PlaybackRegion": 240,
+      "PlaybackRegionsEnabled": 279,
+      "PlaybackSpeed": 252,
+      "Playing": 280,
+      "RollOffMaxDistance": 256,
+      "RollOffMinDistance": 260,
+      "SoundGroup": 208,
+      "SoundId": 176,
+      "TimePositionReplicator": 224,
+      "TypeDescriptorRva": 144365896,
+      "VTableRva": 124088768,
+      "Volume": 272
+    },
+    "SoundGroup": {
+      "BaseClassRva": 142033784,
+      "Creator": 163366432,
+      "TypeDescriptorRva": 144368280,
+      "VTableRva": 124107408
+    },
+    "SoundService": {
+      "AcousticSimulationEnabled": 352,
+      "BaseClassRva": 142231320,
+      "Creator": 163139056,
+      "DiffractionEnabled": 353,
+      "DistanceFactor": 332,
+      "DopplerScale": 336,
+      "IsNewExpForAudioApiByDefault": 354,
+      "ListenerCFrame": 264,
+      "OcclusionEnabled": 355,
+      "RespectFilteringEnabled": 356,
+      "ReverbEnabled": 357,
+      "RolloffScale": 344,
+      "TypeDescriptorRva": 144365304,
+      "VTableRva": 124087040
+    },
+    "Sparkles": {
+      "BaseClassRva": 142033784,
+      "Creator": 163138464,
+      "Enabled": 180,
+      "SparkleColor": 160,
+      "TimeScale": 176,
+      "TypeDescriptorRva": 144186360,
+      "VTableRva": 123586296
+    },
+    "SpawnLocation": {
+      "AllowTeamChangeOnTouch": 472,
+      "BaseClassRva": 142555568,
+      "Creator": 162991920,
+      "Duration": 464,
+      "Enabled": 372,
+      "ForcefieldDuration": 464,
+      "Neutral": 474,
+      "TeamColor": 468,
+      "TypeDescriptorRva": 142555640,
+      "VTableRva": 122001968
+    },
+    "SpawnerService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 142555216,
+      "VTableRva": 122003128
+    },
+    "SpecialMesh": {
+      "BaseClassRva": 144293256,
+      "Creator": 163049616,
+      "MeshId": 224,
+      "Offset": 160,
+      "Scale": 172,
+      "TypeDescriptorRva": 144293504,
+      "VTableRva": 123860792
+    },
+    "SphereHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163137264,
+      "DoubleSided": 408,
+      "TypeDescriptorRva": 144175336,
+      "VTableRva": 123520608
+    },
+    "SpotLight": {
+      "BaseClassRva": 144312432,
+      "Creator": 163136672,
+      "TypeDescriptorRva": 144312704,
+      "VTableRva": 123967544
+    },
+    "SpringConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162991328,
+      "Damping": 348,
+      "FreeLength": 352,
+      "MaxLength": 360,
+      "MinLength": 364,
+      "Radius": 368,
+      "Stiffness": 372,
+      "Thickness": 376,
+      "TypeDescriptorRva": 142555080,
+      "VTableRva": 121998096
+    },
+    "StarterCharacterScripts": {
+      "BaseClassRva": 144322744,
+      "Creator": 163098080,
+      "TypeDescriptorRva": 144322536,
+      "VTableRva": 124000808
+    },
+    "StarterGear": {
+      "BaseClassRva": 142033784,
+      "Creator": 163135488,
+      "TypeDescriptorRva": 144310720,
+      "VTableRva": 123948304
+    },
+    "StarterGui": {
+      "BaseClassRva": 144018168,
+      "ProcessUserInput": 388,
+      "ResetPlayerGuiOnSpawn": 389,
+      "TypeDescriptorRva": 144018496,
+      "VTableRva": 123309392
+    },
+    "StarterPack": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144310896,
+      "VTableRva": 123950048
+    },
+    "StarterPlayer": {
+      "BaseClassRva": 142231320,
+      "CameraMaxZoomDistance": 196,
+      "CameraMinZoomDistance": 200,
+      "CharacterJumpHeight": 208,
+      "CharacterJumpPower": 212,
+      "CharacterMaxSlopeAngle": 216,
+      "CharacterWalkSpeed": 220,
+      "Creator": 163072720,
+      "LoadCharacterAppearance": 287,
+      "TypeDescriptorRva": 144323136,
+      "UserEmotesEnabled": 288,
+      "VTableRva": 124003632
+    },
+    "StarterPlayerScripts": {
+      "BaseClassRva": 142033784,
+      "Creator": 163065744,
+      "TypeDescriptorRva": 144322744,
+      "VTableRva": 124001424
+    },
+    "StateMachineTransitionDefinition": {
+      "BaseClassRva": 142033784,
+      "Creator": 162890160,
+      "TypeDescriptorRva": 142158984,
+      "VTableRva": 121644096
+    },
+    "Stats": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144185952,
+      "VTableRva": 123580552
+    },
+    "StatsItem": {
+      "BaseClassRva": 142903848,
+      "TypeDescriptorRva": 144221416,
+      "VTableRva": 123741312,
+      "Value": 152
+    },
+    "Status": {
+      "BaseClassRva": 142550368,
+      "Creator": 163405312,
+      "TypeDescriptorRva": 143789648,
+      "VTableRva": 123002504
+    },
+    "StringValue": {
+      "BaseClassRva": 142828304,
+      "Creator": 163351424,
+      "TypeDescriptorRva": 144334128,
+      "VTableRva": 124043216
+    },
+    "StudioData": {
+      "BaseClassRva": 142231320,
+      "Creator": 163133072,
+      "EnableScriptCollabByDefaultOnLoad": 176,
+      "TypeDescriptorRva": 144184872,
+      "VTableRva": 123575328
+    },
+    "StyleDerive": {
+      "BaseClassRva": 142033784,
+      "Creator": 163546816,
+      "Index": 176,
+      "Priority": 180,
+      "TypeDescriptorRva": 143743384,
+      "VTableRva": 122921072
+    },
+    "StyleLink": {
+      "BaseClassRva": 142033784,
+      "Creator": 163546144,
+      "TypeDescriptorRva": 143743192,
+      "VTableRva": 122919824
+    },
+    "StyleQuery": {
+      "BaseClassRva": 142033784,
+      "Creator": 162950912,
+      "TypeDescriptorRva": 144017472,
+      "VTableRva": 123303272
+    },
+    "StyleRule": {
+      "BaseClassRva": 143742904,
+      "Creator": 163545552,
+      "Index": 344,
+      "Priority": 348,
+      "TypeDescriptorRva": 143743048,
+      "VTableRva": 122918560
+    },
+    "StyleSheet": {
+      "BaseClassRva": 143742904,
+      "Creator": 163544960,
+      "TypeDescriptorRva": 143742576,
+      "VTableRva": 122917264
+    },
+    "StylingService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163544336,
+      "TypeDescriptorRva": 143742368,
+      "VTableRva": 122915960
+    },
+    "SunRaysEffect": {
+      "BaseClassRva": 144172696,
+      "Creator": 163044288,
+      "Enabled": 152,
+      "Intensity": 160,
+      "Spread": 164,
+      "TypeDescriptorRva": 144172432,
+      "VTableRva": 123508936
+    },
+    "SurfaceAppearance": {
+      "AlphaMode": 472,
+      "BaseClassRva": 142033784,
+      "Color": 448,
+      "ColorMap": 176,
+      "ColorMapContent": 160,
+      "Creator": 163132480,
+      "EmissiveMaskContent": 224,
+      "EmissiveStrength": 476,
+      "EmissiveTint": 460,
+      "MetalnessMap": 272,
+      "NormalMap": 320,
+      "RoughnessMap": 368,
+      "TypeDescriptorRva": 144170784,
+      "VTableRva": 123496584
+    },
+    "SurfaceGui": {
+      "AlwaysOnTop": 1588,
+      "BaseClassRva": 143546088,
+      "CanvasSize": 1544,
+      "ClipsDescendants": 1589,
+      "Creator": 162949648,
+      "LightInfluence": 1560,
+      "MaxDistance": 1564,
+      "ToolPunchThroughDistance": 1580,
+      "TypeDescriptorRva": 144009680,
+      "VTableRva": 123250120,
+      "ZOffset": 1584
+    },
+    "SurfaceGuiBase": {
+      "BaseClassRva": 143545952,
+      "TypeDescriptorRva": 143546088,
+      "VTableRva": 123301888
+    },
+    "SurfaceLight": {
+      "BaseClassRva": 144312432,
+      "Creator": 163131888,
+      "TypeDescriptorRva": 144312264,
+      "VTableRva": 123968160
+    },
+    "SwimController": {
+      "BaseClassRva": 142554760,
+      "Creator": 162990736,
+      "PitchMaxTorque": 204,
+      "PitchSpeedFactor": 208,
+      "RollSpeedFactor": 216,
+      "TypeDescriptorRva": 142554632,
+      "VTableRva": 121995336
+    },
+    "Task": {
+      "Desynchronize": 35297328,
+      "Wait": 35310064
+    },
+    "TaskScheduler": {
+      "Creator": 163130688,
+      "JobEnd": 208,
+      "JobName": 24,
+      "JobStart": 200,
+      "MaxFPS": 176,
+      "Pointer": 163719928
+    },
+    "Team": {
+      "BaseClassRva": 142033784,
+      "BrickColor": 160,
+      "Creator": 163129504,
+      "TeamColor": 160,
+      "TypeDescriptorRva": 144166856,
+      "VTableRva": 123482664
+    },
+    "Teams": {
+      "BaseClassRva": 142231320,
+      "Creator": 163128912,
+      "TypeDescriptorRva": 144165472,
+      "VTableRva": 123478104
+    },
+    "TechniqueArray": {
+      "BeginOffset": 0,
+      "EndOffset": 8,
+      "EntryStride": 136
+    },
+    "TelemetryService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164304928,
+      "TypeDescriptorRva": 144524080,
+      "VTableRva": 124325688
+    },
+    "TeleportOptions": {
+      "BaseClassRva": 142033784,
+      "Creator": 163127712,
+      "ForcePublicServer": 280,
+      "TypeDescriptorRva": 142891312,
+      "VTableRva": 122337576
+    },
+    "TeleportService": {
+      "BaseClassRva": 142231320,
+      "CustomizedTeleportUI": 176,
+      "TypeDescriptorRva": 144247696,
+      "VTableRva": 123785048
+    },
+    "TemporaryCageMeshProvider": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 143789496,
+      "VTableRva": 123001576
+    },
+    "Terrain": {
+      "BaseClassRva": 142552728,
+      "Creator": 163095712,
+      "Decoration": 560,
+      "ExpandedTerrainResolved": 561,
+      "GrassLength": 536,
+      "MaterialColors": 1256,
+      "TypeDescriptorRva": 144247392,
+      "VTableRva": 123783904,
+      "WaterColor": 520,
+      "WaterReflectance": 544,
+      "WaterTransparency": 548,
+      "WaterWaveSize": 552,
+      "WaterWaveSpeed": 556
+    },
+    "TerrainDetail": {
+      "BaseClassRva": 142033784,
+      "ColorMapContent": 160,
+      "Creator": 163097488,
+      "EmissiveMaskContent": 208,
+      "EmissiveStrength": 460,
+      "EmissiveTint": 448,
+      "MetalnessMapContent": 256,
+      "NormalMapContent": 304,
+      "RoughnessMapContent": 352,
+      "StudsPerTile": 472,
+      "TypeDescriptorRva": 144178672,
+      "VTableRva": 123542728
+    },
+    "TerrainGrid": {
+      "Grid": 632,
+      "MapHead": 48,
+      "MapSize": 56,
+      "NodeKey": 16,
+      "NodeNext": 0,
+      "NodeOctMask": 140,
+      "NodeRowIndices": 32,
+      "NodeRows": 40,
+      "NodeStride": 48,
+      "SharedRowsRva": 159251696
+    },
+    "TerrainRegion": {
+      "BaseClassRva": 142033784,
+      "Creator": 163094528,
+      "TypeDescriptorRva": 144178544,
+      "VTableRva": 123540856
+    },
+    "TestService": {
+      "AutoRuns": 248,
+      "BaseClassRva": 142231320,
+      "Creator": 163121680,
+      "ErrorCount": 232,
+      "NumberOfPlayers": 236,
+      "TypeDescriptorRva": 144249640,
+      "VTableRva": 123791128
+    },
+    "TextBox": {
+      "BaseClassRva": 144009440,
+      "Confidential": 2905,
+      "ContentText": 2608,
+      "Creator": 162949056,
+      "HasFocus": 2906,
+      "LocalizationMatchIdentifier": 2640,
+      "LocalizationMatchedSourceText": 2672,
+      "LocalizedPlaceholderText": 2704,
+      "ManualFocusRelease": 2907,
+      "MultiLine": 2908,
+      "OpenTypeFeatures": 2808,
+      "OverlayNativeInput": 2909,
+      "ShouldEmitReturnEvents": 2911,
+      "ShouldEmitTabEvents": 2912,
+      "ShouldEmitUpAndDownArrowEvents": 2913,
+      "TextScaled": 2917,
+      "TypeDescriptorRva": 144009640,
+      "VTableRva": 123246632
+    },
+    "TextBoxService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163120496,
+      "TypeDescriptorRva": 144182448,
+      "VTableRva": 123564144
+    },
+    "TextButton": {
+      "AutoButtonColor": 1708,
+      "BaseClassRva": 144017008,
+      "Confidential": 3492,
+      "ContentText": 3256,
+      "Creator": 162948464,
+      "LineHeight": 3456,
+      "LocalizationMatchIdentifier": 3288,
+      "LocalizationMatchedSourceText": 3320,
+      "LocalizedText": 3352,
+      "MaxVisibleGraphemes": 3460,
+      "Modal": 1709,
+      "OpenTypeFeatures": 3424,
+      "RichText": 3493,
+      "Selected": 1710,
+      "Text": 3384,
+      "TextColor3": 3432,
+      "TextDirection": 3464,
+      "TextScaled": 3495,
+      "TextSize": 3468,
+      "TextStrokeColor3": 3444,
+      "TextStrokeTransparency": 3472,
+      "TextTransparency": 3476,
+      "TextTruncate": 3480,
+      "TextWrapped": 3496,
+      "TextXAlignment": 3484,
+      "TextYAlignment": 3488,
+      "TypeDescriptorRva": 144017352,
+      "VTableRva": 123297552
+    },
+    "TextChannel": {
+      "BaseClassRva": 142033784,
+      "Creator": 163403440,
+      "TypeDescriptorRva": 144455112,
+      "VTableRva": 124264904
+    },
+    "TextChannelWindow": {
+      "BaseClassRva": 144009440,
+      "Creator": 163402768,
+      "IsRendering": 1656,
+      "ShowAvatars": 1657,
+      "TypeDescriptorRva": 144455016,
+      "VTableRva": 124262072
+    },
+    "TextChatCommand": {
+      "BaseClassRva": 142033784,
+      "Creator": 163402176,
+      "TypeDescriptorRva": 144454688,
+      "VTableRva": 124261152
+    },
+    "TextChatConfigurations": {
+      "BaseClassRva": 142033784,
+      "Creator": 163401584,
+      "TypeDescriptorRva": 143339936,
+      "VTableRva": 122637944
+    },
+    "TextChatService": {
+      "BaseClassRva": 142231320,
+      "CreateDefaultTextChannels": 492,
+      "Creator": 163399488,
+      "HasSeenDeprecationDialog": 493,
+      "IsLegacyChatDisabled": 494,
+      "TypeDescriptorRva": 144451760,
+      "VTableRva": 124249096
+    },
+    "TextGenerator": {
+      "BaseClassRva": 142033784,
+      "Creator": 163119312,
+      "Seed": 184,
+      "Temperature": 188,
+      "TopP": 192,
+      "TypeDescriptorRva": 144182096,
+      "VTableRva": 123562248
+    },
+    "TextLabel": {
+      "BaseClassRva": 144009904,
+      "Confidential": 2852,
+      "ContentText": 2616,
+      "Creator": 162946608,
+      "LineHeight": 2816,
+      "LocalizationMatchIdentifier": 2648,
+      "LocalizationMatchedSourceText": 2680,
+      "LocalizedText": 2712,
+      "MaxVisibleGraphemes": 2820,
+      "RichText": 2853,
+      "Text": 2744,
+      "TextColor3": 2792,
+      "TextDirection": 2824,
+      "TextScaled": 2855,
+      "TextSize": 2828,
+      "TextStrokeColor3": 2804,
+      "TextStrokeTransparency": 2832,
+      "TextTransparency": 2836,
+      "TextTruncate": 2840,
+      "TextWrapped": 2856,
+      "TextXAlignment": 2844,
+      "TextYAlignment": 2848,
+      "TypeDescriptorRva": 144010064,
+      "VTableRva": 123255376
+    },
+    "TextService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144015640,
+      "VTableRva": 123293104
+    },
+    "TextSource": {
+      "BaseClassRva": 142033784,
+      "CanSend": 224,
+      "Creator": 163398896,
+      "TypeDescriptorRva": 142060136,
+      "UserId": 216,
+      "VTableRva": 124245840
+    },
+    "Texture": {
+      "BaseClassRva": 144311632,
+      "Color3": 264,
+      "Creator": 163118720,
+      "OffsetStudsV": 732,
+      "StudsPerTileU": 736,
+      "TypeDescriptorRva": 144311792,
+      "VTableRva": 123960760
+    },
+    "Textures": {
+      "Decal_Texture": 456,
+      "Texture_Texture": 456
+    },
+    "ThirdPartyUserService": {
+      "BaseClassRva": 142231320,
+      "HasActiveUser": 176,
+      "TypeDescriptorRva": 144291648,
+      "VTableRva": 123848656
+    },
+    "TimerService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163117520,
+      "TypeDescriptorRva": 144171224,
+      "VTableRva": 123500888
+    },
+    "Tool": {
+      "Activate": 61181216,
+      "BaseClassRva": 143164384,
+      "CanBeDropped": 1200,
+      "Creator": 163116896,
+      "Deactivate": 61181392,
+      "Enabled": 1201,
+      "Grip": 1188,
+      "GripPos": 1188,
+      "ManualActivationOnly": 1202,
+      "RequiresHandle": 1203,
+      "TextureId": 856,
+      "Tooltip": 1120,
+      "TypeDescriptorRva": 144171024,
+      "VTableRva": 123499456
+    },
+    "Torque": {
+      "BaseClassRva": 142553520,
+      "Creator": 162990144,
+      "Torque": 344,
+      "TypeDescriptorRva": 142554488,
+      "VTableRva": 121992728
+    },
+    "TorsionSpringConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162989552,
+      "Damping": 348,
+      "MaxAngle": 352,
+      "Radius": 360,
+      "Restitution": 364,
+      "Stiffness": 368,
+      "TypeDescriptorRva": 142554288,
+      "VTableRva": 121991736
+    },
+    "TotalCountTimeIntervalItem": {
+      "BaseClassRva": 142903848,
+      "TypeDescriptorRva": 144185624,
+      "VTableRva": 123581168
+    },
+    "TouchInputService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144300184,
+      "VTableRva": 123882568
+    },
+    "TouchTransmitter": {
+      "BaseClassRva": 142033784,
+      "Creator": 163115712,
+      "TypeDescriptorRva": 144298920,
+      "VTableRva": 123879216
+    },
+    "TraceRouteService": {
+      "BaseClassRva": 142231320,
+      "Creator": 164031504,
+      "TypeDescriptorRva": 144419056,
+      "VTableRva": 124210032
+    },
+    "TrackerLodController": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 143788776,
+      "VTableRva": 123000304
+    },
+    "Trail": {
+      "BaseClassRva": 142033784,
+      "Color": 288,
+      "Creator": 163064864,
+      "FaceCamera": 461,
+      "Transparency": 160,
+      "TypeDescriptorRva": 144312040,
+      "VTableRva": 123963008,
+      "WidthScale": 224
+    },
+    "TremoloSoundEffect": {
+      "BaseClassRva": 144367200,
+      "Creator": 163364560,
+      "Duty": 228,
+      "Frequency": 232,
+      "TypeDescriptorRva": 144367256,
+      "VTableRva": 124092600
+    },
+    "TriangleMesh": {
+      "Data": 32
+    },
+    "TriangleMeshData": {
+      "CompoundShape": 0
+    },
+    "TriangleMeshPart": {
+      "BaseClassRva": 142552728,
+      "TypeDescriptorRva": 142553984,
+      "VTableRva": 121989432
+    },
+    "Tuple": {
+      "Size": 48
+    },
+    "TweenService": {
+      "BaseClassRva": 142231320,
+      "TypeDescriptorRva": 144455456,
+      "VTableRva": 124267624
+    },
+    "UIAspectRatioConstraint": {
+      "BaseClassRva": 144012912,
+      "Creator": 162945344,
+      "TypeDescriptorRva": 144015488,
+      "VTableRva": 123289952
+    },
+    "UIBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 144012528,
+      "VTableRva": 123288656
+    },
+    "UIBlur": {
+      "BaseClassRva": 144013112,
+      "Creator": 162944144,
+      "TypeDescriptorRva": 144015224,
+      "VTableRva": 123287408
+    },
+    "UIComponent": {
+      "BaseClassRva": 144012528,
+      "TypeDescriptorRva": 144013112,
+      "VTableRva": 123286144
+    },
+    "UIConstraint": {
+      "BaseClassRva": 144013112,
+      "TypeDescriptorRva": 144012912,
+      "VTableRva": 123284888
+    },
+    "UICorner": {
+      "BaseClassRva": 144013112,
+      "CornerRadius": 0,
+      "Creator": 162942336,
+      "TypeDescriptorRva": 144015184,
+      "VTableRva": 123283624
+    },
+    "UIDragDetector": {
+      "BaseClassRva": 144013112,
+      "Creator": 162941584,
+      "DragAxis": 400,
+      "DragRotation": 416,
+      "DragUDim2": 336,
+      "Enabled": 448,
+      "MaxDragAngle": 428,
+      "MaxDragTranslation": 352,
+      "MinDragAngle": 432,
+      "MinDragTranslation": 368,
+      "Selectable": 449,
+      "SelectionModeDragSpeed": 384,
+      "SelectionModeRotateSpeed": 440,
+      "TypeDescriptorRva": 144392184,
+      "VTableRva": 124169000
+    },
+    "UIDragDetectorService": {
+      "BaseClassRva": 142231320,
+      "Creator": 162940992,
+      "TypeDescriptorRva": 144391736,
+      "VTableRva": 124168040
+    },
+    "UIFlexItem": {
+      "BaseClassRva": 144013112,
+      "Creator": 162940400,
+      "TypeDescriptorRva": 144014936,
+      "VTableRva": 123282344
+    },
+    "UIGradient": {
+      "BaseClassRva": 144013112,
+      "Creator": 162939808,
+      "TypeDescriptorRva": 144014848,
+      "VTableRva": 123281080
+    },
+    "UIGridLayout": {
+      "BaseClassRva": 144013296,
+      "Creator": 162939216,
+      "TypeDescriptorRva": 144014728,
+      "VTableRva": 123279800
+    },
+    "UIGridStyleLayout": {
+      "BaseClassRva": 144013552,
+      "TypeDescriptorRva": 144013296,
+      "VTableRva": 123278456
+    },
+    "UILayout": {
+      "BaseClassRva": 144013112,
+      "TypeDescriptorRva": 144013552,
+      "VTableRva": 123362664
+    },
+    "UIListLayout": {
+      "BaseClassRva": 144013296,
+      "Creator": 162937440,
+      "TypeDescriptorRva": 144014600,
+      "VTableRva": 123276480
+    },
+    "UIPadding": {
+      "BaseClassRva": 144013112,
+      "Creator": 162936848,
+      "PaddingLeft": 184,
+      "PaddingRight": 192,
+      "PaddingTop": 200,
+      "TypeDescriptorRva": 144014392,
+      "VTableRva": 123275160
+    },
+    "UIPageLayout": {
+      "BaseClassRva": 144013296,
+      "Creator": 162936176,
+      "TouchInputEnabled": 360,
+      "TweenTime": 352,
+      "TypeDescriptorRva": 144014312,
+      "VTableRva": 123274512
+    },
+    "UIScale": {
+      "BaseClassRva": 144013112,
+      "Creator": 162935584,
+      "TypeDescriptorRva": 144014136,
+      "VTableRva": 123272568
+    },
+    "UIShadow": {
+      "BaseClassRva": 144013112,
+      "Creator": 162934992,
+      "Enabled": 240,
+      "Inset": 241,
+      "ShowBehindParent": 242,
+      "TypeDescriptorRva": 144013848,
+      "VTableRva": 123271936,
+      "ZIndex": 236
+    },
+    "UISizeConstraint": {
+      "BaseClassRva": 144012912,
+      "Creator": 162934400,
+      "TypeDescriptorRva": 144013712,
+      "VTableRva": 123270016
+    },
+    "UIStroke": {
+      "BaseClassRva": 144013112,
+      "Creator": 162933808,
+      "Enabled": 232,
+      "Thickness": 220,
+      "Transparency": 224,
+      "TypeDescriptorRva": 144013592,
+      "VTableRva": 123269360,
+      "ZIndex": 228
+    },
+    "UITableLayout": {
+      "BaseClassRva": 144013296,
+      "Creator": 162933216,
+      "FillEmptySpaceColumns": 348,
+      "TypeDescriptorRva": 144013152,
+      "VTableRva": 123268016
+    },
+    "UITextSizeConstraint": {
+      "BaseClassRva": 144012912,
+      "Creator": 162932624,
+      "MinTextSize": 180,
+      "TypeDescriptorRva": 144012864,
+      "VTableRva": 123266656
+    },
+    "UnionOperation": {
+      "AssetId": 784,
+      "BaseClassRva": 142561536,
+      "Creator": 163049024,
+      "TypeDescriptorRva": 142561256,
+      "VTableRva": 122052672
+    },
+    "UniversalConstraint": {
+      "BaseClassRva": 142553520,
+      "Creator": 162987776,
+      "LimitsEnabled": 356,
+      "Radius": 348,
+      "Restitution": 352,
+      "TypeDescriptorRva": 142553728,
+      "VTableRva": 121984288
+    },
+    "UserInputService": {
+      "BaseClassRva": 142231320,
+      "BottomBarSize": 176,
+      "Creator": 163057344,
+      "LegacyInputEventsEnabled": 216,
+      "NavBarSize": 184,
+      "RightBarSize": 192,
+      "StatusBarSize": 200,
+      "TouchScreenEnabled": 219,
+      "TypeDescriptorRva": 144298504,
+      "VTableRva": 123875392,
+      "WindowInputState": 656
+    },
+    "UserService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163110784,
+      "TypeDescriptorRva": 144181368,
+      "VTableRva": 123557776
+    },
+    "VRService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163102464,
+      "PointerHitCFrame": 208,
+      "QuestASWState": 287,
+      "QuestDisplayRefreshRate": 276,
+      "TypeDescriptorRva": 144173712,
+      "VRDeviceAvailable": 288,
+      "VRDeviceName": 176,
+      "VREnabled": 289,
+      "VTableRva": 123516392
+    },
+    "Value": {
+      "Value": 160
+    },
+    "ValueBase": {
+      "BaseClassRva": 142033784,
+      "TypeDescriptorRva": 142828304,
+      "VTableRva": 122304816
+    },
+    "Variant": {
+      "MgrBool": 162743528,
+      "MgrDouble": 162744472,
+      "MgrInstance": 162744072,
+      "MgrString": 162743088,
+      "MgrVector3": 162744912,
+      "Size": 80,
+      "Storage": 16,
+      "Type": 0,
+      "TypeBool": 163597712,
+      "TypeDouble": 163598032,
+      "TypeInstance": 163597392,
+      "TypeString": 163598112,
+      "TypeVector3": 163598192
+    },
+    "Vector3Value": {
+      "BaseClassRva": 142828304,
+      "Creator": 163350832,
+      "TypeDescriptorRva": 144334000,
+      "VTableRva": 124041352,
+      "Value": 160
+    },
+    "VectorForce": {
+      "ApplyAtCenterOfMass": 360,
+      "BaseClassRva": 142553520,
+      "Creator": 162987184,
+      "Force": 344,
+      "TypeDescriptorRva": 142553360,
+      "VTableRva": 121983400
+    },
+    "VehicleSeat": {
+      "BaseClassRva": 142552728,
+      "Creator": 162986512,
+      "Disabled": 540,
+      "HeadsUpDisplay": 541,
+      "MaxSpeed": 520,
+      "SteerFloat": 524,
+      "ThrottleFloat": 528,
+      "Torque": 532,
+      "TurnSpeed": 536,
+      "TypeDescriptorRva": 142552264,
+      "VTableRva": 121980888
+    },
+    "VideoCaptureService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163362784,
+      "TypeDescriptorRva": 144338576,
+      "VTableRva": 124064008
+    },
+    "VideoDisplay": {
+      "BaseClassRva": 144009440,
+      "Creator": 163361600,
+      "TileSize": 1832,
+      "TypeDescriptorRva": 144040480,
+      "VTableRva": 123383272,
+      "VideoTransparency": 1884
+    },
+    "VideoFrame": {
+      "BaseClassRva": 144009440,
+      "Creator": 163361008,
+      "Looped": 1760,
+      "RollOffMaxDistance": 1744,
+      "RollOffMinDistance": 1748,
+      "TypeDescriptorRva": 144337616,
+      "VTableRva": 124060424,
+      "VideoContent": 1640,
+      "Volume": 1756
+    },
+    "VideoPlayer": {
+      "BaseClassRva": 142033784,
+      "Creator": 163360416,
+      "TimePosition": 368,
+      "TypeDescriptorRva": 144039904,
+      "VTableRva": 123381840,
+      "VideoContent": 288,
+      "Volume": 388
+    },
+    "VideoScreenCaptureService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163359232,
+      "TypeDescriptorRva": 144038904,
+      "VTableRva": 123377784
+    },
+    "VideoService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163358608,
+      "TypeDescriptorRva": 144336328,
+      "VTableRva": 124058360
+    },
+    "ViewportFrame": {
+      "BaseClassRva": 144009440,
+      "CameraCFrame": 1656,
+      "CameraFieldOfView": 1752,
+      "Creator": 162931952,
+      "CurrentCamera": 1184,
+      "IsMirrored": 1760,
+      "TypeDescriptorRva": 144010312,
+      "VTableRva": 123258288
+    },
+    "Visit": {
+      "BaseClassRva": 142231320,
+      "Creator": 163106016,
+      "TypeDescriptorRva": 144179792,
+      "VTableRva": 123549872
+    },
+    "VisualEngine": {
+      "Dimensions": 2832,
+      "EntityManager": 1936,
+      "FakeDataModel": 2800,
+      "Pointer": 149453048,
+      "RenderView": 3152,
+      "SceneUpdater": 2880,
+      "ShaderList": 128,
+      "ShaderManager": 3000,
+      "ShaderProgram": 40,
+      "ViewMatrix": 432
+    },
+    "VisualizationModeCategory": {
+      "BaseClassRva": 142033784,
+      "Creator": 163105424,
+      "TypeDescriptorRva": 144179648,
+      "VTableRva": 123548640
+    },
+    "VoiceChatInternal": {
+      "BaseClassRva": 142231320,
+      "Creator": 164444416,
+      "TypeDescriptorRva": 144558000,
+      "VTableRva": 124348384
+    },
+    "VoiceChatService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163103648,
+      "EnableDefaultVoice": 492,
+      "TypeDescriptorRva": 144553960,
+      "UseNewAudioApi": 493,
+      "UseNewControlPaths": 494,
+      "UseNewJoinFlow": 495,
+      "UseStreamSwitching": 496,
+      "VTableRva": 124344880,
+      "VoiceChatEnabledForPlaceOnRcc": 497,
+      "VoiceChatEnabledForUniverseOnRcc": 498
+    },
+    "WebViewService": {
+      "BaseClassRva": 142231320,
+      "Creator": 163397664,
+      "TypeDescriptorRva": 144304280,
+      "VTableRva": 123903240
+    },
+    "Weld": {
+      "BaseClassRva": 142564312,
+      "Creator": 162983984,
+      "Part0": 256,
+      "Part1": 272,
+      "TypeDescriptorRva": 142563280,
+      "VTableRva": 122092800
+    },
+    "WeldConstraint": {
+      "BaseClassRva": 142033784,
+      "Creator": 162984576,
+      "Part0": 160,
+      "Part1": 176,
+      "TypeDescriptorRva": 142551072,
+      "VTableRva": 121973656
+    },
+    "WindowInputState": {
+      "CapsLock": 64,
+      "CurrentTextBox": 72
+    },
+    "Wire": {
+      "BaseClassRva": 142033784,
+      "Creator": 163099424,
+      "SourceName": 160,
+      "TargetName": 192,
+      "TypeDescriptorRva": 144312152,
+      "VTableRva": 123965000
+    },
+    "WireframeHandleAdornment": {
+      "BaseClassRva": 144173928,
+      "Creator": 163100096,
+      "Scale": 408,
+      "Thickness": 412,
+      "TypeDescriptorRva": 144175704,
+      "VTableRva": 123523160
+    },
+    "Workspace": {
+      "BaseClassRva": 142550216,
+      "CurrentCamera": 1232,
+      "DistributedGameTime": 1264,
+      "ReadOnlyGravity": 2600,
+      "TypeDescriptorRva": 144242392,
+      "VTableRva": 123770064,
+      "World": 1072
+    },
+    "World": {
+      "FallenPartsDestroyHeight": 652,
+      "Gravity": 664,
+      "worldStepsPerSec": 2296
+    },
+    "WorldModel": {
+      "BaseClassRva": 142550216,
+      "Creator": 162983392,
+      "TypeDescriptorRva": 142550928,
+      "VTableRva": 121971832
+    },
+    "WorldRoot": {
+      "BaseClassRva": 142550368,
+      "RaycastBoundDesc": 145561264,
+      "RaycastBoundFn": 176,
+      "TypeDescriptorRva": 142550216,
+      "VTableRva": 121969472,
+      "VbPtr": 160
+    },
+    "WrapContentProvider": {
+      "BaseClassRva": 143558984,
+      "Creator": 163397072,
+      "TypeDescriptorRva": 143787952,
+      "VTableRva": 122998096
+    },
+    "WrapLayer": {
+      "BaseClassRva": 143781272,
+      "Color": 1016,
+      "Creator": 163395888,
+      "Enabled": 1076,
+      "MaxSize": 1028,
+      "NonUniformScaleContent": 680,
+      "Offset": 1040,
+      "Order": 1060,
+      "Puffiness": 1064,
+      "ReferenceMeshContent": 728,
+      "ReferenceOrigin": 968,
+      "RotateUniformScaleContent": 776,
+      "ShrinkFactor": 1068,
+      "TargetShaping": 1072,
+      "TypeDescriptorRva": 143787504,
+      "VTableRva": 122994968
+    },
+    "WrapTarget": {
+      "BaseClassRva": 143781272,
+      "Color": 680,
+      "Creator": 163395264,
+      "Stiffness": 696,
+      "TypeDescriptorRva": 143787008,
+      "VTableRva": 122992624
+    },
+    "WrapTextureTransfer": {
+      "BaseClassRva": 142033784,
+      "Creator": 163394672,
+      "TypeDescriptorRva": 143786744,
+      "UVMaxBound": 200,
+      "UVMinBound": 208,
+      "VTableRva": 122991072
+    },
+    "btConvexHullShape": {
+      "PointCount": 32,
+      "Points": 40
+    },
+    "btGImpactCompoundShape": {
+      "HullStride": 128,
+      "HullsBegin": 48,
+      "HullsEnd": 56
+    },
+    "global_State": {
+      "mainthread": 488
+    },
+    "lua_State": {
+      "Base": 48,
+      "Ci": 112,
+      "Global": 32,
+      "Stack": 56,
+      "Top": 24,
+      "Tt": 0
+    }
+  }
+}
