@@ -3851,7 +3851,7 @@ namespace Offsets {
         inline constexpr uintptr_t VTableRva = 0x7458048;
     }
     namespace Task {
-        inline constexpr uintptr_t Desynchronize = 0x21A9830;
+        inline constexpr uintptr_t Synchronize = 0x21AAAA0;
         inline constexpr uintptr_t Wait = 0x21AC9F0;
     }
     namespace TaskScheduler {
@@ -3891,6 +3891,7 @@ namespace Offsets {
         inline constexpr uintptr_t BaseClassRva = 0x8774378;
         inline constexpr uintptr_t Creator = 0x9B921A0;
         inline constexpr uintptr_t ForcePublicServer = 0x118;
+        inline constexpr uintptr_t ShouldReserveServer = 0x119;
         inline constexpr uintptr_t TypeDescriptorRva = 0x8845930;
         inline constexpr uintptr_t VTableRva = 0x74AB928;
     }
@@ -3967,6 +3968,7 @@ namespace Offsets {
         inline constexpr uintptr_t ContentText = 0xA30;
         inline constexpr uintptr_t Creator = 0x9B667C0;
         inline constexpr uintptr_t HasFocus = 0xB5A;
+        inline constexpr uintptr_t LineHeight = 0xB28;
         inline constexpr uintptr_t LocalizationMatchIdentifier = 0xA50;
         inline constexpr uintptr_t LocalizationMatchedSourceText = 0xA70;
         inline constexpr uintptr_t LocalizedPlaceholderText = 0xA90;
@@ -4503,6 +4505,7 @@ namespace Offsets {
     namespace VideoPlayer {
         inline constexpr uintptr_t BaseClassRva = 0x8774378;
         inline constexpr uintptr_t Creator = 0x9BCAEA0;
+        inline constexpr uintptr_t PlaybackSpeed = 0x180;
         inline constexpr uintptr_t TimePosition = 0x170;
         inline constexpr uintptr_t TypeDescriptorRva = 0x895DFE0;
         inline constexpr uintptr_t VTableRva = 0x75AA850;

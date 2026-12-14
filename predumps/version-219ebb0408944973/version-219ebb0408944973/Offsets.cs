@@ -9,8 +9,8 @@
 /*  Dumped by       : servyy <3                                 
 /*  Roblox Version  : version-219ebb0408944973
 /*  Dumper Version  : 2.5.1
-/*  Dumped At       : 00:00 15/12/2026
-/*  Total Offsets   : 3599
+/*  Dumped At       : 00:10 15/12/2026
+/*  Total Offsets   : 3602
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -4300,7 +4300,7 @@ namespace Offsets {
     }
 
     public static class Task {
-         public const long Desynchronize = 0x21a9830;
+         public const long Synchronize = 0x21aaaa0;
          public const long Wait = 0x21ac9f0;
     }
 
@@ -4346,6 +4346,7 @@ namespace Offsets {
          public const long BaseClassRva = 0x8774378;
          public const long Creator = 0x9b921a0;
          public const long ForcePublicServer = 0x118;
+         public const long ShouldReserveServer = 0x119;
          public const long TypeDescriptorRva = 0x8845930;
          public const long VTableRva = 0x74ab928;
     }
@@ -4430,6 +4431,7 @@ namespace Offsets {
          public const long ContentText = 0xa30;
          public const long Creator = 0x9b667c0;
          public const long HasFocus = 0xb5a;
+         public const long LineHeight = 0xb28;
          public const long LocalizationMatchIdentifier = 0xa50;
          public const long LocalizationMatchedSourceText = 0xa70;
          public const long LocalizedPlaceholderText = 0xa90;
@@ -5033,6 +5035,7 @@ namespace Offsets {
     public static class VideoPlayer {
          public const long BaseClassRva = 0x8774378;
          public const long Creator = 0x9bcaea0;
+         public const long PlaybackSpeed = 0x180;
          public const long TimePosition = 0x170;
          public const long TypeDescriptorRva = 0x895dfe0;
          public const long VTableRva = 0x75aa850;

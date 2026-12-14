@@ -11,7 +11,7 @@
 /*  Roblox Version  : version-219ebb0408944973
 /*  Dumper Version  : 2.5.1
 /*  Dumped At       : 23:33 14/12/2026 (GMT)
-/*  Total Offsets   : 3599
+/*  Total Offsets   : 3602
 /* -------------------------------------------------------------
 /*  by servyy <3                                                
 /* =============================================================
@@ -19,6 +19,7 @@
 
 #include <cstdint>
 #include <string>
+
 namespace Structs {
     inline std::string ClientVersion = "version-219ebb0408944973";
 
@@ -30,24 +31,24 @@ namespace Structs {
         char pad_2[0x80];
         unsigned int TypeDescriptorRva; // 0x897e4a0
         char pad_3[0x1249c00];
-        uintptr_t Creator; // 0x9bc80a0
+        unsigned __int64 Creator; // 0x9bc80a0
     }; // sizeof = 9bc80a8
 
     struct AccessoryDescription {
         char pad_0[0xa8];
         int AssetId; // 0xa8
-        char pad_1[0x30];
+        char pad_1[0x34];
         unknown Puffiness; // 0xdc
         char pad_2[0x4];
         bool IsLayered; // 0xe0
-        char pad_3[0x7557947];
+        char pad_3[0x7557948];
         unsigned int VTableRva; // 0x7557a28
         char pad_4[0x121c950];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x1ae470];
         unsigned int TypeDescriptorRva; // 0x89227e8
         char pad_6[0x12cb128];
-        uintptr_t Creator; // 0x9bed910
+        unsigned __int64 Creator; // 0x9bed910
     }; // sizeof = 9bed918
 
     struct Accoutrement {
@@ -62,7 +63,7 @@ namespace Structs {
         char pad_4[0x20a0a8];
         unsigned int TypeDescriptorRva; // 0x897e420
         char pad_5[0x1249a30];
-        uintptr_t Creator; // 0x9bc7e50
+        unsigned __int64 Creator; // 0x9bc7e50
     }; // sizeof = 9bc7e58
 
     struct AchievementService {
@@ -73,22 +74,22 @@ namespace Structs {
         char pad_2[0x1e56c0];
         unsigned int TypeDescriptorRva; // 0x8989dd8
         char pad_3[0x12638e8];
-        uintptr_t Creator; // 0x9bed6c0
+        unsigned __int64 Creator; // 0x9bed6c0
     }; // sizeof = 9bed6c8
 
     struct AdPlacement {
         char pad_0[0x118];
         int PlacementId; // 0x118
-        char pad_1[0x8];
+        char pad_1[0xc];
         bool Visible; // 0x124
-        char pad_2[0x7515b13];
+        char pad_2[0x7515b14];
         unsigned int VTableRva; // 0x7515c38
         char pad_3[0x125e740];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x170fc8];
         unsigned int TypeDescriptorRva; // 0x88e5340
         char pad_5[0x1309940];
-        uintptr_t Creator; // 0x9beec80
+        unsigned __int64 Creator; // 0x9beec80
     }; // sizeof = 9beec88
 
     struct AdService {
@@ -99,13 +100,13 @@ namespace Structs {
         char pad_2[0x1409c8];
         unsigned int TypeDescriptorRva; // 0x88e50e0
         char pad_3[0x1309700];
-        uintptr_t Creator; // 0x9bee7e0
+        unsigned __int64 Creator; // 0x9bee7e0
     }; // sizeof = 9bee7e8
 
     struct AirController {
         char pad_0[0xc8];
         Vector3 LinearImpulse; // 0xc8
-        char pad_1[0x4];
+        char pad_1[0x10];
         unknown BalanceSpeed; // 0xd8
         char pad_2[0x4];
         unknown MoveMaxForce; // 0xdc
@@ -115,15 +116,16 @@ namespace Structs {
         unknown TurnSpeedFactor; // 0xe4
         char pad_5[0x4];
         bool MaintainAngularMomentum; // 0xe8
+        char pad_6[0x1];
         bool MaintainLinearMomentum; // 0xe9
-        char pad_6[0x747b9de];
+        char pad_7[0x747b9df];
         unsigned int VTableRva; // 0x747bac8
-        char pad_7[0x1377bc0];
+        char pad_8[0x1377bc0];
         unsigned int BaseClassRva; // 0x87f3688
-        char pad_8[0x3fe0];
+        char pad_9[0x3fe0];
         unsigned int TypeDescriptorRva; // 0x87f7668
-        char pad_9[0x13847f8];
-        uintptr_t Creator; // 0x9b7be60
+        char pad_10[0x13847f8];
+        unsigned __int64 Creator; // 0x9b7be60
     }; // sizeof = 9b7be68
 
     struct AlignOrientation {
@@ -137,22 +139,24 @@ namespace Structs {
         unknown Responsiveness; // 0x198
         char pad_4[0x4];
         bool PrimaryAxisOnly; // 0x19c
+        char pad_5[0x1];
         bool ReactionTorqueEnabled; // 0x19d
+        char pad_6[0x1];
         bool RigidityEnabled; // 0x19e
-        char pad_5[0x747b131];
+        char pad_7[0x747b132];
         unsigned int VTableRva; // 0x747b2d0
-        char pad_6[0x1377ee0];
+        char pad_8[0x1377ee0];
         unsigned int BaseClassRva; // 0x87f31b0
-        char pad_7[0x43b8];
+        char pad_9[0x43b8];
         unsigned int TypeDescriptorRva; // 0x87f7568
-        char pad_8[0x13846a8];
-        uintptr_t Creator; // 0x9b7bc10
+        char pad_10[0x13846a8];
+        unsigned __int64 Creator; // 0x9b7bc10
     }; // sizeof = 9b7bc18
 
     struct AlignPosition {
         char pad_0[0x158];
         Vector3 MaxAxesForce; // 0x158
-        char pad_1[0x14];
+        char pad_1[0x20];
         unknown MaxForce; // 0x178
         char pad_2[0x4];
         unknown MaxVelocity; // 0x17c
@@ -160,23 +164,23 @@ namespace Structs {
         unknown Responsiveness; // 0x184
         char pad_4[0x5];
         bool ReactionForceEnabled; // 0x189
-        char pad_5[0x747aa6e];
+        char pad_5[0x747aa6f];
         unsigned int VTableRva; // 0x747abf8
         char pad_6[0x13785b8];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_7[0x4340];
         unsigned int TypeDescriptorRva; // 0x87f74f0
         char pad_8[0x13844d0];
-        uintptr_t Creator; // 0x9b7b9c0
+        unsigned __int64 Creator; // 0x9b7b9c0
     }; // sizeof = 9b7b9c8
 
     struct Alloc {
         char pad_0[0x752510];
-        uintptr_t Malloc; // 0x752510
-        char pad_1[0x47ce888];
-        uintptr_t Free; // 0x4f20da0
-        char pad_2[0x4d146f8];
-        uintptr_t DefaultArena; // 0x9c354a0
+        unsigned __int64 Malloc; // 0x752510
+        char pad_1[0x47ce890];
+        unsigned __int64 Free; // 0x4f20da0
+        char pad_2[0x4d14700];
+        unsigned __int64 DefaultArena; // 0x9c354a0
     }; // sizeof = 9c354a8
 
     struct AnalyticsService {
@@ -187,22 +191,22 @@ namespace Structs {
         char pad_2[0x1f5e38];
         unsigned int TypeDescriptorRva; // 0x899a550
         char pad_3[0x122d460];
-        uintptr_t Creator; // 0x9bc79b0
+        unsigned __int64 Creator; // 0x9bc79b0
     }; // sizeof = 9bc79b8
 
     struct AngularVelocity {
         char pad_0[0x158];
         Vector3 AngularVelocity; // 0x158
-        char pad_1[0x8];
+        char pad_1[0x14];
         bool ReactionTorqueEnabled; // 0x16c
-        char pad_2[0x7479f4b];
+        char pad_2[0x7479f4c];
         unsigned int VTableRva; // 0x747a0b8
         char pad_3[0x13790f8];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_4[0x4228];
         unsigned int TypeDescriptorRva; // 0x87f73d8
         char pad_5[0x1384398];
-        uintptr_t Creator; // 0x9b7b770
+        unsigned __int64 Creator; // 0x9b7b770
     }; // sizeof = 9b7b778
 
     struct Animation {
@@ -213,7 +217,7 @@ namespace Structs {
         char pad_2[0x1a94b8];
         unsigned int TypeDescriptorRva; // 0x891d830
         char pad_3[0x1241ad0];
-        uintptr_t Creator; // 0x9b5f300
+        unsigned __int64 Creator; // 0x9b5f300
     }; // sizeof = 9b5f308
 
     struct AnimationClip {
@@ -223,7 +227,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x282a0];
         unsigned int TypeDescriptorRva; // 0x879c618
-    }; // sizeof = 879c618
+    }; // sizeof = 879c620
 
     struct AnimationClipProvider {
         char pad_0[0x7546128];
@@ -232,7 +236,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x179600];
         unsigned int TypeDescriptorRva; // 0x891dd18
-    }; // sizeof = 891dd18
+    }; // sizeof = 891dd20
 
     struct AnimationConstraint {
         char pad_0[0x15c];
@@ -250,7 +254,7 @@ namespace Structs {
         char pad_6[0x1ba88];
         unsigned int TypeDescriptorRva; // 0x880ec38
         char pad_7[0x13de7e8];
-        uintptr_t Creator; // 0x9bed420
+        unsigned __int64 Creator; // 0x9bed420
     }; // sizeof = 9bed428
 
     struct AnimationPlayer {
@@ -258,30 +262,33 @@ namespace Structs {
         unknown TimePosition; // 0x130
         char pad_1[0x10];
         bool AutoPlay; // 0x140
+        char pad_2[0x1];
         bool Enabled; // 0x141
+        char pad_3[0x1];
         bool IsActive; // 0x142
-        char pad_2[0x7561925];
+        char pad_4[0x7561926];
         unsigned int VTableRva; // 0x7561a68
-        char pad_3[0x1212910];
+        char pad_5[0x1212910];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_4[0x1b8428];
+        char pad_6[0x1b8428];
         unsigned int TypeDescriptorRva; // 0x892c7a0
-        char pad_5[0x12e0a20];
-        uintptr_t Creator; // 0x9c0d1c0
+        char pad_7[0x12e0a20];
+        unsigned __int64 Creator; // 0x9c0d1c0
     }; // sizeof = 9c0d1c8
 
     struct AnimationTrack {
-        uintptr_t Looped; // 0x0
-        char pad_0[0x98];
-        uintptr_t Animation; // 0xa0
-        char pad_1[0x14];
+        unsigned __int64 Looped; // 0x0
+        char pad_0[0xa0];
+        unsigned __int64 Animation; // 0xa0
+        char pad_1[0x1c];
         float Speed; // 0xbc
+        char pad_2[0x4];
         float TimePosition; // 0xc0
-        char pad_2[0x34];
-        uintptr_t Animator; // 0xf8
-        char pad_3[0x968];
+        char pad_3[0x38];
+        unsigned __int64 Animator; // 0xf8
+        char pad_4[0x970];
         bool IsPlaying; // 0xa68
-    }; // sizeof = a69
+    }; // sizeof = a70
 
     struct Animator {
         char pad_0[0xd8];
@@ -350,37 +357,37 @@ namespace Structs {
         unknown AnimTrackWeight9; // 0x2c8
         char pad_32[0x10];
         int AnimationId0; // 0x2d8
-        char pad_33[0x4];
+        char pad_33[0x8];
         int AnimationId1; // 0x2e0
-        char pad_34[0x4];
+        char pad_34[0x8];
         int AnimationId10; // 0x2e8
-        char pad_35[0x4];
+        char pad_35[0x8];
         int AnimationId11; // 0x2f0
-        char pad_36[0x4];
+        char pad_36[0x8];
         int AnimationId12; // 0x2f8
-        char pad_37[0x4];
+        char pad_37[0x8];
         int AnimationId13; // 0x300
-        char pad_38[0x4];
+        char pad_38[0x8];
         int AnimationId14; // 0x308
-        char pad_39[0x4];
+        char pad_39[0x8];
         int AnimationId15; // 0x310
-        char pad_40[0x4];
+        char pad_40[0x8];
         int AnimationId2; // 0x318
-        char pad_41[0x4];
+        char pad_41[0x8];
         int AnimationId3; // 0x320
-        char pad_42[0x4];
+        char pad_42[0x8];
         int AnimationId4; // 0x328
-        char pad_43[0x4];
+        char pad_43[0x8];
         int AnimationId5; // 0x330
-        char pad_44[0x4];
+        char pad_44[0x8];
         int AnimationId6; // 0x338
-        char pad_45[0x4];
+        char pad_45[0x8];
         int AnimationId7; // 0x340
-        char pad_46[0x4];
+        char pad_46[0x8];
         int AnimationId8; // 0x348
-        char pad_47[0x4];
+        char pad_47[0x8];
         int AnimationId9; // 0x350
-        char pad_48[0x4];
+        char pad_48[0x8];
         unknown RootMotion; // 0x358
         char pad_49[0x30];
         unknown RootMotionWeight; // 0x388
@@ -418,16 +425,16 @@ namespace Structs {
         unknown AnimTrackMetadata9; // 0x3c8
         char pad_66[0x4];
         bool PreferLodEnabled; // 0x3cc
-        char pad_67[0x573];
-        uintptr_t ActiveAnimations; // 0x940
-        char pad_68[0x75433f8];
+        char pad_67[0x574];
+        unsigned __int64 ActiveAnimations; // 0x940
+        char pad_68[0x7543400];
         unsigned int VTableRva; // 0x7543d40
         char pad_69[0x1230638];
         unsigned int BaseClassRva; // 0x8774378
         char pad_70[0x1a8a48];
         unsigned int TypeDescriptorRva; // 0x891cdc0
         char pad_71[0x1241660];
-        uintptr_t Creator; // 0x9b5e420
+        unsigned __int64 Creator; // 0x9b5e420
     }; // sizeof = 9b5e428
 
     struct AppLifecycleObserverService {
@@ -438,7 +445,7 @@ namespace Structs {
         char pad_2[0x21cdf0];
         unsigned int TypeDescriptorRva; // 0x89c1508
         char pad_3[0x122b828];
-        uintptr_t Creator; // 0x9becd30
+        unsigned __int64 Creator; // 0x9becd30
     }; // sizeof = 9becd38
 
     struct AppStorageService {
@@ -448,7 +455,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89a3e78
         char pad_2[0x1db0];
         unsigned int TypeDescriptorRva; // 0x89a5c28
-    }; // sizeof = 89a5c28
+    }; // sizeof = 89a5c30
 
     struct AppUpdateService {
         char pad_0[0x75fbad8];
@@ -458,7 +465,7 @@ namespace Structs {
         char pad_2[0x1e4d38];
         unsigned int TypeDescriptorRva; // 0x8989450
         char pad_3[0x1228520];
-        uintptr_t Creator; // 0x9bb1970
+        unsigned __int64 Creator; // 0x9bb1970
     }; // sizeof = 9bb1978
 
     struct ArcHandles {
@@ -477,7 +484,7 @@ namespace Structs {
         char pad_6[0x2730];
         unsigned int TypeDescriptorRva; // 0x89893a0
         char pad_7[0x1228380];
-        uintptr_t Creator; // 0x9bb1720
+        unsigned __int64 Creator; // 0x9bb1720
     }; // sizeof = 9bb1728
 
     struct AssetService {
@@ -487,7 +494,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1e9ab0];
         unsigned int TypeDescriptorRva; // 0x898e1c8
-    }; // sizeof = 898e1c8
+    }; // sizeof = 898e1d0
 
     struct Atmosphere {
         char pad_0[0xa0];
@@ -496,32 +503,37 @@ namespace Structs {
         Color3 Decay; // 0xac
         char pad_2[0xc];
         float Density; // 0xb8
+        char pad_3[0x4];
         float Glare; // 0xbc
+        char pad_4[0x4];
         float Haze; // 0xc0
+        char pad_5[0x4];
         float Offset; // 0xc4
+        char pad_6[0x4];
         unknown StartDistance; // 0xc8
-        char pad_3[0x75fade8];
+        char pad_7[0x75fade8];
         unsigned int VTableRva; // 0x75faeb0
-        char pad_4[0x11794c8];
+        char pad_8[0x11794c8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_5[0x214ce8];
+        char pad_9[0x214ce8];
         unsigned int TypeDescriptorRva; // 0x8989060
-        char pad_6[0x1228470];
-        uintptr_t Creator; // 0x9bb14d0
+        char pad_10[0x1228470];
+        unsigned __int64 Creator; // 0x9bb14d0
     }; // sizeof = 9bb14d8
 
     struct Attachment {
         char pad_0[0xa0];
         Vector3 Axis; // 0xa0
+        char pad_1[0xc];
         Vector3 Position; // 0xac
-        char pad_1[0x74795b0];
+        char pad_2[0x74795bc];
         unsigned int VTableRva; // 0x7479668
-        char pad_2[0x12fad10];
+        char pad_3[0x12fad10];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_3[0x82fa8];
+        char pad_4[0x82fa8];
         unsigned int TypeDescriptorRva; // 0x87f7320
-        char pad_4[0x1383fb0];
-        uintptr_t Creator; // 0x9b7b2d0
+        char pad_5[0x1383fb0];
+        unsigned __int64 Creator; // 0x9b7b2d0
     }; // sizeof = 9b7b2d8
 
     struct AudioAnalyzer {
@@ -532,7 +544,7 @@ namespace Structs {
         char pad_2[0x23e0b8];
         unsigned int TypeDescriptorRva; // 0x89b2430
         char pad_3[0x121fc20];
-        uintptr_t Creator; // 0x9bd2050
+        unsigned __int64 Creator; // 0x9bd2050
     }; // sizeof = 9bd2058
 
     struct AudioChorus {
@@ -542,14 +554,14 @@ namespace Structs {
         unknown Rate; // 0x128
         char pad_2[0x4];
         bool Bypass; // 0x12c
-        char pad_3[0x7666c93];
+        char pad_3[0x7666c94];
         unsigned int VTableRva; // 0x7666dc0
         char pad_4[0x110d5b8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x23dbb8];
         unsigned int TypeDescriptorRva; // 0x89b1f30
         char pad_6[0x121fa30];
-        uintptr_t Creator; // 0x9bd1960
+        unsigned __int64 Creator; // 0x9bd1960
     }; // sizeof = 9bd1968
 
     struct AudioCompressor {
@@ -561,14 +573,14 @@ namespace Structs {
         unknown Threshold; // 0x130
         char pad_3[0x4];
         bool Bypass; // 0x134
-        char pad_4[0x766646b];
+        char pad_4[0x766646c];
         unsigned int VTableRva; // 0x76665a0
         char pad_5[0x110ddd8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_6[0x23db18];
         unsigned int TypeDescriptorRva; // 0x89b1e90
         char pad_7[0x121f880];
-        uintptr_t Creator; // 0x9bd1710
+        unsigned __int64 Creator; // 0x9bd1710
     }; // sizeof = 9bd1718
 
     struct AudioDeviceInput {
@@ -576,18 +588,20 @@ namespace Structs {
         unknown Volume; // 0x15c
         char pad_1[0x4];
         bool Active; // 0x160
-        char pad_2[0x3];
+        char pad_2[0x4];
         bool Muted; // 0x164
+        char pad_3[0x1];
         bool MutedByLocalUser; // 0x165
+        char pad_4[0x1];
         bool NoiseSuppression; // 0x166
-        char pad_3[0x76657d1];
+        char pad_5[0x76657d2];
         unsigned int VTableRva; // 0x7665938
-        char pad_4[0x110ea40];
+        char pad_6[0x110ea40];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_5[0x23d8f8];
+        char pad_7[0x23d8f8];
         unsigned int TypeDescriptorRva; // 0x89b1c70
-        char pad_6[0x121f800];
-        uintptr_t Creator; // 0x9bd1470
+        char pad_8[0x121f800];
+        unsigned __int64 Creator; // 0x9bd1470
     }; // sizeof = 9bd1478
 
     struct AudioDeviceOutput {
@@ -598,7 +612,7 @@ namespace Structs {
         char pad_2[0x23d298];
         unsigned int TypeDescriptorRva; // 0x89b1610
         char pad_3[0x121fbc0];
-        uintptr_t Creator; // 0x9bd11d0
+        unsigned __int64 Creator; // 0x9bd11d0
     }; // sizeof = 9bd11d8
 
     struct AudioDistortion {
@@ -609,7 +623,7 @@ namespace Structs {
         char pad_2[0x23d078];
         unsigned int TypeDescriptorRva; // 0x89b13f0
         char pad_3[0x121fb90];
-        uintptr_t Creator; // 0x9bd0f80
+        unsigned __int64 Creator; // 0x9bd0f80
     }; // sizeof = 9bd0f88
 
     struct AudioEcho {
@@ -621,14 +635,14 @@ namespace Structs {
         unknown WetLevel; // 0x130
         char pad_3[0x4];
         bool Bypass; // 0x134
-        char pad_4[0x76647db];
+        char pad_4[0x76647dc];
         unsigned int VTableRva; // 0x7664910
         char pad_5[0x110fa68];
         unsigned int BaseClassRva; // 0x8774378
         char pad_6[0x23cfe0];
         unsigned int TypeDescriptorRva; // 0x89b1358
         char pad_7[0x121f9d8];
-        uintptr_t Creator; // 0x9bd0d30
+        unsigned __int64 Creator; // 0x9bd0d30
     }; // sizeof = 9bd0d38
 
     struct AudioEmitter {
@@ -636,14 +650,14 @@ namespace Structs {
         unknown AudioInteractionGroup; // 0x138
         char pad_1[0x30];
         bool AcousticSimulationEnabled; // 0x168
-        char pad_2[0x766393f];
+        char pad_2[0x7663940];
         unsigned int VTableRva; // 0x7663aa8
         char pad_3[0x11108d0];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x23cd48];
         unsigned int TypeDescriptorRva; // 0x89b10c0
         char pad_5[0x121f9b0];
-        uintptr_t Creator; // 0x9bd0a70
+        unsigned __int64 Creator; // 0x9bd0a70
     }; // sizeof = 9bd0a78
 
     struct AudioEqualizer {
@@ -655,14 +669,14 @@ namespace Structs {
         unknown MidGain; // 0x130
         char pad_3[0x4];
         bool Bypass; // 0x134
-        char pad_4[0x766364b];
+        char pad_4[0x766364c];
         unsigned int VTableRva; // 0x7663780
         char pad_5[0x1110bf8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_6[0x23c8c0];
         unsigned int TypeDescriptorRva; // 0x89b0c38
         char pad_7[0x121fbe8];
-        uintptr_t Creator; // 0x9bd0820
+        unsigned __int64 Creator; // 0x9bd0820
     }; // sizeof = 9bd0828
 
     struct AudioFader {
@@ -673,7 +687,7 @@ namespace Structs {
         char pad_2[0x23c6b0];
         unsigned int TypeDescriptorRva; // 0x89b0a28
         char pad_3[0x121fba8];
-        uintptr_t Creator; // 0x9bd05d0
+        unsigned __int64 Creator; // 0x9bd05d0
     }; // sizeof = 9bd05d8
 
     struct AudioFilter {
@@ -683,14 +697,14 @@ namespace Structs {
         unknown Gain; // 0x128
         char pad_2[0x8];
         bool Bypass; // 0x130
-        char pad_3[0x76629e7];
+        char pad_3[0x76629e8];
         unsigned int VTableRva; // 0x7662b18
         char pad_4[0x1111860];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x23c560];
         unsigned int TypeDescriptorRva; // 0x89b08d8
         char pad_6[0x121faa8];
-        uintptr_t Creator; // 0x9bd0380
+        unsigned __int64 Creator; // 0x9bd0380
     }; // sizeof = 9bd0388
 
     struct AudioFlanger {
@@ -700,14 +714,14 @@ namespace Structs {
         unknown Rate; // 0x128
         char pad_2[0x4];
         bool Bypass; // 0x12c
-        char pad_3[0x7662363];
+        char pad_3[0x7662364];
         unsigned int VTableRva; // 0x7662490
         char pad_4[0x1111ee8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x23c408];
         unsigned int TypeDescriptorRva; // 0x89b0780
         char pad_6[0x121f9b0];
-        uintptr_t Creator; // 0x9bd0130
+        unsigned __int64 Creator; // 0x9bd0130
     }; // sizeof = 9bd0138
 
     struct AudioFocusService {
@@ -718,7 +732,7 @@ namespace Structs {
         char pad_2[0x265368];
         unsigned int TypeDescriptorRva; // 0x8a09a80
         char pad_3[0x12cd450];
-        uintptr_t Creator; // 0x9cd6ed0
+        unsigned __int64 Creator; // 0x9cd6ed0
     }; // sizeof = 9cd6ed8
 
     struct AudioGate {
@@ -728,14 +742,14 @@ namespace Structs {
         unknown Attack; // 0x128
         char pad_2[0x8];
         bool Bypass; // 0x130
-        char pad_3[0x7661cd7];
+        char pad_3[0x7661cd8];
         unsigned int VTableRva; // 0x7661e08
         char pad_4[0x1112570];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x23c2b0];
         unsigned int TypeDescriptorRva; // 0x89b0628
         char pad_6[0x121f8b8];
-        uintptr_t Creator; // 0x9bcfee0
+        unsigned __int64 Creator; // 0x9bcfee0
     }; // sizeof = 9bcfee8
 
     struct AudioLimiter {
@@ -748,7 +762,7 @@ namespace Structs {
         char pad_3[0x23c0e8];
         unsigned int TypeDescriptorRva; // 0x89b0460
         char pad_4[0x121f830];
-        uintptr_t Creator; // 0x9bcfc90
+        unsigned __int64 Creator; // 0x9bcfc90
     }; // sizeof = 9bcfc98
 
     struct AudioListener {
@@ -761,7 +775,7 @@ namespace Structs {
         char pad_3[0x23bf88];
         unsigned int TypeDescriptorRva; // 0x89b0300
         char pad_4[0x121f6c0];
-        uintptr_t Creator; // 0x9bcf9c0
+        unsigned __int64 Creator; // 0x9bcf9c0
     }; // sizeof = 9bcf9c8
 
     struct AudioPitchShifter {
@@ -772,7 +786,7 @@ namespace Structs {
         char pad_2[0x23baf8];
         unsigned int TypeDescriptorRva; // 0x89afe70
         char pad_3[0x121f900];
-        uintptr_t Creator; // 0x9bcf770
+        unsigned __int64 Creator; // 0x9bcf770
     }; // sizeof = 9bcf778
 
     struct AudioPlayer {
@@ -784,14 +798,14 @@ namespace Structs {
         unknown Volume; // 0x154
         char pad_3[0x5];
         bool AutoPlay; // 0x159
-        char pad_4[0x765ff46];
+        char pad_4[0x765ff47];
         unsigned int VTableRva; // 0x76600a0
         char pad_5[0x11142d8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_6[0x23b8d8];
         unsigned int TypeDescriptorRva; // 0x89afc50
         char pad_7[0x121f8b0];
-        uintptr_t Creator; // 0x9bcf500
+        unsigned __int64 Creator; // 0x9bcf500
     }; // sizeof = 9bcf508
 
     struct AudioRecorder {
@@ -802,7 +816,7 @@ namespace Structs {
         char pad_2[0x23b5d8];
         unsigned int TypeDescriptorRva; // 0x89af950
         char pad_3[0x121f960];
-        uintptr_t Creator; // 0x9bcf2b0
+        unsigned __int64 Creator; // 0x9bcf2b0
     }; // sizeof = 9bcf2b8
 
     struct AudioReverb {
@@ -833,7 +847,7 @@ namespace Structs {
         char pad_12[0x23b540];
         unsigned int TypeDescriptorRva; // 0x89af8b8
         char pad_13[0x121f7a8];
-        uintptr_t Creator; // 0x9bcf060
+        unsigned __int64 Creator; // 0x9bcf060
     }; // sizeof = 9bcf068
 
     struct AudioSpeechToText {
@@ -844,7 +858,7 @@ namespace Structs {
         char pad_2[0x23af08];
         unsigned int TypeDescriptorRva; // 0x89af280
         char pad_3[0x121fb90];
-        uintptr_t Creator; // 0x9bcee10
+        unsigned __int64 Creator; // 0x9bcee10
     }; // sizeof = 9bcee18
 
     struct AudioStreamReader {
@@ -857,7 +871,7 @@ namespace Structs {
         char pad_3[0x23aa78];
         unsigned int TypeDescriptorRva; // 0x89aedf0
         char pad_4[0x121fdd0];
-        uintptr_t Creator; // 0x9bcebc0
+        unsigned __int64 Creator; // 0x9bcebc0
     }; // sizeof = 9bcebc8
 
     struct AudioStreamWriter {
@@ -870,20 +884,20 @@ namespace Structs {
         char pad_3[0x23a980];
         unsigned int TypeDescriptorRva; // 0x89aecf8
         char pad_4[0x121fc78];
-        uintptr_t Creator; // 0x9bce970
+        unsigned __int64 Creator; // 0x9bce970
     }; // sizeof = 9bce978
 
     struct AudioTextToSpeech {
         char pad_0[0x178];
         bool AutoLocalize; // 0x178
-        char pad_1[0x765d2d7];
+        char pad_1[0x765d2d8];
         unsigned int VTableRva; // 0x765d450
         char pad_2[0x1116f28];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x23a718];
         unsigned int TypeDescriptorRva; // 0x89aea90
         char pad_4[0x121fc90];
-        uintptr_t Creator; // 0x9bce720
+        unsigned __int64 Creator; // 0x9bce720
     }; // sizeof = 9bce728
 
     struct AudioTremolo {
@@ -902,7 +916,7 @@ namespace Structs {
         char pad_6[0x23a5c0];
         unsigned int TypeDescriptorRva; // 0x89ae938
         char pad_7[0x121fb98];
-        uintptr_t Creator; // 0x9bce4d0
+        unsigned __int64 Creator; // 0x9bce4d0
     }; // sizeof = 9bce4d8
 
     struct AudioWindSynthesizer {
@@ -910,146 +924,154 @@ namespace Structs {
         unknown Volume; // 0x130
         char pad_1[0x4];
         bool Enabled; // 0x134
-        char pad_2[0x765c653];
+        char pad_2[0x765c654];
         unsigned int VTableRva; // 0x765c788
         char pad_3[0x1117bf0];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x23a390];
         unsigned int TypeDescriptorRva; // 0x89ae708
         char pad_5[0x121fb28];
-        uintptr_t Creator; // 0x9bce230
+        unsigned __int64 Creator; // 0x9bce230
     }; // sizeof = 9bce238
 
     struct AvatarAbilityRules {
         char pad_0[0x9c];
         bool EnableClimbing; // 0x9c
-        char pad_1[0x3];
+        char pad_1[0x4];
         bool EnableHolding; // 0xa0
-        char pad_2[0x7556dff];
+        char pad_2[0x7556e00];
         unsigned int VTableRva; // 0x7556ea0
         char pad_3[0x121d4d8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x1ae268];
         unsigned int TypeDescriptorRva; // 0x89225e0
         char pad_5[0x12c1b70];
-        uintptr_t Creator; // 0x9be4150
+        unsigned __int64 Creator; // 0x9be4150
     }; // sizeof = 9be4158
 
     struct AvatarAccessoryRules {
         char pad_0[0xa0];
         int CustomBackAccessoryId; // 0xa0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int CustomFaceAccessoryId; // 0xa8
-        char pad_2[0x4];
+        char pad_2[0x8];
         int CustomFrontAccessoryId; // 0xb0
-        char pad_3[0x4];
+        char pad_3[0x8];
         int CustomHairAccessoryId; // 0xb8
-        char pad_4[0x4];
+        char pad_4[0x8];
         int CustomHeadAccessoryId; // 0xc0
-        char pad_5[0x4];
+        char pad_5[0x8];
         int CustomNeckAccessoryId; // 0xc8
-        char pad_6[0x4];
+        char pad_6[0x8];
         int CustomShoulderAccessoryId; // 0xd0
-        char pad_7[0x4];
+        char pad_7[0x8];
         int CustomWaistAccessoryId; // 0xd8
-        char pad_8[0x54];
+        char pad_8[0x58];
         bool CustomBackAccessoryEnabled; // 0x130
-        char pad_9[0x7];
+        char pad_9[0x8];
         bool EnableEmissives; // 0x138
-        char pad_10[0x7556897];
+        char pad_10[0x7556898];
         unsigned int VTableRva; // 0x75569d0
         char pad_11[0x121d9a8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_12[0x1ae200];
         unsigned int TypeDescriptorRva; // 0x8922578
         char pad_13[0x12c1988];
-        uintptr_t Creator; // 0x9be3f00
+        unsigned __int64 Creator; // 0x9be3f00
     }; // sizeof = 9be3f08
 
     struct AvatarAnimationRules {
         char pad_0[0xa8];
         int CustomClimbAnimationId; // 0xa8
-        char pad_1[0x4];
+        char pad_1[0x8];
         int CustomFallAnimationId; // 0xb0
-        char pad_2[0x4];
+        char pad_2[0x8];
         int CustomIdleAlt1AnimationId; // 0xb8
-        char pad_3[0x4];
+        char pad_3[0x8];
         int CustomIdleAlt2AnimationId; // 0xc0
-        char pad_4[0x4];
+        char pad_4[0x8];
         int CustomIdleAnimationId; // 0xc8
-        char pad_5[0x4];
+        char pad_5[0x8];
         int CustomJumpAnimationId; // 0xd0
-        char pad_6[0x4];
+        char pad_6[0x8];
         int CustomRunAnimationId; // 0xd8
-        char pad_7[0x4];
+        char pad_7[0x8];
         int CustomSwimAnimationId; // 0xe0
-        char pad_8[0x4];
+        char pad_8[0x8];
         int CustomSwimIdleAnimationId; // 0xe8
-        char pad_9[0x4];
+        char pad_9[0x8];
         int CustomWalkAnimationId; // 0xf0
-        char pad_10[0x4];
+        char pad_10[0x8];
         int Dance2EmoteOverride; // 0xf8
-        char pad_11[0x4];
+        char pad_11[0x8];
         int Dance3EmoteOverride; // 0x100
-        char pad_12[0x4];
+        char pad_12[0x8];
         int DanceEmoteOverride; // 0x108
-        char pad_13[0x24];
+        char pad_13[0x28];
         int LaughEmoteOverride; // 0x130
-        char pad_14[0xc];
+        char pad_14[0x10];
         int PointEmoteOverride; // 0x140
-        char pad_15[0x24];
+        char pad_15[0x28];
         int WaveEmoteOverride; // 0x168
-        char pad_16[0x75565fc];
+        char pad_16[0x7556600];
         unsigned int VTableRva; // 0x7556768
         char pad_17[0x121dc10];
         unsigned int BaseClassRva; // 0x8774378
         char pad_18[0x1ae170];
         unsigned int TypeDescriptorRva; // 0x89224e8
         char pad_19[0x12c17c8];
-        uintptr_t Creator; // 0x9be3cb0
+        unsigned __int64 Creator; // 0x9be3cb0
     }; // sizeof = 9be3cb8
 
     struct AvatarBodyRules {
         char pad_0[0xa0];
         int CustomEyebrowId; // 0xa0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int CustomEyelashId; // 0xa8
-        char pad_2[0x4];
+        char pad_2[0x8];
         int CustomFaceId; // 0xb0
-        char pad_3[0x4];
+        char pad_3[0x8];
         int CustomHeadId; // 0xb8
-        char pad_4[0x4];
+        char pad_4[0x8];
         int CustomLeftArmId; // 0xc0
-        char pad_5[0x4];
+        char pad_5[0x8];
         int CustomLeftLegId; // 0xc8
-        char pad_6[0x4];
+        char pad_6[0x8];
         int CustomMoodId; // 0xd0
-        char pad_7[0x4];
+        char pad_7[0x8];
         int CustomRightArmId; // 0xd8
-        char pad_8[0x4];
+        char pad_8[0x8];
         int CustomRightLegId; // 0xe0
-        char pad_9[0x4];
+        char pad_9[0x8];
         int CustomTorsoId; // 0xe8
-        char pad_10[0x78];
+        char pad_10[0x7c];
         bool CustomEyebrowEnabled; // 0x164
-        bool CustomEyelashEnabled; // 0x165
-        bool CustomFaceEnabled; // 0x166
-        bool CustomHeadEnabled; // 0x167
-        bool CustomLeftArmEnabled; // 0x168
         char pad_11[0x1];
+        bool CustomEyelashEnabled; // 0x165
+        char pad_12[0x1];
+        bool CustomFaceEnabled; // 0x166
+        char pad_13[0x1];
+        bool CustomHeadEnabled; // 0x167
+        char pad_14[0x1];
+        bool CustomLeftArmEnabled; // 0x168
+        char pad_15[0x2];
         bool CustomMoodEnabled; // 0x16a
+        char pad_16[0x1];
         bool CustomRightArmEnabled; // 0x16b
+        char pad_17[0x1];
         bool CustomRightLegEnabled; // 0x16c
+        char pad_18[0x1];
         bool CustomTorsoEnabled; // 0x16d
+        char pad_19[0x1];
         bool KeepPlayerHead; // 0x16e
-        char pad_12[0x7555ec1];
+        char pad_20[0x7555ec2];
         unsigned int VTableRva; // 0x7556030
-        char pad_13[0x121e348];
+        char pad_21[0x121e348];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_14[0x1ae080];
+        char pad_22[0x1ae080];
         unsigned int TypeDescriptorRva; // 0x89223f8
-        char pad_15[0x12c1668];
-        uintptr_t Creator; // 0x9be3a60
+        char pad_23[0x12c1668];
+        unsigned __int64 Creator; // 0x9be3a60
     }; // sizeof = 9be3a68
 
     struct AvatarChatService {
@@ -1060,70 +1082,81 @@ namespace Structs {
         char pad_2[0x17db78];
         unsigned int TypeDescriptorRva; // 0x8922290
         char pad_3[0x12c1580];
-        uintptr_t Creator; // 0x9be3810
+        unsigned __int64 Creator; // 0x9be3810
     }; // sizeof = 9be3818
 
     struct AvatarClothingRules {
         char pad_0[0xb0];
         int CustomClassicPantsAccessoryId; // 0xb0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int CustomClassicShirtsAccessoryId; // 0xb8
-        char pad_2[0x4];
+        char pad_2[0x8];
         int CustomClassicTShirtsAccessoryId; // 0xc0
-        char pad_3[0x4];
+        char pad_3[0x8];
         int CustomDressSkirtAccessoryId; // 0xc8
-        char pad_4[0x4];
+        char pad_4[0x8];
         int CustomJacketAccessoryId; // 0xd0
-        char pad_5[0x4];
+        char pad_5[0x8];
         int CustomLeftShoesAccessoryId; // 0xd8
-        char pad_6[0x4];
+        char pad_6[0x8];
         int CustomPantsAccessoryId; // 0xe0
-        char pad_7[0x4];
+        char pad_7[0x8];
         int CustomRightShoesAccessoryId; // 0xe8
-        char pad_8[0x4];
+        char pad_8[0x8];
         int CustomShirtAccessoryId; // 0xf0
-        char pad_9[0x4];
+        char pad_9[0x8];
         int CustomShortsAccessoryId; // 0xf8
-        char pad_10[0x4];
+        char pad_10[0x8];
         int CustomSweaterAccessoryId; // 0x100
-        char pad_11[0x4];
+        char pad_11[0x8];
         int CustomTShirtAccessoryId; // 0x108
-        char pad_12[0x4c];
+        char pad_12[0x50];
         Vector3 LimitBounds; // 0x158
-        char pad_13[0x8];
+        char pad_13[0x14];
         bool CustomClassicPantsAccessoryEnabled; // 0x16c
+        char pad_14[0x1];
         bool CustomClassicShirtsAccessoryEnabled; // 0x16d
+        char pad_15[0x1];
         bool CustomClassicTShirtsAccessoryEnabled; // 0x16e
+        char pad_16[0x1];
         bool CustomDressSkirtAccessoryEnabled; // 0x16f
+        char pad_17[0x1];
         bool CustomJacketAccessoryEnabled; // 0x170
+        char pad_18[0x1];
         bool CustomLeftShoesAccessoryEnabled; // 0x171
+        char pad_19[0x1];
         bool CustomPantsAccessoryEnabled; // 0x172
+        char pad_20[0x1];
         bool CustomRightShoesAccessoryEnabled; // 0x173
+        char pad_21[0x1];
         bool CustomShirtAccessoryEnabled; // 0x174
+        char pad_22[0x1];
         bool CustomShortsAccessoryEnabled; // 0x175
+        char pad_23[0x1];
         bool CustomSweaterAccessoryEnabled; // 0x176
+        char pad_24[0x1];
         bool CustomTShirtAccessoryEnabled; // 0x177
-        char pad_14[0x75555d8];
+        char pad_25[0x75555d9];
         unsigned int VTableRva; // 0x7555750
-        char pad_15[0x121ec28];
+        char pad_26[0x121ec28];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_16[0x1ade50];
+        char pad_27[0x1ade50];
         unsigned int TypeDescriptorRva; // 0x89221c8
-        char pad_17[0x12c13f8];
-        uintptr_t Creator; // 0x9be35c0
+        char pad_28[0x12c13f8];
+        unsigned __int64 Creator; // 0x9be35c0
     }; // sizeof = 9be35c8
 
     struct AvatarCollisionRules {
         char pad_0[0xa4];
         Vector3 SingleColliderSize; // 0xa4
-        char pad_1[0x7554f68];
+        char pad_1[0x7554f74];
         unsigned int VTableRva; // 0x7555018
         char pad_2[0x121f360];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x1add30];
         unsigned int TypeDescriptorRva; // 0x89220a8
         char pad_4[0x12c12c8];
-        uintptr_t Creator; // 0x9be3370
+        unsigned __int64 Creator; // 0x9be3370
     }; // sizeof = 9be3378
 
     struct AvatarCreationService {
@@ -1134,7 +1167,7 @@ namespace Structs {
         char pad_2[0x17b4c8];
         unsigned int TypeDescriptorRva; // 0x891fbe0
         char pad_3[0x1290d10];
-        uintptr_t Creator; // 0x9bb08f0
+        unsigned __int64 Creator; // 0x9bb08f0
     }; // sizeof = 9bb08f8
 
     struct AvatarEditorService {
@@ -1145,7 +1178,7 @@ namespace Structs {
         char pad_2[0x17b710];
         unsigned int TypeDescriptorRva; // 0x891fe28
         char pad_3[0x12c3298];
-        uintptr_t Creator; // 0x9be30c0
+        unsigned __int64 Creator; // 0x9be30c0
     }; // sizeof = 9be30c8
 
     struct AvatarEffectDescription {
@@ -1156,7 +1189,7 @@ namespace Structs {
         char pad_2[0x214ba0];
         unsigned int TypeDescriptorRva; // 0x8988f18
         char pad_3[0x1227788];
-        uintptr_t Creator; // 0x9bb06a0
+        unsigned __int64 Creator; // 0x9bb06a0
     }; // sizeof = 9bb06a8
 
     struct AvatarRules {
@@ -1167,7 +1200,7 @@ namespace Structs {
         char pad_2[0x1adcd8];
         unsigned int TypeDescriptorRva; // 0x8922050
         char pad_3[0x12c0e20];
-        uintptr_t Creator; // 0x9be2e70
+        unsigned __int64 Creator; // 0x9be2e70
     }; // sizeof = 9be2e78
 
     struct AvatarSettings {
@@ -1180,7 +1213,7 @@ namespace Structs {
         char pad_3[0x17d8b0];
         unsigned int TypeDescriptorRva; // 0x8921fc8
         char pad_4[0x12c0c58];
-        uintptr_t Creator; // 0x9be2c20
+        unsigned __int64 Creator; // 0x9be2c20
     }; // sizeof = 9be2c28
 
     struct Backpack {
@@ -1191,7 +1224,7 @@ namespace Structs {
         char pad_2[0x22cd20];
         unsigned int TypeDescriptorRva; // 0x89a1098
         char pad_3[0x120ef08];
-        uintptr_t Creator; // 0x9baffa0
+        unsigned __int64 Creator; // 0x9baffa0
     }; // sizeof = 9baffa8
 
     struct BackpackItem {
@@ -1201,7 +1234,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87f2560
         char pad_2[0x95e80];
         unsigned int TypeDescriptorRva; // 0x88883e0
-    }; // sizeof = 88883e0
+    }; // sizeof = 88883e8
 
     struct BadgeService {
         char pad_0[0x75f9468];
@@ -1211,7 +1244,7 @@ namespace Structs {
         char pad_2[0x1e46c0];
         unsigned int TypeDescriptorRva; // 0x8988dd8
         char pad_3[0x1226f78];
-        uintptr_t Creator; // 0x9bafd50
+        unsigned __int64 Creator; // 0x9bafd50
     }; // sizeof = 9bafd58
 
     struct BallSocketConstraint {
@@ -1230,31 +1263,35 @@ namespace Structs {
         char pad_6[0x3df8];
         unsigned int TypeDescriptorRva; // 0x87f6fa8
         char pad_7[0x13840d8];
-        uintptr_t Creator; // 0x9b7b080
+        unsigned __int64 Creator; // 0x9b7b080
     }; // sizeof = 9b7b088
 
     struct BasePart {
         char pad_0[0xf4];
         float Reflectance; // 0xf4
-        char pad_1[0x20];
+        char pad_1[0x24];
         float Transparency; // 0x118
-        unsigned char Color3; // 0x11c
         char pad_2[0x4];
+        unsigned char Color3; // 0x11c
+        char pad_3[0x4];
         bool CastShadow; // 0x120
+        char pad_4[0x1];
         bool Locked; // 0x121
+        char pad_5[0x1];
         bool Massless; // 0x122
-        char pad_3[0x55];
-        uintptr_t Primitive; // 0x178
-        uintptr_t ClusterNode; // 0x180
-        char pad_4[0x38];
+        char pad_6[0x56];
+        unsigned __int64 Primitive; // 0x178
+        char pad_7[0x8];
+        unsigned __int64 ClusterNode; // 0x180
+        char pad_8[0x40];
         int Shape; // 0x1c0
-        char pad_5[0x747809c];
+        char pad_9[0x74780a0];
         unsigned int VTableRva; // 0x7478260
-        char pad_6[0x12fc3c0];
+        char pad_10[0x12fc3c0];
         unsigned int BaseClassRva; // 0x8774620
-        char pad_7[0x7e878];
+        char pad_11[0x7e878];
         unsigned int TypeDescriptorRva; // 0x87f2e98
-    }; // sizeof = 87f2e98
+    }; // sizeof = 87f2ea0
 
     struct BasePlayerGui {
         char pad_0[0x7598790];
@@ -1263,7 +1300,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x1e4780];
         unsigned int TypeDescriptorRva; // 0x8958af8
-    }; // sizeof = 8958af8
+    }; // sizeof = 8958b00
 
     struct BaseRemoteEvent {
         char pad_0[0x760d790];
@@ -1272,7 +1309,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x21c8f8];
         unsigned int TypeDescriptorRva; // 0x8990c70
-    }; // sizeof = 8990c70
+    }; // sizeof = 8990c78
 
     struct BaseScript {
         char pad_0[0x7565330];
@@ -1281,7 +1318,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89308c8
         char pad_2[0xd8];
         unsigned int TypeDescriptorRva; // 0x89309a0
-    }; // sizeof = 89309a0
+    }; // sizeof = 89309a8
 
     struct BaseWrap {
         char pad_0[0x7547b78];
@@ -1290,7 +1327,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x1aaa20];
         unsigned int TypeDescriptorRva; // 0x891ed98
-    }; // sizeof = 891ed98
+    }; // sizeof = 891eda0
 
     struct Beam {
         char pad_0[0xa0];
@@ -1300,34 +1337,43 @@ namespace Structs {
         char pad_2[0x48];
         string Texture; // 0x128
         char pad_3[0x20];
-        uintptr_t Attachment0; // 0x148
-        char pad_4[0x8];
-        uintptr_t Attachment1; // 0x158
-        char pad_5[0x8];
+        unsigned __int64 Attachment0; // 0x148
+        char pad_4[0x10];
+        unsigned __int64 Attachment1; // 0x158
+        char pad_5[0x10];
         float Brightness; // 0x168
-        float CurveSize0; // 0x16c
-        float CurveSize1; // 0x170
-        float LightEmission; // 0x174
-        float LightInfluence; // 0x178
         char pad_6[0x4];
-        unknown Segments; // 0x180
+        float CurveSize0; // 0x16c
         char pad_7[0x4];
-        float TextureLength; // 0x184
+        float CurveSize1; // 0x170
         char pad_8[0x4];
+        float LightEmission; // 0x174
+        char pad_9[0x4];
+        float LightInfluence; // 0x178
+        char pad_10[0x8];
+        unknown Segments; // 0x180
+        char pad_11[0x4];
+        float TextureLength; // 0x184
+        char pad_12[0x8];
         float TextureSpeed; // 0x18c
+        char pad_13[0x4];
         float Width0; // 0x190
+        char pad_14[0x4];
         float Width1; // 0x194
+        char pad_15[0x4];
         float ZOffset; // 0x198
+        char pad_16[0x4];
         bool Enabled; // 0x19c
+        char pad_17[0x1];
         bool FaceCamera; // 0x19d
-        char pad_9[0x763d0e2];
+        char pad_18[0x763d0e3];
         unsigned int VTableRva; // 0x763d280
-        char pad_10[0x11370f8];
+        char pad_19[0x11370f8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_11[0x22ccb0];
+        char pad_20[0x22ccb0];
         unsigned int TypeDescriptorRva; // 0x89a1028
-        char pad_12[0x120e388];
-        uintptr_t Creator; // 0x9baf3b0
+        char pad_21[0x120e388];
+        unsigned __int64 Creator; // 0x9baf3b0
     }; // sizeof = 9baf3b8
 
     struct BillboardGui {
@@ -1335,34 +1381,40 @@ namespace Structs {
         unknown Adornee; // 0x510
         char pad_1[0x28];
         Vector3 ExtentsOffset; // 0x538
+        char pad_2[0xc];
         Vector3 ExtentsOffsetWorldSpace; // 0x544
+        char pad_3[0xc];
         Vector3 StudsOffset; // 0x550
+        char pad_4[0xc];
         Vector3 StudsOffsetWorldSpace; // 0x55c
+        char pad_5[0xc];
         Vector2 SizeOffset; // 0x568
+        char pad_6[0x8];
         unknown Brightness; // 0x570
-        char pad_2[0x4];
-        unknown CurrentDistance; // 0x574
-        char pad_3[0x4];
-        unknown DistanceLowerLimit; // 0x578
-        char pad_4[0x4];
-        unknown DistanceStep; // 0x57c
-        char pad_5[0x4];
-        unknown DistanceUpperLimit; // 0x580
-        char pad_6[0x4];
-        unknown LightInfluence; // 0x584
         char pad_7[0x4];
-        unknown MaxDistance; // 0x588
+        unknown CurrentDistance; // 0x574
         char pad_8[0x4];
+        unknown DistanceLowerLimit; // 0x578
+        char pad_9[0x4];
+        unknown DistanceStep; // 0x57c
+        char pad_10[0x4];
+        unknown DistanceUpperLimit; // 0x580
+        char pad_11[0x4];
+        unknown LightInfluence; // 0x584
+        char pad_12[0x4];
+        unknown MaxDistance; // 0x588
+        char pad_13[0x4];
         bool Active; // 0x58c
+        char pad_14[0x1];
         bool AlwaysOnTop; // 0x58d
-        char pad_9[0x75a47da];
+        char pad_15[0x75a47db];
         unsigned int VTableRva; // 0x75a4d68
-        char pad_10[0x13408f8];
+        char pad_16[0x13408f8];
         unsigned int BaseClassRva; // 0x88e5660
-        char pad_11[0x746e8];
+        char pad_17[0x746e8];
         unsigned int TypeDescriptorRva; // 0x8959d48
-        char pad_12[0x1211128];
-        uintptr_t Creator; // 0x9b6ae70
+        char pad_18[0x1211128];
+        unsigned __int64 Creator; // 0x9b6ae70
     }; // sizeof = 9b6ae78
 
     struct BindableEvent {
@@ -1373,7 +1425,7 @@ namespace Structs {
         char pad_2[0x2149a8];
         unsigned int TypeDescriptorRva; // 0x8988d20
         char pad_3[0x1226440];
-        uintptr_t Creator; // 0x9baf160
+        unsigned __int64 Creator; // 0x9baf160
     }; // sizeof = 9baf168
 
     struct BindableFunction {
@@ -1384,45 +1436,47 @@ namespace Structs {
         char pad_2[0x214898];
         unsigned int TypeDescriptorRva; // 0x8988c10
         char pad_3[0x1226300];
-        uintptr_t Creator; // 0x9baef10
+        unsigned __int64 Creator; // 0x9baef10
     }; // sizeof = 9baef18
 
     struct BloomEffect {
         char pad_0[0x98];
         bool Enabled; // 0x98
-        char pad_1[0x7];
+        char pad_1[0x8];
         float Intensity; // 0xa0
+        char pad_2[0x4];
         float Size; // 0xa4
+        char pad_3[0x4];
         float Threshold; // 0xa8
-        char pad_2[0x75cb02c];
+        char pad_4[0x75cb030];
         unsigned int VTableRva; // 0x75cb0d8
-        char pad_3[0x13b35c0];
+        char pad_5[0x13b35c0];
         unsigned int BaseClassRva; // 0x897e698
-        char pad_4[0x348];
+        char pad_6[0x348];
         unsigned int TypeDescriptorRva; // 0x897e9e0
-        char pad_5[0x1200210];
-        uintptr_t Creator; // 0x9b7ebf0
+        char pad_7[0x1200210];
+        unsigned __int64 Creator; // 0x9b7ebf0
     }; // sizeof = 9b7ebf8
 
     struct BlurEffect {
         char pad_0[0x98];
         bool Enabled; // 0x98
-        char pad_1[0x7];
+        char pad_1[0x8];
         float Size; // 0xa0
-        char pad_2[0x75cab64];
+        char pad_2[0x75cab68];
         unsigned int VTableRva; // 0x75cac08
         char pad_3[0x13b3a90];
         unsigned int BaseClassRva; // 0x897e698
         char pad_4[0x2a0];
         unsigned int TypeDescriptorRva; // 0x897e938
         char pad_5[0x1200068];
-        uintptr_t Creator; // 0x9b7e9a0
+        unsigned __int64 Creator; // 0x9b7e9a0
     }; // sizeof = 9b7e9a8
 
     struct BodyAngularVelocity {
         char pad_0[0x270];
         Vector3 AngularVelocity; // 0x270
-        char pad_1[0xc];
+        char pad_1[0x18];
         unknown P; // 0x288
         char pad_2[0x7633e30];
         unsigned int VTableRva; // 0x76340b8
@@ -1431,7 +1485,7 @@ namespace Structs {
         char pad_4[0x224c68];
         unsigned int TypeDescriptorRva; // 0x899fd10
         char pad_5[0x11dae20];
-        uintptr_t Creator; // 0x9b7ab30
+        unsigned __int64 Creator; // 0x9b7ab30
     }; // sizeof = 9b7ab38
 
     struct BodyColors {
@@ -1446,20 +1500,20 @@ namespace Structs {
         char pad_4[0x28];
         unsigned int BaseClassRva; // 0x8921240
         char pad_5[0x12c12e0];
-        uintptr_t Creator; // 0x9be2520
+        unsigned __int64 Creator; // 0x9be2520
     }; // sizeof = 9be2528
 
     struct BodyForce {
         char pad_0[0x270];
         Vector3 Force; // 0x270
-        char pad_1[0x7634284];
+        char pad_1[0x7634290];
         unsigned int VTableRva; // 0x7634500
         char pad_2[0x1146ba8];
         unsigned int BaseClassRva; // 0x877b0a8
         char pad_3[0x224cf0];
         unsigned int TypeDescriptorRva; // 0x899fd98
         char pad_4[0x11dab48];
-        uintptr_t Creator; // 0x9b7a8e0
+        unsigned __int64 Creator; // 0x9b7a8e0
     }; // sizeof = 9b7a8e8
 
     struct BodyGyro {
@@ -1474,7 +1528,7 @@ namespace Structs {
         char pad_4[0x224d90];
         unsigned int TypeDescriptorRva; // 0x899fe38
         char pad_5[0x11da858];
-        uintptr_t Creator; // 0x9b7a690
+        unsigned __int64 Creator; // 0x9b7a690
     }; // sizeof = 9b7a698
 
     struct BodyMover {
@@ -1484,25 +1538,25 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x6d30];
         unsigned int TypeDescriptorRva; // 0x877b0a8
-    }; // sizeof = 877b0a8
+    }; // sizeof = 877b0b0
 
     struct BodyPartDescription {
         char pad_0[0xc8];
         int AssetId; // 0xc8
-        char pad_1[0x7553fcc];
+        char pad_1[0x7553fd0];
         unsigned int VTableRva; // 0x7554098
         char pad_2[0x12202e0];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x1adb98];
         unsigned int TypeDescriptorRva; // 0x8921f10
         char pad_4[0x12c0370];
-        uintptr_t Creator; // 0x9be2280
+        unsigned __int64 Creator; // 0x9be2280
     }; // sizeof = 9be2288
 
     struct BodyPosition {
         char pad_0[0x270];
         Vector3 MaxForce; // 0x270
-        char pad_1[0xc];
+        char pad_1[0x18];
         unknown D; // 0x288
         char pad_2[0x4];
         unknown P; // 0x28c
@@ -1513,66 +1567,66 @@ namespace Structs {
         char pad_5[0x224e08];
         unsigned int TypeDescriptorRva; // 0x899feb0
         char pad_6[0x11da340];
-        uintptr_t Creator; // 0x9b7a1f0
+        unsigned __int64 Creator; // 0x9b7a1f0
     }; // sizeof = 9b7a1f8
 
     struct BodyThrust {
         char pad_0[0x274];
         Vector3 Location; // 0x274
-        char pad_1[0x7630f80];
+        char pad_1[0x7630f8c];
         unsigned int VTableRva; // 0x7631200
         char pad_2[0x1149ea8];
         unsigned int BaseClassRva; // 0x877b0a8
         char pad_3[0x224e88];
         unsigned int TypeDescriptorRva; // 0x899ff30
         char pad_4[0x11da070];
-        uintptr_t Creator; // 0x9b79fa0
+        unsigned __int64 Creator; // 0x9b79fa0
     }; // sizeof = 9b79fa8
 
     struct BodyVelocity {
         char pad_0[0x140];
         Vector3 Velocity; // 0x140
-        char pad_1[0x7633c74];
+        char pad_1[0x7633c80];
         unsigned int VTableRva; // 0x7633dc0
         char pad_2[0x11472e8];
         unsigned int BaseClassRva; // 0x877b0a8
         char pad_3[0x224f38];
         unsigned int TypeDescriptorRva; // 0x899ffe0
         char pad_4[0x11d9d70];
-        uintptr_t Creator; // 0x9b79d50
+        unsigned __int64 Creator; // 0x9b79d50
     }; // sizeof = 9b79d58
 
     struct BoolValue {
         char pad_0[0xa0];
         bool Value; // 0xa0
-        char pad_1[0x764edb7];
+        char pad_1[0x764edb8];
         unsigned int VTableRva; // 0x764ee58
         char pad_2[0x11e74b8];
         unsigned int BaseClassRva; // 0x8836310
         char pad_3[0x16ff60];
         unsigned int TypeDescriptorRva; // 0x89a6270
         char pad_4[0x1224080];
-        uintptr_t Creator; // 0x9bca2f0
+        unsigned __int64 Creator; // 0x9bca2f0
     }; // sizeof = 9bca2f8
 
     struct BoundFuncDescriptor {
         char pad_0[0x8];
-        uintptr_t Name; // 0x8
-        char pad_1[0xa0];
-        uintptr_t Function; // 0xb0
+        unsigned __int64 Name; // 0x8
+        char pad_1[0xa8];
+        unsigned __int64 Function; // 0xb0
     }; // sizeof = b8
 
     struct BoxHandleAdornment {
         char pad_0[0x198];
         Vector3 Size; // 0x198
-        char pad_1[0x75cd54c];
+        char pad_1[0x75cd558];
         unsigned int VTableRva; // 0x75cd6f0
         char pad_2[0x13b1478];
         unsigned int BaseClassRva; // 0x897eb68
         char pad_3[0x88];
         unsigned int TypeDescriptorRva; // 0x897ebf0
         char pad_4[0x12300d0];
-        uintptr_t Creator; // 0x9baecc0
+        unsigned __int64 Creator; // 0x9baecc0
     }; // sizeof = 9baecc8
 
     struct BrickColorValue {
@@ -1585,7 +1639,7 @@ namespace Structs {
         char pad_3[0x16fed8];
         unsigned int TypeDescriptorRva; // 0x89a61e8
         char pad_4[0x1223eb8];
-        uintptr_t Creator; // 0x9bca0a0
+        unsigned __int64 Creator; // 0x9bca0a0
     }; // sizeof = 9bca0a8
 
     struct BrowserService {
@@ -1595,12 +1649,12 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1d7b80];
         unsigned int TypeDescriptorRva; // 0x897c298
-    }; // sizeof = 897c298
+    }; // sizeof = 897c2a0
 
     struct BubbleChatConfiguration {
         char pad_0[0xd0];
         int TextSize; // 0xd0
-        char pad_1[0x2c];
+        char pad_1[0x30];
         unknown BubblesSpacing; // 0x100
         char pad_2[0x4];
         unknown MaxBubbles; // 0x104
@@ -1612,37 +1666,38 @@ namespace Structs {
         unknown VerticalStudsOffset; // 0x110
         char pad_6[0x4];
         bool Enabled; // 0x114
+        char pad_7[0x1];
         bool TailVisible; // 0x115
-        char pad_7[0x7680a72];
+        char pad_8[0x7680a73];
         unsigned int VTableRva; // 0x7680b88
-        char pad_8[0x1232618];
+        char pad_9[0x1232618];
         unsigned int BaseClassRva; // 0x88b31a0
-        char pad_9[0x110248];
+        char pad_10[0x110248];
         unsigned int TypeDescriptorRva; // 0x89c33e8
-        char pad_10[0x121ec48];
-        uintptr_t Creator; // 0x9be2030
+        char pad_11[0x121ec48];
+        unsigned __int64 Creator; // 0x9be2030
     }; // sizeof = 9be2038
 
     struct BubbleChatMessageProperties {
         char pad_0[0x108];
         int TextSize; // 0x108
-        char pad_1[0x1c];
+        char pad_1[0x20];
         bool TailVisible; // 0x128
-        char pad_2[0x767f48f];
+        char pad_2[0x767f490];
         unsigned int VTableRva; // 0x767f5b8
         char pad_3[0x13439a0];
         unsigned int BaseClassRva; // 0x89c2f58
         char pad_4[0x1f0];
         unsigned int TypeDescriptorRva; // 0x89c3148
         char pad_5[0x121ec98];
-        uintptr_t Creator; // 0x9be1de0
+        unsigned __int64 Creator; // 0x9be1de0
     }; // sizeof = 9be1de8
 
     struct ByteCode {
         char pad_0[0x18];
-        uintptr_t Pointer; // 0x18
-        char pad_1[0x8];
-        uintptr_t Size; // 0x28
+        unsigned __int64 Pointer; // 0x18
+        char pad_1[0x10];
+        unsigned __int64 Size; // 0x28
     }; // sizeof = 30
 
     struct CSGDictionaryService {
@@ -1653,7 +1708,7 @@ namespace Structs {
         char pad_2[0xbf10];
         unsigned int TypeDescriptorRva; // 0x899b960
         char pad_3[0x11e4e60];
-        uintptr_t Creator; // 0x9b807c0
+        unsigned __int64 Creator; // 0x9b807c0
     }; // sizeof = 9b807c8
 
     struct CacheableContentProvider {
@@ -1663,42 +1718,44 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x144230];
         unsigned int TypeDescriptorRva; // 0x88e8948
-    }; // sizeof = 88e8948
+    }; // sizeof = 88e8950
 
     struct CachedItem {
         char pad_0[0x28];
-        uintptr_t FileMeshData; // 0x28
+        unsigned __int64 FileMeshData; // 0x28
     }; // sizeof = 30
 
     struct Camera {
         char pad_0[0xb0];
-        uintptr_t CameraSubject; // 0xb0
-        char pad_1[0x8];
+        unsigned __int64 CameraSubject; // 0xb0
+        char pad_1[0x10];
         Matrix3x3 CFrame; // 0xc0
         Matrix3x3 Rotation; // 0xc0
+        char pad_2[0x24];
         Vector3 Position; // 0xe4
+        char pad_3[0xc];
         unknown Focus; // 0xf0
-        char pad_2[0xc];
+        char pad_4[0x30];
         int CameraType; // 0x120
-        char pad_3[0x4];
+        char pad_5[0x8];
         float FieldOfView; // 0x128
-        char pad_4[0x4];
+        char pad_6[0x8];
         unknown HeadScale; // 0x130
-        char pad_5[0x154];
+        char pad_7[0x154];
         short Viewport; // 0x284
-        uintptr_t ViewportInt16; // 0x284
-        char pad_6[0x38];
+        unsigned __int64 ViewportInt16; // 0x284
+        char pad_8[0x40];
         Vector2 ViewportSize; // 0x2c4
-        char pad_7[0x8];
+        char pad_9[0x10];
         float ImagePlaneDepth; // 0x2d4
-        char pad_8[0x7608258];
+        char pad_10[0x760825c];
         unsigned int VTableRva; // 0x7608530
-        char pad_9[0x116c0f0];
+        char pad_11[0x116c0f0];
         unsigned int BaseClassRva; // 0x8774620
-        char pad_10[0x20bea0];
+        char pad_12[0x20bea0];
         unsigned int TypeDescriptorRva; // 0x89804c0
-        char pad_11[0x122e300];
-        uintptr_t Creator; // 0x9bae7c0
+        char pad_13[0x122e300];
+        unsigned __int64 Creator; // 0x9bae7c0
     }; // sizeof = 9bae7c8
 
     struct CanvasGroup {
@@ -1711,7 +1768,7 @@ namespace Structs {
         char pad_3[0x33e0];
         unsigned int TypeDescriptorRva; // 0x8959cc0
         char pad_4[0x1210f60];
-        uintptr_t Creator; // 0x9b6ac20
+        unsigned __int64 Creator; // 0x9b6ac20
     }; // sizeof = 9b6ac28
 
     struct CaptureService {
@@ -1722,7 +1779,7 @@ namespace Structs {
         char pad_2[0x1b5388];
         unsigned int TypeDescriptorRva; // 0x8959aa0
         char pad_3[0x1210ef0];
-        uintptr_t Creator; // 0x9b6a990
+        unsigned __int64 Creator; // 0x9b6a990
     }; // sizeof = 9b6a998
 
     struct ChangeHistoryService {
@@ -1733,7 +1790,7 @@ namespace Structs {
         char pad_2[0x1d8688];
         unsigned int TypeDescriptorRva; // 0x897cda0
         char pad_3[0x12310e0];
-        uintptr_t Creator; // 0x9bade80
+        unsigned __int64 Creator; // 0x9bade80
     }; // sizeof = 9bade88
 
     struct ChannelTabsConfiguration {
@@ -1741,7 +1798,7 @@ namespace Structs {
         unknown BackgroundTransparency; // 0xa0
         char pad_1[0x10];
         int TextSize; // 0xb0
-        char pad_2[0xc];
+        char pad_2[0x10];
         Color3 BackgroundColor3; // 0xc0
         char pad_3[0x7680860];
         unsigned int VTableRva; // 0x7680920
@@ -1750,7 +1807,7 @@ namespace Structs {
         char pad_5[0x1101a0];
         unsigned int TypeDescriptorRva; // 0x89c3340
         char pad_6[0x121e3b0];
-        uintptr_t Creator; // 0x9be16f0
+        unsigned __int64 Creator; // 0x9be16f0
     }; // sizeof = 9be16f8
 
     struct CharacterMesh {
@@ -1762,14 +1819,14 @@ namespace Structs {
         string OverlayTextureId; // 0x110
         char pad_3[0x20];
         int BodyPart; // 0x130
-        char pad_4[0x754a88c];
+        char pad_4[0x754a890];
         unsigned int VTableRva; // 0x754a9c0
         char pad_5[0x13d5738];
         unsigned int BaseClassRva; // 0x89200f8
         char pad_6[0x30];
         unsigned int TypeDescriptorRva; // 0x8920128
         char pad_7[0x12c1128];
-        uintptr_t Creator; // 0x9be1250
+        unsigned __int64 Creator; // 0x9be1250
     }; // sizeof = 9be1258
 
     struct Chat {
@@ -1780,25 +1837,26 @@ namespace Structs {
         char pad_2[0x1d7e30];
         unsigned int TypeDescriptorRva; // 0x897c548
         char pad_3[0x12316e8];
-        uintptr_t Creator; // 0x9badc30
+        unsigned __int64 Creator; // 0x9badc30
     }; // sizeof = 9badc38
 
     struct ChatInputBarConfiguration {
         char pad_0[0xd0];
         int TextSize; // 0xd0
-        char pad_1[0x3c];
+        char pad_1[0x40];
         Vector2 AbsolutePosition; // 0x110
-        char pad_2[0xc];
+        char pad_2[0x14];
         bool AutocompleteEnabled; // 0x124
+        char pad_3[0x1];
         bool Enabled; // 0x125
-        char pad_3[0x7680d2a];
+        char pad_4[0x7680d2b];
         unsigned int VTableRva; // 0x7680e50
-        char pad_4[0x1232350];
+        char pad_5[0x1232350];
         unsigned int BaseClassRva; // 0x88b31a0
-        char pad_5[0x1100f0];
+        char pad_6[0x1100f0];
         unsigned int TypeDescriptorRva; // 0x89c3290
-        char pad_6[0x121dcd0];
-        uintptr_t Creator; // 0x9be0f60
+        char pad_7[0x121dcd0];
+        unsigned __int64 Creator; // 0x9be0f60
     }; // sizeof = 9be0f68
 
     struct ChatWindowConfiguration {
@@ -1806,7 +1864,7 @@ namespace Structs {
         unknown BackgroundTransparency; // 0xa0
         char pad_1[0x10];
         int TextSize; // 0xb0
-        char pad_2[0xc];
+        char pad_2[0x10];
         Color3 BackgroundColor3; // 0xc0
         char pad_3[0x44];
         unknown WidthScale; // 0x104
@@ -1817,7 +1875,7 @@ namespace Structs {
         char pad_6[0x110048];
         unsigned int TypeDescriptorRva; // 0x89c31e8
         char pad_7[0x121db28];
-        uintptr_t Creator; // 0x9be0d10
+        unsigned __int64 Creator; // 0x9be0d10
     }; // sizeof = 9be0d18
 
     struct ChorusSoundEffect {
@@ -1832,37 +1890,43 @@ namespace Structs {
         char pad_4[0x198];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_5[0x121ff30];
-        uintptr_t Creator; // 0x9bcdd90
+        unsigned __int64 Creator; // 0x9bcdd90
     }; // sizeof = 9bcdd98
 
     struct ChunkEntry {
         int X; // 0x0
+        char pad_0[0x4];
         int Y; // 0x4
+        char pad_1[0x4];
         int Z; // 0x8
+        char pad_2[0x4];
         int State; // 0xc
-        uintptr_t Shape; // 0x10
+        char pad_3[0x4];
+        unsigned __int64 Shape; // 0x10
     }; // sizeof = 18
 
     struct ChunkMeshShape {
         char pad_0[0x20];
-        uintptr_t Vertices; // 0x20
-        char pad_1[0x8];
+        unsigned __int64 Vertices; // 0x20
+        char pad_1[0x10];
         unsigned int VertexCount; // 0x30
         char pad_2[0x8];
-        uintptr_t Indices; // 0x38
+        unsigned __int64 Indices; // 0x38
+        char pad_3[0x8];
         unsigned int TriangleCount; // 0x40
-    }; // sizeof = 40
+    }; // sizeof = 48
 
     struct ClassDescriptor {
         char pad_0[0x8];
         string Name; // 0x8
         char pad_1[0x8];
-        uintptr_t PropertyStride; // 0x10
-        char pad_2[0x28];
-        uintptr_t PropertyTable; // 0x40
-        uintptr_t PropertyCount; // 0x48
-        char pad_3[0x80];
-        uintptr_t FunctionDescriptors; // 0xd0
+        unsigned __int64 PropertyStride; // 0x10
+        char pad_2[0x30];
+        unsigned __int64 PropertyTable; // 0x40
+        char pad_3[0x8];
+        unsigned __int64 PropertyCount; // 0x48
+        char pad_4[0x88];
+        unsigned __int64 FunctionDescriptors; // 0xd0
     }; // sizeof = d8
 
     struct ClickDetector {
@@ -1870,14 +1934,14 @@ namespace Structs {
         string MouseIcon; // 0xb0
         char pad_1[0x20];
         float MaxActivationDistance; // 0xd0
-        char pad_2[0x7625a9c];
+        char pad_2[0x7625aa0];
         unsigned int VTableRva; // 0x7625b70
         char pad_3[0x114e808];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x2296e0];
         unsigned int TypeDescriptorRva; // 0x899da58
         char pad_5[0x11e4f78];
-        uintptr_t Creator; // 0x9b829d0
+        unsigned __int64 Creator; // 0x9b829d0
     }; // sizeof = 9b829d8
 
     struct ClientReplicator {
@@ -1887,7 +1951,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89b5ee8
         char pad_2[0x9b0];
         unsigned int TypeDescriptorRva; // 0x89b6898
-    }; // sizeof = 89b6898
+    }; // sizeof = 89b68a0
 
     struct ClimbController {
         char pad_0[0xcc];
@@ -1901,13 +1965,13 @@ namespace Structs {
         char pad_4[0x3670];
         unsigned int TypeDescriptorRva; // 0x87f6cf8
         char pad_5[0x1382bb8];
-        uintptr_t Creator; // 0x9b798b0
+        unsigned __int64 Creator; // 0x9b798b0
     }; // sizeof = 9b798b8
 
     struct Closure {
         char pad_0[0x5];
         bool isC; // 0x5
-    }; // sizeof = 6
+    }; // sizeof = d
 
     struct Clothing {
         char pad_0[0xe8];
@@ -1920,21 +1984,21 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89200f8
         char pad_4[0xee8];
         unsigned int TypeDescriptorRva; // 0x8920fe0
-    }; // sizeof = 8920fe0
+    }; // sizeof = 8920fe8
 
     struct CloudClientService {
         char pad_0[0xb0];
         unknown SessionTimeLimit; // 0xb0
         char pad_1[0xa];
         bool RobloxRealityFilterEnabled; // 0xba
-        char pad_2[0x767abc5];
+        char pad_2[0x767abc6];
         unsigned int VTableRva; // 0x767ac80
         char pad_3[0x1129a98];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_4[0x21d678];
         unsigned int TypeDescriptorRva; // 0x89c1d90
         char pad_5[0x12bd720];
-        uintptr_t Creator; // 0x9c7f4b0
+        unsigned __int64 Creator; // 0x9c7f4b0
     }; // sizeof = 9c7f4b8
 
     struct CloudLocalizationTable {
@@ -1944,7 +2008,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89060f8
         char pad_2[0x1018];
         unsigned int TypeDescriptorRva; // 0x8907110
-    }; // sizeof = 8907110
+    }; // sizeof = 8907118
 
     struct Clouds {
         char pad_0[0xa4];
@@ -1953,14 +2017,14 @@ namespace Structs {
         unknown Density; // 0xa8
         char pad_2[0x4];
         bool Enabled; // 0xac
-        char pad_3[0x763cf6b];
+        char pad_3[0x763cf6c];
         unsigned int VTableRva; // 0x763d018
         char pad_4[0x1137360];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x22cc10];
         unsigned int TypeDescriptorRva; // 0x89a0f88
         char pad_6[0x120ca58];
-        uintptr_t Creator; // 0x9bad9e0
+        unsigned __int64 Creator; // 0x9bad9e0
     }; // sizeof = 9bad9e8
 
     struct CollectionService {
@@ -1970,7 +2034,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1d91d0];
         unsigned int TypeDescriptorRva; // 0x897d8e8
-    }; // sizeof = 897d8e8
+    }; // sizeof = 897d8f0
 
     struct Color3Value {
         char pad_0[0xa0];
@@ -1982,44 +2046,45 @@ namespace Structs {
         char pad_3[0x16fdd0];
         unsigned int TypeDescriptorRva; // 0x89a60e0
         char pad_4[0x1223b20];
-        uintptr_t Creator; // 0x9bc9c00
+        unsigned __int64 Creator; // 0x9bc9c00
     }; // sizeof = 9bc9c08
 
     struct ColorCorrectionEffect {
         char pad_0[0x7f];
         float Contrast; // 0x7f
-        char pad_1[0x15];
+        char pad_1[0x19];
         bool Enabled; // 0x98
-        char pad_2[0x37];
+        char pad_2[0x38];
         Color3 TintColor; // 0xd0
         char pad_3[0xc];
         float Brightness; // 0xdc
+        char pad_4[0x4];
         unknown ColorLutIntensity; // 0xe0
-        char pad_4[0x8];
+        char pad_5[0x8];
         unknown Saturation; // 0xe8
-        char pad_5[0x75ca3e8];
+        char pad_6[0x75ca3e8];
         unsigned int VTableRva; // 0x75ca4d0
-        char pad_6[0x13b41c8];
+        char pad_7[0x13b41c8];
         unsigned int BaseClassRva; // 0x897e698
-        char pad_7[0x238];
+        char pad_8[0x238];
         unsigned int TypeDescriptorRva; // 0x897e8d0
-        char pad_8[0x11ffe80];
-        uintptr_t Creator; // 0x9b7e750
+        char pad_9[0x11ffe80];
+        unsigned __int64 Creator; // 0x9b7e750
     }; // sizeof = 9b7e758
 
     struct ColorGradingEffect {
         char pad_0[0x98];
         bool Enabled; // 0x98
-        char pad_1[0x7];
+        char pad_1[0x8];
         int TonemapperPreset; // 0xa0
-        char pad_2[0x75ca1c4];
+        char pad_2[0x75ca1c8];
         unsigned int VTableRva; // 0x75ca268
         char pad_3[0x13b4430];
         unsigned int BaseClassRva; // 0x897e698
         char pad_4[0x170];
         unsigned int TypeDescriptorRva; // 0x897e808
         char pad_5[0x11ffcf8];
-        uintptr_t Creator; // 0x9b7e500
+        unsigned __int64 Creator; // 0x9b7e500
     }; // sizeof = 9b7e508
 
     struct CommerceService {
@@ -2030,7 +2095,7 @@ namespace Structs {
         char pad_2[0x159288];
         unsigned int TypeDescriptorRva; // 0x88fd9a0
         char pad_3[0x12f4e70];
-        uintptr_t Creator; // 0x9bf2810
+        unsigned __int64 Creator; // 0x9bf2810
     }; // sizeof = 9bf2818
 
     struct CompressorSoundEffect {
@@ -2051,7 +2116,7 @@ namespace Structs {
         char pad_7[0x100];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_8[0x121fc90];
-        uintptr_t Creator; // 0x9bcdaf0
+        unsigned __int64 Creator; // 0x9bcdaf0
     }; // sizeof = 9bcdaf8
 
     struct ConeHandleAdornment {
@@ -2064,30 +2129,30 @@ namespace Structs {
         char pad_3[0x208];
         unsigned int TypeDescriptorRva; // 0x897ed70
         char pad_4[0x122e7c0];
-        uintptr_t Creator; // 0x9bad530
+        unsigned __int64 Creator; // 0x9bad530
     }; // sizeof = 9bad538
 
     struct Content {
-        uintptr_t AssetId; // 0x0
-        uintptr_t SourceType; // 0x0
-    }; // sizeof = 10
+        unsigned __int64 AssetId; // 0x0
+        unsigned __int64 SourceType; // 0x0
+    }; // sizeof = 8
 
     struct ContentId {
         std::string Name; // 0x0
         char pad_0[0x20];
         unsigned int Scope; // 0x20
-    }; // sizeof = 20
+    }; // sizeof = 28
 
     struct ContentProvider {
         char pad_0[0x124fa10];
-        uintptr_t Preload; // 0x124fa10
-        char pad_1[0x62ce458];
+        unsigned __int64 Preload; // 0x124fa10
+        char pad_1[0x62ce460];
         unsigned int VTableRva; // 0x751de70
         char pad_2[0x12868a8];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1499c8];
         unsigned int TypeDescriptorRva; // 0x88ee0e0
-    }; // sizeof = 88ee0e0
+    }; // sizeof = 88ee0e8
 
     struct ContextActionService {
         char pad_0[0x7651be8];
@@ -2096,7 +2161,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x202de0];
         unsigned int TypeDescriptorRva; // 0x89a74f8
-    }; // sizeof = 89a74f8
+    }; // sizeof = 89a7500
 
     struct Controller {
         char pad_0[0x75c5490];
@@ -2105,7 +2170,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x209700];
         unsigned int TypeDescriptorRva; // 0x897da78
-    }; // sizeof = 897da78
+    }; // sizeof = 897da80
 
     struct ControllerBase {
         char pad_0[0x74582d8];
@@ -2114,24 +2179,25 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x7f310];
         unsigned int TypeDescriptorRva; // 0x87f3688
-    }; // sizeof = 87f3688
+    }; // sizeof = 87f3690
 
     struct ControllerManager {
         char pad_0[0x1f8];
         Vector3 FacingDirection; // 0x1f8
-        char pad_1[0xc];
+        char pad_1[0x18];
         Vector3 UpDirection; // 0x210
+        char pad_2[0xc];
         unknown BaseMoveSpeed; // 0x21c
-        char pad_2[0x4];
+        char pad_3[0x4];
         unknown BaseTurnSpeed; // 0x220
-        char pad_3[0x7476538];
+        char pad_4[0x7476538];
         unsigned int VTableRva; // 0x7476758
-        char pad_4[0x13804a8];
+        char pad_5[0x13804a8];
         unsigned int BaseClassRva; // 0x87f6c00
-        char pad_5[0x68];
+        char pad_6[0x68];
         unsigned int TypeDescriptorRva; // 0x87f6c68
-        char pad_6[0x1382418];
-        uintptr_t Creator; // 0x9b79080
+        char pad_7[0x1382418];
+        unsigned __int64 Creator; // 0x9b79080
     }; // sizeof = 9b79088
 
     struct ControllerPartSensor {
@@ -2142,7 +2208,7 @@ namespace Structs {
         char pad_2[0x200];
         unsigned int TypeDescriptorRva; // 0x87f69c0
         char pad_3[0x1382420];
-        uintptr_t Creator; // 0x9b78de0
+        unsigned __int64 Creator; // 0x9b78de0
     }; // sizeof = 9b78de8
 
     struct ControllerSensor {
@@ -2152,7 +2218,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87f3cb8
         char pad_2[0x2b08];
         unsigned int TypeDescriptorRva; // 0x87f67c0
-    }; // sizeof = 87f67c0
+    }; // sizeof = 87f67c8
 
     struct ControllerService {
         char pad_0[0x75c5228];
@@ -2161,7 +2227,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1d9510];
         unsigned int TypeDescriptorRva; // 0x897dc28
-    }; // sizeof = 897dc28
+    }; // sizeof = 897dc30
 
     struct CookiesService {
         char pad_0[0x75f6a40];
@@ -2170,7 +2236,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1e37e8];
         unsigned int TypeDescriptorRva; // 0x8987f00
-    }; // sizeof = 8987f00
+    }; // sizeof = 8987f08
 
     struct CoreGui {
         char pad_0[0x7598a58];
@@ -2179,7 +2245,7 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x89589d8
         char pad_2[0x120];
         unsigned int BaseClassRva; // 0x8958af8
-    }; // sizeof = 8958af8
+    }; // sizeof = 8958b00
 
     struct CorePackages {
         char pad_0[0x76124e8];
@@ -2188,7 +2254,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1ed4d8];
         unsigned int TypeDescriptorRva; // 0x8991bf0
-    }; // sizeof = 8991bf0
+    }; // sizeof = 8991bf8
 
     struct CoreScript {
         char pad_0[0x756ca28];
@@ -2197,23 +2263,23 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89309a0
         char pad_2[0x3b10];
         unsigned int TypeDescriptorRva; // 0x89344b0
-    }; // sizeof = 89344b0
+    }; // sizeof = 89344b8
 
     struct Coroutine {
         char pad_0[0x2541700];
-        uintptr_t Status; // 0x2541700
-        char pad_1[0x1358];
-        uintptr_t Create; // 0x2542a60
-        char pad_2[0x568];
-        uintptr_t Wrap; // 0x2542fd0
-        char pad_3[0x268];
-        uintptr_t Yield; // 0x2543240
-        char pad_4[0x58];
-        uintptr_t Running; // 0x25432a0
-        char pad_5[0x68];
-        uintptr_t IsYieldable; // 0x2543310
-        char pad_6[0x1418];
-        uintptr_t Finally; // 0x2544730
+        unsigned __int64 Status; // 0x2541700
+        char pad_1[0x1360];
+        unsigned __int64 Create; // 0x2542a60
+        char pad_2[0x570];
+        unsigned __int64 Wrap; // 0x2542fd0
+        char pad_3[0x270];
+        unsigned __int64 Yield; // 0x2543240
+        char pad_4[0x60];
+        unsigned __int64 Running; // 0x25432a0
+        char pad_5[0x70];
+        unsigned __int64 IsYieldable; // 0x2543310
+        char pad_6[0x1420];
+        unsigned __int64 Finally; // 0x2544730
     }; // sizeof = 2544738
 
     struct CreatorStoreService {
@@ -2224,7 +2290,7 @@ namespace Structs {
         char pad_2[0x16b4f8];
         unsigned int TypeDescriptorRva; // 0x890fc10
         char pad_3[0x12e6b30];
-        uintptr_t Creator; // 0x9bf6740
+        unsigned __int64 Creator; // 0x9bf6740
     }; // sizeof = 9bf6748
 
     struct CustomEvent {
@@ -2235,7 +2301,7 @@ namespace Structs {
         char pad_2[0x21d800];
         unsigned int TypeDescriptorRva; // 0x8991b78
         char pad_3[0x121a108];
-        uintptr_t Creator; // 0x9babc80
+        unsigned __int64 Creator; // 0x9babc80
     }; // sizeof = 9babc88
 
     struct CylinderHandleAdornment {
@@ -2245,14 +2311,14 @@ namespace Structs {
         unknown Radius; // 0x19c
         char pad_2[0x8];
         bool DoubleSided; // 0x1a4
-        char pad_3[0x75cdffb];
+        char pad_3[0x75cdffc];
         unsigned int VTableRva; // 0x75ce1a0
         char pad_4[0x13b09c8];
         unsigned int BaseClassRva; // 0x897eb68
         char pad_5[0x238];
         unsigned int TypeDescriptorRva; // 0x897eda0
         char pad_6[0x122c9f0];
-        uintptr_t Creator; // 0x9bab790
+        unsigned __int64 Creator; // 0x9bab790
     }; // sizeof = 9bab798
 
     struct CylindricalConstraint {
@@ -2278,48 +2344,50 @@ namespace Structs {
         unknown UpperAngle; // 0x1e4
         char pad_10[0x5];
         bool RotationAxisVisible; // 0x1e9
-        char pad_11[0x7475156];
+        char pad_11[0x7475157];
         unsigned int VTableRva; // 0x7475340
         char pad_12[0x137e830];
         unsigned int BaseClassRva; // 0x87f3b70
         char pad_13[0x2b88];
         unsigned int TypeDescriptorRva; // 0x87f66f8
         char pad_14[0x1381ff8];
-        uintptr_t Creator; // 0x9b786f0
+        unsigned __int64 Creator; // 0x9b786f0
     }; // sizeof = 9b786f8
 
     struct DataModel {
         char pad_0[0x8];
-        uintptr_t ToRenderView2; // 0x8
-        char pad_1[0x18];
-        uintptr_t ToRenderView3; // 0x28
-        char pad_2[0xd8];
+        unsigned __int64 ToRenderView2; // 0x8
+        char pad_1[0x20];
+        unsigned __int64 ToRenderView3; // 0x28
+        char pad_2[0xe0];
         string JobId; // 0x108
         char pad_3[0x60];
-        uintptr_t Workspace; // 0x168
-        char pad_4[0x28];
-        uintptr_t CreatorId; // 0x198
-        uintptr_t GameId; // 0x1a0
-        uintptr_t PlaceId; // 0x1a8
-        char pad_5[0x14];
+        unsigned __int64 Workspace; // 0x168
+        char pad_4[0x30];
+        unsigned __int64 CreatorId; // 0x198
+        char pad_5[0x8];
+        unsigned __int64 GameId; // 0x1a0
+        char pad_6[0x8];
+        unsigned __int64 PlaceId; // 0x1a8
+        char pad_7[0x1c];
         int PlaceVersion; // 0x1c4
-        char pad_6[0x18];
-        uintptr_t ToRenderView1; // 0x1e0
-        char pad_7[0x228];
-        uintptr_t PrimitiveCount; // 0x410
-        char pad_8[0x28];
-        uintptr_t ScriptContext; // 0x440
-        char pad_9[0x188];
+        char pad_8[0x1c];
+        unsigned __int64 ToRenderView1; // 0x1e0
+        char pad_9[0x230];
+        unsigned __int64 PrimitiveCount; // 0x410
+        char pad_10[0x30];
+        unsigned __int64 ScriptContext; // 0x440
+        char pad_11[0x190];
         string ServerIP; // 0x5d0
-        char pad_10[0xa0];
+        char pad_12[0xa0];
         bool GameLoaded; // 0x670
-        char pad_11[0x7651e1f];
+        char pad_13[0x7651e20];
         unsigned int VTableRva; // 0x7652490
-        char pad_12[0x11253a0];
+        char pad_14[0x11253a0];
         unsigned int TypeDescriptorRva; // 0x8777830
-        char pad_13[0x2300c0];
+        char pad_15[0x2300c0];
         unsigned int BaseClassRva; // 0x89a78f0
-    }; // sizeof = 89a78f0
+    }; // sizeof = 89a78f8
 
     struct DataModelMesh {
         char pad_0[0x7620c20];
@@ -2328,7 +2396,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x912c0];
         unsigned int TypeDescriptorRva; // 0x8805638
-    }; // sizeof = 8805638
+    }; // sizeof = 8805640
 
     struct Debris {
         char pad_0[0xb0];
@@ -2339,14 +2407,14 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1d92e8];
         unsigned int TypeDescriptorRva; // 0x897da00
-    }; // sizeof = 897da00
+    }; // sizeof = 897da08
 
     struct Decal {
         char pad_0[0xc8];
         unknown EmissiveMaskContent; // 0xc8
         char pad_1[0x54];
-        uintptr_t Color3; // 0x11c
-        char pad_2[0x4];
+        unsigned __int64 Color3; // 0x11c
+        char pad_2[0xc];
         unknown MetalnessMapContent; // 0x128
         char pad_3[0xc0];
         unknown TexturePackContent; // 0x1e8
@@ -2359,79 +2427,83 @@ namespace Structs {
         char pad_7[0x1aa018];
         unsigned int TypeDescriptorRva; // 0x89a0550
         char pad_8[0x120a890];
-        uintptr_t Creator; // 0x9baade0
+        unsigned __int64 Creator; // 0x9baade0
     }; // sizeof = 9baade8
 
     struct DeferredAssetManagerService {
         char pad_0[0xb0];
         int JoiningPlaceId; // 0xb0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int JoiningUniverseId; // 0xb8
-        char pad_2[0x4];
+        char pad_2[0x8];
         bool PregameLoadingScreenOnly; // 0xc0
-        char pad_3[0x768a537];
+        char pad_3[0x768a538];
         unsigned int VTableRva; // 0x768a5f8
         char pad_4[0x111a120];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_5[0x229260];
         unsigned int TypeDescriptorRva; // 0x89cd978
         char pad_6[0x12cfdb8];
-        uintptr_t Creator; // 0x9c9d730
+        unsigned __int64 Creator; // 0x9c9d730
     }; // sizeof = 9c9d738
 
     struct DepthOfFieldEffect {
         char pad_0[0x98];
         bool Enabled; // 0x98
-        char pad_1[0x7];
+        char pad_1[0x8];
         float FarIntensity; // 0xa0
+        char pad_2[0x4];
         float FocusDistance; // 0xa4
+        char pad_3[0x4];
         float InFocusRadius; // 0xa8
+        char pad_4[0x4];
         float NearIntensity; // 0xac
-        char pad_2[0x75c9ce8];
+        char pad_5[0x75c9cec];
         unsigned int VTableRva; // 0x75c9d98
-        char pad_3[0x13b4900];
+        char pad_6[0x13b4900];
         unsigned int BaseClassRva; // 0x897e698
-        char pad_4[0xb0];
+        char pad_7[0xb0];
         unsigned int TypeDescriptorRva; // 0x897e748
-        char pad_5[0x11ffb68];
-        uintptr_t Creator; // 0x9b7e2b0
+        char pad_8[0x11ffb68];
+        unsigned __int64 Creator; // 0x9b7e2b0
     }; // sizeof = 9b7e2b8
 
     struct Descriptor {
         char pad_0[0x8];
         unknown Name; // 0x8
         char pad_1[0x28];
-        uintptr_t Owner; // 0x30
-        char pad_2[0x78];
+        unsigned __int64 Owner; // 0x30
+        char pad_2[0x80];
         unknown Invoke; // 0xb0
         char pad_3[0x8];
-        uintptr_t SelfAdjust; // 0xb8
+        unsigned __int64 SelfAdjust; // 0xb8
     }; // sizeof = c0
 
     struct DeviceD3D11 {
         char pad_0[0x80];
-        uintptr_t SwapChainPtr; // 0x80
-        char pad_1[0x110];
-        uintptr_t DevicePtr; // 0x198
-        uintptr_t Context; // 0x1a0
-        uintptr_t ContextPtr; // 0x1a0
-        char pad_2[0x40];
-        uintptr_t ContextObj; // 0x1f0
-        char pad_3[0x75b2758];
-        uintptr_t VTableRva; // 0x75b2950
+        unsigned __int64 SwapChainPtr; // 0x80
+        char pad_1[0x118];
+        unsigned __int64 DevicePtr; // 0x198
+        char pad_2[0x8];
+        unsigned __int64 Context; // 0x1a0
+        unsigned __int64 ContextPtr; // 0x1a0
+        char pad_3[0x50];
+        unsigned __int64 ContextObj; // 0x1f0
+        char pad_4[0x75b2760];
+        unsigned __int64 VTableRva; // 0x75b2950
     }; // sizeof = 75b2958
 
     struct Dialog {
         char pad_0[0xf8];
         bool GoodbyeChoiceActive; // 0xf8
-        char pad_1[0x75f53c7];
+        char pad_1[0x75f53c8];
         unsigned int VTableRva; // 0x75f54c0
         char pad_2[0x117eeb8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x213790];
         unsigned int TypeDescriptorRva; // 0x8987b08
         char pad_4[0x1222978];
-        uintptr_t Creator; // 0x9baa480
+        unsigned __int64 Creator; // 0x9baa480
     }; // sizeof = 9baa488
 
     struct DialogChoice {
@@ -2442,7 +2514,7 @@ namespace Structs {
         char pad_2[0x213858];
         unsigned int TypeDescriptorRva; // 0x8987bd0
         char pad_3[0x1222b20];
-        uintptr_t Creator; // 0x9baa6f0
+        unsigned __int64 Creator; // 0x9baa6f0
     }; // sizeof = 9baa6f8
 
     struct DistortionSoundEffect {
@@ -2453,7 +2525,7 @@ namespace Structs {
         char pad_2[0x2e8];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_3[0x121f7f0];
-        uintptr_t Creator; // 0x9bcd650
+        unsigned __int64 Creator; // 0x9bcd650
     }; // sizeof = 9bcd658
 
     struct DoubleConstrainedValue {
@@ -2466,7 +2538,7 @@ namespace Structs {
         char pad_3[0x16fd40];
         unsigned int TypeDescriptorRva; // 0x89a6050
         char pad_4[0x1223960];
-        uintptr_t Creator; // 0x9bc99b0
+        unsigned __int64 Creator; // 0x9bc99b0
     }; // sizeof = 9bc99b8
 
     struct DragDetector {
@@ -2474,30 +2546,34 @@ namespace Structs {
         string CursorIcon; // 0xb0
         char pad_1[0x20];
         float MaxActivationDistance; // 0xd0
-        char pad_2[0xb4];
+        char pad_2[0xb8];
         string ActivatedCursorIcon; // 0x188
         char pad_3[0x30];
-        uintptr_t ReferenceInstance; // 0x1b8
-        char pad_4[0x74];
+        unsigned __int64 ReferenceInstance; // 0x1b8
+        char pad_4[0x7c];
         Vector3 MaxDragTranslation; // 0x234
+        char pad_5[0xc];
         Vector3 MinDragTranslation; // 0x240
-        char pad_5[0x24];
+        char pad_6[0x30];
         float MaxDragAngle; // 0x270
+        char pad_7[0x4];
         float MaxForce; // 0x274
+        char pad_8[0x4];
         float MaxTorque; // 0x278
+        char pad_9[0x4];
         float MinDragAngle; // 0x27c
-        char pad_6[0x8];
+        char pad_10[0xc];
         float Responsiveness; // 0x288
-        char pad_7[0xc];
+        char pad_11[0x10];
         bool ApplyAtCenterOfMass; // 0x298
-        char pad_8[0x766adaf];
+        char pad_12[0x766adb0];
         unsigned int VTableRva; // 0x766b048
-        char pad_9[0x1332a10];
+        char pad_13[0x1332a10];
         unsigned int BaseClassRva; // 0x899da58
-        char pad_10[0x166d8];
+        char pad_14[0x166d8];
         unsigned int TypeDescriptorRva; // 0x89b4130
-        char pad_11[0x11f5e50];
-        uintptr_t Creator; // 0x9ba9f80
+        char pad_15[0x11f5e50];
+        unsigned __int64 Creator; // 0x9ba9f80
     }; // sizeof = 9ba9f88
 
     struct EchoSoundEffect {
@@ -2512,7 +2588,7 @@ namespace Structs {
         char pad_4[0x238];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_5[0x121f5a0];
-        uintptr_t Creator; // 0x9bcd400
+        unsigned __int64 Creator; // 0x9bcd400
     }; // sizeof = 9bcd408
 
     struct EditableService {
@@ -2523,7 +2599,7 @@ namespace Structs {
         char pad_2[0x1d97d8];
         unsigned int TypeDescriptorRva; // 0x897def0
         char pad_3[0x122bbf0];
-        uintptr_t Creator; // 0x9ba9ae0
+        unsigned __int64 Creator; // 0x9ba9ae0
     }; // sizeof = 9ba9ae8
 
     struct EqualizerSoundEffect {
@@ -2538,7 +2614,7 @@ namespace Structs {
         char pad_4[0x430];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_5[0x121f350];
-        uintptr_t Creator; // 0x9bcd1b0
+        unsigned __int64 Creator; // 0x9bcd1b0
     }; // sizeof = 9bcd1b8
 
     struct EventIngestService {
@@ -2549,7 +2625,7 @@ namespace Structs {
         char pad_2[0x146a78];
         unsigned int TypeDescriptorRva; // 0x88eb190
         char pad_3[0x1305c40];
-        uintptr_t Creator; // 0x9bf0dd0
+        unsigned __int64 Creator; // 0x9bf0dd0
     }; // sizeof = 9bf0dd8
 
     struct ExperienceAuthService {
@@ -2560,7 +2636,7 @@ namespace Structs {
         char pad_2[0xd2e60];
         unsigned int TypeDescriptorRva; // 0x8877578
         char pad_3[0x13320c8];
-        uintptr_t Creator; // 0x9ba9640
+        unsigned __int64 Creator; // 0x9ba9640
     }; // sizeof = 9ba9648
 
     struct ExperienceNotificationService {
@@ -2571,7 +2647,7 @@ namespace Structs {
         char pad_2[0xd2318];
         unsigned int TypeDescriptorRva; // 0x8876a30
         char pad_3[0x1332770];
-        uintptr_t Creator; // 0x9ba91a0
+        unsigned __int64 Creator; // 0x9ba91a0
     }; // sizeof = 9ba91a8
 
     struct ExperienceService {
@@ -2582,32 +2658,33 @@ namespace Structs {
         char pad_2[0x206f78];
         unsigned int TypeDescriptorRva; // 0x89ab690
         char pad_3[0x12be770];
-        uintptr_t Creator; // 0x9c69e00
+        unsigned __int64 Creator; // 0x9c69e00
     }; // sizeof = 9c69e08
 
     struct ExperienceStateCaptureService {
         char pad_0[0xad];
         bool HiddenSelectionEnabled; // 0xad
-        char pad_1[0x747dde2];
+        char pad_1[0x747dde3];
         unsigned int VTableRva; // 0x747de90
         char pad_2[0x1326888];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x56cd8];
         unsigned int TypeDescriptorRva; // 0x87fb3f0
         char pad_4[0x1381520];
-        uintptr_t Creator; // 0x9b7c910
+        unsigned __int64 Creator; // 0x9b7c910
     }; // sizeof = 9b7c918
 
     struct FFlagList {
         char pad_0[0x8];
-        uintptr_t Head; // 0x8
+        unsigned __int64 Head; // 0x8
+        char pad_1[0x8];
         string NodeName; // 0x10
-        char pad_1[0x10];
-        uintptr_t ValueOffset; // 0x20
-        char pad_2[0x8];
-        uintptr_t NodeValue; // 0x30
-        char pad_3[0x8b03b20];
-        uintptr_t Pointer; // 0x8b03b58
+        char pad_2[0x10];
+        unsigned __int64 ValueOffset; // 0x20
+        char pad_3[0x10];
+        unsigned __int64 NodeValue; // 0x30
+        char pad_4[0x8b03b28];
+        unsigned __int64 Pointer; // 0x8b03b58
     }; // sizeof = 8b03b60
 
     struct FaceAnimatorService {
@@ -2618,7 +2695,7 @@ namespace Structs {
         char pad_2[0x17d608];
         unsigned int TypeDescriptorRva; // 0x8921d20
         char pad_3[0x12bd3a0];
-        uintptr_t Creator; // 0x9bdf0c0
+        unsigned __int64 Creator; // 0x9bdf0c0
     }; // sizeof = 9bdf0c8
 
     struct FaceControls {
@@ -2691,7 +2768,7 @@ namespace Structs {
         char pad_33[0x1ad780];
         unsigned int TypeDescriptorRva; // 0x8921af8
         char pad_34[0x12bd378];
-        uintptr_t Creator; // 0x9bdee70
+        unsigned __int64 Creator; // 0x9bdee70
     }; // sizeof = 9bdee78
 
     struct FaceInstance {
@@ -2701,7 +2778,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x821c0];
         unsigned int TypeDescriptorRva; // 0x87f6538
-    }; // sizeof = 87f6538
+    }; // sizeof = 87f6540
 
     struct FacialAgeEstimationService {
         char pad_0[0x75fdac0];
@@ -2711,67 +2788,78 @@ namespace Structs {
         char pad_2[0x1e52a8];
         unsigned int TypeDescriptorRva; // 0x89899c0
         char pad_3[0x1255260];
-        uintptr_t Creator; // 0x9bdec20
+        unsigned __int64 Creator; // 0x9bdec20
     }; // sizeof = 9bdec28
 
     struct FakeDataModel {
         char pad_0[0x1f8];
-        uintptr_t RealDataModel; // 0x1f8
-        char pad_1[0x9c93cf8];
-        uintptr_t Pointer; // 0x9c93ef8
+        unsigned __int64 RealDataModel; // 0x1f8
+        char pad_1[0x9c93d00];
+        unsigned __int64 Pointer; // 0x9c93ef8
     }; // sizeof = 9c93f00
 
     struct FastCluster {
         char pad_0[0x48];
-        uintptr_t EntityBeginVote; // 0x48
-        uintptr_t EntityEndVote; // 0x50
-        char pad_1[0x38];
+        unsigned __int64 EntityBeginVote; // 0x48
+        char pad_1[0x8];
+        unsigned __int64 EntityEndVote; // 0x50
+        char pad_2[0x40];
         int BindingSubobject; // 0x90
-        char pad_2[0x7617474];
-        uintptr_t VTableRvaSub; // 0x7617508
-        char pad_3[0x138];
-        uintptr_t VTableRva; // 0x7617648
+        char pad_3[0x7617478];
+        unsigned __int64 VTableRvaSub; // 0x7617508
+        char pad_4[0x140];
+        unsigned __int64 VTableRva; // 0x7617648
     }; // sizeof = 7617650
 
     struct FastClusterBinding {
         char pad_0[0x60];
-        uintptr_t Owner; // 0x60
+        unsigned __int64 Owner; // 0x60
     }; // sizeof = 68
 
     struct FastClusterEntity {
         char pad_0[0x8];
-        uintptr_t ContextPtr; // 0x8
-        uintptr_t PrimitivePtr; // 0x8
-        uintptr_t RenderQueueId; // 0x10
-        uintptr_t AlphaByte; // 0x14
-        uintptr_t MaterialPtr; // 0x20
-        uintptr_t MaterialControlBlock; // 0x28
-        char pad_1[0x10];
-        uintptr_t DecalMaterialPtr; // 0x48
-        uintptr_t VertexBuffer; // 0x50
-        char pad_2[0x18];
-        uintptr_t TechniqueArrayPtr; // 0x70
-        char pad_3[0x8];
-        uintptr_t PrimitiveIndexArrayPtr; // 0x80
-        char pad_4[0x10];
-        uintptr_t BBoxMinX; // 0x98
-        uintptr_t BBoxMinY; // 0x9c
-        uintptr_t BBoxMinZ; // 0xa0
-        uintptr_t BBoxMaxX; // 0xa4
-        uintptr_t BBoxMaxY; // 0xa8
-        uintptr_t BBoxMaxZ; // 0xac
-        char pad_5[0x2f8];
-        uintptr_t Stride; // 0x3c0
-        char pad_6[0x76181e8];
-        uintptr_t EntityVTableVote; // 0x76185b0
-        uintptr_t VTableRva; // 0x76185b0
-        char pad_7[0x38];
-        uintptr_t MeshVTableRva; // 0x76185f8
+        unsigned __int64 ContextPtr; // 0x8
+        unsigned __int64 PrimitivePtr; // 0x8
+        char pad_1[0x8];
+        unsigned __int64 RenderQueueId; // 0x10
+        char pad_2[0x4];
+        unsigned __int64 AlphaByte; // 0x14
+        char pad_3[0xc];
+        unsigned __int64 MaterialPtr; // 0x20
+        char pad_4[0x8];
+        unsigned __int64 MaterialControlBlock; // 0x28
+        char pad_5[0x20];
+        unsigned __int64 DecalMaterialPtr; // 0x48
+        char pad_6[0x8];
+        unsigned __int64 VertexBuffer; // 0x50
+        char pad_7[0x20];
+        unsigned __int64 TechniqueArrayPtr; // 0x70
+        char pad_8[0x10];
+        unsigned __int64 PrimitiveIndexArrayPtr; // 0x80
+        char pad_9[0x18];
+        unsigned __int64 BBoxMinX; // 0x98
+        char pad_10[0x4];
+        unsigned __int64 BBoxMinY; // 0x9c
+        char pad_11[0x4];
+        unsigned __int64 BBoxMinZ; // 0xa0
+        char pad_12[0x4];
+        unsigned __int64 BBoxMaxX; // 0xa4
+        char pad_13[0x4];
+        unsigned __int64 BBoxMaxY; // 0xa8
+        char pad_14[0x4];
+        unsigned __int64 BBoxMaxZ; // 0xac
+        char pad_15[0x314];
+        unsigned __int64 Stride; // 0x3c0
+        char pad_16[0x76181f0];
+        unsigned __int64 EntityVTableVote; // 0x76185b0
+        unsigned __int64 VTableRva; // 0x76185b0
+        char pad_17[0x48];
+        unsigned __int64 MeshVTableRva; // 0x76185f8
     }; // sizeof = 7618600
 
     struct FastClusterMeshGenerator {
         char pad_0[0x76185f8];
-        uintptr_t VTableRva; // 0x76185f8
+        unsigned __int64 VTableRva; // 0x76185f8
     }; // sizeof = 7618600
 
     struct FeatureMatchingTable {
@@ -2784,7 +2872,7 @@ namespace Structs {
         char pad_3[0x1a7c28];
         unsigned int TypeDescriptorRva; // 0x891bfa0
         char pad_4[0x123ed70];
-        uintptr_t Creator; // 0x9b5ad10
+        unsigned __int64 Creator; // 0x9b5ad10
     }; // sizeof = 9b5ad18
 
     struct FeatureRestrictionManager {
@@ -2795,7 +2883,7 @@ namespace Structs {
         char pad_2[0x1e2f10];
         unsigned int TypeDescriptorRva; // 0x8987628
         char pad_3[0x1221928];
-        uintptr_t Creator; // 0x9ba8f50
+        unsigned __int64 Creator; // 0x9ba8f50
     }; // sizeof = 9ba8f58
 
     struct FileMesh {
@@ -2810,7 +2898,7 @@ namespace Structs {
         char pad_4[0x196750];
         unsigned int TypeDescriptorRva; // 0x899bd88
         char pad_5[0x11e40e8];
-        uintptr_t Creator; // 0x9b7fe70
+        unsigned __int64 Creator; // 0x9b7fe70
     }; // sizeof = 9b7fe78
 
     struct FileMeshData {
@@ -2825,7 +2913,7 @@ namespace Structs {
         unknown AABBMin; // 0x180
         char pad_4[0xc];
         unknown AABBMax; // 0x18c
-    }; // sizeof = 18c
+    }; // sizeof = 194
 
     struct Fire {
         char pad_0[0xa0];
@@ -2840,14 +2928,14 @@ namespace Structs {
         unknown Size; // 0xc4
         char pad_5[0x4];
         bool Enabled; // 0xc8
-        char pad_6[0x763c7ef];
+        char pad_6[0x763c7f0];
         unsigned int VTableRva; // 0x763c8b8
         char pad_7[0x1137ac0];
         unsigned int BaseClassRva; // 0x8774378
         char pad_8[0x22cba8];
         unsigned int TypeDescriptorRva; // 0x89a0f20
         char pad_9[0x1207de0];
-        uintptr_t Creator; // 0x9ba8d00
+        unsigned __int64 Creator; // 0x9ba8d00
     }; // sizeof = 9ba8d08
 
     struct FlangeSoundEffect {
@@ -2862,13 +2950,13 @@ namespace Structs {
         char pad_4[0x388];
         unsigned int BaseClassRva; // 0x89ade60
         char pad_5[0x121f100];
-        uintptr_t Creator; // 0x9bccf60
+        unsigned __int64 Creator; // 0x9bccf60
     }; // sizeof = 9bccf68
 
     struct FloorWire {
         char pad_0[0x128];
         Vector2 TextureSize; // 0x128
-        char pad_1[0x8];
+        char pad_1[0x10];
         unknown Velocity; // 0x138
         char pad_2[0x763ae38];
         unsigned int VTableRva; // 0x763af70
@@ -2877,7 +2965,7 @@ namespace Structs {
         char pad_4[0x47538];
         unsigned int TypeDescriptorRva; // 0x89a0d58
         char pad_5[0x1207608];
-        uintptr_t Creator; // 0x9ba8360
+        unsigned __int64 Creator; // 0x9ba8360
     }; // sizeof = 9ba8368
 
     struct FlyweightService {
@@ -2888,7 +2976,7 @@ namespace Structs {
         char pad_2[0x1eb338];
         unsigned int TypeDescriptorRva; // 0x898fa50
         char pad_3[0x12186c0];
-        uintptr_t Creator; // 0x9ba8110
+        unsigned __int64 Creator; // 0x9ba8110
     }; // sizeof = 9ba8118
 
     struct Folder {
@@ -2899,7 +2987,7 @@ namespace Structs {
         char pad_2[0x207fd8];
         unsigned int TypeDescriptorRva; // 0x897c350
         char pad_3[0x122bb70];
-        uintptr_t Creator; // 0x9ba7ec0
+        unsigned __int64 Creator; // 0x9ba7ec0
     }; // sizeof = 9ba7ec8
 
     struct ForceField {
@@ -2910,7 +2998,7 @@ namespace Structs {
         char pad_2[0x81db8];
         unsigned int TypeDescriptorRva; // 0x87f6130
         char pad_3[0x1381240];
-        uintptr_t Creator; // 0x9b77370
+        unsigned __int64 Creator; // 0x9b77370
     }; // sizeof = 9b77378
 
     struct FormFactorPart {
@@ -2920,7 +3008,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87f2e98
         char pad_2[0xae8];
         unsigned int TypeDescriptorRva; // 0x87f3980
-    }; // sizeof = 87f3980
+    }; // sizeof = 87f3988
 
     struct Frame {
         char pad_0[0x75a25d8];
@@ -2930,7 +3018,7 @@ namespace Structs {
         char pad_2[0x3010];
         unsigned int TypeDescriptorRva; // 0x89598f0
         char pad_3[0x1210ba0];
-        uintptr_t Creator; // 0x9b6a490
+        unsigned __int64 Creator; // 0x9b6a490
     }; // sizeof = 9b6a498
 
     struct FriendService {
@@ -2941,138 +3029,139 @@ namespace Structs {
         char pad_2[0x1db060];
         unsigned int TypeDescriptorRva; // 0x897f778
         char pad_3[0x1227e08];
-        uintptr_t Creator; // 0x9ba7580
+        unsigned __int64 Creator; // 0x9ba7580
     }; // sizeof = 9ba7588
 
     struct FunctionDescriptor {
         char pad_0[0xb0];
-        uintptr_t Function; // 0xb0
+        unsigned __int64 Function; // 0xb0
     }; // sizeof = b8
 
     struct FunctionalTest {
         char pad_0[0xc0];
         bool AllowSleep; // 0xc0
+        char pad_1[0x1];
         bool HasMigratedSettingsToTestService; // 0xc1
-        char pad_1[0x74c8bee];
+        char pad_2[0x74c8bef];
         unsigned int VTableRva; // 0x74c8cb0
-        char pad_2[0x12ab6c8];
+        char pad_3[0x12ab6c8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_3[0xfef10];
+        char pad_4[0xfef10];
         unsigned int TypeDescriptorRva; // 0x8873288
-        char pad_4[0x13340a8];
-        uintptr_t Creator; // 0x9ba7330
+        char pad_5[0x13340a8];
+        unsigned __int64 Creator; // 0x9ba7330
     }; // sizeof = 9ba7338
 
     struct Functions {
         char pad_0[0x9ea7e0];
-        uintptr_t WeldConstraint_SetPart0; // 0x9ea7e0
-        char pad_1[0x5b8];
-        uintptr_t WeldConstraint_SetPart1; // 0x9eada0
-        char pad_2[0x45178];
-        uintptr_t MeshPart_SetMeshId; // 0xa2ff20
-        char pad_3[0x108];
-        uintptr_t MeshPart_SetMeshContent; // 0xa30030
-        char pad_4[0x458];
-        uintptr_t MeshPart_SetTextureID; // 0xa30490
-        char pad_5[0x108];
-        uintptr_t MeshPart_SetTextureContent; // 0xa305a0
-        char pad_6[0x27c28];
-        uintptr_t BasePart_SetTransparency; // 0xa581d0
-        char pad_7[0x5f8];
-        uintptr_t BasePart_SetMassless; // 0xa587d0
-        char pad_8[0x11d8];
-        uintptr_t BasePart_SetSize; // 0xa599b0
-        char pad_9[0x13af8];
-        uintptr_t Attachment_SetCFrame; // 0xa6d4b0
-        char pad_10[0x14ad8];
-        uintptr_t Shapecast; // 0xa81f90
-        char pad_11[0x152f58];
-        uintptr_t FileMesh_SetMeshId; // 0xbd4ef0
-        char pad_12[0x108];
-        uintptr_t FileMesh_SetMeshContent; // 0xbd5000
-        char pad_13[0x3b8];
-        uintptr_t FileMesh_SetTextureId; // 0xbd53c0
-        char pad_14[0x108];
-        uintptr_t FileMesh_SetTextureContent; // 0xbd54d0
-        char pad_15[0xe538];
-        uintptr_t DataModelMesh_SetOffset; // 0xbe3a10
-        char pad_16[0x138];
-        uintptr_t DataModelMesh_SetScale; // 0xbe3b50
-        char pad_17[0x261638];
-        uintptr_t Fire_SetColor; // 0xe45190
-        char pad_18[0x138];
-        uintptr_t Fire_SetHeat; // 0xe452d0
-        char pad_19[0x198];
-        uintptr_t Fire_SetSize; // 0xe45470
-        char pad_20[0x5b8];
-        uintptr_t Fire_SetEnabled; // 0xe45a30
-        char pad_21[0x194638];
-        uintptr_t Shirt_SetShirtTemplate; // 0xfda070
-        char pad_22[0x3748];
-        uintptr_t Script_SetSource; // 0xfdd7c0
-        char pad_23[0x27378];
-        uintptr_t Pants_SetPantsTemplate; // 0x1004b40
-        char pad_24[0x50258];
-        uintptr_t CharacterMesh_SetOverlayTextureId; // 0x1054da0
-        char pad_25[0x4b8];
-        uintptr_t CharacterMesh_SetMeshId; // 0x1055260
-        char pad_26[0x4b8];
-        uintptr_t CharacterMesh_SetBaseTextureId; // 0x1055720
-        char pad_27[0x1a8];
-        uintptr_t CharacterMesh_SetBodyPart; // 0x10558d0
-        char pad_28[0xbc88];
-        uintptr_t BaseScript_SetEnabled; // 0x1061560
-        char pad_29[0x4e0a68];
-        uintptr_t Clone; // 0x1541fd0
-        char pad_30[0x18];
-        uintptr_t Destroy; // 0x1541ff0
-        char pad_31[0xba7fd8];
-        uintptr_t ScriptContextResume; // 0x20e9fd0
-        char pad_32[0xb8188];
-        uintptr_t GlobalCollectGarbage; // 0x21a2160
-        char pad_33[0x8c8];
-        uintptr_t GlobalDelay; // 0x21a2a30
-        char pad_34[0x718];
-        uintptr_t GlobalElapsedTime; // 0x21a3150
-        char pad_35[0x78];
-        uintptr_t GlobalLoadstring; // 0x21a31d0
-        char pad_36[0x6c8];
-        uintptr_t GlobalPluginManager; // 0x21a38a0
-        char pad_37[0x518];
-        uintptr_t GlobalPrint; // 0x21a3dc0
-        char pad_38[0x18];
-        uintptr_t GlobalPrintIdentity; // 0x21a3de0
-        uintptr_t PrintIdentity; // 0x21a3de0
-        char pad_39[0xf0];
-        uintptr_t GlobalRequire; // 0x21a3ee0
-        char pad_40[0x5c8];
-        uintptr_t GlobalSettings; // 0x21a44b0
-        char pad_41[0x4d8];
-        uintptr_t GlobalSpawn; // 0x21a4990
-        char pad_42[0x6f8];
-        uintptr_t GlobalStats; // 0x21a5090
-        char pad_43[0x568];
-        uintptr_t GlobalTick; // 0x21a5600
-        char pad_44[0x78];
-        uintptr_t GlobalTime; // 0x21a5680
-        char pad_45[0x248];
-        uintptr_t GlobalUserSettings; // 0x21a58d0
-        char pad_46[0x468];
-        uintptr_t GlobalVersion; // 0x21a5d40
-        char pad_47[0xe8];
-        uintptr_t GlobalWait; // 0x21a5e30
-        char pad_48[0x1c8];
-        uintptr_t GlobalWarn; // 0x21a6000
-        char pad_49[0x838];
-        uintptr_t GlobalGetFenv; // 0x21a6840
-        char pad_50[0x138];
-        uintptr_t GlobalSetFenv; // 0x21a6980
-        char pad_51[0x36acb8];
-        uintptr_t Print; // 0x2511640
-        char pad_52[0xe3d0d8];
-        uintptr_t Instance_SetName; // 0x334e720
-        char pad_53[0x1048];
-        uintptr_t Instance_SetParent; // 0x334f770
+        unsigned __int64 WeldConstraint_SetPart0; // 0x9ea7e0
+        char pad_1[0x5c0];
+        unsigned __int64 WeldConstraint_SetPart1; // 0x9eada0
+        char pad_2[0x45180];
+        unsigned __int64 MeshPart_SetMeshId; // 0xa2ff20
+        char pad_3[0x110];
+        unsigned __int64 MeshPart_SetMeshContent; // 0xa30030
+        char pad_4[0x460];
+        unsigned __int64 MeshPart_SetTextureID; // 0xa30490
+        char pad_5[0x110];
+        unsigned __int64 MeshPart_SetTextureContent; // 0xa305a0
+        char pad_6[0x27c30];
+        unsigned __int64 BasePart_SetTransparency; // 0xa581d0
+        char pad_7[0x600];
+        unsigned __int64 BasePart_SetMassless; // 0xa587d0
+        char pad_8[0x11e0];
+        unsigned __int64 BasePart_SetSize; // 0xa599b0
+        char pad_9[0x13b00];
+        unsigned __int64 Attachment_SetCFrame; // 0xa6d4b0
+        char pad_10[0x14ae0];
+        unsigned __int64 Shapecast; // 0xa81f90
+        char pad_11[0x152f60];
+        unsigned __int64 FileMesh_SetMeshId; // 0xbd4ef0
+        char pad_12[0x110];
+        unsigned __int64 FileMesh_SetMeshContent; // 0xbd5000
+        char pad_13[0x3c0];
+        unsigned __int64 FileMesh_SetTextureId; // 0xbd53c0
+        char pad_14[0x110];
+        unsigned __int64 FileMesh_SetTextureContent; // 0xbd54d0
+        char pad_15[0xe540];
+        unsigned __int64 DataModelMesh_SetOffset; // 0xbe3a10
+        char pad_16[0x140];
+        unsigned __int64 DataModelMesh_SetScale; // 0xbe3b50
+        char pad_17[0x261640];
+        unsigned __int64 Fire_SetColor; // 0xe45190
+        char pad_18[0x140];
+        unsigned __int64 Fire_SetHeat; // 0xe452d0
+        char pad_19[0x1a0];
+        unsigned __int64 Fire_SetSize; // 0xe45470
+        char pad_20[0x5c0];
+        unsigned __int64 Fire_SetEnabled; // 0xe45a30
+        char pad_21[0x194640];
+        unsigned __int64 Shirt_SetShirtTemplate; // 0xfda070
+        char pad_22[0x3750];
+        unsigned __int64 Script_SetSource; // 0xfdd7c0
+        char pad_23[0x27380];
+        unsigned __int64 Pants_SetPantsTemplate; // 0x1004b40
+        char pad_24[0x50260];
+        unsigned __int64 CharacterMesh_SetOverlayTextureId; // 0x1054da0
+        char pad_25[0x4c0];
+        unsigned __int64 CharacterMesh_SetMeshId; // 0x1055260
+        char pad_26[0x4c0];
+        unsigned __int64 CharacterMesh_SetBaseTextureId; // 0x1055720
+        char pad_27[0x1b0];
+        unsigned __int64 CharacterMesh_SetBodyPart; // 0x10558d0
+        char pad_28[0xbc90];
+        unsigned __int64 BaseScript_SetEnabled; // 0x1061560
+        char pad_29[0x4e0a70];
+        unsigned __int64 Clone; // 0x1541fd0
+        char pad_30[0x20];
+        unsigned __int64 Destroy; // 0x1541ff0
+        char pad_31[0xba7fe0];
+        unsigned __int64 ScriptContextResume; // 0x20e9fd0
+        char pad_32[0xb8190];
+        unsigned __int64 GlobalCollectGarbage; // 0x21a2160
+        char pad_33[0x8d0];
+        unsigned __int64 GlobalDelay; // 0x21a2a30
+        char pad_34[0x720];
+        unsigned __int64 GlobalElapsedTime; // 0x21a3150
+        char pad_35[0x80];
+        unsigned __int64 GlobalLoadstring; // 0x21a31d0
+        char pad_36[0x6d0];
+        unsigned __int64 GlobalPluginManager; // 0x21a38a0
+        char pad_37[0x520];
+        unsigned __int64 GlobalPrint; // 0x21a3dc0
+        char pad_38[0x20];
+        unsigned __int64 GlobalPrintIdentity; // 0x21a3de0
+        unsigned __int64 PrintIdentity; // 0x21a3de0
+        char pad_39[0x100];
+        unsigned __int64 GlobalRequire; // 0x21a3ee0
+        char pad_40[0x5d0];
+        unsigned __int64 GlobalSettings; // 0x21a44b0
+        char pad_41[0x4e0];
+        unsigned __int64 GlobalSpawn; // 0x21a4990
+        char pad_42[0x700];
+        unsigned __int64 GlobalStats; // 0x21a5090
+        char pad_43[0x570];
+        unsigned __int64 GlobalTick; // 0x21a5600
+        char pad_44[0x80];
+        unsigned __int64 GlobalTime; // 0x21a5680
+        char pad_45[0x250];
+        unsigned __int64 GlobalUserSettings; // 0x21a58d0
+        char pad_46[0x470];
+        unsigned __int64 GlobalVersion; // 0x21a5d40
+        char pad_47[0xf0];
+        unsigned __int64 GlobalWait; // 0x21a5e30
+        char pad_48[0x1d0];
+        unsigned __int64 GlobalWarn; // 0x21a6000
+        char pad_49[0x840];
+        unsigned __int64 GlobalGetFenv; // 0x21a6840
+        char pad_50[0x140];
+        unsigned __int64 GlobalSetFenv; // 0x21a6980
+        char pad_51[0x36acc0];
+        unsigned __int64 Print; // 0x2511640
+        char pad_52[0xe3d0e0];
+        unsigned __int64 Instance_SetName; // 0x334e720
+        char pad_53[0x1050];
+        unsigned __int64 Instance_SetParent; // 0x334f770
     }; // sizeof = 334f778
 
     struct GamePassService {
@@ -3083,20 +3172,20 @@ namespace Structs {
         char pad_2[0x1591c8];
         unsigned int TypeDescriptorRva; // 0x88fd8e0
         char pad_3[0x12f4ce0];
-        uintptr_t Creator; // 0x9bf25c0
+        unsigned __int64 Creator; // 0x9bf25c0
     }; // sizeof = 9bf25c8
 
     struct GamepadService {
         char pad_0[0xb0];
         bool GamepadCursorEnabled; // 0xb0
-        char pad_1[0x7623737];
+        char pad_1[0x7623738];
         unsigned int VTableRva; // 0x76237e8
         char pad_2[0x1180f30];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1f8c60];
         unsigned int TypeDescriptorRva; // 0x899d378
         char pad_4[0x11e51a8];
-        uintptr_t Creator; // 0x9b82520
+        unsigned __int64 Creator; // 0x9b82520
     }; // sizeof = 9b82528
 
     struct GenerationService {
@@ -3107,7 +3196,7 @@ namespace Structs {
         char pad_2[0x21d8e8];
         unsigned int TypeDescriptorRva; // 0x89c2000
         char pad_3[0x121c2e0];
-        uintptr_t Creator; // 0x9bde2e0
+        unsigned __int64 Creator; // 0x9bde2e0
     }; // sizeof = 9bde2e8
 
     struct GenericChallengeService {
@@ -3118,34 +3207,34 @@ namespace Structs {
         char pad_2[0x1e2960];
         unsigned int TypeDescriptorRva; // 0x8987078
         char pad_3[0x121fbc8];
-        uintptr_t Creator; // 0x9ba6c40
+        unsigned __int64 Creator; // 0x9ba6c40
     }; // sizeof = 9ba6c48
 
     struct GeometryD3D11 {
         char pad_0[0x75b3130];
-        uintptr_t VTableRva; // 0x75b3130
+        unsigned __int64 VTableRva; // 0x75b3130
     }; // sizeof = 75b3138
 
     struct GetHit {
         char pad_0[0xbfa630];
-        uintptr_t FallbackOriginalGetterRva; // 0xbfa630
-        char pad_1[0x7f0c480];
-        uintptr_t GetImplPtrRva; // 0x8b06ab8
-        char pad_2[0xb08];
-        uintptr_t GetImplPtrRva2; // 0x8b075c8
+        unsigned __int64 FallbackOriginalGetterRva; // 0xbfa630
+        char pad_1[0x7f0c488];
+        unsigned __int64 GetImplPtrRva; // 0x8b06ab8
+        char pad_2[0xb10];
+        unsigned __int64 GetImplPtrRva2; // 0x8b075c8
     }; // sizeof = 8b075d0
 
     struct Glue {
         char pad_0[0x178];
         Vector3 F0; // 0x178
-        char pad_1[0x7470704];
+        char pad_1[0x7470710];
         unsigned int VTableRva; // 0x7470888
         char pad_2[0x1385350];
         unsigned int BaseClassRva; // 0x87f5bd8
         char pad_3[0x1c8];
         unsigned int TypeDescriptorRva; // 0x87f5da0
         char pad_4[0x1381120];
-        uintptr_t Creator; // 0x9b76ec0
+        unsigned __int64 Creator; // 0x9b76ec0
     }; // sizeof = 9b76ec8
 
     struct GroundController {
@@ -3174,7 +3263,7 @@ namespace Structs {
         char pad_11[0x29f8];
         unsigned int TypeDescriptorRva; // 0x87f6080
         char pad_12[0x1380bf0];
-        uintptr_t Creator; // 0x9b76c70
+        unsigned __int64 Creator; // 0x9b76c70
     }; // sizeof = 9b76c78
 
     struct GroupService {
@@ -3185,7 +3274,7 @@ namespace Structs {
         char pad_2[0x1e2830];
         unsigned int TypeDescriptorRva; // 0x8986f48
         char pad_3[0x121f388];
-        uintptr_t Creator; // 0x9ba62d0
+        unsigned __int64 Creator; // 0x9ba62d0
     }; // sizeof = 9ba62d8
 
     struct GuiBase {
@@ -3195,16 +3284,16 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x518f0];
         unsigned int TypeDescriptorRva; // 0x87c5c68
-    }; // sizeof = 87c5c68
+    }; // sizeof = 87c5c70
 
     struct GuiBase2D {
         char pad_0[0xd0];
         float AbsoluteRotation; // 0xd0
-        char pad_1[0x20];
+        char pad_1[0x24];
         float AbsolutePosition; // 0xf4
-        char pad_2[0x4];
+        char pad_2[0x8];
         float AbsoluteSize; // 0xfc
-    }; // sizeof = 100
+    }; // sizeof = 104
 
     struct GuiBase2d {
         char pad_0[0x7588600];
@@ -3213,7 +3302,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87c5c68
         char pad_2[0x11f980];
         unsigned int TypeDescriptorRva; // 0x88e55e8
-    }; // sizeof = 88e55e8
+    }; // sizeof = 88e55f0
 
     struct GuiBase3d {
         char pad_0[0x75a1cd0];
@@ -3222,7 +3311,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87c5c68
         char pad_2[0x193bb8];
         unsigned int TypeDescriptorRva; // 0x8959820
-    }; // sizeof = 8959820
+    }; // sizeof = 8959828
 
     struct GuiButton {
         char pad_0[0x75a0c40];
@@ -3231,7 +3320,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89568e0
         char pad_2[0x1d90];
         unsigned int TypeDescriptorRva; // 0x8958670
-    }; // sizeof = 8958670
+    }; // sizeof = 8958678
 
     struct GuiLabel {
         char pad_0[0x758dda0];
@@ -3240,79 +3329,89 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89568e0
         char pad_2[0x1d0];
         unsigned int TypeDescriptorRva; // 0x8956ab0
-    }; // sizeof = 8956ab0
+    }; // sizeof = 8956ab8
 
     struct GuiObject {
         char pad_0[0xd0];
         float Rotation; // 0xd0
-        char pad_1[0x18c];
+        char pad_1[0x190];
         bool ScreenGui_Enabled; // 0x260
-        char pad_2[0x47];
+        char pad_2[0x48];
         UDim2 Position; // 0x2a8
-        char pad_3[0x10];
+        char pad_3[0x20];
         UDim2 Size; // 0x2c8
+        char pad_4[0x10];
         Color3 BackgroundColor3; // 0x2d8
-        char pad_4[0xc];
-        Color3 BorderColor3; // 0x2e4
         char pad_5[0xc];
+        Color3 BorderColor3; // 0x2e4
+        char pad_6[0xc];
         Vector2 AnchorPoint; // 0x2f0
+        char pad_7[0x8];
         int AutomaticSize; // 0x2f8
+        char pad_8[0x4];
         float BackgroundTransparency; // 0x2fc
-        int BorderMode; // 0x300
-        int BorderSizePixel; // 0x304
-        char pad_6[0x8];
-        unknown GuiState; // 0x310
-        char pad_7[0x4];
-        int LayoutOrder; // 0x314
-        char pad_8[0x18];
-        int SelectionOrder; // 0x330
         char pad_9[0x4];
-        unknown SizeConstraint; // 0x338
+        int BorderMode; // 0x300
         char pad_10[0x4];
+        int BorderSizePixel; // 0x304
+        char pad_11[0xc];
+        unknown GuiState; // 0x310
+        char pad_12[0x4];
+        int LayoutOrder; // 0x314
+        char pad_13[0x1c];
+        int SelectionOrder; // 0x330
+        char pad_14[0x8];
+        unknown SizeConstraint; // 0x338
+        char pad_15[0x4];
         int ZIndex; // 0x33c
+        char pad_16[0x4];
         bool Active; // 0x340
+        char pad_17[0x1];
         bool ClipsDescendants; // 0x341
-        char pad_11[0x1];
+        char pad_18[0x2];
         bool Interactable; // 0x343
+        char pad_19[0x1];
         bool Selectable; // 0x344
+        char pad_20[0x1];
         bool Visible; // 0x345
-        char pad_12[0x32a];
+        char pad_21[0x32b];
         string Image; // 0x670
-        char pad_13[0x154];
+        char pad_22[0x154];
         Vector2 ImageRectOffset; // 0x7c4
-        char pad_14[0x4];
+        char pad_23[0xc];
         string RichText; // 0x7d0
-        char pad_15[0x268];
+        char pad_24[0x268];
         string Text; // 0xa38
-        char pad_16[0xb0];
+        char pad_25[0xb0];
         Color3 TextColor3; // 0xae8
-        char pad_17[0x758cd50];
+        char pad_26[0x758cd50];
         unsigned int VTableRva; // 0x758d838
-        char pad_18[0x1357db0];
+        char pad_27[0x1357db0];
         unsigned int BaseClassRva; // 0x88e55e8
-        char pad_19[0x712f8];
+        char pad_28[0x712f8];
         unsigned int TypeDescriptorRva; // 0x89568e0
-    }; // sizeof = 89568e0
+    }; // sizeof = 89568e8
 
     struct GuiService {
         char pad_0[0xe0];
         unknown ScreenContextTopbarInset; // 0xe0
         char pad_1[0x20];
         Vector2 CoreUISafeAreaInsetBottomRight; // 0x100
-        char pad_2[0x18];
+        char pad_2[0x20];
         Vector2 ViewportSizeInMM; // 0x120
-        char pad_3[0x4];
+        char pad_3[0xc];
         unknown ScreenContextRawScreenScale; // 0x12c
         char pad_4[0x8];
         bool GuiNavigationEnabled; // 0x134
+        char pad_5[0x1];
         bool MenuIsOpen; // 0x135
-        char pad_5[0x7587d9a];
+        char pad_6[0x7587d9b];
         unsigned int VTableRva; // 0x7587ed0
-        char pad_6[0x121c848];
+        char pad_7[0x121c848];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_7[0x1b1820];
+        char pad_8[0x1b1820];
         unsigned int TypeDescriptorRva; // 0x8955f38
-    }; // sizeof = 8955f38
+    }; // sizeof = 8955f40
 
     struct GuidRegistryService {
         char pad_0[0x75fd350];
@@ -3321,7 +3420,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1e51a0];
         unsigned int TypeDescriptorRva; // 0x89898b8
-    }; // sizeof = 89898b8
+    }; // sizeof = 89898c0
 
     struct HSRDataContentProvider {
         char pad_0[0x7551578];
@@ -3330,7 +3429,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x88e8948
         char pad_2[0x38dc0];
         unsigned int TypeDescriptorRva; // 0x8921708
-    }; // sizeof = 8921708
+    }; // sizeof = 8921710
 
     struct HandleAdornment {
         char pad_0[0x100];
@@ -3341,7 +3440,7 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x897eb68
         char pad_3[0x30];
         unsigned int BaseClassRva; // 0x897eb98
-    }; // sizeof = 897eb98
+    }; // sizeof = 897eba0
 
     struct Handles {
         char pad_0[0x110];
@@ -3359,7 +3458,7 @@ namespace Structs {
         char pad_6[0xb0];
         unsigned int TypeDescriptorRva; // 0x8986d20
         char pad_7[0x121ee70];
-        uintptr_t Creator; // 0x9ba5b90
+        unsigned __int64 Creator; // 0x9ba5b90
     }; // sizeof = 9ba5b98
 
     struct HandlesBase {
@@ -3369,22 +3468,23 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8981578
         char pad_2[0x56f8];
         unsigned int TypeDescriptorRva; // 0x8986c70
-    }; // sizeof = 8986c70
+    }; // sizeof = 8986c78
 
     struct HapticEffect {
         char pad_0[0xc0];
         Vector3 Position; // 0xc0
+        char pad_1[0xc];
         unknown Radius; // 0xcc
-        char pad_1[0x8];
+        char pad_2[0x8];
         bool Looped; // 0xd4
-        char pad_2[0x76246a3];
+        char pad_3[0x76246a4];
         unsigned int VTableRva; // 0x7624778
-        char pad_3[0x114fc00];
+        char pad_4[0x114fc00];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_4[0x229450];
+        char pad_5[0x229450];
         unsigned int TypeDescriptorRva; // 0x899d7c8
-        char pad_5[0x11e0898];
-        uintptr_t Creator; // 0x9b7e060
+        char pad_6[0x11e0898];
+        unsigned __int64 Creator; // 0x9b7e060
     }; // sizeof = 9b7e068
 
     struct HapticService {
@@ -3395,7 +3495,7 @@ namespace Structs {
         char pad_2[0x1f9548];
         unsigned int TypeDescriptorRva; // 0x899dc60
         char pad_3[0x1207ce0];
-        uintptr_t Creator; // 0x9ba5940
+        unsigned __int64 Creator; // 0x9ba5940
     }; // sizeof = 9ba5948
 
     struct HeapProfilerService {
@@ -3406,7 +3506,7 @@ namespace Structs {
         char pad_2[0x18fa88];
         unsigned int TypeDescriptorRva; // 0x89341a0
         char pad_3[0x12a9c90];
-        uintptr_t Creator; // 0x9bdde30
+        unsigned __int64 Creator; // 0x9bdde30
     }; // sizeof = 9bdde38
 
     struct HeatmapService {
@@ -3417,7 +3517,7 @@ namespace Structs {
         char pad_2[0x1f5a80];
         unsigned int TypeDescriptorRva; // 0x899a198
         char pad_3[0x120ae68];
-        uintptr_t Creator; // 0x9ba5000
+        unsigned __int64 Creator; // 0x9ba5000
     }; // sizeof = 9ba5008
 
     struct HiddenSurfaceRemovalAsset {
@@ -3428,13 +3528,13 @@ namespace Structs {
         char pad_2[0x153410];
         unsigned int TypeDescriptorRva; // 0x88c7788
         char pad_3[0x1316458];
-        uintptr_t Creator; // 0x9bddbe0
+        unsigned __int64 Creator; // 0x9bddbe0
     }; // sizeof = 9bddbe8
 
     struct Highlight {
         char pad_0[0xa0];
-        uintptr_t Adornee; // 0xa0
-        char pad_1[0x8];
+        unsigned __int64 Adornee; // 0xa0
+        char pad_1[0x10];
         Color3 FillColor; // 0xb0
         char pad_2[0xc];
         Color3 OutlineColor; // 0xbc
@@ -3442,19 +3542,20 @@ namespace Structs {
         unknown DepthMode; // 0xc8
         char pad_4[0x4];
         float FillTransparency; // 0xcc
-        unknown LineThickness; // 0xd0
         char pad_5[0x4];
-        float OutlineTransparency; // 0xd4
+        unknown LineThickness; // 0xd0
         char pad_6[0x4];
+        float OutlineTransparency; // 0xd4
+        char pad_7[0x8];
         bool Enabled; // 0xdc
-        char pad_7[0x76380b3];
+        char pad_8[0x76380b4];
         unsigned int VTableRva; // 0x7638190
-        char pad_8[0x113c1e8];
+        char pad_9[0x113c1e8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_9[0x22c348];
+        char pad_10[0x22c348];
         unsigned int TypeDescriptorRva; // 0x89a06c0
-        char pad_10[0x1204450];
-        uintptr_t Creator; // 0x9ba4b10
+        char pad_11[0x1204450];
+        unsigned __int64 Creator; // 0x9ba4b10
     }; // sizeof = 9ba4b18
 
     struct HingeConstraint {
@@ -3480,14 +3581,14 @@ namespace Structs {
         unknown UpperAngle; // 0x184
         char pad_10[0x5];
         bool SoftlockServoUponReachingTarget; // 0x189
-        char pad_11[0x747150e];
+        char pad_11[0x747150f];
         unsigned int VTableRva; // 0x7471698
         char pad_12[0x1381b18];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_13[0x2e38];
         unsigned int TypeDescriptorRva; // 0x87f5fe8
         char pad_14[0x1380a38];
-        uintptr_t Creator; // 0x9b76a20
+        unsigned __int64 Creator; // 0x9b76a20
     }; // sizeof = 9b76a28
 
     struct HopperBin {
@@ -3498,7 +3599,7 @@ namespace Structs {
         char pad_2[0x117d60];
         unsigned int TypeDescriptorRva; // 0x89a0140
         char pad_3[0x1204530];
-        uintptr_t Creator; // 0x9ba4670
+        unsigned __int64 Creator; // 0x9ba4670
     }; // sizeof = 9ba4678
 
     struct HttpRbxApiService {
@@ -3509,7 +3610,7 @@ namespace Structs {
         char pad_2[0x1f9da8];
         unsigned int TypeDescriptorRva; // 0x899e4c0
         char pad_3[0x1205d00];
-        uintptr_t Creator; // 0x9ba41c0
+        unsigned __int64 Creator; // 0x9ba41c0
     }; // sizeof = 9ba41c8
 
     struct HttpService {
@@ -3520,81 +3621,110 @@ namespace Structs {
         char pad_2[0x1f9c38];
         unsigned int TypeDescriptorRva; // 0x899e350
         char pad_3[0x12059d0];
-        uintptr_t Creator; // 0x9ba3d20
+        unsigned __int64 Creator; // 0x9ba3d20
     }; // sizeof = 9ba3d28
 
     struct Humanoid {
         char pad_0[0x20];
         int HumanoidStateID; // 0x20
-        char pad_1[0x7c];
+        char pad_1[0x80];
         string DisplayName; // 0xa0
         char pad_2[0x50];
-        uintptr_t SeatPart; // 0xf0
-        char pad_3[0x8];
-        uintptr_t MoveToPart; // 0x100
-        char pad_4[0x8];
+        unsigned __int64 SeatPart; // 0xf0
+        char pad_3[0x10];
+        unsigned __int64 MoveToPart; // 0x100
+        char pad_4[0x10];
         Vector3 CameraOffset; // 0x110
+        char pad_5[0xc];
         Vector3 InternalAvatarRulesRootPartSize; // 0x11c
+        char pad_6[0xc];
         Vector3 InternalBodyScale; // 0x128
+        char pad_7[0xc];
         Vector3 MoveDirection; // 0x134
+        char pad_8[0xc];
         Vector3 TargetPoint; // 0x140
+        char pad_9[0xc];
         Vector3 WalkDirection; // 0x14c
+        char pad_10[0xc];
         Vector3 MoveToPoint; // 0x158
         Vector3 WalkToPoint; // 0x158
+        char pad_11[0xc];
         unknown CameraMaxDistance; // 0x164
-        char pad_5[0x4];
+        char pad_12[0x10];
         int DisplayDistanceType; // 0x174
+        char pad_13[0x4];
         int FloorMaterial; // 0x178
+        char pad_14[0x4];
         float HealthDisplayDistance; // 0x17c
+        char pad_15[0x4];
         int HealthDisplayType; // 0x180
+        char pad_16[0x4];
         float Health; // 0x184
+        char pad_17[0x4];
         unknown HipHeight; // 0x188
-        char pad_6[0xc];
+        char pad_18[0xc];
         unknown InternalOriginalHipHeight; // 0x194
-        char pad_7[0x4];
+        char pad_19[0x4];
         float JumpHeight; // 0x198
+        char pad_20[0x4];
         float JumpPower; // 0x19c
+        char pad_21[0x4];
         float MaxHealth; // 0x1a0
+        char pad_22[0x4];
         float MaxSlopeAngle; // 0x1a4
+        char pad_23[0x4];
         float NameDisplayDistance; // 0x1a8
+        char pad_24[0x4];
         int NameOcclusion; // 0x1ac
-        char pad_8[0x8];
+        char pad_25[0xc];
         unknown RigType; // 0x1b8
-        char pad_9[0x10];
+        char pad_26[0x10];
         float Walkspeed; // 0x1c8
+        char pad_27[0x4];
         bool AutoJumpEnabled; // 0x1cc
+        char pad_28[0x1];
         bool AutoRotate; // 0x1cd
-        char pad_10[0x1];
+        char pad_29[0x2];
         bool BodyPartsCollidableOnDeath; // 0x1cf
+        char pad_30[0x1];
         bool BreakJointsOnDeath; // 0x1d0
+        char pad_31[0x1];
         bool EvaluateStateMachine; // 0x1d1
+        char pad_32[0x1];
         bool FinishedState; // 0x1d2
+        char pad_33[0x1];
         bool InternalAvatarRulesRootPartSizeScalesWithBody; // 0x1d3
+        char pad_34[0x1];
         bool Jump; // 0x1d4
+        char pad_35[0x1];
         bool PlatformStand; // 0x1d5
+        char pad_36[0x1];
         bool RequiresNeck; // 0x1d6
+        char pad_37[0x1];
         bool Sit; // 0x1d7
+        char pad_38[0x1];
         bool Strafe; // 0x1d8
+        char pad_39[0x1];
         bool UseJumpPower; // 0x1d9
-        char pad_11[0x1c2];
+        char pad_40[0x1c3];
         float WalkspeedCheck; // 0x39c
-        char pad_12[0x48];
+        char pad_41[0x4c];
         double WalkTimer; // 0x3e8
-        char pad_13[0x70];
-        uintptr_t HumanoidRootPart; // 0x460
-        char pad_14[0x440];
-        uintptr_t PlatformStatePointer; // 0x8a8
-        uintptr_t HumanoidState; // 0x8a8
-        char pad_15[0x186];
+        char pad_42[0x78];
+        unsigned __int64 HumanoidRootPart; // 0x460
+        char pad_43[0x448];
+        unsigned __int64 HumanoidState; // 0x8a8
+        unsigned __int64 PlatformStatePointer; // 0x8a8
+        char pad_44[0x196];
         bool IsWalking; // 0xa3e
-        char pad_16[0x7546231];
+        char pad_45[0x7546232];
         unsigned int VTableRva; // 0x7546c70
-        char pad_17[0x122d708];
+        char pad_46[0x122d708];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_18[0x1aa3d8];
+        char pad_47[0x1aa3d8];
         unsigned int TypeDescriptorRva; // 0x891e750
-        char pad_19[0x12bed40];
-        uintptr_t Creator; // 0x9bdd490
+        char pad_48[0x12bed40];
+        unsigned __int64 Creator; // 0x9bdd490
     }; // sizeof = 9bdd498
 
     struct HumanoidController {
@@ -3605,35 +3735,35 @@ namespace Structs {
         char pad_2[0x28];
         unsigned int TypeDescriptorRva; // 0x897daa0
         char pad_3[0x1226030];
-        uintptr_t Creator; // 0x9ba3ad0
+        unsigned __int64 Creator; // 0x9ba3ad0
     }; // sizeof = 9ba3ad8
 
     struct HumanoidDescription {
         char pad_0[0xc0];
         int ClimbAnimation; // 0xc0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int Face; // 0xc8
-        char pad_2[0x4];
+        char pad_2[0x8];
         int FallAnimation; // 0xd0
-        char pad_3[0x4];
+        char pad_3[0x8];
         int GraphicTShirt; // 0xd8
-        char pad_4[0x4];
+        char pad_4[0x8];
         int IdleAnimation; // 0xe0
-        char pad_5[0x4];
+        char pad_5[0x8];
         int JumpAnimation; // 0xe8
-        char pad_6[0x4];
+        char pad_6[0x8];
         int MoodAnimation; // 0xf0
-        char pad_7[0x4];
+        char pad_7[0x8];
         int Pants; // 0xf8
-        char pad_8[0x4];
+        char pad_8[0x8];
         int RunAnimation; // 0x100
-        char pad_9[0x4];
+        char pad_9[0x8];
         int Shirt; // 0x108
-        char pad_10[0x4];
+        char pad_10[0x8];
         int SwimAnimation; // 0x110
-        char pad_11[0x4];
+        char pad_11[0x8];
         int WalkAnimation; // 0x118
-        char pad_12[0x4];
+        char pad_12[0x8];
         unknown BodyTypeScale; // 0x120
         char pad_13[0x14];
         unknown ProportionScale; // 0x134
@@ -3644,7 +3774,7 @@ namespace Structs {
         char pad_16[0x1aabb0];
         unsigned int TypeDescriptorRva; // 0x891ef28
         char pad_17[0x12be808];
-        uintptr_t Creator; // 0x9bdd730
+        unsigned __int64 Creator; // 0x9bdd730
     }; // sizeof = 9bdd738
 
     struct HumanoidRigDescription {
@@ -3696,100 +3826,144 @@ namespace Structs {
         unknown WaistTposeAdjustment; // 0x638
         char pad_23[0x30];
         Vector3 ChestRangeMax; // 0x668
+        char pad_24[0xc];
         Vector3 ChestRangeMin; // 0x674
+        char pad_25[0xc];
         Vector3 HeadBaseRangeMax; // 0x680
+        char pad_26[0xc];
         Vector3 HeadBaseRangeMin; // 0x68c
+        char pad_27[0xc];
         Vector3 LeftAnkleRangeMax; // 0x698
+        char pad_28[0xc];
         Vector3 LeftAnkleRangeMin; // 0x6a4
+        char pad_29[0xc];
         Vector3 LeftClavicleRangeMax; // 0x6b0
+        char pad_30[0xc];
         Vector3 LeftClavicleRangeMin; // 0x6bc
+        char pad_31[0xc];
         Vector3 LeftElbowRangeMax; // 0x6c8
+        char pad_32[0xc];
         Vector3 LeftElbowRangeMin; // 0x6d4
+        char pad_33[0xc];
         Vector3 LeftHipRangeMax; // 0x6e0
+        char pad_34[0xc];
         Vector3 LeftHipRangeMin; // 0x6ec
+        char pad_35[0xc];
         Vector3 LeftKneeRangeMax; // 0x6f8
+        char pad_36[0xc];
         Vector3 LeftKneeRangeMin; // 0x704
+        char pad_37[0xc];
         Vector3 LeftShoulderRangeMax; // 0x710
+        char pad_38[0xc];
         Vector3 LeftShoulderRangeMin; // 0x71c
+        char pad_39[0xc];
         Vector3 LeftToeBaseRangeMax; // 0x728
+        char pad_40[0xc];
         Vector3 LeftToeBaseRangeMin; // 0x734
+        char pad_41[0xc];
         Vector3 LeftWristRangeMax; // 0x740
+        char pad_42[0xc];
         Vector3 LeftWristRangeMin; // 0x74c
+        char pad_43[0xc];
         Vector3 NeckRangeMax; // 0x758
+        char pad_44[0xc];
         Vector3 NeckRangeMin; // 0x764
+        char pad_45[0xc];
         Vector3 RightAnkleRangeMax; // 0x770
+        char pad_46[0xc];
         Vector3 RightAnkleRangeMin; // 0x77c
+        char pad_47[0xc];
         Vector3 RightClavicleRangeMax; // 0x788
+        char pad_48[0xc];
         Vector3 RightClavicleRangeMin; // 0x794
+        char pad_49[0xc];
         Vector3 RightElbowRangeMax; // 0x7a0
+        char pad_50[0xc];
         Vector3 RightElbowRangeMin; // 0x7ac
+        char pad_51[0xc];
         Vector3 RightHipRangeMax; // 0x7b8
+        char pad_52[0xc];
         Vector3 RightHipRangeMin; // 0x7c4
+        char pad_53[0xc];
         Vector3 RightKneeRangeMax; // 0x7d0
+        char pad_54[0xc];
         Vector3 RightKneeRangeMin; // 0x7dc
+        char pad_55[0xc];
         Vector3 RightShoulderRangeMax; // 0x7e8
+        char pad_56[0xc];
         Vector3 RightShoulderRangeMin; // 0x7f4
+        char pad_57[0xc];
         Vector3 RightToeBaseRangeMax; // 0x800
+        char pad_58[0xc];
         Vector3 RightToeBaseRangeMin; // 0x80c
+        char pad_59[0xc];
         Vector3 RightWristRangeMax; // 0x818
+        char pad_60[0xc];
         Vector3 RightWristRangeMin; // 0x824
+        char pad_61[0xc];
         Vector3 RootRangeMax; // 0x830
+        char pad_62[0xc];
         Vector3 RootRangeMin; // 0x83c
+        char pad_63[0xc];
         Vector3 SpineRangeMax; // 0x848
+        char pad_64[0xc];
         Vector3 SpineRangeMin; // 0x854
+        char pad_65[0xc];
         Vector3 WaistRangeMax; // 0x860
+        char pad_66[0xc];
         Vector3 WaistRangeMin; // 0x86c
+        char pad_67[0xc];
         unknown ChestSize; // 0x878
-        char pad_24[0x4];
+        char pad_68[0x4];
         unknown HeadBaseSize; // 0x87c
-        char pad_25[0x4];
+        char pad_69[0x4];
         unknown LeftAnkleSize; // 0x880
-        char pad_26[0x4];
+        char pad_70[0x4];
         unknown LeftClavicleSize; // 0x884
-        char pad_27[0x4];
+        char pad_71[0x4];
         unknown LeftElbowSize; // 0x888
-        char pad_28[0x4];
+        char pad_72[0x4];
         unknown LeftHipSize; // 0x88c
-        char pad_29[0x4];
+        char pad_73[0x4];
         unknown LeftKneeSize; // 0x890
-        char pad_30[0x4];
+        char pad_74[0x4];
         unknown LeftShoulderSize; // 0x894
-        char pad_31[0x4];
+        char pad_75[0x4];
         unknown LeftToeBaseSize; // 0x898
-        char pad_32[0x4];
+        char pad_76[0x4];
         unknown LeftWristSize; // 0x89c
-        char pad_33[0x4];
+        char pad_77[0x4];
         unknown NeckSize; // 0x8a0
-        char pad_34[0x4];
+        char pad_78[0x4];
         unknown RightAnkleSize; // 0x8a4
-        char pad_35[0x4];
+        char pad_79[0x4];
         unknown RightClavicleSize; // 0x8a8
-        char pad_36[0x4];
+        char pad_80[0x4];
         unknown RightElbowSize; // 0x8ac
-        char pad_37[0x4];
+        char pad_81[0x4];
         unknown RightHipSize; // 0x8b0
-        char pad_38[0x4];
+        char pad_82[0x4];
         unknown RightKneeSize; // 0x8b4
-        char pad_39[0x4];
+        char pad_83[0x4];
         unknown RightShoulderSize; // 0x8b8
-        char pad_40[0x4];
+        char pad_84[0x4];
         unknown RightToeBaseSize; // 0x8bc
-        char pad_41[0x4];
+        char pad_85[0x4];
         unknown RightWristSize; // 0x8c0
-        char pad_42[0x4];
+        char pad_86[0x4];
         unknown RootSize; // 0x8c4
-        char pad_43[0x4];
+        char pad_87[0x4];
         unknown SpineSize; // 0x8c8
-        char pad_44[0x4];
+        char pad_88[0x4];
         unknown WaistSize; // 0x8cc
-        char pad_45[0x753f48c];
+        char pad_89[0x753f48c];
         unsigned int VTableRva; // 0x753fd58
-        char pad_46[0x1234620];
+        char pad_90[0x1234620];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_47[0x1a76f8];
+        char pad_91[0x1a76f8];
         unsigned int TypeDescriptorRva; // 0x891ba70
-        char pad_48[0x123e620];
-        uintptr_t Creator; // 0x9b5a090
+        char pad_92[0x123e620];
+        unsigned __int64 Creator; // 0x9b5a090
     }; // sizeof = 9b5a098
 
     struct IKControl {
@@ -3805,14 +3979,14 @@ namespace Structs {
         unknown Weight; // 0x14c
         char pad_5[0x4];
         bool Enabled; // 0x150
-        char pad_6[0x753f62f];
+        char pad_6[0x753f630];
         unsigned int VTableRva; // 0x753f780
         char pad_7[0x1234bf8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_8[0x1a7650];
         unsigned int TypeDescriptorRva; // 0x891b9c8
         char pad_9[0x123e428];
-        uintptr_t Creator; // 0x9b59df0
+        unsigned __int64 Creator; // 0x9b59df0
     }; // sizeof = 9b59df8
 
     struct IXPService {
@@ -3823,24 +3997,26 @@ namespace Structs {
         char pad_2[0x1e16c0];
         unsigned int TypeDescriptorRva; // 0x8985dd8
         char pad_3[0x121be48];
-        uintptr_t Creator; // 0x9ba1c20
+        unsigned __int64 Creator; // 0x9ba1c20
     }; // sizeof = 9ba1c28
 
     struct ImageButton {
         char pad_0[0xa9c];
         Vector2 ContentImageSize; // 0xa9c
+        char pad_1[0x8];
         Vector2 ImageRectOffset; // 0xaa4
+        char pad_2[0x8];
         Vector2 ImageRectSize; // 0xaac
-        char pad_1[0xc];
+        char pad_3[0x14];
         unknown SliceScale; // 0xac0
-        char pad_2[0x759fa98];
+        char pad_4[0x759fa98];
         unsigned int VTableRva; // 0x75a0558
-        char pad_3[0x13b8118];
+        char pad_5[0x13b8118];
         unsigned int BaseClassRva; // 0x8958670
-        char pad_4[0xeb8];
+        char pad_6[0xeb8];
         unsigned int TypeDescriptorRva; // 0x8959528
-        char pad_5[0x120f8f8];
-        uintptr_t Creator; // 0x9b68e20
+        char pad_7[0x120f8f8];
+        unsigned __int64 Creator; // 0x9b68e20
     }; // sizeof = 9b68e28
 
     struct ImageHandleAdornment {
@@ -3851,7 +4027,7 @@ namespace Structs {
         char pad_2[0x3b8];
         unsigned int TypeDescriptorRva; // 0x897ef20
         char pad_3[0x1224960];
-        uintptr_t Creator; // 0x9ba3880
+        unsigned __int64 Creator; // 0x9ba3880
     }; // sizeof = 9ba3888
 
     struct ImageLabel {
@@ -3863,60 +4039,64 @@ namespace Structs {
         unknown TileSize; // 0x7a0
         char pad_3[0x1c];
         Vector2 ContentImageSize; // 0x7bc
+        char pad_4[0x8];
         Vector2 ImageRectOffset; // 0x7c4
+        char pad_5[0x8];
         Vector2 ImageRectSize; // 0x7cc
+        char pad_6[0x8];
         unknown ImageTransparency; // 0x7d4
-        char pad_4[0xc];
+        char pad_7[0xc];
         unknown SliceScale; // 0x7e0
-        char pad_5[0x759e5f8];
+        char pad_8[0x759e5f8];
         unsigned int VTableRva; // 0x759edd8
-        char pad_6[0x13b7cd8];
+        char pad_9[0x13b7cd8];
         unsigned int BaseClassRva; // 0x8956ab0
-        char pad_7[0x2988];
+        char pad_10[0x2988];
         unsigned int TypeDescriptorRva; // 0x8959438
-        char pad_8[0x120f798];
-        uintptr_t Creator; // 0x9b68bd0
+        char pad_11[0x120f798];
+        unsigned __int64 Creator; // 0x9b68bd0
     }; // sizeof = 9b68bd8
 
     struct InputAction {
         char pad_0[0xf4];
         bool Enabled; // 0xf4
-        char pad_1[0x765200b];
+        char pad_1[0x765200c];
         unsigned int VTableRva; // 0x7652100
         char pad_2[0x1122278];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x2332b8];
         unsigned int TypeDescriptorRva; // 0x89a7630
         char pad_4[0x11dac50];
-        uintptr_t Creator; // 0x9b82280
+        unsigned __int64 Creator; // 0x9b82280
     }; // sizeof = 9b82288
 
     struct InputBinding {
         char pad_0[0x110];
         Vector3 Vector3Scale; // 0x110
+        char pad_1[0xc];
         unknown Deadzone; // 0x11c
-        char pad_1[0x8];
+        char pad_2[0x8];
         Vector2 Vector2Scale; // 0x124
-        char pad_2[0x14];
+        char pad_3[0x1c];
         unknown PointerIndex; // 0x140
-        char pad_3[0x4];
+        char pad_4[0x4];
         unknown PressedThreshold; // 0x144
-        char pad_4[0x8];
+        char pad_5[0x8];
         unknown ReleasedThresholdStorage; // 0x14c
-        char pad_5[0x4];
+        char pad_6[0x4];
         unknown ResponseCurve; // 0x150
-        char pad_6[0x8];
+        char pad_7[0x8];
         unknown Scale; // 0x158
-        char pad_7[0x10];
+        char pad_8[0x10];
         bool ClampMagnitudeToOne; // 0x168
-        char pad_8[0x7486d2f];
+        char pad_9[0x7486d30];
         unsigned int VTableRva; // 0x7486e98
-        char pad_9[0x12ed4e0];
+        char pad_10[0x12ed4e0];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_10[0x96dc8];
+        char pad_11[0x96dc8];
         unsigned int TypeDescriptorRva; // 0x880b140
-        char pad_11[0x1376ea0];
-        uintptr_t Creator; // 0x9b81fe0
+        char pad_12[0x1376ea0];
+        unsigned __int64 Creator; // 0x9b81fe0
     }; // sizeof = 9b81fe8
 
     struct InputContext {
@@ -3929,7 +4109,7 @@ namespace Structs {
         char pad_3[0x95c80];
         unsigned int TypeDescriptorRva; // 0x8809ff8
         char pad_4[0x1377d98];
-        uintptr_t Creator; // 0x9b81d90
+        unsigned __int64 Creator; // 0x9b81d90
     }; // sizeof = 9b81d98
 
     struct InsertService {
@@ -3940,104 +4120,109 @@ namespace Structs {
         char pad_2[0x1ed290];
         unsigned int TypeDescriptorRva; // 0x89919a8
         char pad_3[0x1211598];
-        uintptr_t Creator; // 0x9ba2f40
+        unsigned __int64 Creator; // 0x9ba2f40
     }; // sizeof = 9ba2f48
 
     struct Instance {
-        uintptr_t CloneSlot; // 0x0
-        uintptr_t Creator_create; // 0x0
-        uintptr_t Name; // 0x0
-        uintptr_t Tags; // 0x0
-        uintptr_t ChildrenEnd; // 0x8
+        unsigned __int64 CloneSlot; // 0x0
+        unsigned __int64 Creator_create; // 0x0
+        unsigned __int64 Name; // 0x0
+        unsigned __int64 Tags; // 0x0
+        char pad_0[0x8];
+        unsigned __int64 ChildrenEnd; // 0x8
         string ClassName; // 0x8
-        uintptr_t This; // 0x8
-        uintptr_t Creator_isCreatable; // 0x10
-        uintptr_t Ctrl; // 0x10
-        uintptr_t ClassDescriptor; // 0x18
-        char pad_0[0x18];
-        uintptr_t Parent; // 0x60
-        uintptr_t NameContainer; // 0x68
-        uintptr_t ChildrenStart; // 0x70
-        char pad_1[0x1c];
+        unsigned __int64 This; // 0x8
+        char pad_1[0x8];
+        unsigned __int64 Creator_isCreatable; // 0x10
+        unsigned __int64 Ctrl; // 0x10
+        char pad_2[0x8];
+        unsigned __int64 ClassDescriptor; // 0x18
+        char pad_3[0x48];
+        unsigned __int64 Parent; // 0x60
+        char pad_4[0x8];
+        unsigned __int64 NameContainer; // 0x68
+        char pad_5[0x8];
+        unsigned __int64 ChildrenStart; // 0x70
+        char pad_6[0x24];
         BYTE Flags; // 0x94
-        char pad_2[0x123];
-        uintptr_t ClassBase; // 0x1b8
-        char pad_3[0xbb2d40];
-        uintptr_t GetChildren; // 0xbb2f00
-        char pad_4[0x98f0c8];
-        uintptr_t Clone; // 0x1541fd0
-        char pad_5[0x48];
-        uintptr_t FindFirstChildWhichIsA; // 0x1542020
-        char pad_6[0x58];
-        uintptr_t FindFirstChild; // 0x1542080
-        char pad_7[0x298];
-        uintptr_t FindFirstAncestorWhichIsA; // 0x1542320
-        char pad_8[0x25888];
-        uintptr_t ClassByName; // 0x1567bb0
-        char pad_9[0x88f338];
-        uintptr_t FindFirstChildOfClass; // 0x1df6ef0
-        char pad_10[0x25f8];
-        uintptr_t SetParent; // 0x1df94f0
-        char pad_11[0x68f8];
-        uintptr_t SetAttribute; // 0x1dffdf0
-        char pad_12[0x1738];
-        uintptr_t GetAttribute; // 0x1e01530
-        char pad_13[0x2c1738];
-        uintptr_t New; // 0x20c2c70
-        char pad_14[0xd78];
-        uintptr_t FromExisting; // 0x20c39f0
-        char pad_15[0x1c00e28];
-        uintptr_t CreatorFromClass; // 0x3cc4820
-        char pad_16[0x389c750];
+        char pad_7[0x124];
+        unsigned __int64 ClassBase; // 0x1b8
+        char pad_8[0xbb2d48];
+        unsigned __int64 GetChildren; // 0xbb2f00
+        char pad_9[0x98f0d0];
+        unsigned __int64 Clone; // 0x1541fd0
+        char pad_10[0x50];
+        unsigned __int64 FindFirstChildWhichIsA; // 0x1542020
+        char pad_11[0x60];
+        unsigned __int64 FindFirstChild; // 0x1542080
+        char pad_12[0x2a0];
+        unsigned __int64 FindFirstAncestorWhichIsA; // 0x1542320
+        char pad_13[0x25890];
+        unsigned __int64 ClassByName; // 0x1567bb0
+        char pad_14[0x88f340];
+        unsigned __int64 FindFirstChildOfClass; // 0x1df6ef0
+        char pad_15[0x2600];
+        unsigned __int64 SetParent; // 0x1df94f0
+        char pad_16[0x6900];
+        unsigned __int64 SetAttribute; // 0x1dffdf0
+        char pad_17[0x1740];
+        unsigned __int64 GetAttribute; // 0x1e01530
+        char pad_18[0x2c1740];
+        unsigned __int64 New; // 0x20c2c70
+        char pad_19[0xd80];
+        unsigned __int64 FromExisting; // 0x20c39f0
+        char pad_20[0x1c00e30];
+        unsigned __int64 CreatorFromClass; // 0x3cc4820
+        char pad_21[0x389c758];
         unsigned int VTableRva; // 0x7560f78
-        char pad_17[0x1213400];
+        char pad_22[0x1213400];
         unsigned int TypeDescriptorRva; // 0x8774378
-        char pad_18[0x1e1a8];
+        char pad_23[0x1e1a8];
         unsigned int BaseClassRva; // 0x8792520
-    }; // sizeof = 8792520
+    }; // sizeof = 8792528
 
     struct IntConstrainedValue {
         char pad_0[0xa0];
         int MaxValue; // 0xa0
-        char pad_1[0x4];
+        char pad_1[0x8];
         int MinValue; // 0xa8
-        char pad_2[0x4];
+        char pad_2[0x8];
         int value; // 0xb0
-        char pad_3[0x764d52c];
+        char pad_3[0x764d530];
         unsigned int VTableRva; // 0x764d5e0
         char pad_4[0x11e8d30];
         unsigned int BaseClassRva; // 0x8836310
         char pad_5[0x16fca8];
         unsigned int TypeDescriptorRva; // 0x89a5fb8
         char pad_6[0x12237a8];
-        uintptr_t Creator; // 0x9bc9760
+        unsigned __int64 Creator; // 0x9bc9760
     }; // sizeof = 9bc9768
 
     struct IntValue {
         char pad_0[0xa0];
         int Value; // 0xa0
-        char pad_1[0x764d044];
+        char pad_1[0x764d048];
         unsigned int VTableRva; // 0x764d0e8
         char pad_2[0x11e9228];
         unsigned int BaseClassRva; // 0x8836310
         char pad_3[0x16fc20];
         unsigned int TypeDescriptorRva; // 0x89a5f30
         char pad_4[0x12235e0];
-        uintptr_t Creator; // 0x9bc9510
+        unsigned __int64 Creator; // 0x9bc9510
     }; // sizeof = 9bc9518
 
     struct JointInstance {
         char pad_0[0x100];
-        uintptr_t Part0; // 0x100
-        char pad_1[0x8];
-        uintptr_t Part1; // 0x110
-        char pad_2[0x746f948];
+        unsigned __int64 Part0; // 0x100
+        char pad_1[0x10];
+        unsigned __int64 Part1; // 0x110
+        char pad_2[0x746f950];
         unsigned int VTableRva; // 0x746fa60
         char pad_3[0x1304918];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x81860];
         unsigned int TypeDescriptorRva; // 0x87f5bd8
-    }; // sizeof = 87f5bd8
+    }; // sizeof = 87f5be0
 
     struct JointsService {
         char pad_0[0x746ba78];
@@ -4046,7 +4231,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x50ea8];
         unsigned int TypeDescriptorRva; // 0x87f55c0
-    }; // sizeof = 87f55c0
+    }; // sizeof = 87f55c8
 
     struct KeyboardService {
         char pad_0[0x7625638];
@@ -4055,7 +4240,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1f9278];
         unsigned int TypeDescriptorRva; // 0x899d990
-    }; // sizeof = 899d990
+    }; // sizeof = 899d998
 
     struct Keyframe {
         char pad_0[0x753eae0];
@@ -4065,7 +4250,7 @@ namespace Structs {
         char pad_2[0x1a72a0];
         unsigned int TypeDescriptorRva; // 0x891b618
         char pad_3[0x123e338];
-        uintptr_t Creator; // 0x9b59950
+        unsigned __int64 Creator; // 0x9b59950
     }; // sizeof = 9b59958
 
     struct KeyframeSequence {
@@ -4076,7 +4261,7 @@ namespace Structs {
         char pad_2[0x17ecd0];
         unsigned int TypeDescriptorRva; // 0x891b2e8
         char pad_3[0x123e418];
-        uintptr_t Creator; // 0x9b59700
+        unsigned __int64 Creator; // 0x9b59700
     }; // sizeof = 9b59708
 
     struct KeyframeSequenceProvider {
@@ -4086,19 +4271,19 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x176568];
         unsigned int TypeDescriptorRva; // 0x891ac80
-    }; // sizeof = 891ac80
+    }; // sizeof = 891ac88
 
     struct LRUHolder {
         char pad_0[0x20];
         unknown MemEnforcedLRUCache; // 0x20
-    }; // sizeof = 20
+    }; // sizeof = 28
 
     struct LRUNode {
-        uintptr_t Next; // 0x0
-        char pad_0[0x8];
+        unsigned __int64 Next; // 0x0
+        char pad_0[0x10];
         unknown AssetID; // 0x10
         char pad_1[0x28];
-        uintptr_t CachedItem; // 0x38
+        unsigned __int64 CachedItem; // 0x38
     }; // sizeof = 40
 
     struct Light {
@@ -4108,12 +4293,12 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x22c4f8];
         unsigned int TypeDescriptorRva; // 0x89a0870
-    }; // sizeof = 89a0870
+    }; // sizeof = 89a0878
 
     struct Lighting {
         char pad_0[0xb0];
         float ClockTime; // 0xb0
-        char pad_1[0x4];
+        char pad_1[0x8];
         Color3 Ambient; // 0xb8
         char pad_2[0xc];
         Color3 ColorShift_Bottom; // 0xc4
@@ -4125,67 +4310,80 @@ namespace Structs {
         Color3 OutdoorAmbient; // 0xe8
         char pad_6[0x1c];
         float Brightness; // 0x104
-        float EnvironmentDiffuseScale; // 0x108
-        float EnvironmentSpecularScale; // 0x10c
-        float ExposureCompensation; // 0x110
         char pad_7[0x4];
-        float FogEnd; // 0x118
-        float FogStart; // 0x11c
-        float GeographicLatitude; // 0x120
-        char pad_8[0x8];
-        float ShadowSoftness; // 0x12c
+        float EnvironmentDiffuseScale; // 0x108
+        char pad_8[0x4];
+        float EnvironmentSpecularScale; // 0x10c
         char pad_9[0x4];
+        float ExposureCompensation; // 0x110
+        char pad_10[0x8];
+        float FogEnd; // 0x118
+        char pad_11[0x4];
+        float FogStart; // 0x11c
+        char pad_12[0x4];
+        float GeographicLatitude; // 0x120
+        char pad_13[0xc];
+        unknown ShadowSoftness; // 0x12c
+        char pad_14[0x8];
         bool GlobalShadows; // 0x134
+        char pad_15[0x1];
         bool Outlines; // 0x135
-        char pad_10[0xa];
+        char pad_16[0xb];
         Color3 GradientTop; // 0x140
-        char pad_11[0xc];
+        char pad_17[0xc];
         Color3 LightColor; // 0x14c
-        char pad_12[0xc];
+        char pad_18[0xc];
         Vector3 LightDirection; // 0x158
+        char pad_19[0xc];
         int Source; // 0x164
+        char pad_20[0x4];
         Vector3 SunPosition; // 0x168
+        char pad_21[0xc];
         Vector3 MoonPosition; // 0x174
+        char pad_22[0xc];
         Color3 GradientBottom; // 0x180
-        char pad_13[0x38];
-        uintptr_t Sky; // 0x1b8
-        char pad_14[0x75c23a8];
+        char pad_23[0x38];
+        unsigned __int64 Sky; // 0x1b8
+        char pad_24[0x75c23b0];
         unsigned int VTableRva; // 0x75c2568
-        char pad_15[0x11e21b0];
+        char pad_25[0x11e21b0];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_16[0x1d85a0];
+        char pad_26[0x1d85a0];
         unsigned int TypeDescriptorRva; // 0x897ccb8
-        char pad_17[0x1224cc8];
-        uintptr_t Creator; // 0x9ba1980
+        char pad_27[0x1224cc8];
+        unsigned __int64 Creator; // 0x9ba1980
     }; // sizeof = 9ba1988
 
     struct LightingParameters {
         char pad_0[0x120];
         float GeographicLatitude; // 0x120
-        char pad_1[0x1c];
+        char pad_1[0x20];
         Color3 SkyAmbient; // 0x140
         char pad_2[0xc];
         Color3 LightColor; // 0x14c
         char pad_3[0xc];
         Vector3 LightDirection; // 0x158
+        char pad_4[0xc];
         int Source; // 0x164
+        char pad_5[0x4];
         Vector3 TrueSunPosition; // 0x168
+        char pad_6[0xc];
         Vector3 TrueMoonPosition; // 0x174
-    }; // sizeof = 180
+    }; // sizeof = 17c
 
     struct LineForce {
         char pad_0[0x15c];
         unknown MaxForce; // 0x15c
         char pad_1[0x6];
         bool ReactionForceEnabled; // 0x162
-        char pad_2[0x746af45];
+        char pad_2[0x746af46];
         unsigned int VTableRva; // 0x746b0a8
         char pad_3[0x1388108];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_4[0x22f8];
         unsigned int TypeDescriptorRva; // 0x87f54a8
         char pad_5[0x1380988];
-        uintptr_t Creator; // 0x9b75e30
+        unsigned __int64 Creator; // 0x9b75e30
     }; // sizeof = 9b75e38
 
     struct LineHandleAdornment {
@@ -4198,7 +4396,7 @@ namespace Structs {
         char pad_3[0x3e8];
         unsigned int TypeDescriptorRva; // 0x897ef50
         char pad_4[0x1222590];
-        uintptr_t Creator; // 0x9ba14e0
+        unsigned __int64 Creator; // 0x9ba14e0
     }; // sizeof = 9ba14e8
 
     struct LinkingService {
@@ -4209,15 +4407,15 @@ namespace Structs {
         char pad_2[0x2336a8];
         unsigned int TypeDescriptorRva; // 0x89d7dc0
         char pad_3[0x12fad90];
-        uintptr_t Creator; // 0x9cd2b50
+        unsigned __int64 Creator; // 0x9cd2b50
     }; // sizeof = 9cd2b58
 
     struct LocalScript {
         char pad_0[0xb8];
         string GUID; // 0xb8
         char pad_1[0xc0];
-        uintptr_t ByteCode; // 0x178
-        char pad_2[0x8];
+        unsigned __int64 ByteCode; // 0x178
+        char pad_2[0x10];
         string Hash; // 0x188
         char pad_3[0x756a8e8];
         unsigned int VTableRva; // 0x756aa70
@@ -4226,7 +4424,7 @@ namespace Structs {
         char pad_5[0x3020];
         unsigned int TypeDescriptorRva; // 0x8934050
         char pad_6[0x12a8b00];
-        uintptr_t Creator; // 0x9bdcb50
+        unsigned __int64 Creator; // 0x9bdcb50
     }; // sizeof = 9bdcb58
 
     struct LocalStorageService {
@@ -4236,22 +4434,23 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1ff760];
         unsigned int TypeDescriptorRva; // 0x89a3e78
-    }; // sizeof = 89a3e78
+    }; // sizeof = 89a3e80
 
     struct LocalizationService {
         char pad_0[0x120];
         bool IsImageCaptureEnabled; // 0x120
+        char pad_1[0x1];
         bool ShouldUseCloudTable; // 0x121
-        char pad_1[0x24e];
+        char pad_2[0x24f];
         unknown LocaleManifest; // 0x370
-        char pad_2[0x752b630];
+        char pad_3[0x752b630];
         unsigned int VTableRva; // 0x752b9a0
-        char pad_3[0x1278d78];
+        char pad_4[0x1278d78];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_4[0x1628d8];
+        char pad_5[0x1628d8];
         unsigned int TypeDescriptorRva; // 0x8906ff0
-        char pad_5[0x12ec550];
-        uintptr_t Creator; // 0x9bf3540
+        char pad_6[0x12ec550];
+        unsigned __int64 Creator; // 0x9bf3540
     }; // sizeof = 9bf3548
 
     struct LocalizationTable {
@@ -4264,7 +4463,7 @@ namespace Structs {
         char pad_3[0x191d80];
         unsigned int TypeDescriptorRva; // 0x89060f8
         char pad_4[0x12ed1a8];
-        uintptr_t Creator; // 0x9bf32a0
+        unsigned __int64 Creator; // 0x9bf32a0
     }; // sizeof = 9bf32a8
 
     struct LodDataService {
@@ -4275,7 +4474,7 @@ namespace Structs {
         char pad_2[0x1e1430];
         unsigned int TypeDescriptorRva; // 0x8985b48
         char pad_3[0x121b458];
-        uintptr_t Creator; // 0x9ba0fa0
+        unsigned __int64 Creator; // 0x9ba0fa0
     }; // sizeof = 9ba0fa8
 
     struct LogService {
@@ -4286,65 +4485,65 @@ namespace Structs {
         char pad_2[0x1ed138];
         unsigned int TypeDescriptorRva; // 0x8991850
         char pad_3[0x120f050];
-        uintptr_t Creator; // 0x9ba08a0
+        unsigned __int64 Creator; // 0x9ba08a0
     }; // sizeof = 9ba08a8
 
     struct LuaB {
         char pad_0[0x2511640];
-        uintptr_t LuaBPrint; // 0x2511640
-        char pad_1[0xb8];
-        uintptr_t LuaBTonumber; // 0x2511700
-        char pad_2[0x388];
-        uintptr_t LuaBError; // 0x2511a90
-        char pad_3[0xf38];
-        uintptr_t LuaBGetMetatable; // 0x25129d0
-        char pad_4[0x188];
-        uintptr_t LuaBSetMetatable; // 0x2512b60
-        char pad_5[0xa38];
-        uintptr_t LuaBGetFenv; // 0x25135a0
-        char pad_6[0xb8];
-        uintptr_t LuaBSetFenv; // 0x2513660
-        char pad_7[0x228];
-        uintptr_t LuaBRawEqual; // 0x2513890
-        char pad_8[0x108];
-        uintptr_t LuaBRawGet; // 0x25139a0
-        char pad_9[0x578];
-        uintptr_t LuaBRawSet; // 0x2513f20
-        char pad_10[0x798];
-        uintptr_t LuaBRawLen; // 0x25146c0
-        char pad_11[0x98];
-        uintptr_t LuaBGcinfo; // 0x2514760
-        char pad_12[0x18];
-        uintptr_t LuaBType; // 0x2514780
-        char pad_13[0xaa8];
-        uintptr_t LuaBTypeof; // 0x2515230
-        char pad_14[0xaa8];
-        uintptr_t LuaBNext; // 0x2515ce0
-        char pad_15[0xa98];
-        uintptr_t LuaBAssert; // 0x2516780
-        char pad_16[0xa8];
-        uintptr_t LuaBSelect; // 0x2516830
-        char pad_17[0xae8];
-        uintptr_t LuaBTostring; // 0x2517320
-        char pad_18[0x58];
-        uintptr_t LuaBNewProxy; // 0x2517380
+        unsigned __int64 LuaBPrint; // 0x2511640
+        char pad_1[0xc0];
+        unsigned __int64 LuaBTonumber; // 0x2511700
+        char pad_2[0x390];
+        unsigned __int64 LuaBError; // 0x2511a90
+        char pad_3[0xf40];
+        unsigned __int64 LuaBGetMetatable; // 0x25129d0
+        char pad_4[0x190];
+        unsigned __int64 LuaBSetMetatable; // 0x2512b60
+        char pad_5[0xa40];
+        unsigned __int64 LuaBGetFenv; // 0x25135a0
+        char pad_6[0xc0];
+        unsigned __int64 LuaBSetFenv; // 0x2513660
+        char pad_7[0x230];
+        unsigned __int64 LuaBRawEqual; // 0x2513890
+        char pad_8[0x110];
+        unsigned __int64 LuaBRawGet; // 0x25139a0
+        char pad_9[0x580];
+        unsigned __int64 LuaBRawSet; // 0x2513f20
+        char pad_10[0x7a0];
+        unsigned __int64 LuaBRawLen; // 0x25146c0
+        char pad_11[0xa0];
+        unsigned __int64 LuaBGcinfo; // 0x2514760
+        char pad_12[0x20];
+        unsigned __int64 LuaBType; // 0x2514780
+        char pad_13[0xab0];
+        unsigned __int64 LuaBTypeof; // 0x2515230
+        char pad_14[0xab0];
+        unsigned __int64 LuaBNext; // 0x2515ce0
+        char pad_15[0xaa0];
+        unsigned __int64 LuaBAssert; // 0x2516780
+        char pad_16[0xb0];
+        unsigned __int64 LuaBSelect; // 0x2516830
+        char pad_17[0xaf0];
+        unsigned __int64 LuaBTostring; // 0x2517320
+        char pad_18[0x60];
+        unsigned __int64 LuaBNewProxy; // 0x2517380
     }; // sizeof = 2517388
 
     struct LuaCoroutine {
         char pad_0[0x2541700];
-        uintptr_t Status; // 0x2541700
-        char pad_1[0x1358];
-        uintptr_t Create; // 0x2542a60
-        char pad_2[0x568];
-        uintptr_t Wrap; // 0x2542fd0
-        char pad_3[0x268];
-        uintptr_t Yield; // 0x2543240
-        char pad_4[0x58];
-        uintptr_t Running; // 0x25432a0
-        char pad_5[0x68];
-        uintptr_t IsYieldable; // 0x2543310
-        char pad_6[0x1418];
-        uintptr_t Finally; // 0x2544730
+        unsigned __int64 Status; // 0x2541700
+        char pad_1[0x1360];
+        unsigned __int64 Create; // 0x2542a60
+        char pad_2[0x570];
+        unsigned __int64 Wrap; // 0x2542fd0
+        char pad_3[0x270];
+        unsigned __int64 Yield; // 0x2543240
+        char pad_4[0x60];
+        unsigned __int64 Running; // 0x25432a0
+        char pad_5[0x70];
+        unsigned __int64 IsYieldable; // 0x2543310
+        char pad_6[0x1420];
+        unsigned __int64 Finally; // 0x2544730
     }; // sizeof = 2544738
 
     struct LuaSourceContainer {
@@ -4354,112 +4553,124 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x1bc550];
         unsigned int TypeDescriptorRva; // 0x89308c8
-    }; // sizeof = 89308c8
+    }; // sizeof = 89308d0
 
     struct LuaState {
         unsigned char Tt; // 0x0
         char pad_0[0x18];
-        uintptr_t Top; // 0x18
-        uintptr_t Global; // 0x20
+        unsigned __int64 Top; // 0x18
         char pad_1[0x8];
-        uintptr_t Base; // 0x30
-        uintptr_t Stack; // 0x38
-        char pad_2[0x30];
-        uintptr_t Ci; // 0x70
+        unsigned __int64 Global; // 0x20
+        char pad_2[0x10];
+        unsigned __int64 Base; // 0x30
+        char pad_3[0x8];
+        unsigned __int64 Stack; // 0x38
+        char pad_4[0x38];
+        unsigned __int64 Ci; // 0x70
     }; // sizeof = 78
 
     struct Luau {
-        uintptr_t TValue_Value; // 0x0
+        unsigned __int64 TValue_Value; // 0x0
+        char pad_0[0x3];
         int TValue_TagNumber; // 0x3
+        char pad_1[0x2];
         bool ClosureIsC; // 0x5
         int TValue_TagString; // 0x5
+        char pad_2[0x1];
         int TValue_TagTable; // 0x6
-        uintptr_t TValue_Tag; // 0x8
-        uintptr_t TString_Hash; // 0x10
-        uintptr_t TValueSize; // 0x10
-        uintptr_t TValue_Size; // 0x10
-        uintptr_t TString_Length; // 0x14
-        uintptr_t StateTop; // 0x18
-        uintptr_t TString_Data; // 0x18
-        uintptr_t StateGlobal; // 0x20
-        uintptr_t StateBase; // 0x30
-        char pad_0[0x13];
-        uintptr_t StateCI; // 0x70
-        char pad_1[0x170];
-        uintptr_t GlobalMainThread; // 0x1e8
-        char pad_2[0x1fcfbb0];
-        uintptr_t lua_checkstack; // 0x1fcfda0
-        char pad_3[0x1d23b8];
-        uintptr_t collectgarbage_wrap; // 0x21a2160
-        char pad_4[0x1068];
-        uintptr_t loadstring; // 0x21a31d0
-        char pad_5[0xbe8];
-        uintptr_t print_wrap; // 0x21a3dc0
-        char pad_6[0x118];
-        uintptr_t require; // 0x21a3ee0
-        char pad_7[0x36d758];
-        uintptr_t luaB_print; // 0x2511640
-        char pad_8[0xb8];
-        uintptr_t luaB_tonumber; // 0x2511700
-        char pad_9[0x388];
-        uintptr_t luaB_error; // 0x2511a90
-        char pad_10[0xf38];
-        uintptr_t luaB_getmetatable; // 0x25129d0
-        char pad_11[0x188];
-        uintptr_t luaB_setmetatable; // 0x2512b60
-        char pad_12[0xa38];
-        uintptr_t luaB_getfenv; // 0x25135a0
-        char pad_13[0xb8];
-        uintptr_t luaB_setfenv; // 0x2513660
-        char pad_14[0x228];
-        uintptr_t luaB_rawequal; // 0x2513890
-        char pad_15[0x108];
-        uintptr_t luaB_rawget; // 0x25139a0
-        char pad_16[0x578];
-        uintptr_t luaB_rawset; // 0x2513f20
-        char pad_17[0x798];
-        uintptr_t luaB_rawlen; // 0x25146c0
-        char pad_18[0x98];
-        uintptr_t luaB_gcinfo; // 0x2514760
-        char pad_19[0x18];
-        uintptr_t luaB_type; // 0x2514780
-        char pad_20[0xaa8];
-        uintptr_t luaB_typeof; // 0x2515230
-        char pad_21[0xaa8];
-        uintptr_t luaB_next; // 0x2515ce0
-        char pad_22[0xa98];
-        uintptr_t luaB_assert; // 0x2516780
-        char pad_23[0xa8];
-        uintptr_t luaB_select; // 0x2516830
-        char pad_24[0xae8];
-        uintptr_t luaB_tostring; // 0x2517320
-        char pad_25[0x58];
-        uintptr_t luaB_newproxy; // 0x2517380
+        char pad_3[0x2];
+        unsigned __int64 TValue_Tag; // 0x8
+        char pad_4[0x8];
+        unsigned __int64 TString_Hash; // 0x10
+        unsigned __int64 TValueSize; // 0x10
+        unsigned __int64 TValue_Size; // 0x10
+        char pad_5[0x4];
+        unsigned __int64 TString_Length; // 0x14
+        char pad_6[0x4];
+        unsigned __int64 StateTop; // 0x18
+        unsigned __int64 TString_Data; // 0x18
+        char pad_7[0x8];
+        unsigned __int64 StateGlobal; // 0x20
+        char pad_8[0x10];
+        unsigned __int64 StateBase; // 0x30
+        char pad_9[0x40];
+        unsigned __int64 StateCI; // 0x70
+        char pad_10[0x178];
+        unsigned __int64 GlobalMainThread; // 0x1e8
+        char pad_11[0x1fcfbb8];
+        unsigned __int64 lua_checkstack; // 0x1fcfda0
+        char pad_12[0x1d23c0];
+        unsigned __int64 collectgarbage_wrap; // 0x21a2160
+        char pad_13[0x1070];
+        unsigned __int64 loadstring; // 0x21a31d0
+        char pad_14[0xbf0];
+        unsigned __int64 print_wrap; // 0x21a3dc0
+        char pad_15[0x120];
+        unsigned __int64 require; // 0x21a3ee0
+        char pad_16[0x36d760];
+        unsigned __int64 luaB_print; // 0x2511640
+        char pad_17[0xc0];
+        unsigned __int64 luaB_tonumber; // 0x2511700
+        char pad_18[0x390];
+        unsigned __int64 luaB_error; // 0x2511a90
+        char pad_19[0xf40];
+        unsigned __int64 luaB_getmetatable; // 0x25129d0
+        char pad_20[0x190];
+        unsigned __int64 luaB_setmetatable; // 0x2512b60
+        char pad_21[0xa40];
+        unsigned __int64 luaB_getfenv; // 0x25135a0
+        char pad_22[0xc0];
+        unsigned __int64 luaB_setfenv; // 0x2513660
+        char pad_23[0x230];
+        unsigned __int64 luaB_rawequal; // 0x2513890
+        char pad_24[0x110];
+        unsigned __int64 luaB_rawget; // 0x25139a0
+        char pad_25[0x580];
+        unsigned __int64 luaB_rawset; // 0x2513f20
+        char pad_26[0x7a0];
+        unsigned __int64 luaB_rawlen; // 0x25146c0
+        char pad_27[0xa0];
+        unsigned __int64 luaB_gcinfo; // 0x2514760
+        char pad_28[0x20];
+        unsigned __int64 luaB_type; // 0x2514780
+        char pad_29[0xab0];
+        unsigned __int64 luaB_typeof; // 0x2515230
+        char pad_30[0xab0];
+        unsigned __int64 luaB_next; // 0x2515ce0
+        char pad_31[0xaa0];
+        unsigned __int64 luaB_assert; // 0x2516780
+        char pad_32[0xb0];
+        unsigned __int64 luaB_select; // 0x2516830
+        char pad_33[0xaf0];
+        unsigned __int64 luaB_tostring; // 0x2517320
+        char pad_34[0x60];
+        unsigned __int64 luaB_newproxy; // 0x2517380
     }; // sizeof = 2517388
 
     struct LuauGlobal {
         char pad_0[0x8];
-        uintptr_t page_next_all; // 0x8
-        char pad_1[0x1d8];
-        uintptr_t mainthread; // 0x1e8
+        unsigned __int64 page_next_all; // 0x8
+        char pad_1[0x1e0];
+        unsigned __int64 mainthread; // 0x1e8
     }; // sizeof = 1f0
 
     struct LuauObject {
         char pad_0[0x14];
         unsigned int string_len; // 0x14
         char pad_1[0x4];
-        uintptr_t string_data; // 0x18
+        unsigned __int64 string_data; // 0x18
+        char pad_2[0x8];
         unsigned int page_size; // 0x20
-        char pad_2[0x4];
+        char pad_3[0x4];
         unsigned int page_block; // 0x24
-        char pad_3[0x1c];
-        uintptr_t page_data; // 0x40
+        char pad_4[0x1c];
+        unsigned __int64 page_data; // 0x40
     }; // sizeof = 48
 
     struct MakeupDescription {
         char pad_0[0xa8];
         int AssetId; // 0xa8
-        char pad_1[0x8];
+        char pad_1[0xc];
         unknown Order; // 0xb4
         char pad_2[0x7550b24];
         unsigned int VTableRva; // 0x7550bd8
@@ -4468,7 +4679,7 @@ namespace Structs {
         char pad_4[0x1ad248];
         unsigned int TypeDescriptorRva; // 0x89215c0
         char pad_5[0x12bae50];
-        uintptr_t Creator; // 0x9bdc410
+        unsigned __int64 Creator; // 0x9bdc410
     }; // sizeof = 9bdc418
 
     struct MarketplaceService {
@@ -4479,7 +4690,7 @@ namespace Structs {
         char pad_2[0x1584f0];
         unsigned int TypeDescriptorRva; // 0x88fcc08
         char pad_3[0x12f5768];
-        uintptr_t Creator; // 0x9bf2370
+        unsigned __int64 Creator; // 0x9bf2370
     }; // sizeof = 9bf2378
 
     struct MaterialColors {
@@ -4525,18 +4736,21 @@ namespace Structs {
         ColorUint_8 Limestone; // 0x3f
         char pad_20[0x3];
         ColorUint_8 Pavement; // 0x42
-    }; // sizeof = 42
+    }; // sizeof = 4a
 
     struct MaterialLayer {
         char pad_0[0x11];
         BYTE FillModeByte; // 0x11
-        char pad_1[0x6];
+        char pad_1[0x7];
         int MatFlags; // 0x18
+        char pad_2[0x4];
         int Param; // 0x1c
+        char pad_3[0x4];
         int Flags2; // 0x20
+        char pad_4[0x4];
         int ColorData; // 0x24
-        char pad_2[0x60];
-        uintptr_t Stride; // 0x88
+        char pad_5[0x64];
+        unsigned __int64 Stride; // 0x88
     }; // sizeof = 90
 
     struct MaterialService {
@@ -4547,12 +4761,12 @@ namespace Structs {
         char pad_2[0x1d9c88];
         unsigned int TypeDescriptorRva; // 0x897e3a0
         char pad_3[0x1222060];
-        uintptr_t Creator; // 0x9ba0400
+        unsigned __int64 Creator; // 0x9ba0400
     }; // sizeof = 9ba0408
 
     struct MaterialVariant {
-        uintptr_t Value; // 0x0
-        char pad_0[0x98];
+        unsigned __int64 Value; // 0x0
+        char pad_0[0xa0];
         unknown ColorMapContent; // 0xa0
         char pad_1[0x30];
         unknown EmissiveMaskContent; // 0xd0
@@ -4563,13 +4777,13 @@ namespace Structs {
         char pad_4[0x20bb30];
         unsigned int TypeDescriptorRva; // 0x897fea8
         char pad_5[0x1220308];
-        uintptr_t Creator; // 0x9ba01b0
+        unsigned __int64 Creator; // 0x9ba01b0
     }; // sizeof = 9ba01b8
 
     struct MemEnforcedLRUCache {
         char pad_0[0x8];
         unknown Head; // 0x8
-    }; // sizeof = 8
+    }; // sizeof = 10
 
     struct MemStorageConnection {
         char pad_0[0x7647b00];
@@ -4578,7 +4792,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x230948];
         unsigned int TypeDescriptorRva; // 0x89a4cc0
-    }; // sizeof = 89a4cc0
+    }; // sizeof = 89a4cc8
 
     struct MemStorageService {
         char pad_0[0x7647d68];
@@ -4588,41 +4802,45 @@ namespace Structs {
         char pad_2[0x2004e8];
         unsigned int TypeDescriptorRva; // 0x89a4c00
         char pad_3[0x11e1db0];
-        uintptr_t Creator; // 0x9b869b0
+        unsigned __int64 Creator; // 0x9b869b0
     }; // sizeof = 9b869b8
 
     struct MeshContentProvider {
-        uintptr_t Load; // 0x0
-        uintptr_t Preload; // 0x0
-        uintptr_t Request; // 0x0
-        uintptr_t AssetID; // 0x10
-        uintptr_t LRUCache; // 0x20
-        char pad_0[0x18];
-        uintptr_t MeshData; // 0x40
-        uintptr_t ToMeshData; // 0x40
-        char pad_1[0x70];
-        uintptr_t Cache; // 0xc0
+        unsigned __int64 Load; // 0x0
+        unsigned __int64 Preload; // 0x0
+        unsigned __int64 Request; // 0x0
+        char pad_0[0x10];
+        unsigned __int64 AssetID; // 0x10
+        char pad_1[0x10];
+        unsigned __int64 LRUCache; // 0x20
+        char pad_2[0x20];
+        unsigned __int64 MeshData; // 0x40
+        unsigned __int64 ToMeshData; // 0x40
+        char pad_3[0x80];
+        unsigned __int64 Cache; // 0xc0
         unknown LRUHolder; // 0xc0
-        char pad_2[0x751a460];
+        char pad_4[0x751a468];
         unsigned int VTableRva; // 0x751a528
-        char pad_3[0x13ce420];
+        char pad_5[0x13ce420];
         unsigned int BaseClassRva; // 0x88e8948
-        char pad_4[0x1338];
+        char pad_6[0x1338];
         unsigned int TypeDescriptorRva; // 0x88e9c80
-    }; // sizeof = 88e9c80
+    }; // sizeof = 88e9c88
 
     struct MeshData {
-        uintptr_t VertexStart; // 0x0
-        uintptr_t VertexEnd; // 0x8
-        char pad_0[0x20];
-        uintptr_t FaceStart; // 0x30
-        uintptr_t FaceEnd; // 0x38
+        unsigned __int64 VertexStart; // 0x0
+        char pad_0[0x8];
+        unsigned __int64 VertexEnd; // 0x8
+        char pad_1[0x28];
+        unsigned __int64 FaceStart; // 0x30
+        char pad_2[0x8];
+        unsigned __int64 FaceEnd; // 0x38
     }; // sizeof = 40
 
     struct MeshPart {
         char pad_0[0x208];
         Vector3 MeshSize; // 0x208
-        char pad_1[0xec];
+        char pad_1[0xf8];
         unknown MeshContent; // 0x300
         char pad_2[0x10];
         string MeshId; // 0x310
@@ -4632,19 +4850,20 @@ namespace Structs {
         string Texture; // 0x340
         char pad_5[0x28];
         Vector3 JointOffset; // 0x368
+        char pad_6[0xc];
         unknown RenderFidelity; // 0x374
-        char pad_6[0x4];
-        unknown VertexCount; // 0x378
         char pad_7[0x4];
+        unknown VertexCount; // 0x378
+        char pad_8[0x4];
         bool DoubleSided; // 0x37c
-        char pad_8[0x746a03b];
+        char pad_9[0x746a03c];
         unsigned int VTableRva; // 0x746a3b8
-        char pad_9[0x1388fc8];
+        char pad_10[0x1388fc8];
         unsigned int BaseClassRva; // 0x87f3380
-        char pad_10[0x2068];
+        char pad_11[0x2068];
         unsigned int TypeDescriptorRva; // 0x87f53e8
-        char pad_11[0x1380108];
-        uintptr_t Creator; // 0x9b754f0
+        char pad_12[0x1380108];
+        unsigned __int64 Creator; // 0x9b754f0
     }; // sizeof = 9b754f8
 
     struct MessageBusService {
@@ -4655,7 +4874,7 @@ namespace Structs {
         char pad_2[0x165118];
         unsigned int TypeDescriptorRva; // 0x8909830
         char pad_3[0x12ead60];
-        uintptr_t Creator; // 0x9bf4590
+        unsigned __int64 Creator; // 0x9bf4590
     }; // sizeof = 9bf4598
 
     struct MicroProfilerService {
@@ -4666,20 +4885,20 @@ namespace Structs {
         char pad_2[0x21df18];
         unsigned int TypeDescriptorRva; // 0x89c2630
         char pad_3[0x1219b90];
-        uintptr_t Creator; // 0x9bdc1c0
+        unsigned __int64 Creator; // 0x9bdc1c0
     }; // sizeof = 9bdc1c8
 
     struct Misc {
         char pad_0[0x10];
         int StringLength; // 0x10
-        char pad_1[0x8c];
+        char pad_1[0x90];
         string Value; // 0xa0
         char pad_2[0x8];
         string AnimationId; // 0xa8
         char pad_3[0x30];
-        uintptr_t Adornee; // 0xd8
-        char pad_4[0x21a3d00];
-        uintptr_t PrintIdentity; // 0x21a3de0
+        unsigned __int64 Adornee; // 0xd8
+        char pad_4[0x21a3d08];
+        unsigned __int64 PrintIdentity; // 0x21a3de0
     }; // sizeof = 21a3de8
 
     struct Model {
@@ -4693,19 +4912,19 @@ namespace Structs {
         unknown WorldPivotData; // 0xf8
         char pad_4[0x38];
         Vector3 ModelMeshSize; // 0x130
-        char pad_5[0x8];
+        char pad_5[0x14];
         float Scale; // 0x144
         unknown ScaleFactor; // 0x144
-        char pad_6[0x110];
-        uintptr_t PrimaryPart; // 0x258
-        char pad_7[0x76097e0];
+        char pad_6[0x114];
+        unsigned __int64 PrimaryPart; // 0x258
+        char pad_7[0x76097e8];
         unsigned int VTableRva; // 0x7609a40
         char pad_8[0x116abe0];
         unsigned int BaseClassRva; // 0x8774620
         char pad_9[0x7df40];
         unsigned int TypeDescriptorRva; // 0x87f2560
         char pad_10[0x1382c50];
-        uintptr_t Creator; // 0x9b751b0
+        unsigned __int64 Creator; // 0x9b751b0
     }; // sizeof = 9b751b8
 
     struct ModerationService {
@@ -4716,30 +4935,30 @@ namespace Structs {
         char pad_2[0x1e0318];
         unsigned int TypeDescriptorRva; // 0x8984a30
         char pad_3[0x121a030];
-        uintptr_t Creator; // 0x9b9ea60
+        unsigned __int64 Creator; // 0x9b9ea60
     }; // sizeof = 9b9ea68
 
     struct ModuleScript {
         char pad_0[0x95];
         bool IsCoreScript; // 0x95
-        char pad_1[0x22];
+        char pad_1[0x23];
         string GUID; // 0xb8
         char pad_2[0x48];
         string LinkedSource; // 0x100
         char pad_3[0x18];
         unknown Source; // 0x118
         char pad_4[0x8];
-        uintptr_t ByteCode; // 0x120
-        char pad_5[0x220];
-        uintptr_t Hash; // 0x348
-        char pad_6[0x7569540];
+        unsigned __int64 ByteCode; // 0x120
+        char pad_5[0x228];
+        unsigned __int64 Hash; // 0x348
+        char pad_6[0x7569548];
         unsigned int VTableRva; // 0x7569890
         char pad_7[0x13c7038];
         unsigned int BaseClassRva; // 0x89308c8
         char pad_8[0x3290];
         unsigned int TypeDescriptorRva; // 0x8933b58
         char pad_9[0x12a8418];
-        uintptr_t Creator; // 0x9bdbf70
+        unsigned __int64 Creator; // 0x9bdbf70
     }; // sizeof = 9bdbf78
 
     struct Motor {
@@ -4750,49 +4969,49 @@ namespace Structs {
         char pad_2[0x398];
         unsigned int BaseClassRva; // 0x87f5bd8
         char pad_3[0x137eee8];
-        uintptr_t Creator; // 0x9b74ac0
+        unsigned __int64 Creator; // 0x9b74ac0
     }; // sizeof = 9b74ac8
 
     struct Motor6D {
         char pad_0[0x198];
         bool EnableSkinning; // 0x198
-        char pad_1[0x746f48f];
+        char pad_1[0x746f490];
         unsigned int VTableRva; // 0x746f628
         char pad_2[0x13860b0];
         unsigned int TypeDescriptorRva; // 0x87f56d8
         char pad_3[0x168];
         unsigned int BaseClassRva; // 0x87f5840
         char pad_4[0x137f720];
-        uintptr_t Creator; // 0x9b74f60
+        unsigned __int64 Creator; // 0x9b74f60
     }; // sizeof = 9b74f68
 
     struct MouseHit {
         char pad_0[0xbfa630];
-        uintptr_t Getter; // 0xbfa630
-        char pad_1[0x7f0c480];
-        uintptr_t GetImplHit; // 0x8b06ab8
-        char pad_2[0xb08];
-        uintptr_t GetImplHitLegacy; // 0x8b075c8
+        unsigned __int64 Getter; // 0xbfa630
+        char pad_1[0x7f0c488];
+        unsigned __int64 GetImplHit; // 0x8b06ab8
+        char pad_2[0xb10];
+        unsigned __int64 GetImplHitLegacy; // 0x8b075c8
     }; // sizeof = 8b075d0
 
     struct MouseService {
-        uintptr_t SensitivityPointer; // 0x0
-        char pad_0[0xb4];
+        unsigned __int64 SensitivityPointer; // 0x0
+        char pad_0[0xbc];
         Vector2 MousePosition; // 0xbc
-        char pad_1[0x24];
-        uintptr_t InputObject; // 0xe8
-        char pad_2[0x8];
-        uintptr_t InputObject2; // 0xf8
-        char pad_3[0x114];
+        char pad_1[0x2c];
+        unsigned __int64 InputObject; // 0xe8
+        char pad_2[0x10];
+        unsigned __int64 InputObject2; // 0xf8
+        char pad_3[0x11c];
         float Sensitivity; // 0x214
-        char pad_4[0x76242c8];
+        char pad_4[0x76242cc];
         unsigned int VTableRva; // 0x76244e0
         char pad_5[0x1180238];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_6[0x1f8da0];
         unsigned int TypeDescriptorRva; // 0x899d4b8
         char pad_7[0x11e3ed8];
-        uintptr_t Creator; // 0x9b81390
+        unsigned __int64 Creator; // 0x9b81390
     }; // sizeof = 9b81398
 
     struct NetworkClient {
@@ -4803,20 +5022,20 @@ namespace Structs {
         char pad_2[0x88];
         unsigned int BaseClassRva; // 0x89b7f20
         char pad_3[0x12b6850];
-        uintptr_t Creator; // 0x9c6e770
+        unsigned __int64 Creator; // 0x9c6e770
     }; // sizeof = 9c6e778
 
     struct NoCollisionConstraint {
         char pad_0[0xc0];
         bool Enabled; // 0xc0
-        char pad_1[0x7469167];
+        char pad_1[0x7469168];
         unsigned int VTableRva; // 0x7469228
         char pad_2[0x130b150];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x80f50];
         unsigned int TypeDescriptorRva; // 0x87f52c8
         char pad_4[0x137f558];
-        uintptr_t Creator; // 0x9b74820
+        unsigned __int64 Creator; // 0x9b74820
     }; // sizeof = 9b74828
 
     struct NonReplicatedCSGDictionaryService {
@@ -4827,7 +5046,7 @@ namespace Structs {
         char pad_2[0xbf78];
         unsigned int TypeDescriptorRva; // 0x899b9c8
         char pad_3[0x11e3918];
-        uintptr_t Creator; // 0x9b7f2e0
+        unsigned __int64 Creator; // 0x9b7f2e0
     }; // sizeof = 9b7f2e8
 
     struct NotificationService {
@@ -4837,7 +5056,7 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x877acd8
         char pad_2[0x29a40];
         unsigned int BaseClassRva; // 0x87a4718
-    }; // sizeof = 87a4718
+    }; // sizeof = 87a4720
 
     struct NumberPose {
         char pad_0[0xb8];
@@ -4849,7 +5068,7 @@ namespace Structs {
         char pad_3[0x730];
         unsigned int TypeDescriptorRva; // 0x87951f8
         char pad_4[0x13c3e08];
-        uintptr_t Creator; // 0x9b59000
+        unsigned __int64 Creator; // 0x9b59000
     }; // sizeof = 9b59008
 
     struct NumberValue {
@@ -4862,7 +5081,7 @@ namespace Structs {
         char pad_3[0x16fba0];
         unsigned int TypeDescriptorRva; // 0x89a5eb0
         char pad_4[0x1223410];
-        uintptr_t Creator; // 0x9bc92c0
+        unsigned __int64 Creator; // 0x9bc92c0
     }; // sizeof = 9bc92c8
 
     struct Object {
@@ -4872,7 +5091,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87924e8
         char pad_2[0x38];
         unsigned int TypeDescriptorRva; // 0x8792520
-    }; // sizeof = 8792520
+    }; // sizeof = 8792528
 
     struct ObjectValue {
         char pad_0[0xa8];
@@ -4884,7 +5103,7 @@ namespace Structs {
         char pad_3[0x16faa0];
         unsigned int TypeDescriptorRva; // 0x89a5db0
         char pad_4[0x1223270];
-        uintptr_t Creator; // 0x9bc9020
+        unsigned __int64 Creator; // 0x9bc9020
     }; // sizeof = 9bc9028
 
     struct PVAdornment {
@@ -4894,7 +5113,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8959820
         char pad_2[0x25378];
         unsigned int TypeDescriptorRva; // 0x897eb98
-    }; // sizeof = 897eb98
+    }; // sizeof = 897eba0
 
     struct PVInstance {
         char pad_0[0x7468f58];
@@ -4903,19 +5122,19 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x2a8];
         unsigned int TypeDescriptorRva; // 0x8774620
-    }; // sizeof = 8774620
+    }; // sizeof = 8774628
 
     struct Packages {
         char pad_0[0xb0];
         bool IsDehydrated; // 0xb0
-        char pad_1[0x75fc82f];
+        char pad_1[0x75fc830];
         unsigned int VTableRva; // 0x75fc8e0
         char pad_2[0x11a7e38];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1e5010];
         unsigned int TypeDescriptorRva; // 0x8989728
         char pad_4[0x1251c58];
-        uintptr_t Creator; // 0x9bdb380
+        unsigned __int64 Creator; // 0x9bdb380
     }; // sizeof = 9bdb388
 
     struct Pants {
@@ -4926,7 +5145,7 @@ namespace Structs {
         char pad_2[0x80];
         unsigned int BaseClassRva; // 0x8920fe0
         char pad_3[0x12ba150];
-        uintptr_t Creator; // 0x9bdb130
+        unsigned __int64 Creator; // 0x9bdb130
     }; // sizeof = 9bdb138
 
     struct Part {
@@ -4937,7 +5156,7 @@ namespace Structs {
         char pad_2[0x30];
         unsigned int TypeDescriptorRva; // 0x87f39b0
         char pad_3[0x1380780];
-        uintptr_t Creator; // 0x9b74130
+        unsigned __int64 Creator; // 0x9b74130
     }; // sizeof = 9b74138
 
     struct PartAdornment {
@@ -4947,7 +5166,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8959820
         char pad_2[0x27d58];
         unsigned int TypeDescriptorRva; // 0x8981578
-    }; // sizeof = 8981578
+    }; // sizeof = 8981580
 
     struct PartOperation {
         char pad_0[0x330];
@@ -4966,15 +5185,16 @@ namespace Structs {
         unknown SmoothingAngle; // 0x3b4
         char pad_7[0x8];
         bool OffCentered; // 0x3bc
+        char pad_8[0x1];
         bool UsePartColor; // 0x3bd
-        char pad_8[0x746645a];
+        char pad_9[0x746645b];
         unsigned int VTableRva; // 0x7466818
-        char pad_9[0x138cb68];
+        char pad_10[0x138cb68];
         unsigned int BaseClassRva; // 0x87f3380
-        char pad_10[0x1d80];
+        char pad_11[0x1d80];
         unsigned int TypeDescriptorRva; // 0x87f5100
-        char pad_11[0x137f280];
-        uintptr_t Creator; // 0x9b74380
+        char pad_12[0x137f280];
+        unsigned __int64 Creator; // 0x9b74380
     }; // sizeof = 9b74388
 
     struct PartOperationAsset {
@@ -4985,7 +5205,7 @@ namespace Structs {
         char pad_2[0x6f590];
         unsigned int TypeDescriptorRva; // 0x87e3908
         char pad_3[0x1390cc8];
-        uintptr_t Creator; // 0x9b745d0
+        unsigned __int64 Creator; // 0x9b745d0
     }; // sizeof = 9b745d8
 
     struct ParticleEmitter {
@@ -4993,96 +5213,109 @@ namespace Structs {
         string Texture; // 0x498
         char pad_1[0x50];
         Vector3 Acceleration; // 0x4e8
-        char pad_2[0x18];
+        char pad_2[0x24];
         Vector2 Lifetime; // 0x50c
+        char pad_3[0x8];
         float RotSpeed; // 0x514
-        char pad_3[0x4];
+        char pad_4[0x8];
         float Rotation; // 0x51c
-        char pad_4[0x4];
+        char pad_5[0x8];
         float Speed; // 0x524
-        char pad_5[0x4];
+        char pad_6[0x8];
         Vector2 SpreadAngle; // 0x52c
-        char pad_6[0x10];
+        char pad_7[0x18];
         float Brightness; // 0x544
+        char pad_8[0x4];
         float Drag; // 0x548
-        char pad_7[0x14];
+        char pad_9[0x18];
         float LightEmission; // 0x560
+        char pad_10[0x4];
         float LightInfluence; // 0x564
-        char pad_8[0x8];
+        char pad_11[0xc];
         float Rate; // 0x570
-        char pad_9[0x10];
+        char pad_12[0x14];
         float TimeScale; // 0x584
+        char pad_13[0x4];
         float VelocityInheritance; // 0x588
+        char pad_14[0x4];
         float ZOffset; // 0x58c
-        char pad_10[0x75c05c0];
+        char pad_15[0x75c05c4];
         unsigned int VTableRva; // 0x75c0b50
-        char pad_11[0x11b3828];
+        char pad_16[0x11b3828];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_12[0x208250];
+        char pad_17[0x208250];
         unsigned int TypeDescriptorRva; // 0x897c5c8
-        char pad_13[0x1220f58];
-        uintptr_t Creator; // 0x9b9d520
+        char pad_18[0x1220f58];
+        unsigned __int64 Creator; // 0x9b9d520
     }; // sizeof = 9b9d528
 
     struct ParticleEmitter2D {
         char pad_0[0x508];
         Vector2 Acceleration; // 0x508
-        unknown DetailRotSpeed; // 0x510
         char pad_1[0x8];
-        unknown DetailRotation; // 0x518
+        unknown DetailRotSpeed; // 0x510
         char pad_2[0x8];
-        Vector2 EmissionOffset; // 0x520
-        Vector2 EmissionSpread; // 0x528
-        unknown FlipbookFramerate; // 0x530
+        unknown DetailRotation; // 0x518
         char pad_3[0x8];
-        unknown Lifetime; // 0x538
+        Vector2 EmissionOffset; // 0x520
         char pad_4[0x8];
-        unknown RotSpeed; // 0x540
+        Vector2 EmissionSpread; // 0x528
         char pad_5[0x8];
-        unknown Rotation; // 0x548
+        unknown FlipbookFramerate; // 0x530
         char pad_6[0x8];
-        unknown Speed; // 0x550
+        unknown Lifetime; // 0x538
         char pad_7[0x8];
-        unknown WarpRotSpeed; // 0x558
+        unknown RotSpeed; // 0x540
         char pad_8[0x8];
-        unknown WarpRotation; // 0x560
+        unknown Rotation; // 0x548
         char pad_9[0x8];
+        unknown Speed; // 0x550
+        char pad_10[0x8];
+        unknown WarpRotSpeed; // 0x558
+        char pad_11[0x8];
+        unknown WarpRotation; // 0x560
+        char pad_12[0x8];
         unknown Blend; // 0x568
-        char pad_10[0x4];
+        char pad_13[0x4];
         unknown Brightness; // 0x56c
-        char pad_11[0x4];
-        unknown Drag; // 0x570
-        char pad_12[0x4];
-        unknown EmissionAngle; // 0x574
-        char pad_13[0x10];
-        unknown FlipbookSizeX; // 0x584
         char pad_14[0x4];
-        unknown FlipbookSizeY; // 0x588
+        unknown Drag; // 0x570
         char pad_15[0x4];
-        unknown LightInfluence; // 0x58c
-        char pad_16[0x4];
-        unknown Rate; // 0x590
+        unknown EmissionAngle; // 0x574
+        char pad_16[0x10];
+        unknown FlipbookSizeX; // 0x584
         char pad_17[0x4];
-        unknown SpreadAngle; // 0x594
+        unknown FlipbookSizeY; // 0x588
         char pad_18[0x4];
-        unknown TimeScale; // 0x598
+        unknown LightInfluence; // 0x58c
         char pad_19[0x4];
-        unknown ZIndex; // 0x59c
+        unknown Rate; // 0x590
         char pad_20[0x4];
+        unknown SpreadAngle; // 0x594
+        char pad_21[0x4];
+        unknown TimeScale; // 0x598
+        char pad_22[0x4];
+        unknown ZIndex; // 0x59c
+        char pad_23[0x4];
         bool DetailEnabled; // 0x5a0
+        char pad_24[0x1];
         bool Enabled; // 0x5a1
+        char pad_25[0x1];
         bool FlipbookBlendFrames; // 0x5a2
+        char pad_26[0x1];
         bool FlipbookStartRandom; // 0x5a3
+        char pad_27[0x1];
         bool LockedToParent; // 0x5a4
+        char pad_28[0x1];
         bool WarpEnabled; // 0x5a5
-        char pad_21[0x759bf0a];
+        char pad_29[0x759bf0b];
         unsigned int VTableRva; // 0x759c4b0
-        char pad_22[0x11d7ec8];
+        char pad_30[0x11d7ec8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_23[0x1e4d10];
+        char pad_31[0x1e4d10];
         unsigned int TypeDescriptorRva; // 0x8959088
-        char pad_24[0x120f1b8];
-        uintptr_t Creator; // 0x9b68240
+        char pad_32[0x120f1b8];
+        unsigned __int64 Creator; // 0x9b68240
     }; // sizeof = 9b68248
 
     struct Path2D {
@@ -5099,7 +5332,7 @@ namespace Structs {
         char pad_5[0x28];
         unsigned int BaseClassRva; // 0x87c5c68
         char pad_6[0x13a2378];
-        uintptr_t Creator; // 0x9b67fe0
+        unsigned __int64 Creator; // 0x9b67fe0
     }; // sizeof = 9b67fe8
 
     struct PathfindingLink {
@@ -5107,14 +5340,14 @@ namespace Structs {
         unknown Label; // 0xa0
         char pad_1[0x40];
         bool IsBidirectional; // 0xe0
-        char pad_2[0x7412c1f];
+        char pad_2[0x7412c20];
         unsigned int VTableRva; // 0x7412d00
         char pad_3[0x1361678];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x80];
         unsigned int TypeDescriptorRva; // 0x87743f8
         char pad_5[0x13ec9f8];
-        uintptr_t Creator; // 0x9b60df0
+        unsigned __int64 Creator; // 0x9b60df0
     }; // sizeof = 9b60df8
 
     struct PathfindingModifier {
@@ -5122,14 +5355,14 @@ namespace Structs {
         unknown Label; // 0xa0
         char pad_1[0x20];
         bool PassThrough; // 0xc0
-        char pad_2[0x741175f];
+        char pad_2[0x7411760];
         unsigned int VTableRva; // 0x7411820
         char pad_3[0x1362b58];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x30ea0];
         unsigned int TypeDescriptorRva; // 0x87a5218
         char pad_5[0x13bb988];
-        uintptr_t Creator; // 0x9b60ba0
+        unsigned __int64 Creator; // 0x9b60ba0
     }; // sizeof = 9b60ba8
 
     struct PathfindingService {
@@ -5140,7 +5373,7 @@ namespace Structs {
         char pad_2[0x12d0];
         unsigned int TypeDescriptorRva; // 0x87a59e8
         char pad_3[0x13baf48];
-        uintptr_t Creator; // 0x9b60930
+        unsigned __int64 Creator; // 0x9b60930
     }; // sizeof = 9b60938
 
     struct PermissionsService {
@@ -5150,19 +5383,19 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1df3b0];
         unsigned int TypeDescriptorRva; // 0x8983ac8
-    }; // sizeof = 8983ac8
+    }; // sizeof = 8983ad0
 
     struct PhysicsActivitySensor {
         char pad_0[0x250];
         bool Active; // 0x250
-        char pad_1[0x74620b7];
+        char pad_1[0x74620b8];
         unsigned int VTableRva; // 0x7462308
         char pad_2[0x13919b0];
         unsigned int BaseClassRva; // 0x87f3cb8
         char pad_3[0xc00];
         unsigned int TypeDescriptorRva; // 0x87f48b8
         char pad_4[0x137f628];
-        uintptr_t Creator; // 0x9b73ee0
+        unsigned __int64 Creator; // 0x9b73ee0
     }; // sizeof = 9b73ee8
 
     struct PhysicsService {
@@ -5172,7 +5405,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x3d7f8];
         unsigned int TypeDescriptorRva; // 0x87e1f10
-    }; // sizeof = 87e1f10
+    }; // sizeof = 87e1f18
 
     struct PitchShiftSoundEffect {
         char pad_0[0x7658cc8];
@@ -5182,7 +5415,7 @@ namespace Structs {
         char pad_2[0x148];
         unsigned int TypeDescriptorRva; // 0x89adfa8
         char pad_3[0x121ed68];
-        uintptr_t Creator; // 0x9bccd10
+        unsigned __int64 Creator; // 0x9bccd10
     }; // sizeof = 9bccd18
 
     struct PlaceSettings {
@@ -5193,7 +5426,7 @@ namespace Structs {
         char pad_2[0x1e4fc0];
         unsigned int TypeDescriptorRva; // 0x89896d8
         char pad_3[0x1251808];
-        uintptr_t Creator; // 0x9bdaee0
+        unsigned __int64 Creator; // 0x9bdaee0
     }; // sizeof = 9bdaee8
 
     struct PlatformCloudStorageService {
@@ -5204,7 +5437,7 @@ namespace Structs {
         char pad_2[0x22e130];
         unsigned int TypeDescriptorRva; // 0x89d2848
         char pad_3[0x12de878];
-        uintptr_t Creator; // 0x9cb10c0
+        unsigned __int64 Creator; // 0x9cb10c0
     }; // sizeof = 9cb10c8
 
     struct PlatformFriendsService {
@@ -5215,7 +5448,7 @@ namespace Structs {
         char pad_2[0x22e6e8];
         unsigned int TypeDescriptorRva; // 0x89d2e00
         char pad_3[0x12de510];
-        uintptr_t Creator; // 0x9cb1310
+        unsigned __int64 Creator; // 0x9cb1310
     }; // sizeof = 9cb1318
 
     struct PlatformLibraries {
@@ -5226,93 +5459,115 @@ namespace Structs {
         char pad_2[0x1df238];
         unsigned int TypeDescriptorRva; // 0x8983950
         char pad_3[0x1219280];
-        uintptr_t Creator; // 0x9b9cbd0
+        unsigned __int64 Creator; // 0x9b9cbd0
     }; // sizeof = 9b9cbd8
 
     struct Player {
         char pad_0[0xa0];
         unknown User; // 0xa0
         char pad_1[0x18];
-        uintptr_t UserId; // 0xb8
-        char pad_2[0x58];
-        uintptr_t LocalPlayer; // 0x118
+        unsigned __int64 UserId; // 0xb8
+        char pad_2[0x60];
+        unsigned __int64 LocalPlayer; // 0x118
+        char pad_3[0x8];
         string DisplayName; // 0x120
-        char pad_3[0x80];
+        char pad_4[0x80];
         unknown RawJoinData; // 0x1a0
-        char pad_4[0x130];
-        uintptr_t ModelInstance; // 0x2d0
+        char pad_5[0x130];
+        unsigned __int64 ModelInstance; // 0x2d0
+        char pad_6[0x8];
         unknown Character; // 0x2d8
-        char pad_5[0x38];
-        uintptr_t Team; // 0x310
-        char pad_6[0x20];
+        char pad_7[0x38];
+        unsigned __int64 Team; // 0x310
+        char pad_8[0x28];
         int CharacterAppearanceId; // 0x338
-        char pad_7[0x4];
+        char pad_9[0x8];
         int FollowUserId; // 0x340
-        char pad_8[0xc];
+        char pad_10[0x10];
         unknown CloudEditCameraCoordinateFrame; // 0x350
-        char pad_9[0x30];
+        char pad_11[0x30];
         Vector3 ChararacterRegionId; // 0x380
+        char pad_12[0xc];
         Vector2 CameraViewportSize; // 0x38c
+        char pad_13[0x8];
         int AccountAge; // 0x394
-        char pad_10[0x4];
+        char pad_14[0x8];
         unknown CameraFieldOfView; // 0x39c
-        char pad_11[0x4];
+        char pad_15[0x4];
         unknown CameraMaxZoomDistance; // 0x3a0
         float MaxZoomDistance; // 0x3a0
-        float MinZoomDistance; // 0x3a4
-        unknown CameraMinZoomDistance; // 0x3a4
-        int CameraMode; // 0x3a8
-        char pad_12[0x4];
-        unknown DataComplexityLimit; // 0x3b0
-        char pad_13[0x20];
-        float HealthDisplayDistance; // 0x3d0
-        unknown InputLatency; // 0x3d4
-        char pad_14[0x4];
-        unknown MaximumSimulationRadius; // 0x3d8
-        char pad_15[0x8];
-        float NameDisplayDistance; // 0x3e0
         char pad_16[0x4];
-        unknown SimulationRadius; // 0x3e8
+        unknown CameraMinZoomDistance; // 0x3a4
+        float MinZoomDistance; // 0x3a4
         char pad_17[0x4];
-        int TeamColor; // 0x3ec
+        int CameraMode; // 0x3a8
         char pad_18[0x8];
+        unknown DataComplexityLimit; // 0x3b0
+        char pad_19[0x20];
+        float HealthDisplayDistance; // 0x3d0
+        char pad_20[0x4];
+        unknown InputLatency; // 0x3d4
+        char pad_21[0x4];
+        unknown MaximumSimulationRadius; // 0x3d8
+        char pad_22[0x8];
+        float NameDisplayDistance; // 0x3e0
+        char pad_23[0x8];
+        unknown SimulationRadius; // 0x3e8
+        char pad_24[0x4];
+        int TeamColor; // 0x3ec
+        char pad_25[0xc];
         unknown VoiceChatVolume; // 0x3f8
-        char pad_19[0x4];
+        char pad_26[0x4];
         bool AppearanceDidLoad; // 0x3fc
+        char pad_27[0x1];
         bool AutoJumpEnabled; // 0x3fd
+        char pad_28[0x1];
         bool CameraFrustumRequested; // 0x3fe
+        char pad_29[0x1];
         bool CanLoadCharacterAppearance; // 0x3ff
+        char pad_30[0x1];
         bool CloudEditPlayerActive; // 0x400
+        char pad_31[0x1];
         bool DataReady; // 0x401
+        char pad_32[0x1];
         bool DevEnableMouseLock; // 0x402
+        char pad_33[0x1];
         bool GameplayPaused; // 0x403
+        char pad_34[0x1];
         bool HasRobloxSubscription; // 0x404
+        char pad_35[0x1];
         bool HasVerifiedBadge; // 0x405
+        char pad_36[0x1];
         bool InternalCharacterAppearanceLoaded; // 0x406
+        char pad_37[0x1];
         bool InternalSpawnEffectPlayed; // 0x407
+        char pad_38[0x1];
         bool NeedRegionalFallback; // 0x408
+        char pad_39[0x1];
         bool Neutral; // 0x409
+        char pad_40[0x1];
         bool Teleported; // 0x40a
+        char pad_41[0x1];
         bool TeleportedIn; // 0x40b
-        char pad_20[0x1];
+        char pad_42[0x2];
         bool VREnabled; // 0x40d
-        char pad_21[0x382];
+        char pad_43[0x383];
         string LocaleId; // 0x790
-        char pad_22[0xc00];
-        uintptr_t Mouse; // 0x1390
-        char pad_23[0x763fa10];
+        char pad_44[0xc00];
+        unsigned __int64 Mouse; // 0x1390
+        char pad_45[0x763fa18];
         unsigned int VTableRva; // 0x7640da8
-        char pad_24[0x11335d0];
+        char pad_46[0x11335d0];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_25[0x22ea08];
+        char pad_47[0x22ea08];
         unsigned int TypeDescriptorRva; // 0x89a2d80
-        char pad_26[0x11e09a0];
-        uintptr_t Creator; // 0x9b83720
+        char pad_48[0x11e09a0];
+        unsigned __int64 Creator; // 0x9b83720
     }; // sizeof = 9b83728
 
     struct PlayerConfigurer {
         char pad_0[0x9b55d00];
-        uintptr_t Pointer; // 0x9b55d00
+        unsigned __int64 Pointer; // 0x9b55d00
     }; // sizeof = 9b55d08
 
     struct PlayerEmulatorService {
@@ -5323,7 +5578,7 @@ namespace Structs {
         char pad_2[0x160620];
         unsigned int TypeDescriptorRva; // 0x8904d38
         char pad_3[0x12ee318];
-        uintptr_t Creator; // 0x9bf3050
+        unsigned __int64 Creator; // 0x9bf3050
     }; // sizeof = 9bf3058
 
     struct PlayerGui {
@@ -5334,7 +5589,7 @@ namespace Structs {
         char pad_2[0xd0];
         unsigned int TypeDescriptorRva; // 0x8958bc8
         char pad_3[0x120ef28];
-        uintptr_t Creator; // 0x9b67af0
+        unsigned __int64 Creator; // 0x9b67af0
     }; // sizeof = 9b67af8
 
     struct PlayerHydrationService {
@@ -5345,14 +5600,14 @@ namespace Structs {
         char pad_2[0x1f59a8];
         unsigned int TypeDescriptorRva; // 0x899a0c0
         char pad_3[0x11eb150];
-        uintptr_t Creator; // 0x9b85210
+        unsigned __int64 Creator; // 0x9b85210
     }; // sizeof = 9b85218
 
     struct PlayerMouse {
         char pad_0[0xb0];
         string Icon; // 0xb0
         char pad_1[0x88];
-        uintptr_t Workspace; // 0x138
+        unsigned __int64 Workspace; // 0x138
     }; // sizeof = 140
 
     struct PlayerScripts {
@@ -5363,7 +5618,7 @@ namespace Structs {
         char pad_2[0x22edf8];
         unsigned int TypeDescriptorRva; // 0x89a3170
         char pad_3[0x11e0360];
-        uintptr_t Creator; // 0x9b834d0
+        unsigned __int64 Creator; // 0x9b834d0
     }; // sizeof = 9b834d8
 
     struct Players {
@@ -5375,7 +5630,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1fe4e0];
         unsigned int TypeDescriptorRva; // 0x89a2bf8
-    }; // sizeof = 89a2bf8
+    }; // sizeof = 89a2c00
 
     struct PointLight {
         char pad_0[0x76395a0];
@@ -5385,7 +5640,7 @@ namespace Structs {
         char pad_2[0x60];
         unsigned int TypeDescriptorRva; // 0x89a08d0
         char pad_3[0x11fbe50];
-        uintptr_t Creator; // 0x9b9c720
+        unsigned __int64 Creator; // 0x9b9c720
     }; // sizeof = 9b9c728
 
     struct PointsService {
@@ -5396,7 +5651,7 @@ namespace Structs {
         char pad_2[0x1df180];
         unsigned int TypeDescriptorRva; // 0x8983898
         char pad_3[0x1218c38];
-        uintptr_t Creator; // 0x9b9c4d0
+        unsigned __int64 Creator; // 0x9b9c4d0
     }; // sizeof = 9b9c4d8
 
     struct PolicyService {
@@ -5407,7 +5662,7 @@ namespace Structs {
         char pad_2[0x160000];
         unsigned int TypeDescriptorRva; // 0x8904718
         char pad_3[0x12ee6e8];
-        uintptr_t Creator; // 0x9bf2e00
+        unsigned __int64 Creator; // 0x9bf2e00
     }; // sizeof = 9bf2e08
 
     struct Pose {
@@ -5420,7 +5675,7 @@ namespace Structs {
         char pad_3[0x78];
         unsigned int BaseClassRva; // 0x8794ac8
         char pad_4[0x13c4088];
-        uintptr_t Creator; // 0x9b58b50
+        unsigned __int64 Creator; // 0x9b58b50
     }; // sizeof = 9b58b58
 
     struct PoseBase {
@@ -5430,27 +5685,30 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x20750];
         unsigned int TypeDescriptorRva; // 0x8794ac8
-    }; // sizeof = 8794ac8
+    }; // sizeof = 8794ad0
 
     struct Primitive {
         char pad_0[0x6];
-        uintptr_t Validate; // 0x6
-        char pad_1[0xa2];
+        unsigned __int64 Validate; // 0x6
+        char pad_1[0xaa];
         Matrix3x3 Orientation; // 0xb0
         Matrix3x3 Rotation; // 0xb0
+        char pad_2[0x24];
         Vector3 Position; // 0xd4
+        char pad_3[0xc];
         Vector3 AssemblyLinearVelocity; // 0xe0
+        char pad_4[0xc];
         Vector3 AssemblyAngularVelocity; // 0xec
-        char pad_2[0xa8];
+        char pad_5[0xd8];
         Vector3 Size; // 0x1c4
-        char pad_3[0x40];
-        uintptr_t Geometry; // 0x210
-        char pad_4[0x8];
-        uintptr_t Owner; // 0x220
-        char pad_5[0x2e];
+        char pad_6[0x4c];
+        unsigned __int64 Geometry; // 0x210
+        char pad_7[0x10];
+        unsigned __int64 Owner; // 0x220
+        char pad_8[0x36];
         unsigned short Material; // 0x256
         uint16_t MaterialType; // 0x256
-    }; // sizeof = 256
+    }; // sizeof = 25e
 
     struct PrimitiveFlags {
         char pad_0[0x2];
@@ -5461,7 +5719,7 @@ namespace Structs {
         unknown CanTouch; // 0x10
         char pad_3[0x10];
         unknown CanQuery; // 0x20
-    }; // sizeof = 20
+    }; // sizeof = 28
 
     struct ProceduralBehaviorSchedulerService {
         char pad_0[0x75e5eb8];
@@ -5471,31 +5729,32 @@ namespace Structs {
         char pad_2[0x1df0b0];
         unsigned int TypeDescriptorRva; // 0x89837c8
         char pad_3[0x1218ab8];
-        uintptr_t Creator; // 0x9b9c280
+        unsigned __int64 Creator; // 0x9b9c280
     }; // sizeof = 9b9c288
 
     struct ProceduralModel {
         char pad_0[0x37c];
         bool Dirty; // 0x37c
-        char pad_1[0x75e5683];
+        char pad_1[0x75e5684];
         unsigned int VTableRva; // 0x75e5a00
         char pad_2[0x120cb60];
         unsigned int BaseClassRva; // 0x87f2560
         char pad_3[0x191078];
         unsigned int TypeDescriptorRva; // 0x89835d8
         char pad_4[0x1218a08];
-        uintptr_t Creator; // 0x9b9bfe0
+        unsigned __int64 Creator; // 0x9b9bfe0
     }; // sizeof = 9b9bfe8
 
     struct PropertyDescriptor {
         char pad_0[0x8];
-        uintptr_t Getter; // 0x8
+        unsigned __int64 Getter; // 0x8
         string Name; // 0x8
-        uintptr_t Setter; // 0x10
-        char pad_1[0x18];
-        uintptr_t Owner; // 0x30
-        char pad_2[0x80];
-        uintptr_t Accessor; // 0xb8
+        char pad_1[0x8];
+        unsigned __int64 Setter; // 0x10
+        char pad_2[0x20];
+        unsigned __int64 Owner; // 0x30
+        char pad_3[0x88];
+        unsigned __int64 Accessor; // 0xb8
     }; // sizeof = c0
 
     struct ProximityPrompt {
@@ -5505,25 +5764,30 @@ namespace Structs {
         string ObjectText; // 0xd8
         char pad_2[0x4c];
         int GamepadKeyCode; // 0x124
+        char pad_3[0x4];
         float HoldDuration; // 0x128
+        char pad_4[0x4];
         int KeyCode; // 0x12c
+        char pad_5[0x4];
         float MaxActivationDistance; // 0x130
+        char pad_6[0x4];
         unknown MaxIndicatorDistance; // 0x134
-        char pad_3[0xa];
+        char pad_7[0xa];
         bool Enabled; // 0x13e
+        char pad_8[0x1];
         bool RequiresLineOfSight; // 0x13f
-        char pad_4[0x3b5d010];
-        uintptr_t InputHoldBegin; // 0x3b5d150
-        char pad_5[0xd8];
-        uintptr_t InputHoldEnd; // 0x3b5d230
-        char pad_6[0x3a87bf0];
+        char pad_9[0x3b5d011];
+        unsigned __int64 InputHoldBegin; // 0x3b5d150
+        char pad_10[0xe0];
+        unsigned __int64 InputHoldEnd; // 0x3b5d230
+        char pad_11[0x3a87bf8];
         unsigned int VTableRva; // 0x75e4e28
-        char pad_7[0x118f550];
+        char pad_12[0x118f550];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_8[0x20f080];
+        char pad_13[0x20f080];
         unsigned int TypeDescriptorRva; // 0x89833f8
-        char pad_9[0x12186f8];
-        uintptr_t Creator; // 0x9b9baf0
+        char pad_14[0x12186f8];
+        unsigned __int64 Creator; // 0x9b9baf0
     }; // sizeof = 9b9baf8
 
     struct ProximityPromptService {
@@ -5533,14 +5797,14 @@ namespace Structs {
         unknown MaxPromptsVisible; // 0xcc
         char pad_2[0x4];
         bool Enabled; // 0xd0
-        char pad_3[0x75e485f];
+        char pad_3[0x75e4860];
         unsigned int VTableRva; // 0x75e4930
         char pad_4[0x11bfde8];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_5[0x1dec08];
         unsigned int TypeDescriptorRva; // 0x8983320
         char pad_6[0x1218580];
-        uintptr_t Creator; // 0x9b9b8a0
+        unsigned __int64 Creator; // 0x9b9b8a0
     }; // sizeof = 9b9b8a8
 
     struct PyramidHandleAdornment {
@@ -5555,52 +5819,52 @@ namespace Structs {
         char pad_4[0x548];
         unsigned int TypeDescriptorRva; // 0x897f0b0
         char pad_5[0x121c0b0];
-        uintptr_t Creator; // 0x9b9b160
+        unsigned __int64 Creator; // 0x9b9b160
     }; // sizeof = 9b9b168
 
     struct RBXtransport {
         char pad_0[0x45ec500];
-        uintptr_t ClientDestructor; // 0x45ec500
-        char pad_1[0x302cdb0];
-        uintptr_t ClientVTable; // 0x76192b8
-        char pad_2[0x6cace0];
-        uintptr_t AppRTTI; // 0x7ce3fa0
-        char pad_3[0xa6328];
-        uintptr_t ClientRtti; // 0x7d8a2d0
+        unsigned __int64 ClientDestructor; // 0x45ec500
+        char pad_1[0x302cdb8];
+        unsigned __int64 ClientVTable; // 0x76192b8
+        char pad_2[0x6cace8];
+        unsigned __int64 AppRTTI; // 0x7ce3fa0
+        char pad_3[0xa6330];
+        unsigned __int64 ClientRtti; // 0x7d8a2d0
     }; // sizeof = 7d8a2d8
 
     struct RakNet {
         char pad_0[0x3229430];
-        uintptr_t Startup; // 0x3229430
-        char pad_1[0x28c8];
-        uintptr_t Connect; // 0x322bd00
-        char pad_2[0x188];
-        uintptr_t Shutdown; // 0x322be90
-        char pad_3[0x3aa8];
-        uintptr_t Send; // 0x322f940
-        char pad_4[0x618];
-        uintptr_t Receive; // 0x322ff60
-        char pad_5[0x20708];
-        uintptr_t DeallocatePacket; // 0x3250670
-        char pad_6[0x1b61618];
-        uintptr_t ConvertItemEnumToString; // 0x4db1c90
-        char pad_7[0x27fedf8];
-        uintptr_t VTableRva; // 0x75b0a90
+        unsigned __int64 Startup; // 0x3229430
+        char pad_1[0x28d0];
+        unsigned __int64 Connect; // 0x322bd00
+        char pad_2[0x190];
+        unsigned __int64 Shutdown; // 0x322be90
+        char pad_3[0x3ab0];
+        unsigned __int64 Send; // 0x322f940
+        char pad_4[0x620];
+        unsigned __int64 Receive; // 0x322ff60
+        char pad_5[0x20710];
+        unsigned __int64 DeallocatePacket; // 0x3250670
+        char pad_6[0x1b61620];
+        unsigned __int64 ConvertItemEnumToString; // 0x4db1c90
+        char pad_7[0x27fee00];
+        unsigned __int64 VTableRva; // 0x75b0a90
     }; // sizeof = 75b0a98
 
     struct Raycast {
         char pad_0[0x8];
-        uintptr_t BoundDescName; // 0x8
-        char pad_1[0xa0];
-        uintptr_t RaycastBoundFn; // 0xb0
-        char pad_2[0xa806b8];
-        uintptr_t RaycastBoundFnRva; // 0xa80770
-        char pad_3[0x5e8];
-        uintptr_t SphereCast; // 0xa80d60
-        char pad_4[0x8050948];
-        uintptr_t RaycastBoundDesc; // 0x8ad16b0
-        uintptr_t RaycastDescriptorRva; // 0x8ad16b0
-    }; // sizeof = 8ad16c0
+        unsigned __int64 BoundDescName; // 0x8
+        char pad_1[0xa8];
+        unsigned __int64 RaycastBoundFn; // 0xb0
+        char pad_2[0xa806c0];
+        unsigned __int64 RaycastBoundFnRva; // 0xa80770
+        char pad_3[0x5f0];
+        unsigned __int64 SphereCast; // 0xa80d60
+        char pad_4[0x8050950];
+        unsigned __int64 RaycastBoundDesc; // 0x8ad16b0
+        unsigned __int64 RaycastDescriptorRva; // 0x8ad16b0
+    }; // sizeof = 8ad16b8
 
     struct RbxAnalyticsService {
         char pad_0[0x7519958];
@@ -5610,7 +5874,7 @@ namespace Structs {
         char pad_2[0x144fa8];
         unsigned int TypeDescriptorRva; // 0x88e96c0
         char pad_3[0x13066c0];
-        uintptr_t Creator; // 0x9befd80
+        unsigned __int64 Creator; // 0x9befd80
     }; // sizeof = 9befd88
 
     struct RecommendationService {
@@ -5621,108 +5885,112 @@ namespace Structs {
         char pad_2[0x217878];
         unsigned int TypeDescriptorRva; // 0x89bbf90
         char pad_3[0x12b0f70];
-        uintptr_t Creator; // 0x9c6cf00
+        unsigned __int64 Creator; // 0x9c6cf00
     }; // sizeof = 9c6cf08
 
     struct Reflection {
-        uintptr_t TableEmpty; // 0x0
-        uintptr_t TableStart; // 0x0
-        unknown DescName; // 0x8
-        uintptr_t EntryValue; // 0x8
-        uintptr_t TableEnd; // 0x8
-        uintptr_t TableStride; // 0x10
+        unsigned __int64 TableEmpty; // 0x0
+        unsigned __int64 TableStart; // 0x0
         char pad_0[0x8];
-        uintptr_t DescOwner; // 0x30
-        char pad_1[0x78];
+        unknown DescName; // 0x8
+        unsigned __int64 EntryValue; // 0x8
+        unsigned __int64 TableEnd; // 0x8
+        char pad_1[0x8];
+        unsigned __int64 TableStride; // 0x10
+        char pad_2[0x20];
+        unsigned __int64 DescOwner; // 0x30
+        char pad_3[0x80];
         unknown BoundFn; // 0xb0
-        char pad_2[0x8];
-        uintptr_t FuncAdjust; // 0xb8
-        char pad_3[0xf8];
-        uintptr_t ClassBase; // 0x1b8
-        char pad_4[0x4];
+        char pad_4[0x8];
+        unsigned __int64 FuncAdjust; // 0xb8
+        char pad_5[0x100];
+        unsigned __int64 ClassBase; // 0x1b8
+        char pad_6[0xc];
         bool ClassDescCreatable; // 0x1c4
-        char pad_5[0x7431b73];
+        char pad_7[0x7431b74];
         unsigned int TupleCtrlVtable; // 0x7431d38
-        char pad_6[0x27d2e20];
-        uintptr_t CreatorTable; // 0x9c04b58
+        char pad_8[0x27d2e20];
+        unsigned __int64 CreatorTable; // 0x9c04b58
     }; // sizeof = 9c04b60
 
     struct RegionNode {
         char pad_0[0x10];
         int Key; // 0x10
-        uintptr_t SlotStride; // 0x10
-        char pad_1[0x4c];
-        uintptr_t Slots; // 0x68
+        unsigned __int64 SlotStride; // 0x10
+        char pad_1[0x58];
+        unsigned __int64 Slots; // 0x68
     }; // sizeof = 70
 
     struct RegionSlot {
         char pad_0[0x8];
-        uintptr_t Entry; // 0x8
+        unsigned __int64 Entry; // 0x8
     }; // sizeof = 10
 
     struct RemoteEvent {
         char pad_0[0x3fe2bd0];
-        uintptr_t OnServerEvent; // 0x3fe2bd0
-        char pad_1[0x48];
-        uintptr_t OnClientEvent; // 0x3fe2c20
-        char pad_2[0xf08];
-        uintptr_t FireServer; // 0x3fe3b30
-        char pad_3[0x362c578];
+        unsigned __int64 OnServerEvent; // 0x3fe2bd0
+        char pad_1[0x50];
+        unsigned __int64 OnClientEvent; // 0x3fe2c20
+        char pad_2[0xf10];
+        unsigned __int64 FireServer; // 0x3fe3b30
+        char pad_3[0x362c580];
         unsigned int VTableRva; // 0x76100b0
         char pad_4[0x1380bc0];
         unsigned int BaseClassRva; // 0x8990c70
         char pad_5[0x918];
         unsigned int TypeDescriptorRva; // 0x8991588
         char pad_6[0x11a3180];
-        uintptr_t InstanceArgumentMeta1; // 0x9b34708
-        char pad_7[0x65eb0];
-        uintptr_t Creator; // 0x9b9a5c0
-        char pad_8[0x6a688];
-        uintptr_t InstanceArgumentMeta0; // 0x9c04c50
+        unsigned __int64 InstanceArgumentMeta1; // 0x9b34708
+        char pad_7[0x65eb8];
+        unsigned __int64 Creator; // 0x9b9a5c0
+        char pad_8[0x6a690];
+        unsigned __int64 InstanceArgumentMeta0; // 0x9c04c50
     }; // sizeof = 9c04c58
 
     struct RemoteFunction {
         char pad_0[0x405b2d0];
-        uintptr_t InvokeServer; // 0x405b2d0
-        char pad_1[0x748];
-        uintptr_t OnClientInvoke; // 0x405ba20
-        char pad_2[0x35b41b8];
+        unsigned __int64 InvokeServer; // 0x405b2d0
+        char pad_1[0x750];
+        unsigned __int64 OnClientInvoke; // 0x405ba20
+        char pad_2[0x35b41c0];
         unsigned int VTableRva; // 0x760fbe0
         char pad_3[0x1164798];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x21d1e0];
         unsigned int TypeDescriptorRva; // 0x8991558
         char pad_5[0x1208e18];
-        uintptr_t Creator; // 0x9b9a370
+        unsigned __int64 Creator; // 0x9b9a370
     }; // sizeof = 9b9a378
 
     struct RemoteSpy {
         char pad_0[0x76100b0];
         unsigned int RemoteEventVTableRva; // 0x76100b0
-    }; // sizeof = 76100b0
+    }; // sizeof = 76100b8
 
     struct RenderJob {
         char pad_0[0x38];
-        uintptr_t FakeDataModel; // 0x38
-        char pad_1[0x78];
+        unsigned __int64 FakeDataModel; // 0x38
+        char pad_1[0x80];
         double FrameDtAlt; // 0xb8
+        char pad_2[0x8];
         double FrameDt; // 0xc0
-        char pad_2[0x118];
-        uintptr_t RenderView; // 0x1e0
-        char pad_3[0x8];
-        uintptr_t RealDataModel; // 0x1f0
+        char pad_3[0x120];
+        unsigned __int64 RenderView; // 0x1e0
+        char pad_4[0x10];
+        unsigned __int64 RealDataModel; // 0x1f0
     }; // sizeof = 1f8
 
     struct RenderView {
-        uintptr_t LightingValid; // 0x0
-        uintptr_t RenderValid; // 0x0
-        uintptr_t DeviceD3D11; // 0x10
-        char pad_0[0x8];
-        uintptr_t VisualEngine; // 0x20
-        char pad_1[0x265];
+        unsigned __int64 LightingValid; // 0x0
+        unsigned __int64 RenderValid; // 0x0
+        char pad_0[0x10];
+        unsigned __int64 DeviceD3D11; // 0x10
+        char pad_1[0x10];
+        unsigned __int64 VisualEngine; // 0x20
+        char pad_2[0x26d];
         unsigned short SkyValid; // 0x28d
         unsigned short SkyboxValid; // 0x28d
-    }; // sizeof = 28d
+    }; // sizeof = 295
 
     struct RenderingTest {
         char pad_0[0xa0];
@@ -5731,15 +5999,16 @@ namespace Structs {
         unknown Ticket; // 0xc0
         char pad_2[0x64];
         bool PerfTest; // 0x124
+        char pad_3[0x1];
         bool ShouldSkip; // 0x125
-        char pad_3[0x75e4242];
+        char pad_4[0x75e4243];
         unsigned int VTableRva; // 0x75e4368
-        char pad_4[0x1190010];
+        char pad_5[0x1190010];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_5[0x6748];
+        char pad_6[0x6748];
         unsigned int TypeDescriptorRva; // 0x877aac0
-        char pad_6[0x141f660];
-        uintptr_t Creator; // 0x9b9a120
+        char pad_7[0x141f660];
+        unsigned __int64 Creator; // 0x9b9a120
     }; // sizeof = 9b9a128
 
     struct ReplicatedFirst {
@@ -5750,7 +6019,7 @@ namespace Structs {
         char pad_2[0x1dea58];
         unsigned int TypeDescriptorRva; // 0x8983170
         char pad_3[0x1216d60];
-        uintptr_t Creator; // 0x9b99ed0
+        unsigned __int64 Creator; // 0x9b99ed0
     }; // sizeof = 9b99ed8
 
     struct ReplicatedStorage {
@@ -5761,7 +6030,7 @@ namespace Structs {
         char pad_2[0x1ffb48];
         unsigned int TypeDescriptorRva; // 0x89a4260
         char pad_3[0x11e2290];
-        uintptr_t Creator; // 0x9b864f0
+        unsigned __int64 Creator; // 0x9b864f0
     }; // sizeof = 9b864f8
 
     struct ReverbSoundEffect {
@@ -5778,7 +6047,7 @@ namespace Structs {
         char pad_5[0x1f8];
         unsigned int TypeDescriptorRva; // 0x89ae058
         char pad_6[0x121ea68];
-        uintptr_t Creator; // 0x9bccac0
+        unsigned __int64 Creator; // 0x9bccac0
     }; // sizeof = 9bccac8
 
     struct RigidConstraint {
@@ -5789,7 +6058,7 @@ namespace Structs {
         char pad_2[0xef8];
         unsigned int TypeDescriptorRva; // 0x87f40a8
         char pad_3[0x137eb98];
-        uintptr_t Creator; // 0x9b72c40
+        unsigned __int64 Creator; // 0x9b72c40
     }; // sizeof = 9b72c48
 
     struct RobloxReplicatedStorage {
@@ -5800,7 +6069,7 @@ namespace Structs {
         char pad_2[0x1ffa80];
         unsigned int TypeDescriptorRva; // 0x89a4198
         char pad_3[0x11e2108];
-        uintptr_t Creator; // 0x9b862a0
+        unsigned __int64 Creator; // 0x9b862a0
     }; // sizeof = 9b862a8
 
     struct RobloxServerStorage {
@@ -5811,14 +6080,14 @@ namespace Structs {
         char pad_2[0x1ff9a8];
         unsigned int TypeDescriptorRva; // 0x89a40c0
         char pad_3[0x11e1f90];
-        uintptr_t Creator; // 0x9b86050
+        unsigned __int64 Creator; // 0x9b86050
     }; // sizeof = 9b86058
 
     struct RobloxString {
         char pad_0[0xf];
         unsigned int SsoCapacity; // 0xf
         char pad_1[0x1];
-        uintptr_t Size; // 0x10
+        unsigned __int64 Size; // 0x10
     }; // sizeof = 18
 
     struct RocketPropulsion {
@@ -5838,14 +6107,14 @@ namespace Structs {
         unknown TurnD; // 0x2b0
         char pad_7[0x8];
         bool Active; // 0x2b8
-        char pad_8[0x7632f5f];
+        char pad_8[0x7632f60];
         unsigned int VTableRva; // 0x7633218
         char pad_9[0x1147e90];
         unsigned int BaseClassRva; // 0x877b0a8
         char pad_10[0x224fb8];
         unsigned int TypeDescriptorRva; // 0x89a0060
         char pad_11[0x11d2940];
-        uintptr_t Creator; // 0x9b729a0
+        unsigned __int64 Creator; // 0x9b729a0
     }; // sizeof = 9b729a8
 
     struct RodConstraint {
@@ -5855,14 +6124,14 @@ namespace Structs {
         unknown LimitAngle1; // 0x160
         char pad_2[0x8];
         bool LimitsEnabled; // 0x168
-        char pad_3[0x745ed2f];
+        char pad_3[0x745ed30];
         unsigned int VTableRva; // 0x745ee98
         char pad_4[0x1394318];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_5[0xdd0];
         unsigned int TypeDescriptorRva; // 0x87f3f80
         char pad_6[0x137e7d0];
-        uintptr_t Creator; // 0x9b72750
+        unsigned __int64 Creator; // 0x9b72750
     }; // sizeof = 9b72758
 
     struct RopeConstraint {
@@ -5883,7 +6152,7 @@ namespace Structs {
         char pad_7[0xcb8];
         unsigned int TypeDescriptorRva; // 0x87f3e68
         char pad_8[0x137e698];
-        uintptr_t Creator; // 0x9b72500
+        unsigned __int64 Creator; // 0x9b72500
     }; // sizeof = 9b72508
 
     struct RtMessagingService {
@@ -5894,21 +6163,21 @@ namespace Structs {
         char pad_2[0x17cbc8];
         unsigned int TypeDescriptorRva; // 0x89212e0
         char pad_3[0x12b70c0];
-        uintptr_t Creator; // 0x9bd83a0
+        unsigned __int64 Creator; // 0x9bd83a0
     }; // sizeof = 9bd83a8
 
     struct RunService {
         char pad_0[0xc8];
         double HeartbeatFPS; // 0xc8
-        char pad_1[0x8];
-        uintptr_t HeartbeatTask; // 0xd8
-        char pad_2[0x760a390];
+        char pad_1[0x10];
+        unsigned __int64 HeartbeatTask; // 0xd8
+        char pad_2[0x760a398];
         unsigned int VTableRva; // 0x760a470
         char pad_3[0x119a2a8];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_4[0x1eb228];
         unsigned int TypeDescriptorRva; // 0x898f940
-    }; // sizeof = 898f940
+    }; // sizeof = 898f948
 
     struct RunningAverageItemDouble {
         char pad_0[0x75db7f0];
@@ -5917,7 +6186,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8848a28
         char pad_2[0x1390f0];
         unsigned int TypeDescriptorRva; // 0x8981b18
-    }; // sizeof = 8981b18
+    }; // sizeof = 8981b20
 
     struct RunningAverageItemInt {
         char pad_0[0x75db570];
@@ -5926,7 +6195,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8848a28
         char pad_2[0x138dd0];
         unsigned int TypeDescriptorRva; // 0x89817f8
-    }; // sizeof = 89817f8
+    }; // sizeof = 8981800
 
     struct RuntimeContentService {
         char pad_0[0x760b890];
@@ -5936,7 +6205,7 @@ namespace Structs {
         char pad_2[0x1ec158];
         unsigned int TypeDescriptorRva; // 0x8990870
         char pad_3[0x1208380];
-        uintptr_t Creator; // 0x9b98bf0
+        unsigned __int64 Creator; // 0x9b98bf0
     }; // sizeof = 9b98bf8
 
     struct RuntimeScriptService {
@@ -5946,7 +6215,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x114a00];
         unsigned int TypeDescriptorRva; // 0x88b9118
-    }; // sizeof = 88b9118
+    }; // sizeof = 88b9120
 
     struct SafetyService {
         char pad_0[0x756f380];
@@ -5956,7 +6225,7 @@ namespace Structs {
         char pad_2[0x191e88];
         unsigned int TypeDescriptorRva; // 0x89365a0
         char pad_3[0x12a1950];
-        uintptr_t Creator; // 0x9bd7ef0
+        unsigned __int64 Creator; // 0x9bd7ef0
     }; // sizeof = 9bd7ef8
 
     struct ScreenGui {
@@ -5968,16 +6237,18 @@ namespace Structs {
         unknown ScreenInsets; // 0x510
         char pad_3[0x4];
         bool ClipToDeviceSafeArea; // 0x514
+        char pad_4[0x1];
         bool IgnoresTitleBarReservation; // 0x515
+        char pad_5[0x1];
         bool OnTopOfCoreBlur; // 0x516
-        char pad_4[0x759a911];
+        char pad_6[0x759a912];
         unsigned int VTableRva; // 0x759ae28
-        char pad_5[0x134a838];
+        char pad_7[0x134a838];
         unsigned int BaseClassRva; // 0x88e5660
-        char pad_6[0x73858];
+        char pad_8[0x73858];
         unsigned int TypeDescriptorRva; // 0x8958eb8
-        char pad_7[0x120e798];
-        uintptr_t Creator; // 0x9b67650
+        char pad_9[0x120e798];
+        unsigned __int64 Creator; // 0x9b67650
     }; // sizeof = 9b67658
 
     struct ScreenshotHud {
@@ -5989,7 +6260,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x20e878];
         unsigned int TypeDescriptorRva; // 0x8982bf0
-    }; // sizeof = 8982bf0
+    }; // sizeof = 8982bf8
 
     struct Script {
         char pad_0[0xb8];
@@ -5997,8 +6268,8 @@ namespace Structs {
         char pad_1[0xb8];
         unknown Source; // 0x170
         char pad_2[0x8];
-        uintptr_t ByteCode; // 0x178
-        char pad_3[0x8];
+        unsigned __int64 ByteCode; // 0x178
+        char pad_3[0x10];
         string Hash; // 0x188
         char pad_4[0x7567070];
         unsigned int VTableRva; // 0x75671f8
@@ -6007,22 +6278,22 @@ namespace Structs {
         char pad_6[0x690];
         unsigned int TypeDescriptorRva; // 0x8931030
         char pad_7[0x12a62e0];
-        uintptr_t Creator; // 0x9bd7310
+        unsigned __int64 Creator; // 0x9bd7310
     }; // sizeof = 9bd7318
 
     struct ScriptContext {
-        uintptr_t RequireBypass; // 0x0
-        char pad_0[0x20e9fc8];
-        uintptr_t Resume; // 0x20e9fd0
-        char pad_1[0x547c1c0];
-        uintptr_t VTable; // 0x7566198
+        unsigned __int64 RequireBypass; // 0x0
+        char pad_0[0x20e9fd0];
+        unsigned __int64 Resume; // 0x20e9fd0
+        char pad_1[0x547c1c8];
+        unsigned __int64 VTable; // 0x7566198
         unsigned int VTableRva; // 0x7566198
-        char pad_2[0x123e578];
+        char pad_2[0x123e580];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x18c2b0];
         unsigned int TypeDescriptorRva; // 0x89309c8
         char pad_4[0x12a72d8];
-        uintptr_t Creator; // 0x9bd7ca0
+        unsigned __int64 Creator; // 0x9bd7ca0
     }; // sizeof = 9bd7ca8
 
     struct ScriptProfilerService {
@@ -6033,7 +6304,7 @@ namespace Structs {
         char pad_2[0x18c9f8];
         unsigned int TypeDescriptorRva; // 0x8931110
         char pad_3[0x12a6450];
-        uintptr_t Creator; // 0x9bd7560
+        unsigned __int64 Creator; // 0x9bd7560
     }; // sizeof = 9bd7568
 
     struct ScriptRegistrationService {
@@ -6044,7 +6315,7 @@ namespace Structs {
         char pad_2[0x18c8e0];
         unsigned int TypeDescriptorRva; // 0x8930ff8
         char pad_3[0x12a60c8];
-        uintptr_t Creator; // 0x9bd70c0
+        unsigned __int64 Creator; // 0x9bd70c0
     }; // sizeof = 9bd70c8
 
     struct ScriptService {
@@ -6054,36 +6325,36 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x110e78];
         unsigned int TypeDescriptorRva; // 0x88b5590
-    }; // sizeof = 88b5590
+    }; // sizeof = 88b5598
 
     struct ScrollingFrame {
         char pad_0[0x73c];
         Vector2 CanvasPosition; // 0x73c
-        char pad_1[0x28];
+        char pad_1[0x30];
         unknown ScrollRate; // 0x76c
         char pad_2[0x11];
         bool SmoothScroll; // 0x77d
-        char pad_3[0x7598ed2];
+        char pad_3[0x7598ed3];
         unsigned int VTableRva; // 0x7599650
         char pad_4[0x13bd290];
         unsigned int BaseClassRva; // 0x89568e0
         char pad_5[0x2458];
         unsigned int TypeDescriptorRva; // 0x8958d38
         char pad_6[0x120e6c8];
-        uintptr_t Creator; // 0x9b67400
+        unsigned __int64 Creator; // 0x9b67400
     }; // sizeof = 9b67408
 
     struct Seat {
         char pad_0[0x200];
-        uintptr_t Occupant; // 0x200
-        char pad_1[0x745d9c8];
+        unsigned __int64 Occupant; // 0x200
+        char pad_1[0x745d9d0];
         unsigned int VTableRva; // 0x745dbd0
         char pad_2[0x1395de0];
         unsigned int BaseClassRva; // 0x87f39b0
         char pad_3[0x408];
         unsigned int TypeDescriptorRva; // 0x87f3db8
         char pad_4[0x137ddb8];
-        uintptr_t Creator; // 0x9b71b70
+        unsigned __int64 Creator; // 0x9b71b70
     }; // sizeof = 9b71b78
 
     struct Selection {
@@ -6093,7 +6364,7 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x877aa08
         char pad_2[0x29d10];
         unsigned int BaseClassRva; // 0x87a4718
-    }; // sizeof = 87a4718
+    }; // sizeof = 87a4720
 
     struct SelectionBox {
         char pad_0[0xf0];
@@ -6102,14 +6373,14 @@ namespace Structs {
         unknown SurfaceTransparency; // 0x100
         char pad_2[0x4];
         bool StudioSelectionBox; // 0x104
-        char pad_3[0x75e1dab];
+        char pad_3[0x75e1dac];
         unsigned int VTableRva; // 0x75e1eb0
         char pad_4[0x13a0c68];
         unsigned int TypeDescriptorRva; // 0x8982b18
         char pad_5[0xa8];
         unsigned int BaseClassRva; // 0x8982bc0
         char pad_6[0x1215490];
-        uintptr_t Creator; // 0x9b98050
+        unsigned __int64 Creator; // 0x9b98050
     }; // sizeof = 9b98058
 
     struct SelectionLasso {
@@ -6119,19 +6390,19 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8959820
         char pad_2[0x291e8];
         unsigned int TypeDescriptorRva; // 0x8982a08
-    }; // sizeof = 8982a08
+    }; // sizeof = 8982a10
 
     struct SelectionPointLasso {
         char pad_0[0xf8];
         Vector3 Point; // 0xf8
-        char pad_1[0x75e09a4];
+        char pad_1[0x75e09b0];
         unsigned int VTableRva; // 0x75e0aa8
         char pad_2[0x13a1e98];
         unsigned int TypeDescriptorRva; // 0x8982940
         char pad_3[0xc8];
         unsigned int BaseClassRva; // 0x8982a08
         char pad_4[0x1214eb8];
-        uintptr_t Creator; // 0x9b978c0
+        unsigned __int64 Creator; // 0x9b978c0
     }; // sizeof = 9b978c8
 
     struct SelectionSphere {
@@ -6144,7 +6415,7 @@ namespace Structs {
         char pad_3[0x3cb8];
         unsigned int TypeDescriptorRva; // 0x8982850
         char pad_4[0x1214b70];
-        uintptr_t Creator; // 0x9b973c0
+        unsigned __int64 Creator; // 0x9b973c0
     }; // sizeof = 9b973c8
 
     struct SensorBase {
@@ -6154,7 +6425,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x7f940];
         unsigned int TypeDescriptorRva; // 0x87f3cb8
-    }; // sizeof = 87f3cb8
+    }; // sizeof = 87f3cc0
 
     struct ServiceProvider {
         char pad_0[0x75b4d18];
@@ -6163,7 +6434,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x3b40];
         unsigned int TypeDescriptorRva; // 0x8777eb8
-    }; // sizeof = 8777eb8
+    }; // sizeof = 8777ec0
 
     struct SessionService {
         char pad_0[0x747c248];
@@ -6173,7 +6444,7 @@ namespace Structs {
         char pad_2[0x53e98];
         unsigned int TypeDescriptorRva; // 0x87f85b0
         char pad_3[0x1383ea0];
-        uintptr_t Creator; // 0x9b7c450
+        unsigned __int64 Creator; // 0x9b7c450
     }; // sizeof = 9b7c458
 
     struct SharedTableRegistry {
@@ -6184,7 +6455,7 @@ namespace Structs {
         char pad_2[0x18c7a8];
         unsigned int TypeDescriptorRva; // 0x8930ec0
         char pad_3[0x12a5ad0];
-        uintptr_t Creator; // 0x9bd6990
+        unsigned __int64 Creator; // 0x9bd6990
     }; // sizeof = 9bd6998
 
     struct Shirt {
@@ -6195,7 +6466,7 @@ namespace Structs {
         char pad_2[0x28];
         unsigned int TypeDescriptorRva; // 0x8921008
         char pad_3[0x12b54e8];
-        uintptr_t Creator; // 0x9bd64f0
+        unsigned __int64 Creator; // 0x9bd64f0
     }; // sizeof = 9bd64f8
 
     struct ShirtGraphic {
@@ -6206,19 +6477,22 @@ namespace Structs {
         char pad_2[0xa8];
         unsigned int BaseClassRva; // 0x8921240
         char pad_3[0x12b5500];
-        uintptr_t Creator; // 0x9bd6740
+        unsigned __int64 Creator; // 0x9bd6740
     }; // sizeof = 9bd6748
 
     struct Signals {
         char pad_0[0xf8];
-        uintptr_t FireMouseClick; // 0xf8
-        uintptr_t FireRightMouseClick; // 0x100
-        uintptr_t FireMouseHoverEnter; // 0x108
-        uintptr_t FireMouseHoverLeave; // 0x110
-        char pad_1[0x1fd7f48];
-        uintptr_t Disconnect; // 0x1fd8060
-        char pad_2[0x275ad78];
-        uintptr_t IsLegalSendEvent; // 0x4732de0
+        unsigned __int64 FireMouseClick; // 0xf8
+        char pad_1[0x8];
+        unsigned __int64 FireRightMouseClick; // 0x100
+        char pad_2[0x8];
+        unsigned __int64 FireMouseHoverEnter; // 0x108
+        char pad_3[0x8];
+        unsigned __int64 FireMouseHoverLeave; // 0x110
+        char pad_4[0x1fd7f50];
+        unsigned __int64 Disconnect; // 0x1fd8060
+        char pad_5[0x275ad80];
+        unsigned __int64 IsLegalSendEvent; // 0x4732de0
     }; // sizeof = 4732de8
 
     struct SkateboardController {
@@ -6231,7 +6505,7 @@ namespace Structs {
         char pad_3[0x229c8];
         unsigned int TypeDescriptorRva; // 0x89a0440
         char pad_4[0x11f63f0];
-        uintptr_t Creator; // 0x9b96830
+        unsigned __int64 Creator; // 0x9b96830
     }; // sizeof = 9b96838
 
     struct SkateboardPlatform {
@@ -6246,7 +6520,7 @@ namespace Structs {
         char pad_4[0x200];
         unsigned int TypeDescriptorRva; // 0x87f3bb0
         char pad_5[0x137da80];
-        uintptr_t Creator; // 0x9b71630
+        unsigned __int64 Creator; // 0x9b71630
     }; // sizeof = 9b71638
 
     struct Skin {
@@ -6259,7 +6533,7 @@ namespace Structs {
         char pad_3[0xf0];
         unsigned int BaseClassRva; // 0x8921240
         char pad_4[0x12b5060];
-        uintptr_t Creator; // 0x9bd62a0
+        unsigned __int64 Creator; // 0x9bd62a0
     }; // sizeof = 9bd62a8
 
     struct Sky {
@@ -6281,24 +6555,28 @@ namespace Structs {
         string SunTextureId; // 0x200
         char pad_8[0x20];
         Vector3 SkyboxOrientation; // 0x220
+        char pad_9[0xc];
         float MoonAngularSize; // 0x22c
+        char pad_10[0x4];
         int StarCount; // 0x230
+        char pad_11[0x4];
         float SunAngularSize; // 0x234
+        char pad_12[0x4];
         bool CelestialBodiesShown; // 0x238
-        char pad_9[0x42fc600];
-        uintptr_t DrawCubeCallB; // 0x42fc839
-        char pad_10[0x878f];
-        uintptr_t DrawSkyEnv; // 0x4304fd0
-        char pad_11[0x8d2];
-        uintptr_t DrawAdv; // 0x43058aa
-        char pad_12[0x3335386];
+        char pad_13[0x42fc601];
+        unsigned __int64 DrawCubeCallB; // 0x42fc839
+        char pad_14[0x8797];
+        unsigned __int64 DrawSkyEnv; // 0x4304fd0
+        char pad_15[0x8da];
+        unsigned __int64 DrawAdv; // 0x43058aa
+        char pad_16[0x333538e];
         unsigned int VTableRva; // 0x763ac38
-        char pad_13[0x1139740];
+        char pad_17[0x1139740];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_14[0x22c720];
+        char pad_18[0x22c720];
         unsigned int TypeDescriptorRva; // 0x89a0a98
-        char pad_15[0x11f5b48];
-        uintptr_t Creator; // 0x9b965e0
+        char pad_19[0x11f5b48];
+        unsigned __int64 Creator; // 0x9b965e0
     }; // sizeof = 9b965e8
 
     struct SlimAnimationReplicationService {
@@ -6309,7 +6587,7 @@ namespace Structs {
         char pad_2[0x1ddba8];
         unsigned int TypeDescriptorRva; // 0x89822c0
         char pad_3[0x1213e30];
-        uintptr_t Creator; // 0x9b960f0
+        unsigned __int64 Creator; // 0x9b960f0
     }; // sizeof = 9b960f8
 
     struct SlimContentProvider {
@@ -6320,7 +6598,7 @@ namespace Structs {
         char pad_2[0xd8];
         unsigned int TypeDescriptorRva; // 0x88e8a20
         char pad_3[0x1306c70];
-        uintptr_t Creator; // 0x9bef690
+        unsigned __int64 Creator; // 0x9bef690
     }; // sizeof = 9bef698
 
     struct SlimReplicationService {
@@ -6331,7 +6609,7 @@ namespace Structs {
         char pad_2[0x1dd9b0];
         unsigned int TypeDescriptorRva; // 0x89820c8
         char pad_3[0x1213b88];
-        uintptr_t Creator; // 0x9b95c50
+        unsigned __int64 Creator; // 0x9b95c50
     }; // sizeof = 9b95c58
 
     struct Smoke {
@@ -6347,22 +6625,23 @@ namespace Structs {
         unknown Size; // 0xbc
         char pad_5[0x4];
         bool Enabled; // 0xc0
-        char pad_6[0x763a42f];
+        char pad_6[0x763a430];
         unsigned int VTableRva; // 0x763a4f0
         char pad_7[0x1139e88];
         unsigned int BaseClassRva; // 0x8774378
         char pad_8[0x22c6b0];
         unsigned int TypeDescriptorRva; // 0x89a0a28
         char pad_9[0x11f4d88];
-        uintptr_t Creator; // 0x9b957b0
+        unsigned __int64 Creator; // 0x9b957b0
     }; // sizeof = 9b957b8
 
     struct SmoothClusterGeometry {
         char pad_0[0x48];
-        uintptr_t GridOld; // 0x48
-        char pad_1[0x60];
-        uintptr_t Regions; // 0xb0
-        uintptr_t RegionCount; // 0xb8
+        unsigned __int64 GridOld; // 0x48
+        char pad_1[0x68];
+        unsigned __int64 Regions; // 0xb0
+        char pad_2[0x8];
+        unsigned __int64 RegionCount; // 0xb8
     }; // sizeof = c0
 
     struct Snap {
@@ -6373,7 +6652,7 @@ namespace Structs {
         char pad_2[0x48];
         unsigned int BaseClassRva; // 0x87f5bd8
         char pad_3[0x137b5a8];
-        uintptr_t Creator; // 0x9b71180
+        unsigned __int64 Creator; // 0x9b71180
     }; // sizeof = 9b71188
 
     struct SocialService {
@@ -6384,7 +6663,7 @@ namespace Structs {
         char pad_2[0x1eccc0];
         unsigned int TypeDescriptorRva; // 0x89913d8
         char pad_3[0x1203f38];
-        uintptr_t Creator; // 0x9b95310
+        unsigned __int64 Creator; // 0x9b95310
     }; // sizeof = 9b95318
 
     struct SolidModelContentProvider {
@@ -6394,14 +6673,14 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x88e8948
         char pad_2[0x95468];
         unsigned int TypeDescriptorRva; // 0x897ddb0
-    }; // sizeof = 897ddb0
+    }; // sizeof = 897ddb8
 
     struct Sound {
         char pad_0[0xb0];
         string SoundId; // 0xb0
         char pad_1[0x20];
-        uintptr_t SoundGroup; // 0xd0
-        char pad_2[0x8];
+        unsigned __int64 SoundGroup; // 0xd0
+        char pad_2[0x10];
         unknown TimePositionReplicator; // 0xe0
         char pad_3[0x8];
         unknown LoopRegion; // 0xe8
@@ -6409,26 +6688,33 @@ namespace Structs {
         unknown PlaybackRegion; // 0xf0
         char pad_5[0xc];
         float PlaybackSpeed; // 0xfc
+        char pad_6[0x4];
         unknown MaxDistance; // 0x100
         float RollOffMaxDistance; // 0x100
+        char pad_7[0x4];
         unknown MinDistance; // 0x104
         float RollOffMinDistance; // 0x104
-        char pad_6[0x8];
+        char pad_8[0xc];
         float Volume; // 0x110
+        char pad_9[0x4];
         bool AcousticSimulationEnabled; // 0x114
+        char pad_10[0x1];
         bool Looped; // 0x115
+        char pad_11[0x1];
         bool PlayOnRemove; // 0x116
+        char pad_12[0x1];
         bool PlaybackRegionsEnabled; // 0x117
+        char pad_13[0x1];
         bool IsPlaying; // 0x118
         bool Playing; // 0x118
-        char pad_7[0x76570a6];
+        char pad_14[0x76570a8];
         unsigned int VTableRva; // 0x76571c0
-        char pad_8[0x111d1b8];
+        char pad_15[0x111d1b8];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_9[0x2395d0];
+        char pad_16[0x2395d0];
         unsigned int TypeDescriptorRva; // 0x89ad948
-        char pad_10[0x121ea28];
-        uintptr_t Creator; // 0x9bcc370
+        char pad_17[0x121ea28];
+        unsigned __int64 Creator; // 0x9bcc370
     }; // sizeof = 9bcc378
 
     struct SoundGroup {
@@ -6439,7 +6725,7 @@ namespace Structs {
         char pad_2[0x239f20];
         unsigned int TypeDescriptorRva; // 0x89ae298
         char pad_3[0x121e388];
-        uintptr_t Creator; // 0x9bcc620
+        unsigned __int64 Creator; // 0x9bcc620
     }; // sizeof = 9bcc628
 
     struct SoundService {
@@ -6453,19 +6739,24 @@ namespace Structs {
         unknown RolloffScale; // 0x158
         char pad_4[0x8];
         bool AcousticSimulationEnabled; // 0x160
+        char pad_5[0x1];
         bool DiffractionEnabled; // 0x161
+        char pad_6[0x1];
         bool IsNewExpForAudioApiByDefault; // 0x162
+        char pad_7[0x1];
         bool OcclusionEnabled; // 0x163
+        char pad_8[0x1];
         bool RespectFilteringEnabled; // 0x164
+        char pad_9[0x1];
         bool ReverbEnabled; // 0x165
-        char pad_5[0x765699a];
+        char pad_10[0x765699b];
         unsigned int VTableRva; // 0x7656b00
-        char pad_6[0x114dc18];
+        char pad_11[0x114dc18];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_7[0x208fe0];
+        char pad_12[0x208fe0];
         unsigned int TypeDescriptorRva; // 0x89ad6f8
-        char pad_8[0x11e76f8];
-        uintptr_t Creator; // 0x9b94df0
+        char pad_13[0x11e76f8];
+        unsigned __int64 Creator; // 0x9b94df0
     }; // sizeof = 9b94df8
 
     struct Sparkles {
@@ -6475,34 +6766,36 @@ namespace Structs {
         unknown TimeScale; // 0xb0
         char pad_2[0x4];
         bool Enabled; // 0xb4
-        char pad_3[0x75dc643];
+        char pad_3[0x75dc644];
         unsigned int VTableRva; // 0x75dc6f8
         char pad_4[0x1197c80];
         unsigned int BaseClassRva; // 0x8774378
         char pad_5[0x20d880];
         unsigned int TypeDescriptorRva; // 0x8981bf8
         char pad_6[0x1212fa8];
-        uintptr_t Creator; // 0x9b94ba0
+        unsigned __int64 Creator; // 0x9b94ba0
     }; // sizeof = 9b94ba8
 
     struct SpawnLocation {
         char pad_0[0x174];
         bool Enabled; // 0x174
-        char pad_1[0x5b];
+        char pad_1[0x5c];
         unknown Duration; // 0x1d0
         int ForcefieldDuration; // 0x1d0
+        char pad_2[0x4];
         int TeamColor; // 0x1d4
+        char pad_3[0x4];
         bool AllowTeamChangeOnTouch; // 0x1d8
-        char pad_2[0x1];
+        char pad_4[0x2];
         bool Neutral; // 0x1da
-        char pad_3[0x7459855];
+        char pad_5[0x7459856];
         unsigned int VTableRva; // 0x7459a30
-        char pad_4[0x1399f80];
+        char pad_6[0x1399f80];
         unsigned int BaseClassRva; // 0x87f39b0
-        char pad_5[0x48];
+        char pad_7[0x48];
         unsigned int TypeDescriptorRva; // 0x87f39f8
-        char pad_6[0x137d538];
-        uintptr_t Creator; // 0x9b70f30
+        char pad_8[0x137d538];
+        unsigned __int64 Creator; // 0x9b70f30
     }; // sizeof = 9b70f38
 
     struct SpawnerService {
@@ -6512,35 +6805,36 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x4f138];
         unsigned int TypeDescriptorRva; // 0x87f3850
-    }; // sizeof = 87f3850
+    }; // sizeof = 87f3858
 
     struct SpecialMesh {
         char pad_0[0xa0];
         Vector3 Offset; // 0xa0
+        char pad_1[0xc];
         Vector3 Scale; // 0xac
-        char pad_1[0x28];
+        char pad_2[0x34];
         string MeshId; // 0xe0
-        char pad_2[0x761f658];
+        char pad_3[0x761f658];
         unsigned int VTableRva; // 0x761f738
-        char pad_3[0x137c650];
+        char pad_4[0x137c650];
         unsigned int BaseClassRva; // 0x899bd88
-        char pad_4[0xf8];
+        char pad_5[0xf8];
         unsigned int TypeDescriptorRva; // 0x899be80
-        char pad_5[0x11e3210];
-        uintptr_t Creator; // 0x9b7f090
+        char pad_6[0x11e3210];
+        unsigned __int64 Creator; // 0x9b7f090
     }; // sizeof = 9b7f098
 
     struct SphereHandleAdornment {
         char pad_0[0x198];
         bool DoubleSided; // 0x198
-        char pad_1[0x75cc4c7];
+        char pad_1[0x75cc4c8];
         unsigned int VTableRva; // 0x75cc660
         char pad_2[0x13b2508];
         unsigned int BaseClassRva; // 0x897eb68
         char pad_3[0x580];
         unsigned int TypeDescriptorRva; // 0x897f0e8
         char pad_4[0x1215608];
-        uintptr_t Creator; // 0x9b946f0
+        unsigned __int64 Creator; // 0x9b946f0
     }; // sizeof = 9b946f8
 
     struct SpotLight {
@@ -6551,7 +6845,7 @@ namespace Structs {
         char pad_2[0x110];
         unsigned int TypeDescriptorRva; // 0x89a0980
         char pad_3[0x11f3b20];
-        uintptr_t Creator; // 0x9b944a0
+        unsigned __int64 Creator; // 0x9b944a0
     }; // sizeof = 9b944a8
 
     struct SpringConstraint {
@@ -6576,7 +6870,7 @@ namespace Structs {
         char pad_9[0x618];
         unsigned int TypeDescriptorRva; // 0x87f37c8
         char pad_10[0x137d518];
-        uintptr_t Creator; // 0x9b70ce0
+        unsigned __int64 Creator; // 0x9b70ce0
     }; // sizeof = 9b70ce8
 
     struct StarterCharacterScripts {
@@ -6587,7 +6881,7 @@ namespace Structs {
         char pad_2[0xd0];
         unsigned int BaseClassRva; // 0x89a30b8
         char pad_3[0x11e7d28];
-        uintptr_t Creator; // 0x9b8ade0
+        unsigned __int64 Creator; // 0x9b8ade0
     }; // sizeof = 9b8ade8
 
     struct StarterGear {
@@ -6598,20 +6892,21 @@ namespace Structs {
         char pad_2[0x22be48];
         unsigned int TypeDescriptorRva; // 0x89a01c0
         char pad_3[0x11f3e40];
-        uintptr_t Creator; // 0x9b94000
+        unsigned __int64 Creator; // 0x9b94000
     }; // sizeof = 9b94008
 
     struct StarterGui {
         char pad_0[0x184];
         bool ProcessUserInput; // 0x184
+        char pad_1[0x1];
         bool ResetPlayerGuiOnSpawn; // 0x185
-        char pad_1[0x7598bca];
+        char pad_2[0x7598bcb];
         unsigned int VTableRva; // 0x7598d50
-        char pad_2[0x13bfda8];
+        char pad_3[0x13bfda8];
         unsigned int BaseClassRva; // 0x8958af8
-        char pad_3[0x148];
+        char pad_4[0x148];
         unsigned int TypeDescriptorRva; // 0x8958c40
-    }; // sizeof = 8958c40
+    }; // sizeof = 8958c48
 
     struct StarterPack {
         char pad_0[0x76353e0];
@@ -6620,7 +6915,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1fbb58];
         unsigned int TypeDescriptorRva; // 0x89a0270
-    }; // sizeof = 89a0270
+    }; // sizeof = 89a0278
 
     struct StarterPlayer {
         char pad_0[0xc4];
@@ -6637,15 +6932,16 @@ namespace Structs {
         unknown CharacterWalkSpeed; // 0xdc
         char pad_6[0x43];
         bool LoadCharacterAppearance; // 0x11f
+        char pad_7[0x1];
         bool UserEmotesEnabled; // 0x120
-        char pad_7[0x764240f];
+        char pad_8[0x7642410];
         unsigned int VTableRva; // 0x7642530
-        char pad_8[0x11621e8];
+        char pad_9[0x11621e8];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_9[0x1feb28];
+        char pad_10[0x1feb28];
         unsigned int TypeDescriptorRva; // 0x89a3240
-        char pad_10[0x11e1890];
-        uintptr_t Creator; // 0x9b84ad0
+        char pad_11[0x11e1890];
+        unsigned __int64 Creator; // 0x9b84ad0
     }; // sizeof = 9b84ad8
 
     struct StarterPlayerScripts {
@@ -6656,7 +6952,7 @@ namespace Structs {
         char pad_2[0x22ed40];
         unsigned int TypeDescriptorRva; // 0x89a30b8
         char pad_3[0x11dfed8];
-        uintptr_t Creator; // 0x9b82f90
+        unsigned __int64 Creator; // 0x9b82f90
     }; // sizeof = 9b82f98
 
     struct StateMachineTransitionDefinition {
@@ -6667,7 +6963,7 @@ namespace Structs {
         char pad_2[0x1e910];
         unsigned int TypeDescriptorRva; // 0x8792c88
         char pad_3[0x13c5528];
-        uintptr_t Creator; // 0x9b581b0
+        unsigned __int64 Creator; // 0x9b581b0
     }; // sizeof = 9b581b8
 
     struct Stats {
@@ -6677,18 +6973,18 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1dd348];
         unsigned int TypeDescriptorRva; // 0x8981a60
-    }; // sizeof = 8981a60
+    }; // sizeof = 8981a68
 
     struct StatsItem {
         char pad_0[0x98];
         double Value; // 0x98
-        char pad_1[0x76023e0];
+        char pad_1[0x76023e8];
         unsigned int VTableRva; // 0x7602480
         char pad_2[0x12465a8];
         unsigned int BaseClassRva; // 0x8848a28
         char pad_3[0x141ac0];
         unsigned int TypeDescriptorRva; // 0x898a4e8
-    }; // sizeof = 898a4e8
+    }; // sizeof = 898a4f0
 
     struct Status {
         char pad_0[0x754de88];
@@ -6698,7 +6994,7 @@ namespace Structs {
         char pad_2[0x12e8f0];
         unsigned int TypeDescriptorRva; // 0x8920e50
         char pad_3[0x12b4fb0];
-        uintptr_t Creator; // 0x9bd5e00
+        unsigned __int64 Creator; // 0x9bd5e00
     }; // sizeof = 9bd5e08
 
     struct StringValue {
@@ -6709,20 +7005,20 @@ namespace Structs {
         char pad_2[0x16fa20];
         unsigned int TypeDescriptorRva; // 0x89a5d30
         char pad_3[0x1222e50];
-        uintptr_t Creator; // 0x9bc8b80
+        unsigned __int64 Creator; // 0x9bc8b80
     }; // sizeof = 9bc8b88
 
     struct StudioData {
         char pad_0[0xb0];
         bool EnableScriptCollabByDefaultOnLoad; // 0xb0
-        char pad_1[0x75d9b6f];
+        char pad_1[0x75d9b70];
         unsigned int VTableRva; // 0x75d9c20
         char pad_2[0x11caaf8];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1dcf10];
         unsigned int TypeDescriptorRva; // 0x8981628
         char pad_4[0x1212068];
-        uintptr_t Creator; // 0x9b93690
+        unsigned __int64 Creator; // 0x9b93690
     }; // sizeof = 9b93698
 
     struct StyleDerive {
@@ -6737,7 +7033,7 @@ namespace Structs {
         char pad_4[0x1a1620];
         unsigned int TypeDescriptorRva; // 0x8915998
         char pad_5[0x12e2d28];
-        uintptr_t Creator; // 0x9bf86c0
+        unsigned __int64 Creator; // 0x9bf86c0
     }; // sizeof = 9bf86c8
 
     struct StyleLink {
@@ -6748,7 +7044,7 @@ namespace Structs {
         char pad_2[0x1a1560];
         unsigned int TypeDescriptorRva; // 0x89158d8
         char pad_3[0x12e2b48];
-        uintptr_t Creator; // 0x9bf8420
+        unsigned __int64 Creator; // 0x9bf8420
     }; // sizeof = 9bf8428
 
     struct StyleQuery {
@@ -6759,7 +7055,7 @@ namespace Structs {
         char pad_2[0x1e44c8];
         unsigned int TypeDescriptorRva; // 0x8958840
         char pad_3[0x120e6c0];
-        uintptr_t Creator; // 0x9b66f00
+        unsigned __int64 Creator; // 0x9b66f00
     }; // sizeof = 9b66f08
 
     struct StyleRule {
@@ -6774,7 +7070,7 @@ namespace Structs {
         char pad_4[0x90];
         unsigned int TypeDescriptorRva; // 0x8915848
         char pad_5[0x12e2988];
-        uintptr_t Creator; // 0x9bf81d0
+        unsigned __int64 Creator; // 0x9bf81d0
     }; // sizeof = 9bf81d8
 
     struct StyleSheet {
@@ -6785,7 +7081,7 @@ namespace Structs {
         char pad_2[0x148];
         unsigned int BaseClassRva; // 0x89157b8
         char pad_3[0x12e27c8];
-        uintptr_t Creator; // 0x9bf7f80
+        unsigned __int64 Creator; // 0x9bf7f80
     }; // sizeof = 9bf7f88
 
     struct StylingService {
@@ -6796,23 +7092,24 @@ namespace Structs {
         char pad_2[0x170e88];
         unsigned int TypeDescriptorRva; // 0x89155a0
         char pad_3[0x12e2770];
-        uintptr_t Creator; // 0x9bf7d10
+        unsigned __int64 Creator; // 0x9bf7d10
     }; // sizeof = 9bf7d18
 
     struct SunRaysEffect {
         char pad_0[0x98];
         bool Enabled; // 0x98
-        char pad_1[0x7];
+        char pad_1[0x8];
         float Intensity; // 0xa0
+        char pad_2[0x4];
         float Spread; // 0xa4
-        char pad_2[0x75c9820];
+        char pad_3[0x75c9824];
         unsigned int VTableRva; // 0x75c98c8
-        char pad_3[0x13b4cc8];
+        char pad_4[0x13b4cc8];
         unsigned int TypeDescriptorRva; // 0x897e590
-        char pad_4[0x108];
+        char pad_5[0x108];
         unsigned int BaseClassRva; // 0x897e698
-        char pad_5[0x11ff528];
-        uintptr_t Creator; // 0x9b7dbc0
+        char pad_6[0x11ff528];
+        unsigned __int64 Creator; // 0x9b7dbc0
     }; // sizeof = 9b7dbc8
 
     struct SurfaceAppearance {
@@ -6834,21 +7131,22 @@ namespace Structs {
         Color3 EmissiveTint; // 0x1cc
         char pad_8[0xc];
         int AlphaMode; // 0x1d8
+        char pad_9[0x4];
         float EmissiveStrength; // 0x1dc
-        char pad_9[0x75c66a8];
+        char pad_10[0x75c66ac];
         unsigned int VTableRva; // 0x75c6888
-        char pad_10[0x11adaf0];
+        char pad_11[0x11adaf0];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_11[0x209ba8];
+        char pad_12[0x209ba8];
         unsigned int TypeDescriptorRva; // 0x897df20
-        char pad_12[0x1215520];
-        uintptr_t Creator; // 0x9b93440
+        char pad_13[0x1215520];
+        unsigned __int64 Creator; // 0x9b93440
     }; // sizeof = 9b93448
 
     struct SurfaceGui {
         char pad_0[0x608];
         Vector2 CanvasSize; // 0x608
-        char pad_1[0x8];
+        char pad_1[0x10];
         unknown LightInfluence; // 0x618
         char pad_2[0x4];
         unknown MaxDistance; // 0x61c
@@ -6858,15 +7156,16 @@ namespace Structs {
         unknown ZOffset; // 0x630
         char pad_5[0x4];
         bool AlwaysOnTop; // 0x634
+        char pad_6[0x1];
         bool ClipsDescendants; // 0x635
-        char pad_6[0x7589f92];
+        char pad_7[0x7589f93];
         unsigned int VTableRva; // 0x758a5c8
-        char pad_7[0x135b120];
+        char pad_8[0x135b120];
         unsigned int BaseClassRva; // 0x88e56e8
-        char pad_8[0x712e8];
+        char pad_9[0x712e8];
         unsigned int TypeDescriptorRva; // 0x89569d0
-        char pad_9[0x1210040];
-        uintptr_t Creator; // 0x9b66a10
+        char pad_10[0x1210040];
+        unsigned __int64 Creator; // 0x9b66a10
     }; // sizeof = 9b66a18
 
     struct SurfaceGuiBase {
@@ -6876,7 +7175,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x88e5660
         char pad_2[0x88];
         unsigned int TypeDescriptorRva; // 0x88e56e8
-    }; // sizeof = 88e56e8
+    }; // sizeof = 88e56f0
 
     struct SurfaceLight {
         char pad_0[0x7639aa0];
@@ -6886,7 +7185,7 @@ namespace Structs {
         char pad_2[0xa8];
         unsigned int BaseClassRva; // 0x89a0870
         char pad_3[0x11f2980];
-        uintptr_t Creator; // 0x9b931f0
+        unsigned __int64 Creator; // 0x9b931f0
     }; // sizeof = 9b931f8
 
     struct SwimController {
@@ -6903,14 +7202,14 @@ namespace Structs {
         char pad_5[0x80];
         unsigned int BaseClassRva; // 0x87f3688
         char pad_6[0x137d408];
-        uintptr_t Creator; // 0x9b70a90
+        unsigned __int64 Creator; // 0x9b70a90
     }; // sizeof = 9b70a98
 
     struct Task {
-        char pad_0[0x21a9830];
-        uintptr_t Desynchronize; // 0x21a9830
-        char pad_1[0x31b8];
-        uintptr_t Wait; // 0x21ac9f0
+        char pad_0[0x21aaaa0];
+        unsigned __int64 Synchronize; // 0x21aaaa0
+        char pad_1[0x1f50];
+        unsigned __int64 Wait; // 0x21ac9f0
     }; // sizeof = 21ac9f8
 
     struct TaskScheduler {
@@ -6918,27 +7217,28 @@ namespace Structs {
         string JobName; // 0x18
         char pad_1[0x98];
         double MaxFPS; // 0xb0
-        char pad_2[0x10];
-        uintptr_t JobStart; // 0xc8
-        uintptr_t JobEnd; // 0xd0
-        char pad_3[0x9b92c68];
-        uintptr_t Creator; // 0x9b92d40
-        char pad_4[0x8fdb0];
-        uintptr_t Pointer; // 0x9c22af8
+        char pad_2[0x18];
+        unsigned __int64 JobStart; // 0xc8
+        char pad_3[0x8];
+        unsigned __int64 JobEnd; // 0xd0
+        char pad_4[0x9b92c70];
+        unsigned __int64 Creator; // 0x9b92d40
+        char pad_5[0x8fdb8];
+        unsigned __int64 Pointer; // 0x9c22af8
     }; // sizeof = 9c22b00
 
     struct Team {
         char pad_0[0xa0];
         int BrickColor; // 0xa0
         unknown TeamColor; // 0xa0
-        char pad_1[0x75c3184];
+        char pad_1[0x75c3188];
         unsigned int VTableRva; // 0x75c3228
         char pad_2[0x11b1150];
         unsigned int BaseClassRva; // 0x8774378
         char pad_3[0x208c50];
         unsigned int TypeDescriptorRva; // 0x897cfc8
         char pad_4[0x12158d8];
-        uintptr_t Creator; // 0x9b928a0
+        unsigned __int64 Creator; // 0x9b928a0
     }; // sizeof = 9b928a8
 
     struct Teams {
@@ -6949,14 +7249,15 @@ namespace Structs {
         char pad_2[0x1d8348];
         unsigned int TypeDescriptorRva; // 0x897ca60
         char pad_3[0x1215bf0];
-        uintptr_t Creator; // 0x9b92650
+        unsigned __int64 Creator; // 0x9b92650
     }; // sizeof = 9b92658
 
     struct TechniqueArray {
-        uintptr_t BeginOffset; // 0x0
-        uintptr_t EndOffset; // 0x8
-        char pad_0[0x78];
-        uintptr_t EntryStride; // 0x88
+        unsigned __int64 BeginOffset; // 0x0
+        char pad_0[0x8];
+        unsigned __int64 EndOffset; // 0x8
+        char pad_1[0x80];
+        unsigned __int64 EntryStride; // 0x88
     }; // sizeof = 90
 
     struct TelemetryService {
@@ -6967,32 +7268,34 @@ namespace Structs {
         char pad_2[0x22fc18];
         unsigned int TypeDescriptorRva; // 0x89d4330
         char pad_3[0x12dd4f0];
-        uintptr_t Creator; // 0x9cb1820
+        unsigned __int64 Creator; // 0x9cb1820
     }; // sizeof = 9cb1828
 
     struct TeleportOptions {
         char pad_0[0x118];
         bool ForcePublicServer; // 0x118
-        char pad_1[0x74ab80f];
+        char pad_1[0x1];
+        bool ShouldReserveServer; // 0x119
+        char pad_2[0x74ab80f];
         unsigned int VTableRva; // 0x74ab928
-        char pad_2[0x12c8a50];
+        char pad_3[0x12c8a50];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_3[0xd15b8];
+        char pad_4[0xd15b8];
         unsigned int TypeDescriptorRva; // 0x8845930
-        char pad_4[0x134c870];
-        uintptr_t Creator; // 0x9b921a0
+        char pad_5[0x134c870];
+        unsigned __int64 Creator; // 0x9b921a0
     }; // sizeof = 9b921a8
 
     struct TeleportService {
         char pad_0[0xb0];
         bool CustomizedTeleportUI; // 0xb0
-        char pad_1[0x760cea7];
+        char pad_1[0x760cea8];
         unsigned int VTableRva; // 0x760cf58
         char pad_2[0x11977c0];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1ec478];
         unsigned int TypeDescriptorRva; // 0x8990b90
-    }; // sizeof = 8990b90
+    }; // sizeof = 8990b98
 
     struct TemporaryCageMeshProvider {
         char pad_0[0x754dae8];
@@ -7001,30 +7304,35 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x17c6a0];
         unsigned int TypeDescriptorRva; // 0x8920db8
-    }; // sizeof = 8920db8
+    }; // sizeof = 8920dc0
 
     struct Terrain {
         char pad_0[0x208];
         Color3 WaterColor; // 0x208
         char pad_1[0x10];
         float GrassLength; // 0x218
-        char pad_2[0x4];
+        char pad_2[0x8];
         float WaterReflectance; // 0x220
+        char pad_3[0x4];
         float WaterTransparency; // 0x224
+        char pad_4[0x4];
         float WaterWaveSize; // 0x228
+        char pad_5[0x4];
         float WaterWaveSpeed; // 0x22c
+        char pad_6[0x4];
         bool Decoration; // 0x230
+        char pad_7[0x1];
         bool ExpandedTerrainResolved; // 0x231
-        char pad_3[0x2b6];
-        uintptr_t MaterialColors; // 0x4e8
-        char pad_4[0x760c5f0];
+        char pad_8[0x2b7];
+        unsigned __int64 MaterialColors; // 0x4e8
+        char pad_9[0x760c5f8];
         unsigned int VTableRva; // 0x760cae0
-        char pad_5[0x11e63b8];
+        char pad_10[0x11e63b8];
         unsigned int BaseClassRva; // 0x87f2e98
-        char pad_6[0x19dbc8];
+        char pad_11[0x19dbc8];
         unsigned int TypeDescriptorRva; // 0x8990a60
-        char pad_7[0x11f9a40];
-        uintptr_t Creator; // 0x9b8a4a0
+        char pad_12[0x11f9a40];
+        unsigned __int64 Creator; // 0x9b8a4a0
     }; // sizeof = 9b8a4a8
 
     struct TerrainDetail {
@@ -7051,25 +7359,28 @@ namespace Structs {
         char pad_10[0x20ba78];
         unsigned int TypeDescriptorRva; // 0x897fdf0
         char pad_11[0x120ada0];
-        uintptr_t Creator; // 0x9b8ab90
+        unsigned __int64 Creator; // 0x9b8ab90
     }; // sizeof = 9b8ab98
 
     struct TerrainGrid {
-        uintptr_t NodeNext; // 0x0
-        char pad_0[0x8];
+        unsigned __int64 NodeNext; // 0x0
+        char pad_0[0x10];
         int NodeKey; // 0x10
-        char pad_1[0xc];
-        uintptr_t NodeRowIndices; // 0x20
-        uintptr_t NodeRows; // 0x28
-        uintptr_t MapHead; // 0x30
+        char pad_1[0x10];
+        unsigned __int64 NodeRowIndices; // 0x20
+        char pad_2[0x8];
+        unsigned __int64 NodeRows; // 0x28
+        char pad_3[0x8];
+        unsigned __int64 MapHead; // 0x30
         int NodeStride; // 0x30
-        uintptr_t MapSize; // 0x38
-        char pad_2[0x48];
+        char pad_4[0x8];
+        unsigned __int64 MapSize; // 0x38
+        char pad_5[0x54];
         int NodeOctMask; // 0x8c
-        char pad_3[0x1e8];
-        uintptr_t Grid; // 0x278
-        char pad_4[0x97dfa70];
-        uintptr_t SharedRowsRva; // 0x97dfcf0
+        char pad_6[0x1ec];
+        unsigned __int64 Grid; // 0x278
+        char pad_7[0x97dfa78];
+        unsigned __int64 SharedRowsRva; // 0x97dfcf0
     }; // sizeof = 97dfcf8
 
     struct TerrainRegion {
@@ -7080,7 +7391,7 @@ namespace Structs {
         char pad_2[0x20b9f8];
         unsigned int TypeDescriptorRva; // 0x897fd70
         char pad_3[0x120a290];
-        uintptr_t Creator; // 0x9b8a000
+        unsigned __int64 Creator; // 0x9b8a000
     }; // sizeof = 9b8a008
 
     struct TestService {
@@ -7090,14 +7401,14 @@ namespace Structs {
         unknown NumberOfPlayers; // 0xec
         char pad_2[0xc];
         bool AutoRuns; // 0xf8
-        char pad_3[0x760e61f];
+        char pad_3[0x760e620];
         unsigned int VTableRva; // 0x760e718
         char pad_4[0x1196000];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_5[0x1ecc10];
         unsigned int TypeDescriptorRva; // 0x8991328
         char pad_6[0x11ff6e8];
-        uintptr_t Creator; // 0x9b90a10
+        unsigned __int64 Creator; // 0x9b90a10
     }; // sizeof = 9b90a18
 
     struct TextBox {
@@ -7111,26 +7422,34 @@ namespace Structs {
         unknown LocalizedPlaceholderText; // 0xa90
         char pad_4[0x68];
         unknown OpenTypeFeatures; // 0xaf8
-        char pad_5[0x61];
+        char pad_5[0x30];
+        unknown LineHeight; // 0xb28
+        char pad_6[0x31];
         bool Confidential; // 0xb59
+        char pad_7[0x1];
         bool HasFocus; // 0xb5a
+        char pad_8[0x1];
         bool ManualFocusRelease; // 0xb5b
+        char pad_9[0x1];
         bool MultiLine; // 0xb5c
+        char pad_10[0x1];
         bool OverlayNativeInput; // 0xb5d
-        char pad_6[0x1];
+        char pad_11[0x2];
         bool ShouldEmitReturnEvents; // 0xb5f
+        char pad_12[0x1];
         bool ShouldEmitTabEvents; // 0xb60
+        char pad_13[0x1];
         bool ShouldEmitUpAndDownArrowEvents; // 0xb61
-        char pad_7[0x3];
+        char pad_14[0x4];
         bool TextScaled; // 0xb65
-        char pad_8[0x7588cc2];
+        char pad_15[0x7588cc3];
         unsigned int VTableRva; // 0x7589828
-        char pad_9[0x13cd0b8];
+        char pad_16[0x13cd0b8];
         unsigned int BaseClassRva; // 0x89568e0
-        char pad_10[0xc8];
+        char pad_17[0xc8];
         unsigned int TypeDescriptorRva; // 0x89569a8
-        char pad_11[0x120fe18];
-        uintptr_t Creator; // 0x9b667c0
+        char pad_18[0x120fe18];
+        unsigned __int64 Creator; // 0x9b667c0
     }; // sizeof = 9b667c8
 
     struct TextBoxService {
@@ -7141,58 +7460,66 @@ namespace Structs {
         char pad_2[0x1dc598];
         unsigned int TypeDescriptorRva; // 0x8980cb0
         char pad_3[0x120f8c0];
-        uintptr_t Creator; // 0x9b90570
+        unsigned __int64 Creator; // 0x9b90570
     }; // sizeof = 9b90578
 
     struct TextButton {
         char pad_0[0x6ac];
         bool AutoButtonColor; // 0x6ac
+        char pad_1[0x1];
         bool Modal; // 0x6ad
+        char pad_2[0x1];
         bool Selected; // 0x6ae
-        char pad_1[0x609];
+        char pad_3[0x60a];
         unknown ContentText; // 0xcb8
-        char pad_2[0x20];
-        unknown LocalizationMatchIdentifier; // 0xcd8
-        char pad_3[0x20];
-        unknown LocalizationMatchedSourceText; // 0xcf8
         char pad_4[0x20];
-        unknown LocalizedText; // 0xd18
+        unknown LocalizationMatchIdentifier; // 0xcd8
         char pad_5[0x20];
+        unknown LocalizationMatchedSourceText; // 0xcf8
+        char pad_6[0x20];
+        unknown LocalizedText; // 0xd18
+        char pad_7[0x20];
         unknown Text; // 0xd38
-        char pad_6[0x28];
+        char pad_8[0x28];
         unknown OpenTypeFeatures; // 0xd60
-        char pad_7[0x8];
+        char pad_9[0x8];
         Color3 TextColor3; // 0xd68
-        char pad_8[0xc];
+        char pad_10[0xc];
         Color3 TextStrokeColor3; // 0xd74
-        char pad_9[0xc];
+        char pad_11[0xc];
         float LineHeight; // 0xd80
-        int MaxVisibleGraphemes; // 0xd84
-        unknown TextDirection; // 0xd88
-        char pad_10[0x4];
-        unknown TextSize; // 0xd8c
-        char pad_11[0x4];
-        float TextStrokeTransparency; // 0xd90
-        float TextTransparency; // 0xd94
-        unknown TextTruncate; // 0xd98
         char pad_12[0x4];
-        unknown TextXAlignment; // 0xd9c
+        int MaxVisibleGraphemes; // 0xd84
         char pad_13[0x4];
-        unknown TextYAlignment; // 0xda0
+        unknown TextDirection; // 0xd88
         char pad_14[0x4];
+        unknown TextSize; // 0xd8c
+        char pad_15[0x4];
+        float TextStrokeTransparency; // 0xd90
+        char pad_16[0x4];
+        float TextTransparency; // 0xd94
+        char pad_17[0x4];
+        unknown TextTruncate; // 0xd98
+        char pad_18[0x4];
+        unknown TextXAlignment; // 0xd9c
+        char pad_19[0x4];
+        unknown TextYAlignment; // 0xda0
+        char pad_20[0x4];
         bool Confidential; // 0xda4
+        char pad_21[0x1];
         unknown RichText; // 0xda5
-        char pad_15[0x2];
+        char pad_22[0x2];
         bool TextScaled; // 0xda7
+        char pad_23[0x1];
         bool TextWrapped; // 0xda8
-        char pad_16[0x7595167];
+        char pad_24[0x7595168];
         unsigned int VTableRva; // 0x7595f10
-        char pad_17[0x13c2760];
+        char pad_25[0x13c2760];
         unsigned int BaseClassRva; // 0x8958670
-        char pad_18[0x158];
+        char pad_26[0x158];
         unsigned int TypeDescriptorRva; // 0x89587c8
-        char pad_19[0x120dda8];
-        uintptr_t Creator; // 0x9b66570
+        char pad_27[0x120dda8];
+        unsigned __int64 Creator; // 0x9b66570
     }; // sizeof = 9b66578
 
     struct TextChannel {
@@ -7203,21 +7530,22 @@ namespace Structs {
         char pad_2[0x24f250];
         unsigned int TypeDescriptorRva; // 0x89c35c8
         char pad_3[0x12120e8];
-        uintptr_t Creator; // 0x9bd56b0
+        unsigned __int64 Creator; // 0x9bd56b0
     }; // sizeof = 9bd56b8
 
     struct TextChannelWindow {
         char pad_0[0x678];
         bool IsRendering; // 0x678
+        char pad_1[0x1];
         bool ShowAvatars; // 0x679
-        char pad_1[0x768103e];
+        char pad_2[0x768103f];
         unsigned int VTableRva; // 0x76816b8
-        char pad_2[0x12d5228];
+        char pad_3[0x12d5228];
         unsigned int BaseClassRva; // 0x89568e0
-        char pad_3[0x6cc88];
+        char pad_4[0x6cc88];
         unsigned int TypeDescriptorRva; // 0x89c3568
-        char pad_4[0x1211ea8];
-        uintptr_t Creator; // 0x9bd5410
+        char pad_5[0x1211ea8];
+        unsigned __int64 Creator; // 0x9bd5410
     }; // sizeof = 9bd5418
 
     struct TextChatCommand {
@@ -7228,7 +7556,7 @@ namespace Structs {
         char pad_2[0x24f0a8];
         unsigned int TypeDescriptorRva; // 0x89c3420
         char pad_3[0x1211da0];
-        uintptr_t Creator; // 0x9bd51c0
+        unsigned __int64 Creator; // 0x9bd51c0
     }; // sizeof = 9bd51c8
 
     struct TextChatConfigurations {
@@ -7239,22 +7567,24 @@ namespace Structs {
         char pad_2[0x13ee28];
         unsigned int TypeDescriptorRva; // 0x88b31a0
         char pad_3[0x1321dd0];
-        uintptr_t Creator; // 0x9bd4f70
+        unsigned __int64 Creator; // 0x9bd4f70
     }; // sizeof = 9bd4f78
 
     struct TextChatService {
         char pad_0[0x1ec];
         bool CreateDefaultTextChannels; // 0x1ec
+        char pad_1[0x1];
         bool HasSeenDeprecationDialog; // 0x1ed
+        char pad_2[0x1];
         bool IsLegacyChatDisabled; // 0x1ee
-        char pad_1[0x767e219];
+        char pad_3[0x767e21a];
         unsigned int VTableRva; // 0x767e408
-        char pad_2[0x1126310];
+        char pad_4[0x1126310];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_3[0x21e198];
+        char pad_5[0x21e198];
         unsigned int TypeDescriptorRva; // 0x89c28b0
-        char pad_4[0x1211e90];
-        uintptr_t Creator; // 0x9bd4740
+        char pad_6[0x1211e90];
+        unsigned __int64 Creator; // 0x9bd4740
     }; // sizeof = 9bd4748
 
     struct TextGenerator {
@@ -7271,7 +7601,7 @@ namespace Structs {
         char pad_5[0x20c7d8];
         unsigned int TypeDescriptorRva; // 0x8980b50
         char pad_6[0x120f580];
-        uintptr_t Creator; // 0x9b900d0
+        unsigned __int64 Creator; // 0x9b900d0
     }; // sizeof = 9b900d8
 
     struct TextLabel {
@@ -7291,32 +7621,38 @@ namespace Structs {
         Color3 TextStrokeColor3; // 0xaf4
         char pad_7[0xc];
         float LineHeight; // 0xb00
-        unknown MaxVisibleGraphemes; // 0xb04
         char pad_8[0x4];
-        int TextDirection; // 0xb08
-        unknown TextSize; // 0xb0c
+        unknown MaxVisibleGraphemes; // 0xb04
         char pad_9[0x4];
-        float TextStrokeTransparency; // 0xb10
-        float TextTransparency; // 0xb14
-        unknown TextTruncate; // 0xb18
+        int TextDirection; // 0xb08
         char pad_10[0x4];
-        unknown TextXAlignment; // 0xb1c
+        unknown TextSize; // 0xb0c
         char pad_11[0x4];
-        unknown TextYAlignment; // 0xb20
+        float TextStrokeTransparency; // 0xb10
         char pad_12[0x4];
+        float TextTransparency; // 0xb14
+        char pad_13[0x4];
+        unknown TextTruncate; // 0xb18
+        char pad_14[0x4];
+        unknown TextXAlignment; // 0xb1c
+        char pad_15[0x4];
+        unknown TextYAlignment; // 0xb20
+        char pad_16[0x4];
         bool Confidential; // 0xb24
+        char pad_17[0x1];
         bool RichText; // 0xb25
-        char pad_13[0x1];
+        char pad_18[0x2];
         bool TextScaled; // 0xb27
+        char pad_19[0x1];
         bool TextWrapped; // 0xb28
-        char pad_14[0x758af27];
+        char pad_20[0x758af28];
         unsigned int VTableRva; // 0x758ba50
-        char pad_15[0x13cb060];
+        char pad_21[0x13cb060];
         unsigned int BaseClassRva; // 0x8956ab0
-        char pad_16[0xa0];
+        char pad_22[0xa0];
         unsigned int TypeDescriptorRva; // 0x8956b50
-        char pad_17[0x120f2e0];
-        uintptr_t Creator; // 0x9b65e30
+        char pad_23[0x120f2e0];
+        unsigned __int64 Creator; // 0x9b65e30
     }; // sizeof = 9b65e38
 
     struct TextService {
@@ -7326,27 +7662,27 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1b3a00];
         unsigned int TypeDescriptorRva; // 0x8958118
-    }; // sizeof = 8958118
+    }; // sizeof = 8958120
 
     struct TextSource {
         char pad_0[0xd8];
         int UserId; // 0xd8
-        char pad_1[0x4];
+        char pad_1[0x8];
         bool CanSend; // 0xe0
-        char pad_2[0x767d66f];
+        char pad_2[0x767d670];
         unsigned int VTableRva; // 0x767d750
         char pad_3[0x10f6c28];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x66f0];
         unsigned int TypeDescriptorRva; // 0x877aa68
         char pad_5[0x1459a88];
-        uintptr_t Creator; // 0x9bd44f0
+        unsigned __int64 Creator; // 0x9bd44f0
     }; // sizeof = 9bd44f8
 
     struct Texture {
         char pad_0[0x108];
-        uintptr_t Color3; // 0x108
-        char pad_1[0x1cc];
+        unsigned __int64 Color3; // 0x108
+        char pad_1[0x1d4];
         unknown OffsetStudsV; // 0x2dc
         char pad_2[0x4];
         unknown StudsPerTileU; // 0x2e0
@@ -7357,25 +7693,25 @@ namespace Structs {
         char pad_5[0xa0];
         unsigned int TypeDescriptorRva; // 0x89a05f0
         char pad_6[0x11ef890];
-        uintptr_t Creator; // 0x9b8fe80
+        unsigned __int64 Creator; // 0x9b8fe80
     }; // sizeof = 9b8fe88
 
     struct Textures {
         char pad_0[0x1c8];
         string Decal_Texture; // 0x1c8
         string Texture_Texture; // 0x1c8
-    }; // sizeof = 1c8
+    }; // sizeof = 1d0
 
     struct ThirdPartyUserService {
         char pad_0[0xb0];
         bool HasActiveUser; // 0xb0
-        char pad_1[0x761c71f];
+        char pad_1[0x761c720];
         unsigned int VTableRva; // 0x761c7d0
         char pad_2[0x1187f48];
         unsigned int BaseClassRva; // 0x87a4718
         char pad_3[0x1f7028];
         unsigned int TypeDescriptorRva; // 0x899b740
-    }; // sizeof = 899b740
+    }; // sizeof = 899b748
 
     struct TimerService {
         char pad_0[0x75c7958];
@@ -7385,7 +7721,7 @@ namespace Structs {
         char pad_2[0x1d99c0];
         unsigned int TypeDescriptorRva; // 0x897e0d8
         char pad_3[0x12118f8];
-        uintptr_t Creator; // 0x9b8f9d0
+        unsigned __int64 Creator; // 0x9b8f9d0
     }; // sizeof = 9b8f9d8
 
     struct Tool {
@@ -7396,35 +7732,39 @@ namespace Structs {
         char pad_2[0x44];
         Vector3 Grip; // 0x4a4
         Vector3 GripPos; // 0x4a4
+        char pad_3[0xc];
         bool CanBeDropped; // 0x4b0
+        char pad_4[0x1];
         bool Enabled; // 0x4b1
+        char pad_5[0x1];
         bool ManualActivationOnly; // 0x4b2
+        char pad_6[0x1];
         bool RequiresHandle; // 0x4b3
-        char pad_3[0x3a58860];
-        uintptr_t Activate; // 0x3a58d20
-        char pad_4[0xa8];
-        uintptr_t Deactivate; // 0x3a58dd0
-        char pad_5[0x3b6e5e8];
+        char pad_7[0x3a5886d];
+        unsigned __int64 Activate; // 0x3a58d20
+        char pad_8[0xb0];
+        unsigned __int64 Deactivate; // 0x3a58dd0
+        char pad_9[0x3b6e5f0];
         unsigned int VTableRva; // 0x75c73c0
-        char pad_6[0x12c1020];
+        char pad_10[0x12c1020];
         unsigned int BaseClassRva; // 0x88883e0
-        char pad_7[0xf5c30];
+        char pad_11[0xf5c30];
         unsigned int TypeDescriptorRva; // 0x897e010
-        char pad_8[0x1211750];
-        uintptr_t Creator; // 0x9b8f760
+        char pad_12[0x1211750];
+        unsigned __int64 Creator; // 0x9b8f760
     }; // sizeof = 9b8f768
 
     struct Torque {
         char pad_0[0x158];
         Vector3 Torque; // 0x158
-        char pad_1[0x74574b4];
+        char pad_1[0x74574c0];
         unsigned int VTableRva; // 0x7457618
         char pad_2[0x139bb98];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_3[0x3c8];
         unsigned int TypeDescriptorRva; // 0x87f3578
         char pad_4[0x137d2c8];
-        uintptr_t Creator; // 0x9b70840
+        unsigned __int64 Creator; // 0x9b70840
     }; // sizeof = 9b70848
 
     struct TorsionSpringConstraint {
@@ -7445,7 +7785,7 @@ namespace Structs {
         char pad_7[0x300];
         unsigned int TypeDescriptorRva; // 0x87f34b0
         char pad_8[0x137d140];
-        uintptr_t Creator; // 0x9b705f0
+        unsigned __int64 Creator; // 0x9b705f0
     }; // sizeof = 9b705f8
 
     struct TotalCountTimeIntervalItem {
@@ -7455,7 +7795,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8848a28
         char pad_2[0x138ef0];
         unsigned int TypeDescriptorRva; // 0x8981918
-    }; // sizeof = 8981918
+    }; // sizeof = 8981920
 
     struct TouchInputService {
         char pad_0[0x7624c48];
@@ -7464,7 +7804,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x1f9180];
         unsigned int TypeDescriptorRva; // 0x899d898
-    }; // sizeof = 899d898
+    }; // sizeof = 899d8a0
 
     struct TouchTransmitter {
         char pad_0[0x7623f30];
@@ -7474,7 +7814,7 @@ namespace Structs {
         char pad_2[0x229030];
         unsigned int TypeDescriptorRva; // 0x899d3a8
         char pad_3[0x11f1f18];
-        uintptr_t Creator; // 0x9b8f2c0
+        unsigned __int64 Creator; // 0x9b8f2c0
     }; // sizeof = 9b8f2c8
 
     struct TraceRouteService {
@@ -7485,7 +7825,7 @@ namespace Structs {
         char pad_2[0x2161d8];
         unsigned int TypeDescriptorRva; // 0x89ba8f0
         char pad_3[0x12b4320];
-        uintptr_t Creator; // 0x9c6ec10
+        unsigned __int64 Creator; // 0x9c6ec10
     }; // sizeof = 9c6ec18
 
     struct TrackerLodController {
@@ -7495,7 +7835,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x1ac770];
         unsigned int TypeDescriptorRva; // 0x8920ae8
-    }; // sizeof = 8920ae8
+    }; // sizeof = 8920af0
 
     struct Trail {
         char pad_0[0xa0];
@@ -7506,14 +7846,14 @@ namespace Structs {
         unknown Color; // 0x120
         char pad_3[0xad];
         bool FaceCamera; // 0x1cd
-        char pad_4[0x76384b2];
+        char pad_4[0x76384b3];
         unsigned int VTableRva; // 0x7638680
         char pad_5[0x113bcf8];
         unsigned int BaseClassRva; // 0x8774378
         char pad_6[0x22c370];
         unsigned int TypeDescriptorRva; // 0x89a06e8
         char pad_7[0x11e2538];
-        uintptr_t Creator; // 0x9b82c20
+        unsigned __int64 Creator; // 0x9b82c20
     }; // sizeof = 9b82c28
 
     struct TremoloSoundEffect {
@@ -7528,16 +7868,16 @@ namespace Structs {
         char pad_4[0x38];
         unsigned int TypeDescriptorRva; // 0x89ade98
         char pad_5[0x121e038];
-        uintptr_t Creator; // 0x9bcbed0
+        unsigned __int64 Creator; // 0x9bcbed0
     }; // sizeof = 9bcbed8
 
     struct TriangleMesh {
         char pad_0[0x20];
-        uintptr_t Data; // 0x20
+        unsigned __int64 Data; // 0x20
     }; // sizeof = 28
 
     struct TriangleMeshData {
-        uintptr_t CompoundShape; // 0x0
+        unsigned __int64 CompoundShape; // 0x0
     }; // sizeof = 8
 
     struct TriangleMeshPart {
@@ -7547,11 +7887,11 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87f2e98
         char pad_2[0x4e8];
         unsigned int TypeDescriptorRva; // 0x87f3380
-    }; // sizeof = 87f3380
+    }; // sizeof = 87f3388
 
     struct Tuple {
         char pad_0[0x30];
-        uintptr_t Size; // 0x30
+        unsigned __int64 Size; // 0x30
     }; // sizeof = 38
 
     struct TweenService {
@@ -7561,7 +7901,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x87a4718
         char pad_2[0x21f008];
         unsigned int TypeDescriptorRva; // 0x89c3720
-    }; // sizeof = 89c3720
+    }; // sizeof = 89c3728
 
     struct UIAspectRatioConstraint {
         char pad_0[0x7594160];
@@ -7571,7 +7911,7 @@ namespace Structs {
         char pad_2[0xa10];
         unsigned int TypeDescriptorRva; // 0x8958080
         char pad_3[0x120d8c0];
-        uintptr_t Creator; // 0x9b65940
+        unsigned __int64 Creator; // 0x9b65940
     }; // sizeof = 9b65948
 
     struct UIBase {
@@ -7581,7 +7921,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0x1e3178];
         unsigned int TypeDescriptorRva; // 0x89574f0
-    }; // sizeof = 89574f0
+    }; // sizeof = 89574f8
 
     struct UIBlur {
         char pad_0[0x7593770];
@@ -7591,7 +7931,7 @@ namespace Structs {
         char pad_2[0x840];
         unsigned int TypeDescriptorRva; // 0x8957f78
         char pad_3[0x120d518];
-        uintptr_t Creator; // 0x9b65490
+        unsigned __int64 Creator; // 0x9b65490
     }; // sizeof = 9b65498
 
     struct UIComponent {
@@ -7601,7 +7941,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x89574f0
         char pad_2[0x248];
         unsigned int TypeDescriptorRva; // 0x8957738
-    }; // sizeof = 8957738
+    }; // sizeof = 8957740
 
     struct UIConstraint {
         char pad_0[0x7592d98];
@@ -7610,18 +7950,18 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x8957670
         char pad_2[0xc8];
         unsigned int BaseClassRva; // 0x8957738
-    }; // sizeof = 8957738
+    }; // sizeof = 8957740
 
     struct UICorner {
-        uintptr_t CornerRadius; // 0x0
-        char pad_0[0x75928a0];
+        unsigned __int64 CornerRadius; // 0x0
+        char pad_0[0x75928a8];
         unsigned int VTableRva; // 0x75928a8
         char pad_1[0x13c4e90];
         unsigned int BaseClassRva; // 0x8957738
         char pad_2[0x818];
         unsigned int TypeDescriptorRva; // 0x8957f50
         char pad_3[0x120ce30];
-        uintptr_t Creator; // 0x9b64d80
+        unsigned __int64 Creator; // 0x9b64d80
     }; // sizeof = 9b64d88
 
     struct UIDragDetector {
@@ -7635,7 +7975,7 @@ namespace Structs {
         unknown SelectionModeDragSpeed; // 0x180
         char pad_4[0x10];
         Vector2 DragAxis; // 0x190
-        char pad_5[0x8];
+        char pad_5[0x10];
         unknown DragRotation; // 0x1a0
         char pad_6[0xc];
         unknown MaxDragAngle; // 0x1ac
@@ -7645,15 +7985,16 @@ namespace Structs {
         unknown SelectionModeRotateSpeed; // 0x1b8
         char pad_9[0x8];
         bool Enabled; // 0x1c0
+        char pad_10[0x1];
         bool Selectable; // 0x1c1
-        char pad_10[0x766a966];
+        char pad_11[0x766a967];
         unsigned int VTableRva; // 0x766ab28
-        char pad_11[0x12ecc10];
+        char pad_12[0x12ecc10];
         unsigned int BaseClassRva; // 0x8957738
-        char pad_12[0x5c8c0];
+        char pad_13[0x5c8c0];
         unsigned int TypeDescriptorRva; // 0x89b3ff8
-        char pad_13[0x11b0a98];
-        uintptr_t Creator; // 0x9b64a90
+        char pad_14[0x11b0a98];
+        unsigned __int64 Creator; // 0x9b64a90
     }; // sizeof = 9b64a98
 
     struct UIDragDetectorService {
@@ -7664,7 +8005,7 @@ namespace Structs {
         char pad_2[0x20f720];
         unsigned int TypeDescriptorRva; // 0x89b3e38
         char pad_3[0x11b0a08];
-        uintptr_t Creator; // 0x9b64840
+        unsigned __int64 Creator; // 0x9b64840
     }; // sizeof = 9b64848
 
     struct UIFlexItem {
@@ -7675,7 +8016,7 @@ namespace Structs {
         char pad_2[0x720];
         unsigned int TypeDescriptorRva; // 0x8957e58
         char pad_3[0x120c798];
-        uintptr_t Creator; // 0x9b645f0
+        unsigned __int64 Creator; // 0x9b645f0
     }; // sizeof = 9b645f8
 
     struct UIGradient {
@@ -7686,7 +8027,7 @@ namespace Structs {
         char pad_2[0x6c8];
         unsigned int TypeDescriptorRva; // 0x8957e00
         char pad_3[0x120c5a0];
-        uintptr_t Creator; // 0x9b643a0
+        unsigned __int64 Creator; // 0x9b643a0
     }; // sizeof = 9b643a8
 
     struct UIGridLayout {
@@ -7697,7 +8038,7 @@ namespace Structs {
         char pad_2[0x598];
         unsigned int TypeDescriptorRva; // 0x8957d88
         char pad_3[0x120c3c8];
-        uintptr_t Creator; // 0x9b64150
+        unsigned __int64 Creator; // 0x9b64150
     }; // sizeof = 9b64158
 
     struct UIGridStyleLayout {
@@ -7707,7 +8048,7 @@ namespace Structs {
         unsigned int TypeDescriptorRva; // 0x89577f0
         char pad_2[0x100];
         unsigned int BaseClassRva; // 0x89578f0
-    }; // sizeof = 89578f0
+    }; // sizeof = 89578f8
 
     struct UILayout {
         char pad_0[0x75a5d68];
@@ -7716,7 +8057,7 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8957738
         char pad_2[0x1b8];
         unsigned int TypeDescriptorRva; // 0x89578f0
-    }; // sizeof = 89578f0
+    }; // sizeof = 89578f8
 
     struct UIListLayout {
         char pad_0[0x7590cc0];
@@ -7726,7 +8067,7 @@ namespace Structs {
         char pad_2[0x518];
         unsigned int TypeDescriptorRva; // 0x8957d08
         char pad_3[0x120bd58];
-        uintptr_t Creator; // 0x9b63a60
+        unsigned __int64 Creator; // 0x9b63a60
     }; // sizeof = 9b63a68
 
     struct UIPadding {
@@ -7743,7 +8084,7 @@ namespace Structs {
         char pad_5[0x500];
         unsigned int TypeDescriptorRva; // 0x8957c38
         char pad_6[0x120bbd8];
-        uintptr_t Creator; // 0x9b63810
+        unsigned __int64 Creator; // 0x9b63810
     }; // sizeof = 9b63818
 
     struct UIPageLayout {
@@ -7751,14 +8092,14 @@ namespace Structs {
         unknown TweenTime; // 0x160
         char pad_1[0x8];
         bool TouchInputEnabled; // 0x168
-        char pad_2[0x75903a7];
+        char pad_2[0x75903a8];
         unsigned int VTableRva; // 0x7590510
         char pad_3[0x13c72e0];
         unsigned int BaseClassRva; // 0x89577f0
         char pad_4[0x3f8];
         unsigned int TypeDescriptorRva; // 0x8957be8
         char pad_5[0x120b988];
-        uintptr_t Creator; // 0x9b63570
+        unsigned __int64 Creator; // 0x9b63570
     }; // sizeof = 9b63578
 
     struct UIScale {
@@ -7769,7 +8110,7 @@ namespace Structs {
         char pad_2[0x400];
         unsigned int TypeDescriptorRva; // 0x8957b38
         char pad_3[0x120b7e8];
-        uintptr_t Creator; // 0x9b63320
+        unsigned __int64 Creator; // 0x9b63320
     }; // sizeof = 9b63328
 
     struct UIShadow {
@@ -7777,16 +8118,18 @@ namespace Structs {
         unknown ZIndex; // 0xec
         char pad_1[0x4];
         bool Enabled; // 0xf0
+        char pad_2[0x1];
         bool Inset; // 0xf1
+        char pad_3[0x1];
         bool ShowBehindParent; // 0xf2
-        char pad_2[0x758fa0d];
+        char pad_4[0x758fa0e];
         unsigned int VTableRva; // 0x758fb00
-        char pad_3[0x13c7c38];
+        char pad_5[0x13c7c38];
         unsigned int BaseClassRva; // 0x8957738
-        char pad_4[0x2e0];
+        char pad_6[0x2e0];
         unsigned int TypeDescriptorRva; // 0x8957a18
-        char pad_5[0x120b6b8];
-        uintptr_t Creator; // 0x9b630d0
+        char pad_7[0x120b6b8];
+        unsigned __int64 Creator; // 0x9b630d0
     }; // sizeof = 9b630d8
 
     struct UISizeConstraint {
@@ -7797,7 +8140,7 @@ namespace Structs {
         char pad_2[0x320];
         unsigned int TypeDescriptorRva; // 0x8957990
         char pad_3[0x120b4f0];
-        uintptr_t Creator; // 0x9b62e80
+        unsigned __int64 Creator; // 0x9b62e80
     }; // sizeof = 9b62e88
 
     struct UIStroke {
@@ -7809,27 +8152,27 @@ namespace Structs {
         unknown ZIndex; // 0xe4
         char pad_3[0x4];
         bool Enabled; // 0xe8
-        char pad_4[0x758f007];
+        char pad_4[0x758f008];
         unsigned int VTableRva; // 0x758f0f0
         char pad_5[0x13c8648];
         unsigned int BaseClassRva; // 0x8957738
         char pad_6[0x1e0];
         unsigned int TypeDescriptorRva; // 0x8957918
         char pad_7[0x120b318];
-        uintptr_t Creator; // 0x9b62c30
+        unsigned __int64 Creator; // 0x9b62c30
     }; // sizeof = 9b62c38
 
     struct UITableLayout {
         char pad_0[0x15c];
         bool FillEmptySpaceColumns; // 0x15c
-        char pad_1[0x758ea53];
+        char pad_1[0x758ea54];
         unsigned int VTableRva; // 0x758ebb0
         char pad_2[0x13c8bb0];
         unsigned int TypeDescriptorRva; // 0x8957760
         char pad_3[0x90];
         unsigned int BaseClassRva; // 0x89577f0
         char pad_4[0x120b1f0];
-        uintptr_t Creator; // 0x9b629e0
+        unsigned __int64 Creator; // 0x9b629e0
     }; // sizeof = 9b629e8
 
     struct UITextSizeConstraint {
@@ -7842,7 +8185,7 @@ namespace Structs {
         char pad_3[0x30];
         unsigned int BaseClassRva; // 0x8957670
         char pad_4[0x120b120];
-        uintptr_t Creator; // 0x9b62790
+        unsigned __int64 Creator; // 0x9b62790
     }; // sizeof = 9b62798
 
     struct UnionOperation {
@@ -7855,7 +8198,7 @@ namespace Structs {
         char pad_3[0x118];
         unsigned int BaseClassRva; // 0x87f5100
         char pad_4[0x1389d40];
-        uintptr_t Creator; // 0x9b7ee40
+        unsigned __int64 Creator; // 0x9b7ee40
     }; // sizeof = 9b7ee48
 
     struct UniversalConstraint {
@@ -7865,36 +8208,39 @@ namespace Structs {
         unknown Restitution; // 0x160
         char pad_2[0x4];
         bool LimitsEnabled; // 0x164
-        char pad_3[0x74553bb];
+        char pad_3[0x74553bc];
         unsigned int VTableRva; // 0x7455520
         char pad_4[0x139dc90];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_5[0xd0];
         unsigned int TypeDescriptorRva; // 0x87f3280
         char pad_6[0x137cc80];
-        uintptr_t Creator; // 0x9b6ff00
+        unsigned __int64 Creator; // 0x9b6ff00
     }; // sizeof = 9b6ff08
 
     struct UserInputService {
         char pad_0[0xb0];
         Vector2 BottomBarSize; // 0xb0
-        Vector2 NavBarSize; // 0xb8
-        Vector2 RightBarSize; // 0xc0
-        Vector2 StatusBarSize; // 0xc8
         char pad_1[0x8];
+        Vector2 NavBarSize; // 0xb8
+        char pad_2[0x8];
+        Vector2 RightBarSize; // 0xc0
+        char pad_3[0x8];
+        Vector2 StatusBarSize; // 0xc8
+        char pad_4[0x10];
         bool LegacyInputEventsEnabled; // 0xd8
-        char pad_2[0x2];
+        char pad_5[0x3];
         bool TouchScreenEnabled; // 0xdb
-        char pad_3[0x1b4];
-        uintptr_t WindowInputState; // 0x290
-        char pad_4[0x7622da8];
+        char pad_6[0x1b5];
+        unsigned __int64 WindowInputState; // 0x290
+        char pad_7[0x7622db0];
         unsigned int VTableRva; // 0x7623040
-        char pad_5[0x11816d8];
+        char pad_8[0x11816d8];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_6[0x1f8af0];
+        char pad_9[0x1f8af0];
         unsigned int TypeDescriptorRva; // 0x899d208
-        char pad_7[0x11e3cb8];
-        uintptr_t Creator; // 0x9b80ec0
+        char pad_10[0x11e3cb8];
+        unsigned __int64 Creator; // 0x9b80ec0
     }; // sizeof = 9b80ec8
 
     struct UserService {
@@ -7905,7 +8251,7 @@ namespace Structs {
         char pad_2[0x1dc160];
         unsigned int TypeDescriptorRva; // 0x8980878
         char pad_3[0x120d708];
-        uintptr_t Creator; // 0x9b8df80
+        unsigned __int64 Creator; // 0x9b8df80
     }; // sizeof = 9b8df88
 
     struct VRService {
@@ -7917,21 +8263,23 @@ namespace Structs {
         unknown QuestDisplayRefreshRate; // 0x114
         char pad_3[0xb];
         bool QuestASWState; // 0x11f
+        char pad_4[0x1];
         bool VRDeviceAvailable; // 0x120
+        char pad_5[0x1];
         bool VREnabled; // 0x121
-        char pad_4[0x75cb4c6];
+        char pad_6[0x75cb4c7];
         unsigned int VTableRva; // 0x75cb5e8
-        char pad_5[0x11d9130];
+        char pad_7[0x11d9130];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_6[0x1da378];
+        char pad_8[0x1da378];
         unsigned int TypeDescriptorRva; // 0x897ea90
-        char pad_7[0x120d470];
-        uintptr_t Creator; // 0x9b8bf00
+        char pad_9[0x120d470];
+        unsigned __int64 Creator; // 0x9b8bf00
     }; // sizeof = 9b8bf08
 
     struct Value {
         char pad_0[0xa0];
-        uintptr_t Value; // 0xa0
+        unsigned __int64 Value; // 0xa0
     }; // sizeof = a8
 
     struct ValueBase {
@@ -7941,81 +8289,87 @@ namespace Structs {
         unsigned int BaseClassRva; // 0x8774378
         char pad_2[0xc1f98];
         unsigned int TypeDescriptorRva; // 0x8836310
-    }; // sizeof = 8836310
+    }; // sizeof = 8836318
 
     struct Variant {
-        uintptr_t Type; // 0x0
-        char pad_0[0x8];
-        uintptr_t Storage; // 0x10
-        char pad_1[0x38];
-        uintptr_t Size; // 0x50
-        char pad_2[0x9b342d8];
-        uintptr_t MgrString; // 0x9b34330
-        char pad_3[0x1b0];
-        uintptr_t MgrBool; // 0x9b344e8
-        char pad_4[0x218];
-        uintptr_t MgrInstance; // 0x9b34708
-        char pad_5[0x188];
-        uintptr_t MgrDouble; // 0x9b34898
-        char pad_6[0x1b0];
-        uintptr_t MgrVector3; // 0x9b34a50
-        char pad_7[0xd01f8];
-        uintptr_t TypeInstance; // 0x9c04c50
-        char pad_8[0x138];
-        uintptr_t TypeBool; // 0x9c04d90
-        char pad_9[0x138];
-        uintptr_t TypeDouble; // 0x9c04ed0
-        char pad_10[0x48];
-        uintptr_t TypeString; // 0x9c04f20
-        char pad_11[0x48];
-        uintptr_t TypeVector3; // 0x9c04f70
+        unsigned __int64 Type; // 0x0
+        char pad_0[0x10];
+        unsigned __int64 Storage; // 0x10
+        char pad_1[0x40];
+        unsigned __int64 Size; // 0x50
+        char pad_2[0x9b342e0];
+        unsigned __int64 MgrString; // 0x9b34330
+        char pad_3[0x1b8];
+        unsigned __int64 MgrBool; // 0x9b344e8
+        char pad_4[0x220];
+        unsigned __int64 MgrInstance; // 0x9b34708
+        char pad_5[0x190];
+        unsigned __int64 MgrDouble; // 0x9b34898
+        char pad_6[0x1b8];
+        unsigned __int64 MgrVector3; // 0x9b34a50
+        char pad_7[0xd0200];
+        unsigned __int64 TypeInstance; // 0x9c04c50
+        char pad_8[0x140];
+        unsigned __int64 TypeBool; // 0x9c04d90
+        char pad_9[0x140];
+        unsigned __int64 TypeDouble; // 0x9c04ed0
+        char pad_10[0x50];
+        unsigned __int64 TypeString; // 0x9c04f20
+        char pad_11[0x50];
+        unsigned __int64 TypeVector3; // 0x9c04f70
     }; // sizeof = 9c04f78
 
     struct Vector3Value {
         char pad_0[0xa0];
         Vector3 Value; // 0xa0
-        char pad_1[0x764b7dc];
+        char pad_1[0x764b7e8];
         unsigned int VTableRva; // 0x764b888
         char pad_2[0x11eaa88];
         unsigned int BaseClassRva; // 0x8836310
         char pad_3[0x16f9a0];
         unsigned int TypeDescriptorRva; // 0x89a5cb0
         char pad_4[0x1222c80];
-        uintptr_t Creator; // 0x9bc8930
+        unsigned __int64 Creator; // 0x9bc8930
     }; // sizeof = 9bc8938
 
     struct VectorForce {
         char pad_0[0x158];
         Vector3 Force; // 0x158
-        char pad_1[0x4];
+        char pad_1[0x10];
         bool ApplyAtCenterOfMass; // 0x168
-        char pad_2[0x745503f];
+        char pad_2[0x7455040];
         unsigned int VTableRva; // 0x74551a8
         char pad_3[0x139df68];
         unsigned int TypeDescriptorRva; // 0x87f3110
         char pad_4[0xa0];
         unsigned int BaseClassRva; // 0x87f31b0
         char pad_5[0x137cb00];
-        uintptr_t Creator; // 0x9b6fcb0
+        unsigned __int64 Creator; // 0x9b6fcb0
     }; // sizeof = 9b6fcb8
 
     struct VehicleSeat {
         char pad_0[0x208];
         float MaxSpeed; // 0x208
+        char pad_1[0x4];
         float SteerFloat; // 0x20c
+        char pad_2[0x4];
         float ThrottleFloat; // 0x210
+        char pad_3[0x4];
         float Torque; // 0x214
+        char pad_4[0x4];
         float TurnSpeed; // 0x218
+        char pad_5[0x4];
         bool Disabled; // 0x21c
+        char pad_6[0x1];
         bool HeadsUpDisplay; // 0x21d
-        char pad_1[0x74545ba];
+        char pad_7[0x74545bb];
         unsigned int VTableRva; // 0x74547d8
-        char pad_2[0x139e4f0];
+        char pad_8[0x139e4f0];
         unsigned int TypeDescriptorRva; // 0x87f2cc8
-        char pad_3[0x1d0];
+        char pad_9[0x1d0];
         unsigned int BaseClassRva; // 0x87f2e98
-        char pad_4[0x137cb78];
-        uintptr_t Creator; // 0x9b6fa10
+        char pad_10[0x137cb78];
+        unsigned __int64 Creator; // 0x9b6fa10
     }; // sizeof = 9b6fa18
 
     struct VideoCaptureService {
@@ -8026,7 +8380,7 @@ namespace Structs {
         char pad_2[0x202778];
         unsigned int TypeDescriptorRva; // 0x89a6e90
         char pad_3[0x1224950];
-        uintptr_t Creator; // 0x9bcb7e0
+        unsigned __int64 Creator; // 0x9bcb7e0
     }; // sizeof = 9bcb7e8
 
     struct VideoDisplay {
@@ -8041,7 +8395,7 @@ namespace Structs {
         char pad_4[0x7940];
         unsigned int TypeDescriptorRva; // 0x895e220
         char pad_5[0x126d120];
-        uintptr_t Creator; // 0x9bcb340
+        unsigned __int64 Creator; // 0x9bcb340
     }; // sizeof = 9bcb348
 
     struct VideoFrame {
@@ -8055,14 +8409,14 @@ namespace Structs {
         unknown Volume; // 0x6dc
         char pad_4[0x4];
         bool Looped; // 0x6e0
-        char pad_5[0x764fc27];
+        char pad_5[0x764fc28];
         unsigned int VTableRva; // 0x7650308
         char pad_6[0x13065d8];
         unsigned int BaseClassRva; // 0x89568e0
         char pad_7[0x501f0];
         unsigned int TypeDescriptorRva; // 0x89a6ad0
         char pad_8[0x1224620];
-        uintptr_t Creator; // 0x9bcb0f0
+        unsigned __int64 Creator; // 0x9bcb0f0
     }; // sizeof = 9bcb0f8
 
     struct VideoPlayer {
@@ -8070,16 +8424,18 @@ namespace Structs {
         unknown VideoContent; // 0x120
         char pad_1[0x50];
         unknown TimePosition; // 0x170
-        char pad_2[0x14];
+        char pad_2[0x10];
+        unknown PlaybackSpeed; // 0x180
+        char pad_3[0x4];
         unknown Volume; // 0x184
-        char pad_3[0x75aa6cc];
+        char pad_4[0x75aa6cc];
         unsigned int VTableRva; // 0x75aa850
-        char pad_4[0x11c9b28];
+        char pad_5[0x11c9b28];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_5[0x1e9c68];
+        char pad_6[0x1e9c68];
         unsigned int TypeDescriptorRva; // 0x895dfe0
-        char pad_6[0x126cec0];
-        uintptr_t Creator; // 0x9bcaea0
+        char pad_7[0x126cec0];
+        unsigned __int64 Creator; // 0x9bcaea0
     }; // sizeof = 9bcaea8
 
     struct VideoScreenCaptureService {
@@ -8090,7 +8446,7 @@ namespace Structs {
         char pad_2[0x1b94e0];
         unsigned int TypeDescriptorRva; // 0x895dbf8
         char pad_3[0x126ce08];
-        uintptr_t Creator; // 0x9bcaa00
+        unsigned __int64 Creator; // 0x9bcaa00
     }; // sizeof = 9bcaa08
 
     struct VideoService {
@@ -8101,26 +8457,26 @@ namespace Structs {
         char pad_2[0x201eb0];
         unsigned int TypeDescriptorRva; // 0x89a65c8
         char pad_3[0x12241c8];
-        uintptr_t Creator; // 0x9bca790
+        unsigned __int64 Creator; // 0x9bca790
     }; // sizeof = 9bca798
 
     struct ViewportFrame {
         char pad_0[0x4a0];
-        uintptr_t CurrentCamera; // 0x4a0
-        char pad_1[0x1d0];
+        unsigned __int64 CurrentCamera; // 0x4a0
+        char pad_1[0x1d8];
         unknown CameraCFrame; // 0x678
         char pad_2[0x60];
         unknown CameraFieldOfView; // 0x6d8
         char pad_3[0x8];
         bool IsMirrored; // 0x6e0
-        char pad_4[0x758becf];
+        char pad_4[0x758bed0];
         unsigned int VTableRva; // 0x758c5b0
         char pad_5[0x13ca330];
         unsigned int BaseClassRva; // 0x89568e0
         char pad_6[0x368];
         unsigned int TypeDescriptorRva; // 0x8956c48
         char pad_7[0x120b8a8];
-        uintptr_t Creator; // 0x9b624f0
+        unsigned __int64 Creator; // 0x9b624f0
     }; // sizeof = 9b624f8
 
     struct Visit {
@@ -8131,30 +8487,30 @@ namespace Structs {
         char pad_2[0x1dbb38];
         unsigned int TypeDescriptorRva; // 0x8980250
         char pad_3[0x120ca90];
-        uintptr_t Creator; // 0x9b8cce0
+        unsigned __int64 Creator; // 0x9b8cce0
     }; // sizeof = 9b8cce8
 
     struct VisualEngine {
         char pad_0[0x28];
-        uintptr_t ShaderProgram; // 0x28
-        char pad_1[0x50];
-        uintptr_t ShaderList; // 0x80
-        char pad_2[0x128];
+        unsigned __int64 ShaderProgram; // 0x28
+        char pad_1[0x58];
+        unsigned __int64 ShaderList; // 0x80
+        char pad_2[0x130];
         ViewMatrix_t ViewMatrix; // 0x1b0
-        char pad_3[0x5a0];
-        uintptr_t EntityManager; // 0x790
-        char pad_4[0x358];
-        uintptr_t FakeDataModel; // 0xaf0
-        char pad_5[0x18];
+        char pad_3[0x5e0];
+        unsigned __int64 EntityManager; // 0x790
+        char pad_4[0x360];
+        unsigned __int64 FakeDataModel; // 0xaf0
+        char pad_5[0x20];
         Vector2 Dimensions; // 0xb10
-        char pad_6[0x28];
-        uintptr_t SceneUpdater; // 0xb40
-        char pad_7[0x70];
-        uintptr_t ShaderManager; // 0xbb8
-        char pad_8[0x90];
+        char pad_6[0x30];
+        unsigned __int64 SceneUpdater; // 0xb40
+        char pad_7[0x78];
+        unsigned __int64 ShaderManager; // 0xbb8
+        char pad_8[0x98];
         unknown RenderView; // 0xc50
         char pad_9[0x8e86ca8];
-        uintptr_t Pointer; // 0x8e878f8
+        unsigned __int64 Pointer; // 0x8e878f8
     }; // sizeof = 8e87900
 
     struct VisualizationModeCategory {
@@ -8165,7 +8521,7 @@ namespace Structs {
         char pad_2[0x20be48];
         unsigned int TypeDescriptorRva; // 0x89801c0
         char pad_3[0x120c8d0];
-        uintptr_t Creator; // 0x9b8ca90
+        unsigned __int64 Creator; // 0x9b8ca90
     }; // sizeof = 9b8ca98
 
     struct VoiceChatInternal {
@@ -8176,26 +8532,32 @@ namespace Structs {
         char pad_2[0x238098];
         unsigned int TypeDescriptorRva; // 0x89dc7b0
         char pad_3[0x12f7150];
-        uintptr_t Creator; // 0x9cd3900
+        unsigned __int64 Creator; // 0x9cd3900
     }; // sizeof = 9cd3908
 
     struct VoiceChatService {
         char pad_0[0x1ec];
         bool EnableDefaultVoice; // 0x1ec
+        char pad_1[0x1];
         bool UseNewAudioApi; // 0x1ed
+        char pad_2[0x1];
         bool UseNewControlPaths; // 0x1ee
+        char pad_3[0x1];
         bool UseNewJoinFlow; // 0x1ef
+        char pad_4[0x1];
         bool UseStreamSwitching; // 0x1f0
+        char pad_5[0x1];
         bool VoiceChatEnabledForPlaceOnRcc; // 0x1f1
+        char pad_6[0x1];
         bool VoiceChatEnabledForUniverseOnRcc; // 0x1f2
-        char pad_1[0x769583d];
+        char pad_7[0x769583e];
         unsigned int VTableRva; // 0x7695a30
-        char pad_2[0x110ece8];
+        char pad_8[0x110ece8];
         unsigned int BaseClassRva; // 0x87a4718
-        char pad_3[0x2370d0];
+        char pad_9[0x2370d0];
         unsigned int TypeDescriptorRva; // 0x89db7e8
-        char pad_4[0x11b0bb8];
-        uintptr_t Creator; // 0x9b8c3a0
+        char pad_10[0x11b0bb8];
+        unsigned __int64 Creator; // 0x9b8c3a0
     }; // sizeof = 9b8c3a8
 
     struct WebViewService {
@@ -8206,44 +8568,44 @@ namespace Structs {
         char pad_2[0x1fa180];
         unsigned int TypeDescriptorRva; // 0x899e898
         char pad_3[0x1235788];
-        uintptr_t Creator; // 0x9bd4020
+        unsigned __int64 Creator; // 0x9bd4020
     }; // sizeof = 9bd4028
 
     struct Weld {
         char pad_0[0x100];
-        uintptr_t Part0; // 0x100
-        char pad_1[0x8];
-        uintptr_t Part1; // 0x110
-        char pad_2[0x746fbe8];
+        unsigned __int64 Part0; // 0x100
+        char pad_1[0x10];
+        unsigned __int64 Part1; // 0x110
+        char pad_2[0x746fbf0];
         unsigned int VTableRva; // 0x746fd00
         char pad_3[0x1385ad0];
         unsigned int TypeDescriptorRva; // 0x87f57d0
         char pad_4[0x408];
         unsigned int BaseClassRva; // 0x87f5bd8
         char pad_5[0x1379458];
-        uintptr_t Creator; // 0x9b6f030
+        unsigned __int64 Creator; // 0x9b6f030
     }; // sizeof = 9b6f038
 
     struct WeldConstraint {
         char pad_0[0xa0];
-        uintptr_t Part0; // 0xa0
-        char pad_1[0x8];
-        uintptr_t Part1; // 0xb0
-        char pad_2[0x7452ae0];
+        unsigned __int64 Part0; // 0xa0
+        char pad_1[0x10];
+        unsigned __int64 Part1; // 0xb0
+        char pad_2[0x7452ae8];
         unsigned int VTableRva; // 0x7452b98
         char pad_3[0x13217e0];
         unsigned int BaseClassRva; // 0x8774378
         char pad_4[0x7e4a8];
         unsigned int TypeDescriptorRva; // 0x87f2820
         char pad_5[0x137ca60];
-        uintptr_t Creator; // 0x9b6f280
+        unsigned __int64 Creator; // 0x9b6f280
     }; // sizeof = 9b6f288
 
     struct WindowInputState {
         char pad_0[0x40];
         bool CapsLock; // 0x40
-        char pad_1[0x7];
-        uintptr_t CurrentTextBox; // 0x48
+        char pad_1[0x8];
+        unsigned __int64 CurrentTextBox; // 0x48
     }; // sizeof = 50
 
     struct Wire {
@@ -8258,48 +8620,49 @@ namespace Structs {
         char pad_4[0x22c3e0];
         unsigned int TypeDescriptorRva; // 0x89a0758
         char pad_5[0x11eabc8];
-        uintptr_t Creator; // 0x9b8b320
+        unsigned __int64 Creator; // 0x9b8b320
     }; // sizeof = 9b8b328
 
     struct WireframeHandleAdornment {
         char pad_0[0x198];
         Vector3 Scale; // 0x198
+        char pad_1[0x4];
         unknown Thickness; // 0x19c
-        char pad_1[0x75cceb4];
+        char pad_2[0x75ccebc];
         unsigned int VTableRva; // 0x75cd058
-        char pad_2[0x13b1b10];
+        char pad_3[0x13b1b10];
         unsigned int BaseClassRva; // 0x897eb68
-        char pad_3[0x6f0];
+        char pad_4[0x6f0];
         unsigned int TypeDescriptorRva; // 0x897f258
-        char pad_4[0x120c368];
-        uintptr_t Creator; // 0x9b8b5c0
+        char pad_5[0x120c368];
+        unsigned __int64 Creator; // 0x9b8b5c0
     }; // sizeof = 9b8b5c8
 
     struct Workspace {
         char pad_0[0x430];
-        uintptr_t World; // 0x430
-        char pad_1[0x98];
-        uintptr_t CurrentCamera; // 0x4d0
-        char pad_2[0x18];
+        unsigned __int64 World; // 0x430
+        char pad_1[0xa0];
+        unsigned __int64 CurrentCamera; // 0x4d0
+        char pad_2[0x20];
         double DistributedGameTime; // 0x4f0
-        char pad_3[0x530];
+        char pad_3[0x538];
         float ReadOnlyGravity; // 0xa28
-        char pad_4[0x7608aa4];
+        char pad_4[0x7608aa8];
         unsigned int VTableRva; // 0x76094d0
         char pad_5[0x11e8ff8];
         unsigned int BaseClassRva; // 0x87f24c8
         char pad_6[0x19d210];
         unsigned int TypeDescriptorRva; // 0x898f6d8
-    }; // sizeof = 898f6d8
+    }; // sizeof = 898f6e0
 
     struct World {
         char pad_0[0x28c];
         float FallenPartsDestroyHeight; // 0x28c
-        char pad_1[0x8];
+        char pad_1[0xc];
         float Gravity; // 0x298
-        char pad_2[0x65c];
+        char pad_2[0x660];
         float worldStepsPerSec; // 0x8f8
-    }; // sizeof = 8fc
+    }; // sizeof = 900
 
     struct WorldModel {
         char pad_0[0x7452478];
@@ -8309,22 +8672,22 @@ namespace Structs {
         char pad_2[0x2c8];
         unsigned int TypeDescriptorRva; // 0x87f2790
         char pad_3[0x137c650];
-        uintptr_t Creator; // 0x9b6ede0
+        unsigned __int64 Creator; // 0x9b6ede0
     }; // sizeof = 9b6ede8
 
     struct WorldRoot {
         char pad_0[0xa0];
-        uintptr_t VbPtr; // 0xa0
-        char pad_1[0x8];
-        uintptr_t RaycastBoundFn; // 0xb0
-        char pad_2[0x7451a88];
+        unsigned __int64 VbPtr; // 0xa0
+        char pad_1[0x10];
+        unsigned __int64 RaycastBoundFn; // 0xb0
+        char pad_2[0x7451a90];
         unsigned int VTableRva; // 0x7451b40
         char pad_3[0x13a0988];
         unsigned int TypeDescriptorRva; // 0x87f24c8
         char pad_4[0x98];
         unsigned int BaseClassRva; // 0x87f2560
         char pad_5[0x2df150];
-        uintptr_t RaycastBoundDesc; // 0x8ad16b0
+        unsigned __int64 RaycastBoundDesc; // 0x8ad16b0
     }; // sizeof = 8ad16b8
 
     struct WrapContentProvider {
@@ -8335,7 +8698,7 @@ namespace Structs {
         char pad_2[0x37e68];
         unsigned int TypeDescriptorRva; // 0x89207b0
         char pad_3[0x12b3620];
-        uintptr_t Creator; // 0x9bd3dd0
+        unsigned __int64 Creator; // 0x9bd3dd0
     }; // sizeof = 9bd3dd8
 
     struct WrapLayer {
@@ -8351,25 +8714,26 @@ namespace Structs {
         Color3 Color; // 0x3f8
         char pad_5[0xc];
         Vector3 MaxSize; // 0x404
+        char pad_6[0xc];
         Vector3 Offset; // 0x410
-        char pad_6[0x8];
+        char pad_7[0x14];
         unknown Order; // 0x424
-        char pad_7[0x4];
-        unknown Puffiness; // 0x428
         char pad_8[0x4];
-        unknown ShrinkFactor; // 0x42c
+        unknown Puffiness; // 0x428
         char pad_9[0x4];
-        unknown TargetShaping; // 0x430
+        unknown ShrinkFactor; // 0x42c
         char pad_10[0x4];
+        unknown TargetShaping; // 0x430
+        char pad_11[0x4];
         bool Enabled; // 0x434
-        char pad_11[0x754bce3];
+        char pad_12[0x754bce4];
         unsigned int VTableRva; // 0x754c118
-        char pad_12[0x13d2c80];
+        char pad_13[0x13d2c80];
         unsigned int BaseClassRva; // 0x891ed98
-        char pad_13[0x1858];
+        char pad_14[0x1858];
         unsigned int TypeDescriptorRva; // 0x89205f0
-        char pad_14[0x12b3340];
-        uintptr_t Creator; // 0x9bd3930
+        char pad_15[0x12b3340];
+        unsigned __int64 Creator; // 0x9bd3930
     }; // sizeof = 9bd3938
 
     struct WrapTarget {
@@ -8384,53 +8748,57 @@ namespace Structs {
         char pad_4[0x1668];
         unsigned int TypeDescriptorRva; // 0x8920400
         char pad_5[0x12b32c0];
-        uintptr_t Creator; // 0x9bd36c0
+        unsigned __int64 Creator; // 0x9bd36c0
     }; // sizeof = 9bd36c8
 
     struct WrapTextureTransfer {
         char pad_0[0xc8];
         Vector2 UVMaxBound; // 0xc8
+        char pad_1[0x8];
         Vector2 UVMinBound; // 0xd0
-        char pad_1[0x754b108];
+        char pad_2[0x754b110];
         unsigned int VTableRva; // 0x754b1e0
-        char pad_2[0x1229198];
+        char pad_3[0x1229198];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_3[0x1abf80];
+        char pad_4[0x1abf80];
         unsigned int TypeDescriptorRva; // 0x89202f8
-        char pad_4[0x12b3178];
-        uintptr_t Creator; // 0x9bd3470
+        char pad_5[0x12b3178];
+        unsigned __int64 Creator; // 0x9bd3470
     }; // sizeof = 9bd3478
 
     struct btConvexHullShape {
         char pad_0[0x20];
         unsigned int PointCount; // 0x20
         char pad_1[0x8];
-        uintptr_t Points; // 0x28
+        unsigned __int64 Points; // 0x28
     }; // sizeof = 30
 
     struct btGImpactCompoundShape {
         char pad_0[0x30];
-        uintptr_t HullsBegin; // 0x30
-        uintptr_t HullsEnd; // 0x38
-        char pad_1[0x40];
-        uintptr_t HullStride; // 0x80
+        unsigned __int64 HullsBegin; // 0x30
+        char pad_1[0x8];
+        unsigned __int64 HullsEnd; // 0x38
+        char pad_2[0x48];
+        unsigned __int64 HullStride; // 0x80
     }; // sizeof = 88
 
     struct global_State {
         char pad_0[0x1e8];
-        uintptr_t mainthread; // 0x1e8
+        unsigned __int64 mainthread; // 0x1e8
     }; // sizeof = 1f0
 
     struct lua_State {
         unsigned char Tt; // 0x0
         char pad_0[0x18];
-        uintptr_t Top; // 0x18
-        uintptr_t Global; // 0x20
+        unsigned __int64 Top; // 0x18
         char pad_1[0x8];
-        uintptr_t Base; // 0x30
-        uintptr_t Stack; // 0x38
-        char pad_2[0x30];
-        uintptr_t Ci; // 0x70
+        unsigned __int64 Global; // 0x20
+        char pad_2[0x10];
+        unsigned __int64 Base; // 0x30
+        char pad_3[0x8];
+        unsigned __int64 Stack; // 0x38
+        char pad_4[0x38];
+        unsigned __int64 Ci; // 0x70
     }; // sizeof = 78
 
 }

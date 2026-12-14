@@ -1,8 +1,8 @@
 {
   "Roblox Version": "version-219ebb0408944973",
   "Dumper Version": "2.5.1",
-  "Dumped At": "00:00 15/12/2026",
-  "Total Offsets": 3599,
+  "Dumped At": "00:10 15/12/2026",
+  "Total Offsets": 3602,
   "Proved Zeros": [
     "ChunkEntry.X",
     "ContentId.Name",
@@ -3862,7 +3862,7 @@
       "VTableRva": 121995336
     },
     "Task": {
-      "Desynchronize": 35297328,
+      "Synchronize": 35302048,
       "Wait": 35310064
     },
     "TaskScheduler": {
@@ -3902,6 +3902,7 @@
       "BaseClassRva": 142033784,
       "Creator": 163127712,
       "ForcePublicServer": 280,
+      "ShouldReserveServer": 281,
       "TypeDescriptorRva": 142891312,
       "VTableRva": 122337576
     },
@@ -3978,6 +3979,7 @@
       "ContentText": 2608,
       "Creator": 162949056,
       "HasFocus": 2906,
+      "LineHeight": 2856,
       "LocalizationMatchIdentifier": 2640,
       "LocalizationMatchedSourceText": 2672,
       "LocalizedPlaceholderText": 2704,
@@ -4514,6 +4516,7 @@
     "VideoPlayer": {
       "BaseClassRva": 142033784,
       "Creator": 163360416,
+      "PlaybackSpeed": 384,
       "TimePosition": 368,
       "TypeDescriptorRva": 144039904,
       "VTableRva": 123381840,
