@@ -174,9 +174,10 @@
   const setScope = (scope) => {
     state.scope = scope;
     input.dataset.scope = scope;
-    input.placeholder = scope === 'all' ? 'search every dump…' : 'search this dump…';
+    input.placeholder = scope === 'all' ? 'search all dumps…' : 'search this page…';
+    input.setAttribute('aria-label', scope === 'all' ? 'Search all dumps' : 'Search this page');
     if (scopeButton) {
-      scopeButton.textContent = scope === 'all' ? 'all dumps' : 'this dump';
+      scopeButton.title = scope === 'all' ? 'Switch to this page' : 'Switch to all dumps';
       scopeButton.setAttribute('aria-pressed', String(scope === 'all'));
     }
     document.dispatchEvent(new CustomEvent('findscope', { detail: scope }));
@@ -187,13 +188,10 @@
   if (!isDump) {
     if (scopeButton) scopeButton.hidden = true;
     input.dataset.scope = 'all';
-    input.placeholder = 'search every dump…';
   } else {
     state.scope = 'this';
     input.dataset.scope = 'this';
-    input.placeholder = 'search this dump…';
     if (scopeButton) {
-      scopeButton.textContent = 'this dump';
       scopeButton.addEventListener('click', () => setScope(state.scope === 'all' ? 'this' : 'all'));
     }
   }

@@ -5,47 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>%%TITLE%%</title>
   <meta name="description" content="%%DESC%%" />
-  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="theme-color" content="#382a23" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heliynn.github.io/%%PAGE_PATH%%" />
   <meta property="og:title" content="%%TITLE%%" />
   <meta property="og:description" content="%%DESC%%" />
-  <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="%%BASE%%assets/favicon.png?v=1" type="image/png" />
+  <meta property="og:site_name" content="servyy" />
+  <meta property="og:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="%%TITLE%%" />
+  <meta name="twitter:description" content="%%DESC%%" />
+  <meta name="twitter:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta name="twitter:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <link rel="icon" href="%%BASE%%assets/favicon.png?v=2" sizes="180x180" type="image/png" />
+  <link rel="icon" href="%%BASE%%assets/star.svg" sizes="any" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="%%BASE%%assets/favicon.png?v=2" />
   <link rel="stylesheet" href="%%BASE%%offsets.css?v=%%OFFSETS_CSS%%" />
   <link rel="stylesheet" href="%%BASE%%theme.css?v=%%THEME_CSS%%" />
 </head>
 <body data-kind="text" data-source="%%SOURCE%%" data-title="%%DATA_TITLE%%" data-build="%%BUILD%%" data-dumped="%%DUMPED%%">
   <div class="backdrop" aria-hidden="true"></div>
 
+  <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="top">
-      <a class="back" href="%%BASE%%index.html">← servyy</a>
+      <a class="back" href="%%BASE%%index.html"><span aria-hidden="true">✦</span> servyy</a>
       <nav class="top__tools" aria-label="Tools">
-        <a href="%%BASE%%dumps.html">dumps</a>
+        <a href="%%BASE%%dumps.html">docs</a>
         <a href="%%BASE%%diff.html">diff</a>
         <a href="%%BASE%%versions.html">versions</a>
-        <a href="%%BASE%%auto.html">auto</a>
+        <a href="%%BASE%%auto.html">auto update</a>
       </nav>
       <div class="find" role="search">
-        <span class="find__mark" aria-hidden="true">⌕</span>
-        <input class="find__field" id="search" type="search" placeholder="search this dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
-        <button class="find__scope" type="button" aria-pressed="false">this dump</button>
+        <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
+        <input class="find__field" id="search" type="search" placeholder="search this page…" autocomplete="off" spellcheck="false" aria-label="Search this page" aria-controls="findList" aria-expanded="false" />
+        <button class="find__scope" type="button" aria-label="Search all dumps" aria-pressed="false" title="Switch to all dumps"></button>
         <kbd class="find__key">/</kbd>
         <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
-      <span class="top__meta" id="meta">loading…</span>
     </div>
     <div class="toolbar">
-      <nav class="toolbar__sets" aria-label="Dumps">%%NAV%%</nav>
-      <a class="toolbar__build" href="%%BASE%%versions.html">builds <span aria-hidden="true">▾</span></a>
+      <nav class="toolbar__sets" aria-label="Reference">%%NAV%%</nav>
     </div>
   </header>
 
-  <main class="page">
+  <main id="main" class="page">
     <section class="head">
       <h1>%%H1%%</h1>
-      <p class="lede" id="lede">%%LEDE%%</p>
-      <div class="actions">%%ACTIONS%%</div>
+      <div class="actions" role="group" aria-label="File formats and actions">%%ACTIONS%%</div>
+      <p class="build-meta" id="meta">loading…</p>
     </section>
 
     %%STAMP%%

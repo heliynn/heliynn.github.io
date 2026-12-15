@@ -4,56 +4,91 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>servyy</title>
-  <meta name="description" content="Small tools and dump pages I made, left here for whoever wants them." />
-  <meta name="theme-color" content="#08080a" />
+  <meta name="description" content="hey, i’m heliynn. i make little tools with AI, mostly for myself :3" />
+  <meta name="theme-color" content="#382a23" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="servyy's haven" />
-  <meta property="og:description" content="Small tools and dump pages I made, left here for whoever wants them." />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="servyy's haven" />
-  <meta name="twitter:description" content="Small tools and dump pages I made, left here for whoever wants them." />
-  <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="styles.css?v=11" />
-  <link rel="stylesheet" href="theme.css?v=14" />
+  <meta property="og:url" content="https://heliynn.github.io/" />
+  <meta property="og:title" content="servyy" />
+  <meta property="og:description" content="hey, i’m heliynn. i make little tools with AI, mostly for myself :3" />
+  <meta property="og:site_name" content="servyy" />
+  <meta property="og:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="servyy" />
+  <meta name="twitter:description" content="hey, i’m heliynn. i make little tools with AI, mostly for myself :3" />
+  <meta name="twitter:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta name="twitter:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <link rel="icon" href="assets/favicon.png?v=2" sizes="180x180" type="image/png" />
+  <link rel="icon" href="assets/star.svg" sizes="any" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <link rel="stylesheet" href="theme.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
-
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#links">Skip to links</a>
 
   <main id="main">
-    <section class="hero">
-      <div class="intro">
-        <h1 class="wordmark" data-wordmark>servyy</h1>
-        <p class="statement" data-statement></p>
+    <div class="intro">
+      <div class="divider" aria-hidden="true"><span>╭ ･</span><i></i>✧ <span class="heart">♡</span> ✧<i></i><span>･ ╮</span></div>
+      <div class="signature">
+        <span class="sparks sparks--left" aria-hidden="true"><span>✧</span><span>✦</span><span>˚</span></span>
+        <h1 class="wordmark" aria-label="servyy"><span>s</span><span>e</span><span>r</span><span>v</span><span>y</span><span>y</span></h1>
+        <span class="sparks sparks--right" aria-hidden="true"><span>✦</span><span>✧</span><span>˚</span></span>
       </div>
-
-      <aside class="panel" aria-label="Links">
-        <div class="panel__rows" data-notes></div>
-      </aside>
-    </section>
+      <p class="statement">hey, i’m <a href="about.html" aria-label="about heliynn">heliynn</a>. i make little&nbsp;tools with AI, mostly for myself&nbsp;:3</p>
+      <nav class="links" id="links" aria-label="Site links">
+        <a href="https://discord.gg/JZVQbpxSga">discord</a>
+        <a href="dumps.html">docs</a>
+        <a class="links__primary" href="offsets.html">offsets</a>
+        <a href="https://github.com/heliynn">github</a>
+        <button type="button" id="showServers" aria-haspopup="dialog" aria-controls="serverModal" hidden>servers</button>
+      </nav>
+      <div class="divider divider--end" aria-hidden="true"><span>╰ ･</span><i></i>˚ <span class="star">✦</span> ˚<i></i><span>･ ╯</span></div>
+    </div>
   </main>
 
-  <noscript>
-    <p class="noscript">I'm heliynn. I use AI to make small tools and websites. Plain files: <a href="content.js">content</a>, <a href="offsets.json">offsets</a>.</p>
-  </noscript>
-
-  <!-- server list -->
-  <div class="modal" id="serverModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serverModalTitle">
-    <div class="modal__overlay" id="modalOverlay"></div>
-    <div class="modal__content" id="modalContent">
-      <button class="modal__close" aria-label="Close server list" id="modalClose" type="button">&times;</button>
-      <header class="modal__header">
-        <p class="modal__eyebrow">discord</p>
-        <h2 class="modal__title" id="serverModalTitle">servers</h2>
-      </header>
-      <div class="modal__servers" id="modalServers"></div>
+  <dialog class="modal" id="serverModal" aria-labelledby="serverModalTitle">
+    <div class="modal__content">
+      <form method="dialog"><button class="modal__close" aria-label="Close server list" autofocus>×</button></form>
+      <h2 id="serverModalTitle">servers <span aria-hidden="true">✧</span></h2>
+      <div class="servers">
+        <a href="https://discord.gg/JZVQbpxSga" rel="noopener noreferrer" target="_blank">
+          <span class="server-art" aria-hidden="true">
+            <img alt="" width="48" height="48" loading="lazy" src="assets/server-archive.png?v=15" />
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round">
+              <path d="M8 45C1 32 6 16 19 9M45 9c13 7 18 23 11 36M21 56q11 5 22 0" opacity=".65" />
+              <path d="M32 0q0 6-6 6 6 0 6 6 0-6 6-6-6 0-6-6Z" fill="currentColor" stroke="none" />
+              <path d="M19 59Q6 52 4 39m11 17q-6-1-9-6 6 0 9 6Zm-4-5q-1-5 1-8 3 5-1 8Z" />
+              <path d="M45 59q13-7 15-20M49 56q6-1 9-6-6 0-9 6Zm4-5q1-5-1-8-3 5 1 8Z" />
+            </svg>
+          </span>
+          <span class="server-name">servyy’s archive <small>owner</small></span>
+          <span class="server-note">my discord server, where i keep the things i share in one place.</span>
+          <span class="server-invite">join <span aria-hidden="true">↗</span></span>
+        </a>
+        <a href="https://discord.gg/sourcesgg" rel="noopener noreferrer" target="_blank">
+          <span class="server-art" aria-hidden="true">
+            <img alt="" width="48" height="48" loading="lazy" src="assets/server-sourcesgg.png?v=15" />
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round">
+              <path d="M6 39A27 27 0 0 1 44 8M58 25A27 27 0 0 1 20 56" opacity=".65" />
+              <path d="M10 32C-15 56 14 45 35 34S74 7 54 16L50 18" />
+              <path d="M51 3q0 7-7 7 7 0 7 7 0-7 7-7-7 0-7-7ZM12 45q0 6-6 6 6 0 6 6 0-6 6-6-6 0-6-6Z" fill="currentColor" stroke="none" />
+              <path d="M59 38v6m-3-3h6M10 12v6m-3-3h6" />
+            </svg>
+          </span>
+          <span class="server-name">Sources.gg <small>master poster</small></span>
+          <span class="server-note">a community where people share code. i post here too.</span>
+          <span class="server-invite">join <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
     </div>
-  </div>
+  </dialog>
 
-  <script src="theme.js?v=24"></script>
-  <script src="backdrop.js?v=11"></script>
-  <script src="content.js?v=23"></script>
-  <script src="script.js?v=41"></script>
+  <script src="theme.js?v=27"></script>
+  <script src="script.js?v=45"></script>
+  <script src="backdrop.js?v=14"></script>
 </body>
 </html>

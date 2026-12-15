@@ -1,24 +1,9 @@
 #!/usr/bin/env python3
-"""Writes assets/xmas-tree.bin, the point cloud the seasonal page spins.
+"""Generate assets/xmas-tree.bin for xmas-tree.mjs using NumPy.
 
-    py tools/xmas-tree.py
-
-The scene is the one from the christmas_tree.py drawing: a cone of tiers, a
-garland spiral, baubles, a star, the gifts under it, the trunk and the snowy
-ground. That script draws it in colour at 805x805 and a character cell every
-5x7 pixels; this one keeps the same geometry and packs the points for the
-browser, which rotates them a frame at a time and puts one character in the
-cell nearest each point.
-
-Eight bytes a point: x, y, z as 16-bit fixed point (2048 to the unit), then one
-byte for where the point sits on the ink ramp, then one byte for which of the
-colours below it is. theme.js draws a layer a colour, so the presents, the
-ribbons, the baubles and the star keep the colours they have in the drawing.
-
-The point counts below are not the drawing's: at 127x100 characters a box
-surface does not need 3,200 points to read as a box, and the ground is a field
-of dots rather than a solid disc. Raise them for a denser tree, at seven bytes
-each.
+The file stores three consecutive arrays totalling eight bytes per point.
+Interleaved little-endian int16 XYZ coordinates scaled by 2048 come first,
+followed by one ink index per point and then one hue index per point.
 """
 import math
 
@@ -50,8 +35,7 @@ GROUND, TRUNK, BODY, GARLAND, BAUBLE, STAR, GIFT, BOW = 3000, 120, 12000, 2500, 
 RAMP = " .`',:;!|/([{1tfjrcxuvzXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$"
 SCALE = 2048
 
-# the colours a point can be, in the order theme.js draws its layers: the
-# scene's snow, trunk, needles, garland, star, baubles and the six presents
+# Keep the order in sync with TREE_HUES in xmas-tree.mjs.
 HUES = [
     (200, 215, 225),   # snow
     (110, 70, 40),     # trunk

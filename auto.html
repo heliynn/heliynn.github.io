@@ -4,59 +4,79 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>auto update · heliynn</title>
-  <meta name="description" content="How to make your external follow this site: one small manifest, the live version, and the offsets files." />
-  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="description" content="How updates appear on servyy, what each file contains and where to find older versions." />
+  <meta name="theme-color" content="#382a23" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heliynn.github.io/auto.html" />
   <meta property="og:title" content="auto update · heliynn" />
-  <meta property="og:description" content="How to make your external follow this site: one small manifest, the live version, and the offsets files." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:description" content="How updates appear on servyy, what each file contains and where to find older versions." />
+  <meta property="og:site_name" content="servyy" />
+  <meta property="og:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="auto update · heliynn" />
-  <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=18" />
-  <link rel="stylesheet" href="theme.css?v=14" />
+  <meta name="twitter:description" content="How updates appear on servyy, what each file contains and where to find older versions." />
+  <meta name="twitter:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta name="twitter:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <link rel="icon" href="assets/favicon.png?v=2" sizes="180x180" type="image/png" />
+  <link rel="icon" href="assets/star.svg" sizes="any" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <link rel="stylesheet" href="offsets.css?v=23" />
+  <link rel="stylesheet" href="theme.css?v=17" />
 </head>
 <body data-kind="index" data-title="auto">
   <div class="backdrop" aria-hidden="true"></div>
 
+  <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="top">
-      <a class="back" href="index.html">← servyy</a>
+      <a class="back" href="index.html"><span aria-hidden="true">✦</span> servyy</a>
       <nav class="top__tools" aria-label="Tools">
-        <a href="dumps.html">dumps</a>
+        <a href="dumps.html">docs</a>
         <a href="diff.html">diff</a>
         <a href="versions.html">versions</a>
-        <a href="auto.html" aria-current="page">auto</a>
+        <a href="auto.html" aria-current="page">auto update</a>
       </nav>
       <div class="find" role="search">
-        <span class="find__mark" aria-hidden="true">⌕</span>
-        <input class="find__field" id="search" type="search" placeholder="search every dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
+        <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
         <button class="find__scope" type="button" aria-pressed="false" hidden>all dumps</button>
         <kbd class="find__key">/</kbd>
         <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
-      <span class="top__meta" id="meta">auto update</span>
+    </div>
+    <div class="toolbar">
+      <nav class="toolbar__sets" aria-label="Reference">
+        <a href="offsets.html">offsets</a>
+        <a href="fflags.html">fflags</a>
+        <a href="types.html">types</a>
+        <a href="struct.html">struct</a>
+      </nav>
     </div>
   </header>
 
-  <main class="page hub">
+  <main id="main" class="page hub">
     <section class="head">
       <h1>auto update</h1>
-      <p class="lede">Your external can follow this site instead of Roblox. I run the check here and publish the live build. You read one small manifest, compare the version, and download only when it changes.</p>
-      <p class="hub__stamp">
-        <span class="hub__stamp-key">checks</span>
-        <span class="hub__stamp-val">every 5 minutes</span>
-        <span class="hub__stamp-key">you read</span>
-        <span class="hub__stamp-val">one manifest</span>
-      </p>
+      <p class="lede">A new version can appear before its files are ready. The build shown on the <a href="offsets.html">offsets page</a> is the one currently available here.</p>
+      <nav class="contents" aria-label="On this page">
+        <a href="#how">overview</a>
+        <a href="#check">steps</a>
+        <a href="#files">files</a>
+        <a href="#cpp">C++ example</a>
+        <a href="#rules">notes</a>
+      </nav>
     </section>
 
     <section class="hub__group" aria-labelledby="how">
       <h2 class="hub__title" id="how">how it works</h2>
-      <p class="hub__note">This site checks the public Roblox version every five minutes. When a build is parked for that version, the site promotes it and the live files change. The small manifest at <code>assets/dumps/manifest.json</code> says which version is live. Your external reads that file and the rest is local.</p>
+      <p class="hub__note">The site checks for new versions every five minutes. It keeps the previous files available until a matching build is ready. You can find earlier builds under <a href="versions.html">versions</a>.</p>
     </section>
 
     <section class="hub__group" aria-labelledby="check">
-      <h2 class="hub__title" id="check">the check</h2>
+      <h2 class="hub__title" id="check">update steps</h2>
       <ul class="hub__list">
         <li>
           <div class="hub__row hub__row--static">
@@ -87,8 +107,8 @@
     </section>
 
     <section class="hub__group" aria-labelledby="files">
-      <h2 class="hub__title" id="files">the files</h2>
-      <p class="hub__note">The live root keeps the current build. These are the exact names; most externals need the offsets JSON.</p>
+      <h2 class="hub__title" id="files">file reference</h2>
+      <p class="hub__note">The current files and archived copies can use different capitalization. The names below match the current files.</p>
       <ul class="hub__list">
         <li>
           <div class="hub__row hub__row--static">
@@ -117,7 +137,7 @@
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">version-&lt;id&gt;/</span>
-            <span class="hub__what">A frozen copy. It uses the lowercase names: <code>offsets.json</code>, <code>offsets.hpp</code>, <code>offsets.cs</code>, <code>offsets.txt</code>, <code>fflags.json</code>, <code>fflags.hpp</code>, <code>fflags.cs</code>, <code>fflags.txt</code>, <code>Types.json</code>, <code>Struct.hpp</code>.</span>
+            <span class="hub__what">An archived build. The <a href="versions.html">versions page</a> lists the formats available for each build.</span>
           </div>
         </li>
       </ul>
@@ -125,9 +145,9 @@
     </section>
 
     <section class="hub__group" aria-labelledby="cpp">
-      <h2 class="hub__title" id="cpp">c++ (winhttp)</h2>
-      <p class="hub__note">A complete little client. It uses WinHTTP and <code>nlohmann/json</code>; the try/catch keeps the last good cache.</p>
-      <pre class="hub__code"><code>#include &lt;windows.h&gt;
+      <h2 class="hub__title" id="cpp">C++ example</h2>
+      <p class="hub__note">This example uses WinHTTP and <code>nlohmann/json</code>.</p>
+      <pre class="hub__code" tabindex="0" aria-label="C++ example"><code>#include &lt;windows.h&gt;
 #include &lt;winhttp.h&gt;
 #include &lt;filesystem&gt;
 #include &lt;fstream&gt;
@@ -250,7 +270,7 @@ int main() {
     </section>
 
     <section class="hub__group" aria-labelledby="rules">
-      <h2 class="hub__title" id="rules">the rules</h2>
+      <h2 class="hub__title" id="rules">notes</h2>
       <ul class="hub__list">
         <li>
           <div class="hub__row hub__row--static">
@@ -279,11 +299,11 @@ int main() {
       </ul>
     </section>
 
-    <p class="hub__raw">The live manifest is <a href="https://heliynn.github.io/assets/dumps/manifest.json">assets/dumps/manifest.json</a>, and the offsets are <a href="https://heliynn.github.io/offsets.json">offsets.json</a>. The pinned copies are under <code>version-&lt;id&gt;/</code>. The files here are the build the site has.</p>
+    <p class="hub__raw"><a href="#main">Back to top ↑</a></p>
   </main>
-  <script src="search.js?v=4"></script>
+  <script src="search.js?v=6"></script>
 
-  <script src="theme.js?v=24"></script>
-  <script src="backdrop.js?v=11"></script>
+  <script src="theme.js?v=27"></script>
+  <script src="backdrop.js?v=14"></script>
 </body>
 </html>

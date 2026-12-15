@@ -4,7 +4,9 @@
 
 # things git must treat as bytes, never as text
 *.png binary
+*.ico binary
 *.webp binary
 *.jpg binary
 *.mp3 binary
 *.woff2 binary
+*.bin binary

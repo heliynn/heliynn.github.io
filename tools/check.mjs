@@ -1,136 +1,170 @@
 #!/usr/bin/env node
-/* Checks the site before it goes out, and optionally checks what actually
-   landed.
-
-     node tools/check.mjs                     local: files, syntax, links
-     node tools/check.mjs --base https://heliynn.github.io
-                                              also fetch every page and asset,
-                                              and compare what is deployed
-                                              with what is in the repo
-
-   Exit code is the number of problems found, so CI fails on them.
-
-   Two failures this exists for: a page pointing at a file that was renamed,
-   and a live site still serving yesterday's script because nothing bumped the
-   ?v= on it. Both are invisible in a browser you have already visited. */
-
+// node tools/check.mjs [--base https://heliynn.github.io]
+import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { Script } from 'node:vm';
 
 const args = process.argv.slice(2);
-const baseIndex = args.indexOf('--base');
-const base = baseIndex >= 0 ? args[baseIndex + 1].replace(/\/$/, '') : '';
+if (args.length && (args.length !== 2 || args[0] !== '--base' || !/^https?:\/\//.test(args[1]))) {
+  console.error('Usage: node tools/check.mjs [--base https://example.org]');
+  process.exit(1);
+}
+const base = args[1]?.replace(/\/$/, '');
+const problems = new Set();
+const versions = new Map();
+const descriptions = new Map();
+const site = 'https://heliynn.github.io/';
+const references = new Set(['robots.txt', 'sitemap.xml']);
+const read = file => readFileSync(file, 'utf8').replace(/\r/g, '');
+const entries = readdirSync('.', { withFileTypes: true });
+const files = entries.filter(entry => entry.isFile()).map(entry => entry.name);
+const scripts = files.filter(file => /\.m?js$/.test(file));
+const sheets = files.filter(file => file.endsWith('.css'));
+const pages = files.filter(file => file.endsWith('.html'));
+for (const entry of entries) {
+  if (!entry.isDirectory() || !/^version-[\w-]+$/.test(entry.name)) continue;
+  for (const file of readdirSync(entry.name)) {
+    if (file.endsWith('.html')) pages.push(entry.name + '/' + file);
+  }
+}
 
-const problems = [];
-const fail = (message) => problems.push(message);
+// Match GitHub Pages' case-sensitive file names on Windows, too.
+const directories = new Map();
+function exists(file) {
+  let dir = '.';
+  const parts = file.split('/');
+  for (const [index, part] of parts.entries()) {
+    if (!directories.has(dir)) {
+      directories.set(dir, new Map(readdirSync(dir, { withFileTypes: true }).map(entry => [entry.name, entry])));
+    }
+    const entry = directories.get(dir).get(part);
+    if (!entry) return false;
+    if (index === parts.length - 1) return entry.isFile();
+    if (!entry.isDirectory()) return false;
+    dir += '/' + part;
+  }
+  return false;
+}
 
-const files = readdirSync('.').filter((name) => !name.startsWith('.'));
-/* archived builds keep their own pages under version-<id>/, and they are part
-   of the site: one pointing at a renamed asset is just as broken as a root page */
-const archived = files.filter((name) => /^version-[A-Za-z0-9_-]+$/.test(name) && statSync(name).isDirectory());
-const pages = files.filter((name) => name.endsWith('.html'))
-  .concat(archived
-    .flatMap((dir) => readdirSync(dir).filter((name) => name.endsWith('.html')).map((name) => dir + '/' + name)));
-const scripts = files.filter((name) => name.endsWith('.js'));
-const sheets = files.filter((name) => name.endsWith('.css'));
-
-/* scripts parse */
-for (const name of scripts) {
+function reference(from, ref) {
+  if (!ref || ref.startsWith('#') || /^(?:[\w+.-]+:|\/\/)/.test(ref)) return;
+  if (from === '404.html' && !ref.startsWith('/')) {
+    problems.add('404.html needs a root-relative path for nested URLs: ' + ref);
+  }
+  const url = new URL(ref, 'https://site.invalid/' + from);
+  let file;
   try {
-    execFileSync(process.execPath, ['--check', name], { stdio: 'pipe' });
+    file = decodeURIComponent(url.pathname.slice(1));
+  } catch {
+    problems.add(from + ' contains an invalid URL: ' + ref);
+    return;
+  }
+  if (url.pathname.endsWith('/')) file += 'index.html';
+  if (!exists(file)) {
+    problems.add(from + ' references a missing or miscapitalized file: ' + file);
+    return;
+  }
+  references.add(encodeURI(file) + url.search);
+  if (!/\.(?:css|m?js)$/.test(file)) return;
+  const version = url.searchParams.get('v');
+  const previous = versions.get(file);
+  if (previous && previous.version !== version) {
+    problems.add(file + ' has conflicting versions in ' + previous.from + ' and ' + from);
+  } else {
+    versions.set(file, { version, from });
+  }
+}
+
+function checkScript(file, code) {
+  try {
+    if (file.endsWith('.mjs')) {
+      execFileSync(process.execPath, ['--check', file], { stdio: 'pipe' });
+    } else {
+      new Script(code, { filename: file });
+    }
   } catch (error) {
-    fail(`${name}: does not parse\n${String(error.stderr).split('\n').slice(0, 3).join('\n')}`);
+    problems.add((error.stderr?.toString() || error.stack).split('\n').slice(0, 5).join('\n'));
   }
 }
 
-/* stylesheets balance: a rule dropped inside a block kills everything after it */
-for (const name of sheets) {
-  const text = readFileSync(name, 'utf8');
+reference('index.html', '/favicon.ico');
+for (const file of scripts) {
+  const code = read(file);
+  checkScript(file, code);
+  // Include lazy imports and assets resolved relative to the script.
+  for (const [, ref] of code.matchAll(/\b(?:import|new URL)\(\s*['"]((?:\.\/|assets\/)[^'"]+)['"]/g)) {
+    reference(file, ref);
+  }
+}
+for (const file of sheets) {
+  const css = read(file).replace(/\/\*[\s\S]*?\*\//g, '');
   let depth = 0;
-  let broke = false;
-  for (const character of text) {
-    if (character === '{') depth += 1;
-    if (character === '}') depth -= 1;
-    if (depth < 0) { broke = true; break; }
+  for (const brace of css.match(/[{}]/g) || []) {
+    depth += brace === '{' ? 1 : -1;
+    if (depth < 0) break;
   }
-  if (broke || depth !== 0) fail(`${name}: braces do not balance (ends at depth ${depth})`);
+  if (depth) problems.add(file + ' has unbalanced braces');
+  for (const [, ref] of css.matchAll(/url\(\s*['"]?([^'"\s)]+)['"]?\s*\)/g)) reference(file, ref);
+}
+for (const file of pages) {
+  const html = read(file);
+  references.add(file);
+  const meta = Object.fromEntries(Array.from(
+    html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]*)"/g),
+    ([, key, content]) => [key, content.trim()]
+  ));
+  const description = meta.description;
+  if (!description || description !== meta['og:description'] || description !== meta['twitter:description']) {
+    problems.add(file + ' needs matching page and social descriptions');
+  } else if (descriptions.has(description)) {
+    problems.add(file + ' repeats the description of ' + descriptions.get(description));
+  } else {
+    descriptions.set(description, file);
+  }
+  if (meta['og:url'] !== site + (file === 'index.html' ? '' : file)) {
+    problems.add(file + ' needs its own absolute og:url');
+  }
+  for (const name of ['og:image', 'twitter:image']) {
+    const image = meta[name];
+    if (!image?.startsWith(site)) problems.add(file + ' needs an absolute ' + name + ' URL');
+    else reference(file, new URL(image).pathname);
+  }
+  for (const [, ref] of html.matchAll(/\s(?:href|src)=["']([^"']+)["']/gi)) reference(file, ref);
+  for (const [, code] of html.matchAll(/<script>([\s\S]*?)<\/script>/gi)) checkScript(file, code);
 }
 
-/* every local link and asset exists */
-const localPath = (page, ref) => {
-  const clean = ref.split('#')[0].split('?')[0];
-  if (!clean || clean.startsWith('http') || clean.startsWith('//') || clean.startsWith('mailto:')) return null;
-  /* ../ resolved the way the browser does it, so a page inside version-<id>/
-     can reach the shared files and the check still knows where that lands */
-  const folder = page.includes('/') ? page.slice(0, page.indexOf('/')) + '/' : '';
-  const parts = [];
-  for (const piece of (clean.startsWith('/') ? clean.slice(1) : folder + clean).split('/')) {
-    if (piece === '..') parts.pop();
-    else if (piece && piece !== '.') parts.push(piece);
-  }
-  return parts.join('/') || 'index.html';
-};
-
-const referenced = new Map(); /* path -> the page that wants it */
-
-for (const page of pages) {
-  const html = readFileSync(page, 'utf8');
-  for (const match of html.matchAll(/(?<![-\w])(?:href|src)="([^"]+)"/g)) {
-    const path = localPath(page, match[1]);
-    if (!path || path === '404.html') continue;
-    if (!referenced.has(path)) referenced.set(path, page);
-    const onDisk = path || 'index.html';
-    if (!existsSync(onDisk)) fail(`${page}: points at ${path}, which is not in the repo`);
-  }
+// Computed paths can evade this scan, so report unused media for review only.
+const linked = new Set(Array.from(references, ref => decodeURIComponent(ref.split('?')[0])));
+for (const name of readdirSync('assets', { recursive: true })) {
+  const file = 'assets/' + name.replaceAll('\\', '/');
+  if (file.startsWith('assets/dumps/') || !/\.(?:avif|gif|ico|jpe?g|mp3|png|svg|webp|woff2)$/i.test(file)) continue;
+  if (!linked.has(file)) console.warn('No static reference found for ' + file);
 }
-
-/* the live site is what the repo says */
-const stripCr = (text) => text.replace(/\r/g, '');
-const get = async (url) => {
-  const response = await fetch(url, { redirect: 'follow' });
-  return response;
-};
 
 if (base) {
-  for (const page of pages) {
-    const url = `${base}/${page}`;
-    const response = await get(url).catch(() => null);
-    if (!response || !response.ok) {
-      fail(`${url}: ${response ? response.status : 'did not respond'}`);
-      continue;
-    }
-    const html = await response.text();
-    for (const match of html.matchAll(/(?<![-\w])(?:href|src)="([^"]+)"/g)) {
-      const path = localPath(page, match[1]);
-      if (!path) continue;
-      const assetUrl = `${base}/${path}`;
-      const asset = await get(assetUrl).catch(() => null);
-      if (!asset || !asset.ok) {
-        fail(`${page}: ${path} deployed as ${asset ? asset.status : 'unreachable'}`);
-        continue;
+  // Fetch each versioned URL once, even when every archive shares the same CSS.
+  for (const ref of references) {
+    const file = decodeURIComponent(ref.split('?')[0]);
+    const url = base + '/' + ref;
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
+      if (!response.ok) problems.add(url + ' returned ' + response.status);
+      if (response.ok && /\.(?:html|m?js|css)$/.test(file)) {
+        const deployed = (await response.text()).replace(/\r/g, '');
+        if (deployed !== read(file)) problems.add(url + ' differs from the local copy');
+      } else {
+        await response.body?.cancel();
       }
-      /* a script or stylesheet whose bytes differ from the repo is a stale copy */
-      if (/\.(js|css)$/.test(path) && existsSync(path)) {
-        const deployed = stripCr(await asset.text());
-        const local = stripCr(readFileSync(path, 'utf8'));
-        if (deployed !== local) fail(`${path}: deployed copy is not the one in the repo (bump its ?v=)`);
-      }
+    } catch (error) {
+      problems.add(url + ' failed: ' + error.message);
     }
-  }
-
-  for (const name of ['robots.txt', 'sitemap.xml']) {
-    const response = await get(`${base}/${name}`).catch(() => null);
-    if (!response || !response.ok) fail(`${base}/${name}: ${response ? response.status : 'unreachable'}`);
   }
 }
 
-/* report */
-if (problems.length) {
-  console.log(`${problems.length} problem${problems.length === 1 ? '' : 's'}:`);
-  for (const problem of problems) console.log('  · ' + problem);
+if (problems.size) {
+  for (const problem of problems) console.error(problem);
+  process.exitCode = Math.min(problems.size, 99);
 } else {
-  const scope = base ? `local and ${base}` : 'local';
-  console.log(`checked ${pages.length} pages, ${scripts.length} scripts, ${sheets.length} stylesheets (${scope})`);
+  const scope = base ? 'local and ' + base : 'local';
+  console.log('checked ' + pages.length + ' pages, ' + scripts.length + ' scripts, ' + sheets.length + ' stylesheets (' + scope + ')');
 }
-process.exit(Math.min(problems.length, 99));

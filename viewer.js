@@ -13,7 +13,6 @@
   const list = $('#categories');
   const code = $('#code');
   const search = $('#search');
-  const lede = $('#lede');
 
   const state = { categories: [], forms: [], numbers: [], total: 0, text: [], lines: [], cards: [], code: null, shown: 0, emptyNode: null };
 
@@ -40,14 +39,14 @@
     return String(value);
   };
 
-  /* build, how much of it, and when it was taken: every page fills the same
-     three slots in the top bar, in that order */
+  // Keep the build details below the page title on every screen size.
   const describe = (data, entries) => {
     const parts = [];
     const version = data['Roblox Version'] || data.version || data.Version;
     if (version) parts.push(version);
-    if (entries) parts.push(entries.toLocaleString() + (data['Total Offsets'] ? ' offsets' : ' entries'));
-    else if (data['Total Offsets']) parts.push(data['Total Offsets'] + ' offsets');
+    const unit = isOffsets ? ' offsets' : label === 'fflags' ? ' flags' : ' entries';
+    if (entries) parts.push(entries.toLocaleString() + unit);
+    else if (data['Total Offsets']) parts.push(data['Total Offsets'] + unit);
     if (data['Dumped At']) parts.push('dumped ' + data['Dumped At']);
     return { version, parts };
   };
@@ -217,6 +216,7 @@
   const rowNode = (entry) => {
     const row = el('div', 'row');
     const name = el('span', 'row__name', entry.name);
+    name.title = entry.name;
     const value = el('button', 'row__val', entry.value);
     value.type = 'button';
     value.title = 'Copy ' + entry.value;
@@ -272,7 +272,7 @@
     jumpNav = el('nav', 'jump');
     jumpNav.id = 'jump';
     jumpNav.setAttribute('aria-label', 'Jump to a category');
-    list.parentNode.insertBefore(jumpNav, list);
+    list.parentNode.insertBefore(jumpNav, document.querySelector('.table-head') || list);
     return jumpNav;
   };
 
@@ -329,7 +329,7 @@
     const card = el('section', 'cat');
     const head = el('div', 'cat__head');
     const count = el('span', 'cat__n', String(category.entries.length));
-    head.append(el('span', 'cat__name', category.name), count);
+    head.append(el('h2', 'cat__name', category.name), count);
     const rows = el('div', 'rows');
     card.append(head, rows);
     card.countNode = count;
@@ -717,7 +717,7 @@
       box.dispatchEvent(new Event('change'));
     });
     wrap.title = 'Show the *Rva metadata rows (vtable, descriptor and getter addresses)';
-    wrap.append(box, document.createTextNode('show rva rows'));
+    wrap.append(box, document.createTextNode('RVA rows'));
     toolbar.append(wrap);
     rvaToggle = wrap;
   };
@@ -733,7 +733,6 @@
 
     if (info.version) {
       document.title = label + ' · ' + info.version;
-      if (lede) lede.textContent = 'Live values from ' + info.version + ', by heliynn <3';
     }
 
     updateCounter(data, parsed.total);

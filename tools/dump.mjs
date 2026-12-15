@@ -114,13 +114,6 @@ const textTemplate = read('tools/version/text.html');
 
 const fill = (template, tokens) => template.replace(/%%[A-Z0-9_]+%%/g, (name) => (name in tokens ? tokens[name] : name));
 
-const LEDE = {
-  json: 'The whole dump as json, every field as the dumper wrote it.',
-  txt: 'Plain text dump straight from the dumper.',
-  cs: 'C# class straight from the dumper.',
-  hpp: 'C++ header straight from the dumper.'
-};
-
 const nav = (family) => ['offsets', 'fflags', 'types', 'struct']
   .map((name) => {
     const isFamily = name === family;
@@ -146,20 +139,18 @@ const chips = (family, format, hasPage) => {
   return parts.join('\n        ');
 };
 
-const stampLine = (family) => '    <p class="status">'
-  + '<strong>' + esc(versionLabel) + '</strong> · dumped ' + esc(dumped)
-  + ' · <a href="../' + family + '.html">newest build</a>'
-  + ' · <a href="../versions.html">all builds</a></p>';
+const stampLine = (family) => '<p class="archive-note">archived build · '
+  + '<a href="../' + family + '.html">newest build</a></p>';
 
 const upper = (word) => word.charAt(0).toUpperCase() + word.slice(1);
 
 const tablePage = (family) => fill(tableTemplate, {
   ...stamps,
   '%%BASE%%': '../',
+  '%%PAGE_PATH%%': esc(versionLabel + '/' + family + '.html'),
   '%%TITLE%%': esc(family + ' · ' + versionLabel + ' · heliynn'),
   '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', kept for looking up old values.'),
   '%%H1%%': family,
-  '%%LEDE%%': 'Live values from ' + esc(versionLabel) + ', by heliynn <3',
   '%%SOURCE%%': family + '.json',
   '%%DATA_TITLE%%': family,
   '%%SEARCH%%': 'search category or name…',
@@ -171,10 +162,10 @@ const tablePage = (family) => fill(tableTemplate, {
 const textPage = (family, format) => fill(textTemplate, {
   ...stamps,
   '%%BASE%%': '../',
+  '%%PAGE_PATH%%': esc(versionLabel + '/' + family + '-' + format + '.html'),
   '%%TITLE%%': esc(family + '.' + format + ' · ' + versionLabel + ' · heliynn'),
   '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', as ' + format + '.'),
   '%%H1%%': family + '.' + format,
-  '%%LEDE%%': LEDE[format],
   '%%SOURCE%%': family + '.' + format,
   '%%DATA_TITLE%%': family + '.' + format,
   '%%BUILD%%': esc(versionLabel),

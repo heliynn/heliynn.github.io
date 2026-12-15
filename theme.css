@@ -1,82 +1,394 @@
-/* Seasonal theme.
-
-   Everything seasonal hangs off html[data-theme="xmas"], which theme.js turns
-   on from the snowflake button, the t key, localStorage or ?theme=xmas.
-   Delete this file and theme.js and the site is exactly what it was before:
-   no colours left behind, no markup to unpick. */
-
-html[data-theme="xmas"] {
-  --red: #e6b45c;
-  --red-soft: #f0cd8d;
-  --red-deep: #46301a;
-  /* the dump pages call their accent by its own name */
-  --accent: #e6b45c;
-  /* the dump pages' button hover would otherwise stay red under a gold accent */
-  --red-line: rgba(230, 180, 92, .45);
-  --red-wash: linear-gradient(110deg, rgba(230, 180, 92, .16), rgba(230, 180, 92, .03));
+/* Shared type and backdrop for the home page, error page and archives. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('assets/fonts/bricolage-grotesque-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* the switch: one glyph in the corner, the same weight as the page's own
-   controls, so it reads as part of the page rather than a settings chip */
-.season {
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('assets/fonts/bricolage-grotesque-500.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('assets/fonts/jetbrains-mono-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('assets/fonts/jetbrains-mono-500.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+/* The page fades in place so the halftone stays on the same grid. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root) { animation-duration: .2s; }
+}
+
+html[data-still]::view-transition-group(root),
+html[data-still]::view-transition-new(root) { animation: none; }
+html[data-still]::view-transition-old(root) { display: none; }
+
+/* The base is the same brown as the profile. Each season changes its light and ink. */
+:root {
+  color-scheme: dark;
+  --mocha: #5a524a;
+  --canvas: #382a23;
+  --dots: #fff9ef;
+  --accent: #f1d3b2;
+  --ink: #fff7ec;
+  --ink-soft: #f9ede1;
+  --muted: #c4b5a6;
+  --line: rgb(255 241 216 / 15%);
+  --surface: color-mix(in srgb, var(--canvas) 75%, #17100e);
+  --accent-line: color-mix(in srgb, var(--accent) 48%, transparent);
+  --accent-wash: color-mix(in srgb, var(--accent) 10%, transparent);
+  --serif: Georgia, 'Times New Roman', serif;
+  --symbols: 'Segoe UI Symbol', 'Apple Symbols', sans-serif;
+  --display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="spring"] {
+  --canvas: #392b30;
+  --dots: #ffe8e7;
+  --accent: #ffbdca;
+  --ink: #fff2f1;
+  --ink-soft: #ecd8da;
+  --muted: #cdb5b8;
+  --bough: url('assets/seasons/spring.webp');
+  --drift: url('assets/seasons/petals.webp');
+  --wind: 128px;
+  --speed: 27s;
+}
+
+[data-theme="summer"] {
+  --canvas: #293027;
+  --dots: #fff6c7;
+  --accent: #eed681;
+  --ink: #fff8e1;
+  --ink-soft: #e3e3c8;
+  --muted: #c0c2a9;
+  --bough: url('assets/seasons/summer.webp');
+  --drift: url('assets/seasons/fireflies.webp');
+  --speed: 68s;
+  --direction: reverse;
+  --wind: -80px;
+}
+
+[data-theme="autumn"] {
+  --canvas: #39291f;
+  --dots: #ffe3bd;
+  --accent: #f7b078;
+  --ink: #fff2df;
+  --ink-soft: #efdbc6;
+  --muted: #d3b99e;
+  --bough: url('assets/seasons/autumn.webp');
+  --drift: url('assets/seasons/leaves.webp');
+  --speed: 32s;
+  --wind: 84px;
+}
+
+[data-theme="halloween"] {
+  --canvas: #28212c;
+  --dots: #ffcf9e;
+  --accent: #ffb365;
+  --ink: #fff0de;
+  --ink-soft: #e6d5d2;
+  --muted: #c4b4bf;
+  --bough: url('assets/seasons/halloween.webp');
+  --drift: url('assets/seasons/embers.webp');
+  --speed: 38s;
+  --direction: reverse;
+}
+
+[data-theme="rain"] {
+  --canvas: #242d36;
+  --dots: #deedf9;
+  --accent: #b4d7df;
+  --ink: #f3f4f2;
+  --ink-soft: #d7e1e6;
+  --muted: #b0c2cd;
+  --bough: url('assets/seasons/rain.webp');
+  --drift: url('assets/seasons/rainfall.webp');
+  --speed: 1.9s;
+  --wind: 0px;
+}
+
+[data-theme="winter"] {
+  --canvas: #30303b;
+  --dots: #e9f2ff;
+  --accent: #c4daf5;
+  --ink: #fcf9ff;
+  --ink-soft: #dedfea;
+  --muted: #c2c2d6;
+  --bough: url('assets/seasons/winter.webp');
+  --drift: url('assets/seasons/snow.webp');
+  --speed: 22s;
+}
+
+[data-theme="xmas"] {
+  --canvas: #223630;
+  --dots: #fff8dc;
+  --accent: #f9d294;
+  --ink: #fff7ec;
+  --ink-soft: #efdeca;
+  --muted: #d4bda7;
+  --corner: url('assets/seasons/stars.webp');
+  --drift: url('assets/seasons/snow.webp');
+  --speed: 36s;
+}
+
+[data-theme="valentine"] {
+  --canvas: #442931;
+  --dots: #ffe3e0;
+  --accent: #f5c3bb;
+  --ink-soft: #ffe8e6;
+  --muted: #d7baba;
+  --corner: url('assets/seasons/valentine.webp');
+}
+
+[data-theme="july4"] {
+  --canvas: #232b3b;
+  --dots: #f8f0de;
+  --accent: #f2c0a7;
+  --ink-soft: #f4e8db;
+  --muted: #c9c3c3;
+  --corner: url('assets/seasons/july4.webp');
+}
+
+[data-theme="july14"] {
+  --canvas: #313142;
+  --dots: #f4f6ff;
+  --accent: #c8d8f5;
+  --ink-soft: #e6e6f3;
+  --muted: #c1c3d9;
+  --corner: url('assets/seasons/july14.webp');
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 400 1rem/1.5 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font: inherit; cursor: pointer; }
+:where(:focus-visible) { outline: 2px solid var(--accent); }
+::selection { background: var(--accent); color: var(--canvas); }
+[hidden] { display: none !important; }
+
+.skip {
   position: fixed;
-  left: 14px;
-  bottom: 14px;
+  left: 12px;
+  padding: 8px 12px;
+  background: var(--surface);
+  transform: translateY(-160%);
+}
+.skip:focus { transform: none; }
+
+body, .backdrop { background-color: var(--canvas); }
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  background-image: radial-gradient(ellipse farthest-corner at center,
+    color-mix(in srgb, var(--canvas) 79%, #241814),
+    color-mix(in srgb, var(--mocha) 28%, var(--canvas)) 58%,
+    color-mix(in srgb, var(--mocha) 65%, var(--canvas)) 110%);
+}
+
+.backdrop canvas, .backdrop::after, .weather, .weather::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.backdrop canvas { opacity: .76; }
+@media (max-aspect-ratio: 4/5) {
+  .backdrop canvas { opacity: .69; }
+}
+.backdrop::after {
+  content: '';
+  background: url('assets/grain.webp') center / 160px;
+  opacity: .16;
+  mix-blend-mode: soft-light;
+}
+
+/* The dots stay behind the links even if scripts or graphics are unavailable. */
+.backdrop:not(:has(canvas))::before {
+  content: '';
+  position: absolute;
+  inset: -35vmax;
+  background: radial-gradient(circle, var(--dots) 2.4px, transparent 3px) 0 0 / 10px 10px;
+  opacity: .52;
+  transform: rotate(-19deg);
+  mask-image: radial-gradient(ellipse 36vw 42vh at center, transparent 39%, black 104%);
+}
+
+/* Branches grow in from the left. The holiday drawings hang from the right. */
+.weather {
+  z-index: 1;
+  background:
+    var(--corner, none) top right / min(32vw, 62vh, 540px) auto no-repeat,
+    var(--bough, none) top left / min(45vw, 80vh, 730px) auto no-repeat;
+}
+:root:is([data-theme="xmas"], [data-theme="valentine"], [data-theme^="july"]) .backdrop canvas {
+  mask-image: radial-gradient(ellipse min(39vw, 74vh, 650px) min(36vh, 26vw, 340px) at top right, #0001 26%, black);
+}
+:root:is([data-theme="spring"], [data-theme="summer"], [data-theme="autumn"], [data-theme="halloween"], [data-theme="rain"], [data-theme="winter"]) .backdrop canvas {
+  mask-image: radial-gradient(ellipse min(49vw, 91vh, 780px) min(34vh, 21vw, 320px) at top left, #0002 22%, black);
+}
+.weather::before {
+  content: '';
+  background-image: var(--drift, none);
+  background-size: 512px 512px;
+  opacity: .55;
+  mask-image: radial-gradient(ellipse 50% 40% at center, transparent 48%, black 100%);
+  animation: drift var(--speed, 0s) linear infinite var(--direction, normal);
+}
+:is([data-theme="mocha"], [data-theme="valentine"], [data-theme^="july"]) .weather::before {
+  content: none;
+}
+@keyframes drift {
+  0% { background-position: 0 0; }
+  50% { background-position: var(--wind, 48px) 256px; }
+  100% { background-position: 0 512px; }
+}
+
+@media (max-width: 780px) {
+  .weather { background-size: min(63vw, 49vh) auto, min(81vw, 67vh) auto; }
+  :root:is([data-theme="xmas"], [data-theme="valentine"], [data-theme^="july"]) .backdrop canvas {
+    mask-image: radial-gradient(ellipse min(78vw, 62vh) min(47vw, 33vh) at top right, #0001 42%, black);
+  }
+  :root:is([data-theme="spring"], [data-theme="summer"], [data-theme="autumn"], [data-theme="halloween"], [data-theme="rain"], [data-theme="winter"]) .backdrop canvas {
+    mask-image: radial-gradient(ellipse min(90vw, 78vh) min(37vw, 32vh) at top left, #0001 35%, black);
+  }
+  .weather::before { mask-image: linear-gradient(black, transparent 32% 68%, black); }
+}
+@media (max-height: 520px) {
+  .weather { background-size: min(37vw, 35vh) auto, min(43vw, 48vh) auto; }
+}
+
+/* The reading area on interior pages needs a quieter background. */
+body[data-kind] .backdrop { z-index: 0; }
+body[data-kind] .backdrop canvas { opacity: .22; }
+body[data-kind] .backdrop::before { opacity: .12; }
+body[data-kind] .weather { opacity: .5; }
+
+/* Interior pages move the theme picker into the header. */
+.season,
+.season-picker {
+  position: fixed;
+  left: max(14px, env(safe-area-inset-left));
+  bottom: max(14px, env(safe-area-inset-bottom));
   z-index: 30;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.season {
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
-  padding: 0;
-  border: 1px solid var(--line);
   border-radius: 50%;
-  background: rgba(12, 12, 14, .55);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  color: var(--muted);
-  cursor: pointer;
-  transition: color .2s var(--ease, ease), border-color .2s var(--ease, ease), background .2s var(--ease, ease);
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+  border-color: var(--accent-line);
+  transition: background-color .2s, border-color .2s;
 }
 
-.season img {
+.season:hover,
+.season[aria-expanded="true"] { border-color: var(--accent); background-color: var(--mocha); }
+.season:active { border-color: var(--ink); }
+
+.season svg,
+.season-picker svg {
   display: block;
-  width: 18px;
-  height: 18px;
-  /* at rest it is a quiet grey mark; turning it on gives the picture back its
-     own colours, which are the only cold ones on the page */
-  filter: grayscale(1) brightness(1.7);
-  opacity: .55;
-  transition: opacity .2s var(--ease, ease), filter .2s var(--ease, ease);
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.season:hover img { opacity: .85; }
-
-.season[aria-pressed="true"] img {
-  filter: none;
-  opacity: 1;
+.season-picker {
+  bottom: calc(max(14px, env(safe-area-inset-bottom)) + 45px);
+  width: min(228px, 100vw - 28px);
+  max-height: calc(100vh - 76px);
+  max-height: calc(100dvh - max(14px, env(safe-area-inset-bottom)) - 62px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 6px;
+  border-radius: 7px;
+  font: 400 .86rem/1.4 var(--display);
+  box-shadow: 0 8px 32px rgb(18 13 10 / 28%);
 }
 
-.season:hover {
-  color: var(--ink);
-  border-color: rgba(255, 255, 255, .26);
+.season-picker button,
+.season-picker label {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 36px;
+  font: inherit;
+  color: var(--ink-soft);
+  background: none;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
 }
 
-.season:focus-visible {
-  outline: 2px solid rgba(255, 255, 255, .5);
-  outline-offset: 3px;
-  color: var(--ink);
+.season-picker button:hover,
+.season-picker label:hover { background-color: rgb(255 255 255 / 6%); }
+.season-picker button:active { background-color: var(--accent-wash); }
+.season-picker button:focus-visible { outline: 1px solid var(--accent); outline-offset: -1px; }
+.season-picker button[aria-pressed="true"] { background-color: var(--accent-wash); color: var(--accent); }
+.season-picker button[aria-pressed="true"]::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; margin-left: auto; }
+.season-picker span { color: var(--muted); font-size: .75rem; }
+.season-picker button:first-child { margin-bottom: 5px; }
+.season-picker label { margin-top: 5px; border-top: 1px solid var(--line); border-radius: 0; padding-top: 11px; }
+.season-picker input { margin: 0 1px; width: 15px; height: 15px; accent-color: var(--accent); cursor: inherit; }
+
+@media (pointer: coarse) {
+  .season-picker button, .season-picker label { min-height: 44px; }
+  .season::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; }
 }
 
-.season[aria-pressed="true"] {
-  color: var(--red);
-  border-color: rgba(230, 180, 92, .5);
-  background: rgba(24, 20, 12, .6);
-}
-
-/* The tree stands in the middle of the page, behind everything. It is a text
-   drawing in several colours, so it is one pre a colour stacked on the same
-   grid: the box is given its size in its own characters and line heights,
-   because every layer has to land on the same cell. */
+/* Each colour layer shares the tree's 127 by 100 character grid. */
 .xmas-tree {
   position: fixed;
   left: 50%;
@@ -84,20 +396,16 @@ html[data-theme="xmas"] {
   z-index: 0;
   width: 127ch;
   height: 102em;
-  /* a monospace stack of its own, and not --mono alone: the home page has no
-     mono declared, and the display face sheared the character grid */
-  font-family: var(--mono, ui-monospace), SFMono-Regular, Menlo, Consolas, monospace;
-  /* 100 lines and 127 characters, so it is sized against both edges: whichever
-     runs out first sets the size, and the star is never cut off */
+  font-family: var(--mono);
   font-size: clamp(2px, min(.62vh, .82vw), 7px);
   line-height: 1.02;
   transform: translateX(-50%);
   pointer-events: none;
   opacity: 0;
-  transition: opacity .5s var(--ease, ease);
+  transition: opacity .5s;
 }
 
-html[data-theme="xmas"] .xmas-tree { opacity: .5; }
+html[data-theme="xmas"] .xmas-tree { opacity: .16; }
 
 .xmas-tree__art {
   position: absolute;
@@ -109,31 +417,37 @@ html[data-theme="xmas"] .xmas-tree { opacity: .5; }
   white-space: pre;
 }
 
+/* Shared by the landing page and the Offsets heading. */
+.wordmark span { display: inline-block; transform-origin: 50% 83%; }
+.arriving .wordmark span { animation: arrive .82s cubic-bezier(.22,.64,.28,1) backwards; }
+.wordmark span:nth-child(2) { animation-delay: 65ms; }
+.wordmark span:nth-child(3) { animation-delay: 130ms; }
+.wordmark span:nth-child(4) { animation-delay: 195ms; }
+.wordmark span:nth-child(5) { animation-delay: 260ms; }
+.wordmark span:nth-child(6) { animation-delay: 325ms; }
+.wordmark span:nth-child(7) { animation-delay: 390ms; }
 
-/* the hat sits on the mascot's head. theme.js gives it a left, top and width
-   from the mascot's box, so it stays put while the cat is dragged around */
-.mascot__hat {
-  position: fixed;
-  z-index: 21;
-  width: 0;
-  pointer-events: none;
-  opacity: 0;
-  transform: rotate(var(--hat-tilt, -12deg));
-  transform-origin: 50% 90%;
-  transition: opacity .35s var(--ease, ease);
+@keyframes arrive {
+  from { transform: translateY(.56em) rotate(-14deg) scale(.45); opacity: 0; }
+  46% { transform: translateY(-.16em) rotate(5deg) scale(1.1); opacity: 1; }
+  69% { transform: translateY(.05em) scale(1.03,.91); }
+  86% { transform: translateY(-.03em) scale(.99,1.04); }
 }
+@keyframes settle {
+  from { opacity: 0; transform: translateY(18px); }
+  72% { transform: translateY(-3px); }
+}
+@keyframes twinkle {
+  0%, 100% { transform: scale(.78) rotate(-18deg); opacity: .75; }
+  44% { transform: scale(1.25) rotate(13deg); opacity: 1; }
+}
+@keyframes turn { to { transform: rotate(1turn); } }
 
-html[data-theme="xmas"] .mascot__hat { opacity: 1; }
-
-.mascot__hat svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .45));
+html[data-still] *, html[data-still] *::before, html[data-still] *::after {
+  animation: none !important;
+  transition: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .season,
-  .xmas-tree,
-  .mascot__hat { transition: none; }
+  html:not([data-theme]) * { animation: none !important; }
 }

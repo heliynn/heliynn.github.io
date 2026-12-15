@@ -3,179 +3,147 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>dumps · heliynn</title>
-  <meta name="description" content="Everything dumped from the client: offsets, fast flags, types and structs." />
-  <meta name="theme-color" content="#0a0a0c" />
+  <title>docs · servyy</title>
+  <meta name="description" content="Browse offsets, fast flags, types and structs, or read the auto update guide." />
+  <meta name="theme-color" content="#382a23" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="dumps · heliynn" />
-  <meta property="og:description" content="Everything dumped from the client: offsets, fast flags, types and structs." />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="dumps · heliynn" />
-  <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=18" />
-  <link rel="stylesheet" href="theme.css?v=14" />
+  <meta property="og:url" content="https://heliynn.github.io/dumps.html" />
+  <meta property="og:title" content="docs · servyy" />
+  <meta property="og:description" content="Browse offsets, fast flags, types and structs, or read the auto update guide." />
+  <meta property="og:site_name" content="servyy" />
+  <meta property="og:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="docs · servyy" />
+  <meta name="twitter:description" content="Browse offsets, fast flags, types and structs, or read the auto update guide." />
+  <meta name="twitter:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta name="twitter:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <link rel="icon" href="assets/favicon.png?v=2" sizes="180x180" type="image/png" />
+  <link rel="icon" href="assets/star.svg" sizes="any" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <link rel="stylesheet" href="offsets.css?v=23" />
+  <link rel="stylesheet" href="theme.css?v=17" />
 </head>
 <body data-kind="index" data-title="dumps">
   <div class="backdrop" aria-hidden="true"></div>
 
+  <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="top">
-      <a class="back" href="index.html">← servyy</a>
+      <a class="back" href="index.html"><span aria-hidden="true">✦</span> servyy</a>
       <nav class="top__tools" aria-label="Tools">
-        <a href="dumps.html" aria-current="page">dumps</a>
+        <a href="dumps.html" aria-current="page">docs</a>
         <a href="diff.html">diff</a>
         <a href="versions.html">versions</a>
-        <a href="auto.html">auto</a>
+        <a href="auto.html">auto update</a>
       </nav>
       <div class="find" role="search">
-        <span class="find__mark" aria-hidden="true">⌕</span>
-        <input class="find__field" id="search" type="search" placeholder="search every dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
+        <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
         <button class="find__scope" type="button" aria-pressed="false" hidden>all dumps</button>
         <kbd class="find__key">/</kbd>
         <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
-      <span class="top__meta" id="meta">loading…</span>
+    </div>
+    <div class="toolbar">
+      <nav class="toolbar__sets" aria-label="Reference">
+        <a href="offsets.html">offsets</a>
+        <a href="fflags.html">fflags</a>
+        <a href="types.html">types</a>
+        <a href="struct.html">struct</a>
+      </nav>
     </div>
   </header>
 
-  <main class="page hub">
+  <main id="main" class="page hub">
     <section class="head">
-      <h1>dumps</h1>
-      <p class="lede" id="lede">Everything the dumper pulled out of the client. Search it on a page here, or take the file and grep it yourself.</p>
+      <h1>docs</h1>
+      <p class="lede">Open a table to browse the current build. For an older build, go to <a href="versions.html">versions</a>.</p>
       <p class="hub__stamp">
-        <span class="hub__stamp-key">build</span>
-        <span class="hub__stamp-val">version-70bb79661b974de9</span>
-        <span class="hub__stamp-key">dumper</span>
-        <span class="hub__stamp-val">2.5.1</span>
-        <span class="hub__stamp-key">dumped</span>
-        <span class="hub__stamp-val">21:25 08/12/2026</span>
+        <span>build <span class="hub__stamp-val">version-70bb79661b974de9</span></span>
+        <span>dumper <span class="hub__stamp-val">2.5.1</span></span>
+        <span>dumped <span class="hub__stamp-val">21:25 08/12/2026</span></span>
       </p>
     </section>
 
     <section class="hub__group" aria-labelledby="hub-offsets">
-      <h2 class="hub__title" id="hub-offsets">offsets</h2>
-      <p class="hub__note">Every value the dumper read, filed under the class it came from.</p>
-      <p class="hub__sample"><span class="hub__sample-name">AnimationTrack::Animation</span> <span class="hub__sample-eq">=</span> <span class="hub__sample-hex">0xa0</span></p>
+      <h2 class="hub__title" id="hub-offsets">reference</h2>
       <ul class="hub__list">
         <li>
           <a class="hub__row" href="offsets.html">
             <span class="hub__name">offsets</span>
-            <span class="hub__what">the whole table, filtered as you type</span>
+            <span class="hub__what">Browse by class or search for a name.</span>
           </a>
         </li>
         <li>
-          <a class="hub__row" href="offsets-hpp.html">
-            <span class="hub__name">offsets.hpp</span>
-            <span class="hub__what">the same values as a C++ header, namespaces included</span>
+          <a class="hub__row" href="fflags.html" id="hub-fflags">
+            <span class="hub__name">fast flags</span>
+            <span class="hub__what">Browse flags by category.</span>
           </a>
         </li>
         <li>
-          <a class="hub__row" href="offsets-cs.html">
-            <span class="hub__name">offsets.cs</span>
-            <span class="hub__what">the same values as a C# class</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub__row" href="offsets-txt.html">
-            <span class="hub__name">offsets.txt</span>
-            <span class="hub__what">one name and one hex value per line, easy to diff</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="hub__group" aria-labelledby="hub-fflags">
-      <h2 class="hub__title" id="hub-fflags">fast flags</h2>
-      <p class="hub__note">Engine flags and what they are set to. Search by name, or by category if you only remember roughly where it lives.</p>
-      <p class="hub__sample"><span class="hub__sample-name">AudioFocusService</span> <span class="hub__sample-eq">=</span> <span class="hub__sample-hex">0x8295588</span></p>
-      <ul class="hub__list">
-        <li>
-          <a class="hub__row" href="fflags.html">
-            <span class="hub__name">fflags</span>
-            <span class="hub__what">every flag and its value, sorted by category</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub__row" href="fflags-hpp.html">
-            <span class="hub__name">FFlags.hpp</span>
-            <span class="hub__what">the flags as a C++ header</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub__row" href="fflags-cs.html">
-            <span class="hub__name">FFlags.cs</span>
-            <span class="hub__what">the flags as a C# class</span>
-          </a>
-        </li>
-        <li>
-          <a class="hub__row" href="fflags-txt.html">
-            <span class="hub__name">FFlags.txt</span>
-            <span class="hub__what">the flags as plain text</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="hub__group" aria-labelledby="hub-types">
-      <h2 class="hub__title" id="hub-types">types and structs</h2>
-      <p class="hub__note">The types the dumper found in the binary, with their fields in the order they sit in memory.</p>
-      <p class="hub__sample"><span class="hub__sample-name">AnimationTrack.Looped</span> <span class="hub__sample-eq">=</span> <span class="hub__sample-hex">0xcc</span></p>
-      <ul class="hub__list">
-        <li>
-          <a class="hub__row" href="types.html">
+          <a class="hub__row" href="types.html" id="hub-types">
             <span class="hub__name">types</span>
-            <span class="hub__what">each type and the fields it holds</span>
+            <span class="hub__what">See the fields listed under each type.</span>
           </a>
         </li>
         <li>
           <a class="hub__row" href="struct.html">
-            <span class="hub__name">Struct.hpp</span>
-            <span class="hub__what">the layouts as the dumper wrote them</span>
+            <span class="hub__name">struct.hpp</span>
+            <span class="hub__what">Read the C++ header.</span>
           </a>
         </li>
       </ul>
     </section>
 
     <section class="hub__group" aria-labelledby="hub-tools">
-      <h2 class="hub__title" id="hub-tools">tools</h2>
-      <p class="hub__note">For when you have two dumps and want to know what moved between them.</p>
+      <h2 class="hub__title" id="hub-tools">guides &amp; tools</h2>
       <ul class="hub__list">
+        <li>
+          <a class="hub__row" href="auto.html">
+            <span class="hub__name">auto update</span>
+            <span class="hub__what">How updates work and when the current files change.</span>
+          </a>
+        </li>
+        <li>
+          <a class="hub__row" href="versions.html">
+            <span class="hub__name">versions</span>
+            <span class="hub__what">Find an earlier build and its available formats.</span>
+          </a>
+        </li>
         <li>
           <a class="hub__row" href="diff.html">
             <span class="hub__name">diff</span>
-            <span class="hub__what">two dumps in, the values that moved between them, without leaving the tab</span>
+            <span class="hub__what">Compare two builds in your browser.</span>
           </a>
         </li>
       </ul>
     </section>
 
-    <p class="hub__raw">the raw json is here too, if you would rather parse it yourself: <a href="offsets.json" target="_blank" rel="noopener">offsets.json</a>, <a href="FFlags.json" target="_blank" rel="noopener">FFlags.json</a>, <a href="Types.json" target="_blank" rel="noopener">Types.json</a></p>
+    <section class="hub__group" aria-labelledby="hub-formats">
+      <h2 class="hub__title" id="hub-formats">file formats</h2>
+      <p class="hub__note">HTML opens the table. The other tabs show the file as plain text, JSON, a C++ header or a C# class.</p>
+      <ul class="hub__list">
+        <li class="hub__row">
+          <span class="hub__name">offsets</span>
+          <span class="formats"><a href="offsets-json.html">JSON</a><a href="offsets-hpp.html">HPP</a><a href="offsets-cs.html">CS</a><a href="offsets-txt.html">TXT</a></span>
+        </li>
+        <li class="hub__row">
+          <span class="hub__name">fast flags</span>
+          <span class="formats"><a href="fflags-json.html">JSON</a><a href="fflags-hpp.html">HPP</a><a href="fflags-cs.html">CS</a><a href="fflags-txt.html">TXT</a></span>
+        </li>
+        <li class="hub__row">
+          <span class="hub__name">raw JSON</span>
+          <span class="formats"><a href="offsets.json">offsets.json</a><a href="FFlags.json">FFlags.json</a><a href="Types.json">Types.json</a></span>
+        </li>
+      </ul>
+    </section>
   </main>
-  <script src="search.js?v=4"></script>
+  <script src="search.js?v=6"></script>
 
-  <script src="theme.js?v=24"></script>
-  <script src="backdrop.js?v=11"></script>
-  <script>
-    /* the count is read off the page itself, so it cannot drift from the list */
-    const meta = document.getElementById('meta');
-    const pages = document.querySelectorAll('a.hub__row').length;
-
-    /* build, page count and dump time: the slots the dump pages fill */
-    const stamp = (build) => {
-      meta.textContent = build
-        ? [build.version, pages + ' pages', 'dumped ' + build.dumped].join(' · ')
-        : pages + ' pages';
-      meta.title = meta.textContent;
-    };
-    stamp(null);
-
-    /* The stamp comes from the manifest. Older builds have their own page. */
-    fetch('assets/dumps/manifest.json')
-      .then((response) => (response.ok ? response.json() : null))
-      .then((manifest) => {
-        if (manifest && manifest.live) stamp(manifest.live);
-      })
-      .catch(() => { /* the pages above still work without it */ });
-  </script>
+  <script src="theme.js?v=27"></script>
+  <script src="backdrop.js?v=14"></script>
 </body>
 </html>

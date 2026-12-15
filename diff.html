@@ -5,52 +5,77 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>diff · heliynn</title>
   <meta name="description" content="Compare two dumps in the browser. Nothing is uploaded." />
-  <meta name="theme-color" content="#0a0a0c" />
-  <link rel="icon" href="assets/favicon.png?v=1" type="image/png" />
-  <link rel="stylesheet" href="offsets.css?v=18" />
-  <link rel="stylesheet" href="theme.css?v=14" />
+  <meta name="theme-color" content="#382a23" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://heliynn.github.io/diff.html" />
+  <meta property="og:title" content="diff · heliynn" />
+  <meta property="og:description" content="Compare two dumps in the browser. Nothing is uploaded." />
+  <meta property="og:site_name" content="servyy" />
+  <meta property="og:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="diff · heliynn" />
+  <meta name="twitter:description" content="Compare two dumps in the browser. Nothing is uploaded." />
+  <meta name="twitter:image" content="https://heliynn.github.io/assets/servyy-share.jpg" />
+  <meta name="twitter:image:alt" content="servyy in cream with stars on a brown halftone background" />
+  <link rel="icon" href="assets/favicon.png?v=2" sizes="180x180" type="image/png" />
+  <link rel="icon" href="assets/star.svg" sizes="any" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <link rel="stylesheet" href="offsets.css?v=23" />
+  <link rel="stylesheet" href="theme.css?v=17" />
 </head>
 <body data-kind="diff" data-title="diff">
   <div class="backdrop" aria-hidden="true"></div>
 
+  <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="top">
-      <a class="back" href="index.html">← servyy</a>
+      <a class="back" href="index.html"><span aria-hidden="true">✦</span> servyy</a>
       <nav class="top__tools" aria-label="Tools">
-        <a href="dumps.html">dumps</a>
+        <a href="dumps.html">docs</a>
         <a href="diff.html" aria-current="page">diff</a>
         <a href="versions.html">versions</a>
-        <a href="auto.html">auto</a>
+        <a href="auto.html">auto update</a>
       </nav>
       <div class="find" role="search">
-        <span class="find__mark" aria-hidden="true">⌕</span>
-        <input class="find__field" id="search" type="search" placeholder="search every dump…" autocomplete="off" spellcheck="false" aria-label="Search every dump" aria-controls="findList" aria-expanded="false" />
+        <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
+        <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
         <button class="find__scope" type="button" aria-pressed="false" hidden>all dumps</button>
         <kbd class="find__key">/</kbd>
         <div class="find__list" id="findList" role="listbox" aria-label="Search results" hidden></div>
       </div>
-      <span class="top__meta" id="meta">loading…</span>
+    </div>
+    <div class="toolbar">
+      <nav class="toolbar__sets" aria-label="Reference">
+        <a href="offsets.html">offsets</a>
+        <a href="fflags.html">fflags</a>
+        <a href="types.html">types</a>
+        <a href="struct.html">struct</a>
+      </nav>
     </div>
   </header>
 
-  <main class="page hub diff">
+  <main id="main" class="page hub diff">
     <section class="head">
-      <h1>diff</h1>
-      <p class="lede">Put the old dump on one side and the new one on the other. It tells you what moved, what showed up and what disappeared. Drop in a file or grab one of the builds below, and nothing leaves your browser.</p>
+      <h1>compare builds</h1>
+      <p class="lede">Choose two builds or drop a file on each side. Your files stay in this tab.</p>
+      <p class="build-meta" id="meta">loading…</p>
     </section>
 
     <section class="diff__sides" aria-label="The two dumps">
       <div class="diff__side" id="sideA">
         <div class="diff__side-head">
-          <span class="diff__tag">a</span>
+          <span class="diff__tag">older</span>
           <span class="diff__file" id="fileA">nothing loaded</span>
         </div>
         <div class="diff__actions">
           <label class="diff__pick">
             choose a file
-            <input class="diff__input" type="file" id="pickA" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
+            <input class="diff__input" type="file" id="pickA" aria-label="Choose an older file" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
           </label>
-          <select class="diff__from" id="fromA" aria-label="Load a dump from this site">
+          <select class="diff__from" id="fromA" aria-label="Choose the older build">
             <option value="">load from this site…</option>
           </select>
         </div>
@@ -58,15 +83,15 @@
 
       <div class="diff__side" id="sideB">
         <div class="diff__side-head">
-          <span class="diff__tag">b</span>
+          <span class="diff__tag">newer</span>
           <span class="diff__file" id="fileB">nothing loaded</span>
         </div>
         <div class="diff__actions">
           <label class="diff__pick">
             choose a file
-            <input class="diff__input" type="file" id="pickB" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
+            <input class="diff__input" type="file" id="pickB" aria-label="Choose a newer file" accept=".json,.txt,.hpp,.cs,.h,.lua,application/json,text/plain" />
           </label>
-          <select class="diff__from" id="fromB" aria-label="Load a dump from this site">
+          <select class="diff__from" id="fromB" aria-label="Choose the newer build">
             <option value="">load from this site…</option>
           </select>
         </div>
@@ -85,10 +110,10 @@
       <p class="diff__empty">This page needs JavaScript, since the diff happens in the browser.</p>
     </noscript>
   </main>
-  <script src="search.js?v=4"></script>
+  <script src="search.js?v=6"></script>
 
-  <script src="theme.js?v=24"></script>
-  <script src="backdrop.js?v=11"></script>
+  <script src="theme.js?v=27"></script>
+  <script src="backdrop.js?v=14"></script>
   <script src="diff.js?v=5"></script>
 </body>
 </html>
