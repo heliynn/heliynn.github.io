@@ -10,3 +10,6 @@
 
 # scratch pages from local work, not part of the site
 _notes/
+
+# Cloudflare Pages local state
+.wrangler/
