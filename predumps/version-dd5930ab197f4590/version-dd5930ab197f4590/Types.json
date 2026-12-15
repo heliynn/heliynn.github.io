@@ -672,7 +672,7 @@
       "Massless": "bool",
       "Primitive": "unsigned __int64",
       "Reflectance": "float",
-      "Shape": "unsigned __int64",
+      "Shape": "unsigned char",
       "Transparency": "float",
       "TypeDescriptorRva": "unsigned int",
       "VTableRva": "unsigned int"

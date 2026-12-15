@@ -681,7 +681,7 @@ namespace Offsets {
         inline constexpr uintptr_t Massless = 0x122;
         inline constexpr uintptr_t Primitive = 0x178;
         inline constexpr uintptr_t Reflectance = 0xF4;
-        inline constexpr uintptr_t Shape = 0x0;
+        inline constexpr uintptr_t Shape = 0x1C0;
         inline constexpr uintptr_t Transparency = 0x118;
         inline constexpr uintptr_t TypeDescriptorRva = 0x87F2E98;
         inline constexpr uintptr_t VTableRva = 0x7478260;
@@ -1999,7 +1999,7 @@ namespace Offsets {
         inline constexpr uintptr_t RequiresNeck = 0x1D6;
         inline constexpr uintptr_t RigType = 0x1B8;
         inline constexpr uintptr_t SeatPart = 0xF0;
-        inline constexpr uintptr_t Sit = 0x1D6;
+        inline constexpr uintptr_t Sit = 0x1D7;
         inline constexpr uintptr_t Strafe = 0x1D8;
         inline constexpr uintptr_t TargetPoint = 0x140;
         inline constexpr uintptr_t TypeDescriptorRva = 0x891E750;

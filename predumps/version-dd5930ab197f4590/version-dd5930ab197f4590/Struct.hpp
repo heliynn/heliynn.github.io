@@ -1278,7 +1278,6 @@ namespace Structs {
     }; // sizeof = 9b7b088
 
     struct BasePart {
-        unsigned __int64 Shape; // 0x0
         char pad_0[0xf4];
         float Reflectance; // 0xf4
         char pad_1[0x24];
@@ -1295,11 +1294,13 @@ namespace Structs {
         unsigned __int64 Primitive; // 0x178
         char pad_7[0x8];
         unsigned __int64 ClusterNode; // 0x180
-        char pad_8[0x74780e0];
+        char pad_8[0x40];
+        unsigned char Shape; // 0x1c0
+        char pad_9[0x74780a0];
         unsigned int VTableRva; // 0x7478260
-        char pad_9[0x12fc3c0];
+        char pad_10[0x12fc3c0];
         unsigned int BaseClassRva; // 0x8774620
-        char pad_10[0x7e878];
+        char pad_11[0x7e878];
         unsigned int TypeDescriptorRva; // 0x87f2e98
     }; // sizeof = 87f2ea0
 
@@ -3754,29 +3755,30 @@ namespace Structs {
         bool PlatformStand; // 0x1d5
         char pad_36[0x1];
         bool RequiresNeck; // 0x1d6
-        bool Sit; // 0x1d6
-        char pad_37[0x2];
-        bool Strafe; // 0x1d8
+        char pad_37[0x1];
+        bool Sit; // 0x1d7
         char pad_38[0x1];
+        bool Strafe; // 0x1d8
+        char pad_39[0x1];
         bool UseJumpPower; // 0x1d9
-        char pad_39[0x1c3];
+        char pad_40[0x1c3];
         float WalkspeedCheck; // 0x39c
-        char pad_40[0x4c];
+        char pad_41[0x4c];
         double WalkTimer; // 0x3e8
-        char pad_41[0x78];
+        char pad_42[0x78];
         unsigned __int64 HumanoidRootPart; // 0x460
-        char pad_42[0x448];
+        char pad_43[0x448];
         unsigned __int64 HumanoidState; // 0x8a8
         unsigned __int64 PlatformStatePointer; // 0x8a8
-        char pad_43[0x196];
+        char pad_44[0x196];
         bool IsWalking; // 0xa3e
-        char pad_44[0x7546232];
+        char pad_45[0x7546232];
         unsigned int VTableRva; // 0x7546c70
-        char pad_45[0x122d708];
+        char pad_46[0x122d708];
         unsigned int BaseClassRva; // 0x8774378
-        char pad_46[0x1aa3d8];
+        char pad_47[0x1aa3d8];
         unsigned int TypeDescriptorRva; // 0x891e750
-        char pad_47[0x12bed40];
+        char pad_48[0x12bed40];
         unsigned __int64 Creator; // 0x9bdd490
     }; // sizeof = 9bdd498
 

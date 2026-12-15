@@ -692,7 +692,7 @@
       "Massless": 290,
       "Primitive": 376,
       "Reflectance": 244,
-      "Shape": 0,
+      "Shape": 448,
       "Transparency": 280,
       "TypeDescriptorRva": 142552728,
       "VTableRva": 122126944
@@ -2010,7 +2010,7 @@
       "RequiresNeck": 470,
       "RigType": 440,
       "SeatPart": 240,
-      "Sit": 470,
+      "Sit": 471,
       "Strafe": 472,
       "TargetPoint": 320,
       "TypeDescriptorRva": 143779664,

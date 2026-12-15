@@ -759,7 +759,7 @@ namespace Offsets {
          public const long Massless = 0x122;
          public const long Primitive = 0x178;
          public const long Reflectance = 0xf4;
-         public const long Shape = 0x0;
+         public const long Shape = 0x1c0;
          public const long Transparency = 0x118;
          public const long TypeDescriptorRva = 0x87f2e98;
          public const long VTableRva = 0x7478260;
@@ -2234,7 +2234,7 @@ namespace Offsets {
          public const long RequiresNeck = 0x1d6;
          public const long RigType = 0x1b8;
          public const long SeatPart = 0xf0;
-         public const long Sit = 0x1d6;
+         public const long Sit = 0x1d7;
          public const long Strafe = 0x1d8;
          public const long TargetPoint = 0x140;
          public const long TypeDescriptorRva = 0x891e750;
