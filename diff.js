@@ -213,8 +213,8 @@
     if (!queue.length) {
       empty.hidden = filter.value.trim() === '';
       empty.textContent = filter.value.trim() === ''
-        ? 'Both sides have the same names and values.'
-        : 'Nothing in the diff matches that filter.';
+        ? 'both sides match.'
+        : 'nothing matches that filter.';
       return;
     }
     empty.hidden = true;
@@ -273,7 +273,7 @@
     } catch (error) {
       slot.map = null;
       slot.name = name;
-      label(side).textContent = name + ' could not be read';
+      label(side).textContent = name + " can't be read";
       label(side).classList.add('is-bad');
     }
     compare();
@@ -288,7 +288,7 @@
       setSide(side, name, await response.text(), url);
       remember();
     } catch (error) {
-      label(side).textContent = name + ' did not load';
+      label(side).textContent = name + " didn't load";
       label(side).classList.add('is-bad');
     }
   };

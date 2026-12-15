@@ -142,14 +142,12 @@ const chips = (family, format, hasPage) => {
 const stampLine = (family) => '<p class="archive-note">archived build · '
   + '<a href="../' + family + '.html">newest build</a></p>';
 
-const upper = (word) => word.charAt(0).toUpperCase() + word.slice(1);
-
 const tablePage = (family) => fill(tableTemplate, {
   ...stamps,
   '%%BASE%%': '../',
   '%%PAGE_PATH%%': esc(versionLabel + '/' + family + '.html'),
   '%%TITLE%%': esc(family + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', kept for looking up old values.'),
+  '%%DESC%%': esc(FAMILY_NAME[family] + ' from build ' + versionLabel + ', an old build i kept.'),
   '%%H1%%': family,
   '%%SOURCE%%': family + '.json',
   '%%DATA_TITLE%%': family,
@@ -164,7 +162,7 @@ const textPage = (family, format) => fill(textTemplate, {
   '%%BASE%%': '../',
   '%%PAGE_PATH%%': esc(versionLabel + '/' + family + '-' + format + '.html'),
   '%%TITLE%%': esc(family + '.' + format + ' · ' + versionLabel + ' · heliynn'),
-  '%%DESC%%': esc(upper(family) + ' from build ' + versionLabel + ', as ' + format + '.'),
+  '%%DESC%%': esc(FAMILY_NAME[family] + ' from build ' + versionLabel + ', as ' + FORMAT_DESC[format] + '.'),
   '%%H1%%': family + '.' + format,
   '%%SOURCE%%': family + '.' + format,
   '%%DATA_TITLE%%': family + '.' + format,

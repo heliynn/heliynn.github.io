@@ -39,6 +39,7 @@
         <a href="versions.html">versions</a>
         <a href="auto.html" aria-current="page">auto update</a>
       </nav>
+      </div>
       <div class="find" role="search">
         <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
         <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
@@ -81,25 +82,25 @@
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">01 read</span>
-            <span class="hub__what">GET <code>/assets/dumps/manifest.json</code> at <code>heliynn.github.io</code>. It is small; read <code>live.version</code> and <code>live.files</code>.</span>
+            <span class="hub__what">get <code>/assets/dumps/manifest.json?t=&lt;now&gt;</code>. the timestamp skips the ten-minute cache. read <code>live.version</code> and <code>live.files</code>.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">02 compare</span>
-            <span class="hub__what">Keep the version next to your files. If it matches, stop and use the cache.</span>
+            <span class="hub__what">keep the version next to your files. if it matches, use your cache.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">03 download</span>
-            <span class="hub__what">On a change, GET <code>/offsets.json</code>. Save it and the new version. For the other files, use the names in <code>live.files</code>.</span>
+            <span class="hub__what">if it changed, get <code>/offsets.json?v=&lt;version&gt;</code>. the version keeps the old cached file out. save it and the new version. other files use the names in <code>live.files</code>.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">04 load</span>
-            <span class="hub__what">Parse <code>Offsets</code>. The numbers are decimal. If a request fails, keep the last good cache.</span>
+            <span class="hub__what">parse <code>Offsets</code>. the numbers are decimal. if a request fails, keep your last good cache.</span>
           </div>
         </li>
       </ul>
@@ -113,7 +114,7 @@
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">offsets.json</span>
-            <span class="hub__what">Decimal offsets. This is what most externals load.</span>
+            <span class="hub__what">decimal offsets. most externals load this.</span>
           </div>
         </li>
         <li>
@@ -141,7 +142,7 @@
           </div>
         </li>
       </ul>
-      <p class="hub__note">The live root is <code>https://heliynn.github.io/&lt;file&gt;</code>. The version folder is <code>https://heliynn.github.io/version-&lt;id&gt;/&lt;file&gt;</code>.</p>
+      <p class="hub__note">live: <code>https://heliynn.github.io/&lt;file&gt;</code>. old build: <code>https://heliynn.github.io/version-&lt;id&gt;/&lt;file&gt;</code>.</p>
     </section>
 
     <section class="hub__group" aria-labelledby="cpp">
@@ -249,10 +250,14 @@ struct OffsetCache {
 
 json EnsureLatestOffsets() {
     OffsetCache cache;
-    auto manifest = json::parse(HttpGet(L"/assets/dumps/manifest.json"));
+    // The site caches for ten minutes.  A unique query gets the new manifest.
+    std::wstring manifestPath = L"/assets/dumps/manifest.json?t=" + std::to_wstring(GetTickCount64());
+    auto manifest = json::parse(HttpGet(manifestPath.c_str()));
     std::string live = manifest["live"]["version"];
     if (live != cache.ReadVersion() || !fs::exists(cache.offsetsFile)) {
-        cache.WriteOffsets(HttpGet(L"/offsets.json"));
+        // The version in the URL keeps a stale offsets.json out of the cache.
+        std::wstring offsetsPath = L"/offsets.json?v=" + std::wstring(live.begin(), live.end());
+        cache.WriteOffsets(HttpGet(offsetsPath.c_str()));
         cache.WriteVersion(live);
     }
     return cache.Load();
@@ -275,25 +280,25 @@ int main() {
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">one check</span>
-            <span class="hub__what">Check on startup. If you poll, do not go faster than every five minutes.</span>
+            <span class="hub__what">check on startup. if you poll, no faster than every 5 minutes.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">keep the cache</span>
-            <span class="hub__what">A failed download must not delete the last good files. Load the cache.</span>
+            <span class="hub__what">a failed download must not delete your last good files. load the cache.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">https only</span>
-            <span class="hub__what">The site is HTTPS only. The files are public; no key.</span>
+            <span class="hub__what">https only. the files are public, no key.</span>
           </div>
         </li>
         <li>
           <div class="hub__row hub__row--static">
             <span class="hub__name">pin if needed</span>
-            <span class="hub__what">A version folder freezes a build. The live files always follow the newest.</span>
+            <span class="hub__what">a version folder freezes a build. live files always follow the newest.</span>
           </div>
         </li>
       </ul>

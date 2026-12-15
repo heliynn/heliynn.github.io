@@ -39,6 +39,7 @@
         <a href="versions.html">versions</a>
         <a href="auto.html">auto update</a>
       </nav>
+      </div>
       <div class="find" role="search">
         <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
         <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
@@ -100,14 +101,14 @@
 
     <section class="diff__out" id="out" aria-label="Differences" hidden>
       <p class="diff__summary" id="summary" role="status" aria-live="polite"></p>
-      <input class="diff__filter" id="filter" type="search" placeholder="filter the changes…" autocomplete="off" spellcheck="false" aria-label="Filter the changes" />
-      <button class="btn diff__copy" id="copyDiff" type="button">copy the changes</button>
+      <input class="diff__filter" id="filter" type="search" placeholder="filter changes…" autocomplete="off" spellcheck="false" aria-label="Filter the changes" />
+      <button class="btn diff__copy" id="copyDiff" type="button">copy changes</button>
       <div id="changes"></div>
       <p class="diff__empty" id="empty" hidden></p>
     </section>
 
     <noscript>
-      <p class="diff__empty">This page needs JavaScript, since the diff happens in the browser.</p>
+      <p class="diff__empty">this needs javascript. the diff runs in your browser.</p>
     </noscript>
   </main>
   <script src="search.js?v=6"></script>

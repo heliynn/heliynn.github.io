@@ -39,6 +39,7 @@
         <a href="versions.html" aria-current="page">versions</a>
         <a href="auto.html">auto update</a>
       </nav>
+      </div>
       <div class="find" role="search">
         <svg class="find__mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5.5 5.5"/></svg>
         <input class="find__field" id="search" type="search" placeholder="search all dumps…" autocomplete="off" spellcheck="false" aria-label="Search all dumps" aria-controls="findList" aria-expanded="false" />
@@ -64,7 +65,7 @@
       <p class="build-meta" id="meta">loading…</p>
     </section>
 
-    <p class="status" id="status" role="status" aria-live="polite">reading the build list…</p>
+    <p class="status" id="status" role="status" aria-live="polite">reading builds…</p>
 
     <ol class="versions" id="builds"></ol>
 
@@ -190,7 +191,7 @@
           for (const build of older) rows.push(row(build, false));
 
           if (!rows.length) {
-            status.textContent = 'Nothing is archived yet. The files at the top level are the only build.';
+            status.textContent = 'no old builds yet. the top-level files are all there is.';
             meta.textContent = 'no builds';
             return;
           }
