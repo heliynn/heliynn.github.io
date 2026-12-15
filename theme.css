@@ -40,10 +40,8 @@
 *::after { box-sizing: border-box; }
 
 /* The page fades in place so the halftone stays on the same grid. */
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
-  ::view-transition-group(root) { animation-duration: .2s; }
-}
+@view-transition { navigation: auto; }
+::view-transition-group(root) { animation-duration: .2s; }
 
 html[data-still]::view-transition-group(root),
 html[data-still]::view-transition-new(root) { animation: none; }
@@ -448,6 +446,4 @@ html[data-still] *, html[data-still] *::before, html[data-still] *::after {
   transition: none !important;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html:not([data-theme]) * { animation: none !important; }
-}
+/* Animations run unless the visitor explicitly pauses motion (data-still). */

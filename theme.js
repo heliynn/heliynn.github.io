@@ -171,7 +171,8 @@
     const current = seasonAt(now);
     const name = selection === 'auto' ? current : selection;
     // Follow the device setting until the visitor explicitly pauses or resumes.
-    const still = motionPreference === 'yes' || (motionPreference !== 'no' && reduced.matches);
+    // Bypass the OS reduced-motion setting: freeze only when the visitor explicitly pauses motion.
+    const still = motionPreference === 'yes';
     const changed = root.dataset.theme !== name;
     const motionChanged = root.hasAttribute('data-still') !== still;
     root.dataset.theme = name;
