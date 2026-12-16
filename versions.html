@@ -61,7 +61,7 @@
   <main id="main" class="page hub">
     <section class="head">
       <h1>versions</h1>
-      <p class="lede">Newest first. Select a build to open its table, or choose a file format below.</p>
+      <p class="lede">Newest first. Future builds are staged for the next Roblox update and already open like any other build. Select a build to open its table, or choose a file format below.</p>
       <p class="build-meta" id="meta">loading…</p>
     </section>
 
@@ -144,6 +144,12 @@
            decoration: it warns you before diffing a build against itself */
         const when = document.createElement('span');
         when.className = 'versions__when';
+        if (build.future) {
+          const mark = document.createElement('span');
+          mark.className = 'versions__mark';
+          mark.textContent = 'future';
+          when.append(mark, ' · ');
+        }
         if (isNewest) {
           const mark = document.createElement('span');
           mark.className = 'versions__mark';

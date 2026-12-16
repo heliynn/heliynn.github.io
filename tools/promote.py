@@ -2,8 +2,11 @@
 """Promote the staged predump whose hash is the live Roblox client version.
 
 A predump is stored under predumps/<version>/: a small run_summary.json and
-the version-<version>/ artifact directory.
-The 5-minute scheduled job runs this script from the site repo root.
+the version-<version>/ artifact directory.  Every complete staged predump is
+published at version-<version>/ at once and listed in the manifest as a future
+build, so its pages work before Roblox ships that version.
+The scheduled job and the Cloudflare Worker's workflow dispatch run this script
+from the site repo root.
 
 The script copies the artifacts to the same places publish_site.sh uses, adds
 the version directory and its pages, updates the manifest and the dumps page,
@@ -98,9 +101,12 @@ def strip_requested_tail(path):
     print("header: dropped the unproved requested-keys tail from %s" % path)
 
 
+class Refused(Exception):
+    pass
+
+
 def die(message):
-    print("refusing: %s" % message, file=sys.stderr)
-    raise SystemExit(1)
+    raise Refused(message)
 
 
 def set_output(name, value):
@@ -198,11 +204,17 @@ def check_artifacts(version_dir, archive=False):
     print("all %d artifacts look complete" % len(PAIRS))
 
 
-def validate_predump(live):
-    """Return (predump_dir, version_dir), or None when nothing is staged."""
-    predump = os.path.join(PREDUMPS, live)
-    if not os.path.isdir(predump):
+def stamp_time(text):
+    """Turn the dumper's 'HH:MM DD/MM/YYYY' stamp into a sortable tuple."""
+    match = re.match(r"^(\d{1,2}):(\d{2}) (\d{1,2})/(\d{1,2})/(\d{4})$", str(text or ""))
+    if not match:
         return None
+    return tuple(int(part) for part in (match.group(5), match.group(4), match.group(3),
+                                        match.group(1), match.group(2)))
+
+
+def staged_version_dir(predump, name):
+    """Check a predump's layout without touching files; raise Refused if unusable."""
     summary_path = os.path.join(predump, "run_summary.json")
     if not os.path.isfile(summary_path):
         die("%s has no run_summary.json" % predump)
@@ -212,41 +224,35 @@ def validate_predump(live):
         die("%s is not a complete run (status %r)"
             % (predump, summary.get("status")))
     client = summary.get("clientVersion")
-    if client and client != live:
-        die("%s says client %s, not the live %s" % (predump, client, live))
+    if client and client != name:
+        die("%s says client %s, not the live %s" % (predump, client, name))
 
     candidates = [
-        name for name in os.listdir(predump)
-        if name.startswith("version-") and os.path.isdir(os.path.join(predump, name))
+        item for item in os.listdir(predump)
+        if item.startswith("version-") and os.path.isdir(os.path.join(predump, item))
     ]
     if len(candidates) != 1:
         die("%s must hold exactly one version-* directory, found %d"
             % (predump, len(candidates)))
     version_dir = os.path.join(predump, candidates[0])
-    if candidates[0] != live:
-        die("%s holds %s, not the live %s" % (predump, candidates[0], live))
+    if candidates[0] != name:
+        die("%s holds %s, not the live %s" % (predump, candidates[0], name))
+    return version_dir
 
+
+def validate_predump(live):
+    """Return (predump_dir, version_dir), or None when nothing is staged."""
+    predump = os.path.join(PREDUMPS, live)
+    if not os.path.isdir(predump):
+        return None
+    version_dir = staged_version_dir(predump, live)
     run_gate(os.path.join(version_dir, "Offsets.json"))
     check_artifacts(version_dir)
     return predump, version_dir
 
 
-def promote(live, predump, version_dir, manifest, args):
-    """predump is None when an archived version-<live> directory is re-lived."""
-    header_name = "Offsets.json" if predump else ARCHIVE_SOURCE["Offsets.json"]
-    with open(os.path.join(version_dir, header_name), encoding="utf-8") as handle:
-        header = json.load(handle)
-    dumped = header.get("Dumped At", "")
-    dumper = header.get("Dumper Version", "")
-
-    # Root files, the same names publish_site.sh uses.
-    targets = []
-    for source, target in PAIRS:
-        source_name = source if predump else ARCHIVE_SOURCE[source]
-        shutil.copyfile(os.path.join(version_dir, source_name), target)
-        targets.append(target)
-
-    # The version directory takes its page shape from the newest existing build.
+def archive_pages(live, version_dir, predump, manifest):
+    """Write version-<id>/ artifacts and pages that make its URLs work."""
     target_dir = live
     os.makedirs(target_dir, exist_ok=True)
     template = None
@@ -281,26 +287,17 @@ def promote(live, predump, version_dir, manifest, args):
         if os.path.abspath(source_path) != os.path.abspath(target_path):
             shutil.copyfile(source_path, target_path)
     # An older or hand-staged predump can still carry the requested-keys tail.  It is a
-    # report, not a table; a 0x0 there reads as an offset, so strip both public copies.
-    for header in ("offsets.hpp", os.path.join(target_dir, "offsets.hpp")):
-        strip_requested_tail(header)
+    # report, not a table; a 0x0 there reads as an offset, so strip the public copy.
+    strip_requested_tail(os.path.join(target_dir, "offsets.hpp"))
     for dead in ("types.html", "struct.html"):
         dead_path = os.path.join(target_dir, dead)
         if os.path.exists(dead_path):
             os.remove(dead_path)
+    return pages
 
-    # Manifest: the live entry plus this build at the top of the history.
-    live_files = {
-        "offsets": "offsets.json", "offsets.hpp": "offsets.hpp",
-        "offsets.cs": "Offsets.cs", "offsets.txt": "Offsets.txt",
-        "fflags": "FFlags.json", "fflags.hpp": "FFlags.hpp",
-        "fflags.cs": "FFlags.cs", "fflags.txt": "FFlags.txt",
-        "types": "Types.json", "struct": "Struct.hpp",
-    }
-    manifest["live"] = {
-        "version": live, "dumper": dumper, "dumped": dumped,
-        "path": "./", "files": live_files,
-    }
+
+def build_entry(live, manifest):
+    """Return (entry, other_builds) shaped like the newest existing build."""
     previous = [entry for entry in manifest.get("builds", [])
                 if entry.get("version") == live]
     builds = [entry for entry in manifest.get("builds", [])
@@ -327,16 +324,144 @@ def promote(live, predump, version_dir, manifest, args):
                 "fflags.cs": "fflags-cs.html", "fflags.hpp": "fflags-hpp.html",
             },
         }
+    entry.pop("future", None)
+    return entry, builds
+
+
+def write_manifest(manifest):
+    with open(os.path.join("assets", "dumps", "manifest.json"),
+              "w", encoding="utf-8") as handle:
+        json.dump(manifest, handle, indent=2)
+        handle.write("\n")
+
+
+def publish_staged(manifest, dry_run=False):
+    """Publish complete staged predumps at version-<id>/ as future builds."""
+    if not os.path.isdir(PREDUMPS):
+        return []
+    live = (manifest.get("live") or {}).get("version")
+    live_dumped = stamp_time((manifest.get("live") or {}).get("dumped"))
+    staged = []
+    for name in sorted(os.listdir(PREDUMPS)):
+        if not VERSION_RE.fullmatch(name):
+            continue
+        predump = os.path.join(PREDUMPS, name)
+        if not os.path.isdir(predump) or name == live:
+            continue
+        try:
+            version_dir = staged_version_dir(predump, name)
+            run_gate(os.path.join(version_dir, "Offsets.json"))
+            check_artifacts(version_dir)
+        except Refused as error:
+            print("skipping staged %s: %s" % (name, error))
+            continue
+        with open(os.path.join(version_dir, "Offsets.json"), encoding="utf-8") as handle:
+            header = json.load(handle)
+        dumped = header.get("Dumped At", "")
+        dumper = header.get("Dumper Version", "")
+        when = stamp_time(dumped)
+        # A predump older than the live build is a skipped version, not a future one.
+        if live_dumped and when and when < live_dumped:
+            print("skipping staged %s: older than the live build" % name)
+            continue
+        existing = next((entry for entry in manifest.get("builds", [])
+                         if entry.get("version") == name), None)
+        if existing and not existing.get("future"):
+            print("staged %s is already archived; leaving it as it is" % name)
+            continue
+        if dry_run:
+            print("dry run: would publish %s as future" % name)
+            staged.append(name)
+            continue
+        pages = archive_pages(name, version_dir, predump, manifest)
+        entry, builds = build_entry(name, manifest)
+        entry["version"] = name
+        entry["dumper"] = dumper
+        entry["dumped"] = dumped
+        entry["path"] = name + "/"
+        entry["future"] = True
+        entry.setdefault("files", {}).update({"types": "Types.json", "struct": "Struct.hpp"})
+        manifest["builds"] = [entry] + builds
+        print("future: %s/ with %d artifact(s) and %d page(s)"
+              % (name, len(ARTIFACTS), pages))
+        staged.append(name)
+    return staged
+
+
+def commit_staged(names, manifest, args):
+    write_manifest(manifest)
+    local_check = os.path.join("tools", "check.mjs")
+    if os.path.isfile(local_check) and shutil.which("node"):
+        checked = subprocess.run(["node", local_check], text=True, capture_output=True)
+        if checked.stdout.strip():
+            print(checked.stdout.strip())
+        if checked.returncode:
+            if checked.stderr.strip():
+                print(checked.stderr.strip(), file=sys.stderr)
+            die("the local site check failed; nothing was pushed")
+    staged = list(names) + ["assets/dumps/manifest.json"]
+    subprocess.run(["git", "add", "--"] + staged, check=True)
+    status = subprocess.run(["git", "diff", "--cached", "--quiet"])
+    if status.returncode == 0:
+        print("site already up to date")
+        set_output("changed", "false")
+        return
+    if status.returncode != 1:
+        die("git diff failed with exit %d" % status.returncode)
+    author = os.environ.get("GIT_AUTHOR_NAME", "servfur")
+    email = os.environ.get("GIT_AUTHOR_EMAIL", "servfur@users.noreply.github.com")
+    subprocess.run(
+        ["git", "-c", "user.name=" + author, "-c", "user.email=" + email,
+         "commit", "-m", "predump: publish %s as future" % ", ".join(names)],
+        check=True)
+    if args.no_push:
+        print("committed locally in %s, not pushed (--no-push)" % os.getcwd())
+        set_output("changed", "true")
+        return
+    subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
+    print("pushed future build(s); GitHub Pages will deploy them")
+    set_output("changed", "true")
+
+
+def promote(live, predump, version_dir, manifest, args):
+    """predump is None when an archived version-<live> directory is re-lived."""
+    header_name = "Offsets.json" if predump else ARCHIVE_SOURCE["Offsets.json"]
+    with open(os.path.join(version_dir, header_name), encoding="utf-8") as handle:
+        header = json.load(handle)
+    dumped = header.get("Dumped At", "")
+    dumper = header.get("Dumper Version", "")
+
+    # Root files, the same names publish_site.sh uses.
+    targets = []
+    for source, target in PAIRS:
+        source_name = source if predump else ARCHIVE_SOURCE[source]
+        shutil.copyfile(os.path.join(version_dir, source_name), target)
+        targets.append(target)
+
+    # The version directory takes its page shape from the newest existing build.
+    pages = archive_pages(live, version_dir, predump, manifest)
+    strip_requested_tail("offsets.hpp")
+
+    # Manifest: the live entry plus this build at the top of the history.
+    live_files = {
+        "offsets": "offsets.json", "offsets.hpp": "offsets.hpp",
+        "offsets.cs": "Offsets.cs", "offsets.txt": "Offsets.txt",
+        "fflags": "FFlags.json", "fflags.hpp": "FFlags.hpp",
+        "fflags.cs": "FFlags.cs", "fflags.txt": "FFlags.txt",
+        "types": "Types.json", "struct": "Struct.hpp",
+    }
+    manifest["live"] = {
+        "version": live, "dumper": dumper, "dumped": dumped,
+        "path": "./", "files": live_files,
+    }
+    entry, builds = build_entry(live, manifest)
     entry["version"] = live
     entry["dumper"] = dumper
     entry["dumped"] = dumped
     entry["path"] = live + "/"
     entry.setdefault("files", {}).update({"types": "Types.json", "struct": "Struct.hpp"})
     manifest["builds"] = [entry] + builds
-    with open(os.path.join("assets", "dumps", "manifest.json"),
-              "w", encoding="utf-8") as handle:
-        json.dump(manifest, handle, indent=2)
-        handle.write("\n")
+    write_manifest(manifest)
     print("history: %s/ with %d artifact(s) and %d page(s)" % (live, len(ARTIFACTS), pages))
 
     # The dumps page stamp.
@@ -375,7 +500,7 @@ def promote(live, predump, version_dir, manifest, args):
 
     staged = list(targets) + [live, "assets/dumps/manifest.json"]
     if predump:
-        staged.append(predump)
+        staged.append(predump.replace(os.sep, "/"))
     subprocess.run(["git", "add", "--"] + staged, check=True)
     if os.path.exists(stamp_path):
         subprocess.run(["git", "add", "--", stamp_path], check=True)
@@ -424,15 +549,21 @@ def main():
     with open(manifest_path, encoding="utf-8") as handle:
         manifest = json.load(handle)
 
+    staged_future = publish_staged(manifest, args.dry_run)
+
     current = (manifest.get("live") or {}).get("version")
     if current == live:
-        print("site is already on %s; nothing to do" % live)
-        set_output("changed", "false")
+        if staged_future and not args.dry_run:
+            commit_staged(staged_future, manifest, args)
+        else:
+            print("site is already on %s; nothing to do" % live)
+            set_output("changed", "false")
         return 0
     known = {entry.get("version") for entry in manifest.get("builds", [])
-             if entry.get("version")}
+             if entry.get("version") and not entry.get("future")}
 
     found = validate_predump(live)
+    promoting = True
     if found is None:
         # A Roblox rollback can point LIVE at a build the site already keeps.
         # Re-live that archived build instead of leaving the site on a newer one.
@@ -443,16 +574,25 @@ def main():
             found = (None, live)
         else:
             print("live is %s, but no predump is staged; nothing to do" % live)
-            set_output("changed", "false")
-            return 0
+            promoting = False
     if args.dry_run:
-        print("dry run: would promote %s" % live)
+        if promoting:
+            print("dry run: would promote %s" % live)
         set_output("changed", "false")
         return 0
-
-    promote(live, found[0], found[1], manifest, args)
+    if promoting:
+        promote(live, found[0], found[1], manifest, args)
+        return 0
+    if staged_future:
+        commit_staged(staged_future, manifest, args)
+        return 0
+    set_output("changed", "false")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except Refused as error:
+        print("refusing: %s" % error, file=sys.stderr)
+        raise SystemExit(1)

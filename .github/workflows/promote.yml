@@ -1,8 +1,9 @@
 name: promote predump
 
-# Checks the live Roblox version every 5 minutes.  When it matches a predump
-# staged under predumps/, it promotes that dump to the live site.  A manual run
-# does the same check immediately.
+# Publishes complete staged predumps as future builds at once, and promotes
+# the predump that matches the live Roblox version to the live site.  The
+# Cloudflare Worker dispatches this workflow when it sees a new Roblox version;
+# a push under predumps/ and the schedule run it too.
 
 on:
   schedule:
