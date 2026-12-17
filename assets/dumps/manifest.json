@@ -19,6 +19,37 @@
   },
   "builds": [
     {
+      "version": "version-43c2aca1168645f1",
+      "dumper": "2.5.1",
+      "dumped": "00:40 18/12/2026",
+      "path": "version-43c2aca1168645f1/",
+      "files": {
+        "offsets": "offsets.json",
+        "offsets.txt": "offsets.txt",
+        "offsets.cs": "offsets.cs",
+        "offsets.hpp": "offsets.hpp",
+        "fflags": "fflags.json",
+        "fflags.txt": "fflags.txt",
+        "fflags.cs": "fflags.cs",
+        "fflags.hpp": "fflags.hpp",
+        "types": "Types.json",
+        "struct": "Struct.hpp"
+      },
+      "pages": {
+        "offsets": "offsets.html",
+        "offsets.json": "offsets-json.html",
+        "offsets.txt": "offsets-txt.html",
+        "offsets.cs": "offsets-cs.html",
+        "offsets.hpp": "offsets-hpp.html",
+        "fflags": "fflags.html",
+        "fflags.json": "fflags-json.html",
+        "fflags.txt": "fflags-txt.html",
+        "fflags.cs": "fflags-cs.html",
+        "fflags.hpp": "fflags-hpp.html"
+      },
+      "future": true
+    },
+    {
       "version": "version-dd5930ab197f4590",
       "dumper": "2.5.1",
       "dumped": "23:25 15/12/2026",
