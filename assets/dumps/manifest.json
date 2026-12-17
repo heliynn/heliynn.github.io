@@ -1,8 +1,8 @@
 {
   "live": {
-    "version": "version-dd5930ab197f4590",
+    "version": "version-43c2aca1168645f1",
     "dumper": "2.5.1",
-    "dumped": "23:25 15/12/2026",
+    "dumped": "00:40 18/12/2026",
     "path": "./",
     "files": {
       "offsets": "offsets.json",
@@ -46,8 +46,7 @@
         "fflags.txt": "fflags-txt.html",
         "fflags.cs": "fflags-cs.html",
         "fflags.hpp": "fflags-hpp.html"
-      },
-      "future": true
+      }
     },
     {
       "version": "version-dd5930ab197f4590",
