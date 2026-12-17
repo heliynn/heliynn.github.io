@@ -335,18 +335,19 @@ def write_manifest(manifest):
         handle.write("\n")
 
 
-def publish_staged(manifest, dry_run=False):
+def publish_staged(manifest, dry_run=False, target=None):
     """Publish complete staged predumps at version-<id>/ as future builds."""
     if not os.path.isdir(PREDUMPS):
         return []
-    live = (manifest.get("live") or {}).get("version")
+    current = (manifest.get("live") or {}).get("version")
     live_dumped = stamp_time((manifest.get("live") or {}).get("dumped"))
     staged = []
     for name in sorted(os.listdir(PREDUMPS)):
         if not VERSION_RE.fullmatch(name):
             continue
         predump = os.path.join(PREDUMPS, name)
-        if not os.path.isdir(predump) or name == live:
+        # The build being promoted is handled by promote(), not published here.
+        if not os.path.isdir(predump) or name in (current, target):
             continue
         try:
             version_dir = staged_version_dir(predump, name)
@@ -400,7 +401,7 @@ def commit_staged(names, manifest, args):
                 print(checked.stderr.strip(), file=sys.stderr)
             die("the local site check failed; nothing was pushed")
     staged = list(names) + ["assets/dumps/manifest.json"]
-    subprocess.run(["git", "add", "--"] + staged, check=True)
+    subprocess.run(["git", "add", "-A", "--"] + staged, check=True)
     status = subprocess.run(["git", "diff", "--cached", "--quiet"])
     if status.returncode == 0:
         print("site already up to date")
@@ -501,7 +502,8 @@ def promote(live, predump, version_dir, manifest, args):
     staged = list(targets) + [live, "assets/dumps/manifest.json"]
     if predump:
         staged.append(predump.replace(os.sep, "/"))
-    subprocess.run(["git", "add", "--"] + staged, check=True)
+    # -A stages the predump removal now that its folder is gone.
+    subprocess.run(["git", "add", "-A", "--"] + staged, check=True)
     if os.path.exists(stamp_path):
         subprocess.run(["git", "add", "--", stamp_path], check=True)
     status = subprocess.run(["git", "diff", "--cached", "--quiet"])
@@ -549,7 +551,7 @@ def main():
     with open(manifest_path, encoding="utf-8") as handle:
         manifest = json.load(handle)
 
-    staged_future = publish_staged(manifest, args.dry_run)
+    staged_future = publish_staged(manifest, args.dry_run, live)
 
     current = (manifest.get("live") or {}).get("version")
     if current == live:
