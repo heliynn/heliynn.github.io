@@ -9,8 +9,11 @@
 */
 
 #include <cstdint>
+#include <string>
 
 namespace Offsets {
+    inline std::string ClientVersion = "version-43c2aca1168645f1";
+
     namespace Accessory {
         inline constexpr uintptr_t BaseClassRva = 0x897E570;
         inline constexpr uintptr_t Creator = 0x9342E90;
